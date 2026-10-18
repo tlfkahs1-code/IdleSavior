@@ -1,0 +1,5 @@
+{
+  "character": "shaman",
+  "id": "attack_repair",
+  "prompt": "Repair ONLY frame6 (second row, second column) of the supplied 4-column x3-row transparent shaman basic attack sheet. In that cell the original crescent staff is missing. Restore the exact brown/gold staff with blue crescent orb and dangling purple crystals in her SCREEN-LEFT clenched hand. Shaft must pass through that fist; staff head should be upper-left of her face, safely inside the cell, matching original equipment in the adjacent cells. Her other screen-right hand remains extended for casting beside the small original blue spirit. Preserve her exact face, antlers, silver-lavender hair, robe, body, pose and proportions. Keep every OTHER cell unchanged, preserve the same grid, cell size and padding. No extra weapons, no duplicate staffs, no painted background, no labels or effects. Transparent output. Second reference supplies exact staff design."
+}

@@ -1,0 +1,521 @@
+{
+  "apollo_weapon": {
+    "file": "apollo-weapon-v3.png",
+    "source": "exec-4c4217a5-b156-41d8-9693-78068b397b1d.png",
+    "column": [
+      0,
+      491
+    ],
+    "bounds": [
+      59,
+      1,
+      482,
+      1024
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "apollo_armor": {
+    "file": "apollo-armor-v3.png",
+    "source": "exec-4c4217a5-b156-41d8-9693-78068b397b1d.png",
+    "column": [
+      491,
+      1087
+    ],
+    "bounds": [
+      10,
+      119,
+      581,
+      992
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "apollo_charm": {
+    "file": "apollo-charm-v3.png",
+    "source": "exec-4c4217a5-b156-41d8-9693-78068b397b1d.png",
+    "column": [
+      1087,
+      1536
+    ],
+    "bounds": [
+      17,
+      282,
+      419,
+      794
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "ares_weapon": {
+    "file": "ares-weapon-v3.png",
+    "source": "exec-32392e76-0d13-48db-8ccb-9c64347d6927.png",
+    "column": [
+      0,
+      497
+    ],
+    "bounds": [
+      57,
+      0,
+      469,
+      984
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "ares_armor": {
+    "file": "ares-armor-v3.png",
+    "source": "exec-32392e76-0d13-48db-8ccb-9c64347d6927.png",
+    "column": [
+      497,
+      1090
+    ],
+    "bounds": [
+      33,
+      65,
+      551,
+      1006
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "ares_charm": {
+    "file": "ares-charm-v3.png",
+    "source": "exec-32392e76-0d13-48db-8ccb-9c64347d6927.png",
+    "column": [
+      1090,
+      1536
+    ],
+    "bounds": [
+      18,
+      213,
+      410,
+      790
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "hermes_weapon": {
+    "file": "hermes-weapon-v3.png",
+    "source": "exec-17beee28-ed91-4031-bf65-dca7064d1509.png",
+    "column": [
+      0,
+      535
+    ],
+    "bounds": [
+      77,
+      105,
+      513,
+      943
+    ],
+    "gapSolidPixels": [
+      0,
+      36
+    ]
+  },
+  "hermes_armor": {
+    "file": "hermes-armor-v3.png",
+    "source": "exec-249c35bd-b232-4262-8beb-b71377dc8c5d.png",
+    "bounds": [
+      269,
+      23,
+      1176,
+      1225
+    ],
+    "isolated": true
+  },
+  "hermes_charm": {
+    "file": "hermes-charm-v3.png",
+    "source": "exec-7abc487a-2432-4d7a-b684-29a2bd62eb78.png",
+    "bounds": [
+      284,
+      12,
+      970,
+      1239
+    ],
+    "isolated": true
+  },
+  "athena_weapon": {
+    "file": "athena-weapon-v3.png",
+    "source": "exec-d235989d-d3e7-40b4-93e1-81d5ed73469f.png",
+    "column": [
+      0,
+      533
+    ],
+    "bounds": [
+      19,
+      0,
+      496,
+      1005
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "athena_armor": {
+    "file": "athena-armor-v3.png",
+    "source": "exec-d235989d-d3e7-40b4-93e1-81d5ed73469f.png",
+    "column": [
+      533,
+      1102
+    ],
+    "bounds": [
+      16,
+      98,
+      569,
+      973
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "athena_charm": {
+    "file": "athena-charm-v3.png",
+    "source": "exec-d235989d-d3e7-40b4-93e1-81d5ed73469f.png",
+    "column": [
+      1102,
+      1536
+    ],
+    "bounds": [
+      0,
+      311,
+      410,
+      864
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "poseidon_weapon": {
+    "file": "poseidon-weapon-v3.png",
+    "source": "exec-c10979db-c1d3-4180-bb9e-6f35655bcd95.png",
+    "column": [
+      0,
+      468
+    ],
+    "bounds": [
+      119,
+      0,
+      468,
+      1022
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "poseidon_armor": {
+    "file": "poseidon-armor-v3.png",
+    "source": "exec-c10979db-c1d3-4180-bb9e-6f35655bcd95.png",
+    "column": [
+      468,
+      1087
+    ],
+    "bounds": [
+      0,
+      111,
+      617,
+      995
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "poseidon_charm": {
+    "file": "poseidon-charm-v3.png",
+    "source": "exec-c10979db-c1d3-4180-bb9e-6f35655bcd95.png",
+    "column": [
+      1087,
+      1536
+    ],
+    "bounds": [
+      1,
+      245,
+      384,
+      806
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "hades_weapon": {
+    "file": "hades-weapon-v3.png",
+    "source": "exec-83cd90af-20ef-44ee-8fb9-c1bc4a4eb446.png",
+    "column": [
+      0,
+      564
+    ],
+    "bounds": [
+      87,
+      3,
+      558,
+      1017
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "hades_armor": {
+    "file": "hades-armor-v3.png",
+    "source": "exec-83cd90af-20ef-44ee-8fb9-c1bc4a4eb446.png",
+    "column": [
+      564,
+      1147
+    ],
+    "bounds": [
+      5,
+      120,
+      583,
+      1012
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "hades_charm": {
+    "file": "hades-charm-v3.png",
+    "source": "exec-83cd90af-20ef-44ee-8fb9-c1bc4a4eb446.png",
+    "column": [
+      1147,
+      1536
+    ],
+    "bounds": [
+      0,
+      292,
+      342,
+      851
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "thor_weapon": {
+    "file": "thor-weapon-v3.png",
+    "source": "exec-c9a37846-2b1b-4180-8845-dd8445ec23f9.png",
+    "column": [
+      0,
+      542
+    ],
+    "bounds": [
+      56,
+      24,
+      537,
+      962
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "thor_armor": {
+    "file": "thor-armor-v3.png",
+    "source": "exec-c9a37846-2b1b-4180-8845-dd8445ec23f9.png",
+    "column": [
+      542,
+      1080
+    ],
+    "bounds": [
+      19,
+      96,
+      518,
+      972
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "thor_charm": {
+    "file": "thor-charm-v3.png",
+    "source": "exec-c9a37846-2b1b-4180-8845-dd8445ec23f9.png",
+    "column": [
+      1080,
+      1536
+    ],
+    "bounds": [
+      15,
+      284,
+      402,
+      798
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "odin_weapon": {
+    "file": "odin-weapon-v3.png",
+    "source": "exec-91cdb388-e227-4e63-8449-382f6afb6e5d.png",
+    "column": [
+      0,
+      497
+    ],
+    "bounds": [
+      62,
+      0,
+      478,
+      1024
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "odin_armor": {
+    "file": "odin-armor-v3.png",
+    "source": "exec-91cdb388-e227-4e63-8449-382f6afb6e5d.png",
+    "column": [
+      497,
+      1068
+    ],
+    "bounds": [
+      0,
+      124,
+      560,
+      1005
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "odin_charm": {
+    "file": "odin-charm-v3.png",
+    "source": "exec-91cdb388-e227-4e63-8449-382f6afb6e5d.png",
+    "column": [
+      1068,
+      1536
+    ],
+    "bounds": [
+      5,
+      321,
+      424,
+      836
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "ra_weapon": {
+    "file": "ra-weapon-v3.png",
+    "source": "exec-41e6e590-ecf1-4c32-bcdf-ac09f56d714b.png",
+    "column": [
+      0,
+      463
+    ],
+    "bounds": [
+      68,
+      0,
+      454,
+      1002
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "ra_armor": {
+    "file": "ra-armor-v3.png",
+    "source": "exec-41e6e590-ecf1-4c32-bcdf-ac09f56d714b.png",
+    "column": [
+      463,
+      1087
+    ],
+    "bounds": [
+      5,
+      113,
+      624,
+      1003
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "ra_charm": {
+    "file": "ra-charm-v3.png",
+    "source": "exec-41e6e590-ecf1-4c32-bcdf-ac09f56d714b.png",
+    "column": [
+      1087,
+      1536
+    ],
+    "bounds": [
+      3,
+      329,
+      390,
+      839
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "zeus_weapon": {
+    "file": "zeus-weapon-v3.png",
+    "source": "exec-aaeefd23-5acd-4217-9979-b36f950b6d7e.png",
+    "column": [
+      0,
+      515
+    ],
+    "bounds": [
+      80,
+      0,
+      503,
+      1001
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "zeus_armor": {
+    "file": "zeus-armor-v3.png",
+    "source": "exec-aaeefd23-5acd-4217-9979-b36f950b6d7e.png",
+    "column": [
+      515,
+      1090
+    ],
+    "bounds": [
+      23,
+      154,
+      550,
+      968
+    ],
+    "gapSolidPixels": [
+      0,
+      0
+    ]
+  },
+  "zeus_charm": {
+    "file": "zeus-charm-v3.png",
+    "source": "exec-01f0fb80-5be9-47b8-b0a0-3e3dc6b64301.png",
+    "bounds": [
+      63,
+      0,
+      1192,
+      1254
+    ],
+    "isolated": true
+  }
+}

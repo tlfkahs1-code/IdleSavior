@@ -1,0 +1,557 @@
+{
+  "ok": true,
+  "scope": "Actual animation-player.js, real decoded PNG sheets, Canvas renderer, 60 Hz stepping, separate FX composited.",
+  "excluded": [
+    "interactive browser playback",
+    "real game integration"
+  ],
+  "coverage": [
+    {
+      "id": "idle",
+      "expectedFrames": 8,
+      "renderedFrames": 8,
+      "ticks": 144
+    },
+    {
+      "id": "walk",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 144
+    },
+    {
+      "id": "run",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 114
+    },
+    {
+      "id": "attack",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 71
+    },
+    {
+      "id": "hit",
+      "expectedFrames": 6,
+      "renderedFrames": 6,
+      "ticks": 54
+    },
+    {
+      "id": "death",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 103
+    },
+    {
+      "id": "victory",
+      "expectedFrames": 8,
+      "renderedFrames": 8,
+      "ticks": 78
+    },
+    {
+      "id": "skill_moon_cut",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 71
+    },
+    {
+      "id": "skill_flash_step",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 71
+    },
+    {
+      "id": "skill_formless_guard",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 84
+    },
+    {
+      "id": "skill_clear_mind",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 84
+    },
+    {
+      "id": "ultimate_sky_sunder",
+      "expectedFrames": 16,
+      "renderedFrames": 16,
+      "ticks": 111
+    },
+    {
+      "id": "battle_idle",
+      "expectedFrames": 8,
+      "renderedFrames": 8,
+      "ticks": 144
+    },
+    {
+      "id": "back_walk",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 144
+    },
+    {
+      "id": "sprint",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 105
+    },
+    {
+      "id": "combo_attack",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 69
+    },
+    {
+      "id": "heavy_hit",
+      "expectedFrames": 6,
+      "renderedFrames": 6,
+      "ticks": 54
+    },
+    {
+      "id": "knockdown",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 103
+    },
+    {
+      "id": "victory_celebration",
+      "expectedFrames": 8,
+      "renderedFrames": 8,
+      "ticks": 78
+    },
+    {
+      "id": "skill_chasing_cuts",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 69
+    },
+    {
+      "id": "skill_halfmoon_wave",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 71
+    },
+    {
+      "id": "skill_absolute_counter",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 77
+    },
+    {
+      "id": "skill_saints_oath",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 84
+    },
+    {
+      "id": "ultimate_thousand_shadows",
+      "expectedFrames": 16,
+      "renderedFrames": 16,
+      "ticks": 119
+    }
+  ],
+  "events": [
+    {
+      "type": "animation-start",
+      "animationId": "idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "walk",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "walk",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "walk",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "run",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "run",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "run",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "attack",
+      "frame": 0
+    },
+    {
+      "type": "damage",
+      "animationId": "attack",
+      "frame": 6
+    },
+    {
+      "type": "hitstop",
+      "animationId": "attack",
+      "frame": 7
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "attack",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "hit",
+      "frame": 0
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "hit",
+      "frame": 5
+    },
+    {
+      "type": "animation-start",
+      "animationId": "death",
+      "frame": 0
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "death",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "victory",
+      "frame": 0
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "victory",
+      "frame": 7
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_moon_cut",
+      "frame": 0
+    },
+    {
+      "type": "damage",
+      "animationId": "skill_moon_cut",
+      "frame": 6
+    },
+    {
+      "type": "projectile",
+      "animationId": "skill_moon_cut",
+      "frame": 6
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_moon_cut",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_flash_step",
+      "frame": 0
+    },
+    {
+      "type": "damage",
+      "animationId": "skill_flash_step",
+      "frame": 7
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_flash_step",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_formless_guard",
+      "frame": 0
+    },
+    {
+      "type": "shield",
+      "animationId": "skill_formless_guard",
+      "frame": 6
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_formless_guard",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_clear_mind",
+      "frame": 0
+    },
+    {
+      "type": "heal",
+      "animationId": "skill_clear_mind",
+      "frame": 6
+    },
+    {
+      "type": "buff",
+      "animationId": "skill_clear_mind",
+      "frame": 6
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_clear_mind",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "ultimate_sky_sunder",
+      "frame": 0
+    },
+    {
+      "type": "charge",
+      "animationId": "ultimate_sky_sunder",
+      "frame": 7
+    },
+    {
+      "type": "damage",
+      "animationId": "ultimate_sky_sunder",
+      "frame": 10
+    },
+    {
+      "type": "hitstop",
+      "animationId": "ultimate_sky_sunder",
+      "frame": 10
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "ultimate_sky_sunder",
+      "frame": 15
+    },
+    {
+      "type": "animation-start",
+      "animationId": "battle_idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "battle_idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "battle_idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "back_walk",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "back_walk",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "back_walk",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "sprint",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "sprint",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "sprint",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "combo_attack",
+      "frame": 0
+    },
+    {
+      "type": "damage",
+      "animationId": "combo_attack",
+      "frame": 4
+    },
+    {
+      "type": "damage",
+      "animationId": "combo_attack",
+      "frame": 8
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "combo_attack",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "heavy_hit",
+      "frame": 0
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "heavy_hit",
+      "frame": 5
+    },
+    {
+      "type": "animation-start",
+      "animationId": "knockdown",
+      "frame": 0
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "knockdown",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "victory_celebration",
+      "frame": 0
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "victory_celebration",
+      "frame": 7
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_chasing_cuts",
+      "frame": 0
+    },
+    {
+      "type": "damage",
+      "animationId": "skill_chasing_cuts",
+      "frame": 3
+    },
+    {
+      "type": "damage",
+      "animationId": "skill_chasing_cuts",
+      "frame": 7
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_chasing_cuts",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_halfmoon_wave",
+      "frame": 0
+    },
+    {
+      "type": "projectile",
+      "animationId": "skill_halfmoon_wave",
+      "frame": 7
+    },
+    {
+      "type": "damage",
+      "animationId": "skill_halfmoon_wave",
+      "frame": 7
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_halfmoon_wave",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_absolute_counter",
+      "frame": 0
+    },
+    {
+      "type": "shield",
+      "animationId": "skill_absolute_counter",
+      "frame": 4
+    },
+    {
+      "type": "damage",
+      "animationId": "skill_absolute_counter",
+      "frame": 8
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_absolute_counter",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_saints_oath",
+      "frame": 0
+    },
+    {
+      "type": "buff",
+      "animationId": "skill_saints_oath",
+      "frame": 6
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_saints_oath",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "ultimate_thousand_shadows",
+      "frame": 0
+    },
+    {
+      "type": "charge",
+      "animationId": "ultimate_thousand_shadows",
+      "frame": 7
+    },
+    {
+      "type": "damage",
+      "animationId": "ultimate_thousand_shadows",
+      "frame": 9
+    },
+    {
+      "type": "damage",
+      "animationId": "ultimate_thousand_shadows",
+      "frame": 12
+    },
+    {
+      "type": "damage",
+      "animationId": "ultimate_thousand_shadows",
+      "frame": 13
+    },
+    {
+      "type": "hitstop",
+      "animationId": "ultimate_thousand_shadows",
+      "frame": 13
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "ultimate_thousand_shadows",
+      "frame": 15
+    }
+  ],
+  "video": "qa/runtime-playback.mp4"
+}

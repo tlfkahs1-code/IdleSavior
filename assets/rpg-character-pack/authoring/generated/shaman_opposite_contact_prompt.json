@@ -1,0 +1,5 @@
+{
+  "character": "shaman",
+  "id": "walk_opposite_contact",
+  "prompt": "Edit this SINGLE character sprite into the OPPOSITE FOOT contact pose of walking RIGHT. Keep the upper body, exact face, costume, weapon, camera and proportions unchanged. Repaint only hips, knees and boots into reference2's leg pose: BLUE skeleton leg is the FAR smaller leg and is extended FORWARD RIGHT; ORANGE is the NEAR larger leg and is extended BACKWARD LEFT. Clearly put the FAR boot in front of the body and the NEAR boot behind the body, the reverse of reference1. Do NOT preserve the reference1 leg positions. Keep both feet and knees visible and correctly attached, consistent armor/robe. One full figure, centered in a square canvas, transparent background. No grid, labels or skeleton marks. Entire weapon and head ornaments intact. This is frame7's opposite contact, not a whole-character mirror."
+}

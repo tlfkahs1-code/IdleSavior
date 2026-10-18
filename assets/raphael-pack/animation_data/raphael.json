@@ -1,0 +1,5304 @@
+{
+  "schema_version": "1.0.0",
+  "character": {
+    "id": "raphael_tier10",
+    "name": "라파엘",
+    "tier": 10,
+    "profession": "성녀 / 성광 지팡이술사",
+    "facing": "right",
+    "pixel_size": [
+      256,
+      256
+    ],
+    "pivot": [
+      128,
+      224
+    ]
+  },
+  "frame_index_base": 0,
+  "total_character_frames": 268,
+  "animations": [
+    {
+      "id": "idle",
+      "name": "대기",
+      "group": "base",
+      "sheet": "Character/spritesheets/idle.png",
+      "frames": [
+        "Character/frames/idle/000.png",
+        "Character/frames/idle/001.png",
+        "Character/frames/idle/002.png",
+        "Character/frames/idle/003.png",
+        "Character/frames/idle/004.png",
+        "Character/frames/idle/005.png",
+        "Character/frames/idle/006.png",
+        "Character/frames/idle/007.png"
+      ],
+      "frame_count": 8,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 2,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125
+      ],
+      "loop": true,
+      "end_state": "idle",
+      "events": [],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/idle_back.png",
+          "frames": [
+            "Character/effects/idle/back/000.png",
+            "Character/effects/idle/back/001.png",
+            "Character/effects/idle/back/002.png",
+            "Character/effects/idle/back/003.png",
+            "Character/effects/idle/back/004.png",
+            "Character/effects/idle/back/005.png",
+            "Character/effects/idle/back/006.png",
+            "Character/effects/idle/back/007.png"
+          ],
+          "frame_count": 8,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/idle_front.png",
+          "frames": [
+            "Character/effects/idle/front/000.png",
+            "Character/effects/idle/front/001.png",
+            "Character/effects/idle/front/002.png",
+            "Character/effects/idle/front/003.png",
+            "Character/effects/idle/front/004.png",
+            "Character/effects/idle/front/005.png",
+            "Character/effects/idle/front/006.png",
+            "Character/effects/idle/front/007.png"
+          ],
+          "frame_count": 8,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            189.9,
+            73.3
+          ],
+          [
+            189.5,
+            71.9
+          ],
+          [
+            194.6,
+            71.6
+          ],
+          [
+            200.9,
+            71.3
+          ],
+          [
+            188.5,
+            78.6
+          ],
+          [
+            190.7,
+            77.6
+          ],
+          [
+            194.9,
+            76.7
+          ],
+          [
+            191.0,
+            76.6
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.13,
+        0.14464466094067263,
+        0.18,
+        0.21535533905932738,
+        0.23,
+        0.2153553390593274,
+        0.18000000000000002,
+        0.14464466094067263
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "walk",
+      "name": "걷기",
+      "group": "base",
+      "sheet": "Character/spritesheets/walk.png",
+      "frames": [
+        "Character/frames/walk/000.png",
+        "Character/frames/walk/001.png",
+        "Character/frames/walk/002.png",
+        "Character/frames/walk/003.png",
+        "Character/frames/walk/004.png",
+        "Character/frames/walk/005.png",
+        "Character/frames/walk/006.png",
+        "Character/frames/walk/007.png",
+        "Character/frames/walk/008.png",
+        "Character/frames/walk/009.png",
+        "Character/frames/walk/010.png",
+        "Character/frames/walk/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83
+      ],
+      "loop": true,
+      "end_state": "walk",
+      "events": [],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/walk_back.png",
+          "frames": [
+            "Character/effects/walk/back/000.png",
+            "Character/effects/walk/back/001.png",
+            "Character/effects/walk/back/002.png",
+            "Character/effects/walk/back/003.png",
+            "Character/effects/walk/back/004.png",
+            "Character/effects/walk/back/005.png",
+            "Character/effects/walk/back/006.png",
+            "Character/effects/walk/back/007.png",
+            "Character/effects/walk/back/008.png",
+            "Character/effects/walk/back/009.png",
+            "Character/effects/walk/back/010.png",
+            "Character/effects/walk/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/walk_front.png",
+          "frames": [
+            "Character/effects/walk/front/000.png",
+            "Character/effects/walk/front/001.png",
+            "Character/effects/walk/front/002.png",
+            "Character/effects/walk/front/003.png",
+            "Character/effects/walk/front/004.png",
+            "Character/effects/walk/front/005.png",
+            "Character/effects/walk/front/006.png",
+            "Character/effects/walk/front/007.png",
+            "Character/effects/walk/front/008.png",
+            "Character/effects/walk/front/009.png",
+            "Character/effects/walk/front/010.png",
+            "Character/effects/walk/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            186.9,
+            72.4
+          ],
+          [
+            201.0,
+            73.4
+          ],
+          [
+            196.1,
+            69.8
+          ],
+          [
+            194.5,
+            70.6
+          ],
+          [
+            191.6,
+            71.5
+          ],
+          [
+            191.4,
+            69.0
+          ],
+          [
+            192.0,
+            71.1
+          ],
+          [
+            195.1,
+            69.9
+          ],
+          [
+            177.5,
+            74.8
+          ],
+          [
+            170.7,
+            72.2
+          ],
+          [
+            183.9,
+            71.6
+          ],
+          [
+            177.8,
+            72.1
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.13,
+        0.13669872981077807,
+        0.155,
+        0.18,
+        0.20500000000000002,
+        0.22330127018922197,
+        0.23,
+        0.22330127018922194,
+        0.20500000000000002,
+        0.18000000000000002,
+        0.155,
+        0.13669872981077807
+      ],
+      "nominal_speed_px_s": 90,
+      "foot_contacts": {
+        "left": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "right": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "run",
+      "name": "달리기",
+      "group": "base",
+      "sheet": "Character/spritesheets/run.png",
+      "frames": [
+        "Character/frames/run/000.png",
+        "Character/frames/run/001.png",
+        "Character/frames/run/002.png",
+        "Character/frames/run/003.png",
+        "Character/frames/run/004.png",
+        "Character/frames/run/005.png",
+        "Character/frames/run/006.png",
+        "Character/frames/run/007.png",
+        "Character/frames/run/008.png",
+        "Character/frames/run/009.png",
+        "Character/frames/run/010.png",
+        "Character/frames/run/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": true,
+      "end_state": "run",
+      "events": [],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/run_back.png",
+          "frames": [
+            "Character/effects/run/back/000.png",
+            "Character/effects/run/back/001.png",
+            "Character/effects/run/back/002.png",
+            "Character/effects/run/back/003.png",
+            "Character/effects/run/back/004.png",
+            "Character/effects/run/back/005.png",
+            "Character/effects/run/back/006.png",
+            "Character/effects/run/back/007.png",
+            "Character/effects/run/back/008.png",
+            "Character/effects/run/back/009.png",
+            "Character/effects/run/back/010.png",
+            "Character/effects/run/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/run_front.png",
+          "frames": [
+            "Character/effects/run/front/000.png",
+            "Character/effects/run/front/001.png",
+            "Character/effects/run/front/002.png",
+            "Character/effects/run/front/003.png",
+            "Character/effects/run/front/004.png",
+            "Character/effects/run/front/005.png",
+            "Character/effects/run/front/006.png",
+            "Character/effects/run/front/007.png",
+            "Character/effects/run/front/008.png",
+            "Character/effects/run/front/009.png",
+            "Character/effects/run/front/010.png",
+            "Character/effects/run/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            171.9,
+            71.7
+          ],
+          [
+            191.4,
+            89.3
+          ],
+          [
+            218.5,
+            78.1
+          ],
+          [
+            192.3,
+            59.0
+          ],
+          [
+            180.9,
+            74.1
+          ],
+          [
+            171.3,
+            75.3
+          ],
+          [
+            196.4,
+            85.2
+          ],
+          [
+            199.7,
+            75.9
+          ],
+          [
+            207.2,
+            84.8
+          ],
+          [
+            198.5,
+            83.6
+          ],
+          [
+            175.2,
+            65.5
+          ],
+          [
+            173.7,
+            74.8
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.13,
+        0.13669872981077807,
+        0.155,
+        0.18,
+        0.20500000000000002,
+        0.22330127018922197,
+        0.23,
+        0.22330127018922194,
+        0.20500000000000002,
+        0.18000000000000002,
+        0.155,
+        0.13669872981077807
+      ],
+      "nominal_speed_px_s": 180,
+      "foot_contacts": {
+        "left": [
+          0,
+          1,
+          2
+        ],
+        "right": [
+          6,
+          7,
+          8
+        ],
+        "airborne": [
+          3,
+          4,
+          9,
+          10
+        ]
+      },
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "attack",
+      "name": "일반 공격 · 성봉 일격",
+      "group": "base",
+      "sheet": "Character/spritesheets/attack.png",
+      "frames": [
+        "Character/frames/attack/000.png",
+        "Character/frames/attack/001.png",
+        "Character/frames/attack/002.png",
+        "Character/frames/attack/003.png",
+        "Character/frames/attack/004.png",
+        "Character/frames/attack/005.png",
+        "Character/frames/attack/006.png",
+        "Character/frames/attack/007.png",
+        "Character/frames/attack/008.png",
+        "Character/frames/attack/009.png",
+        "Character/frames/attack/010.png",
+        "Character/frames/attack/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        105,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [
+        {
+          "frame": 5,
+          "type": "hit",
+          "id": "staff_strike",
+          "time_ms": 310,
+          "attachment": "origin"
+        }
+      ],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/attack_back.png",
+          "frames": [
+            "Character/effects/attack/back/000.png",
+            "Character/effects/attack/back/001.png",
+            "Character/effects/attack/back/002.png",
+            "Character/effects/attack/back/003.png",
+            "Character/effects/attack/back/004.png",
+            "Character/effects/attack/back/005.png",
+            "Character/effects/attack/back/006.png",
+            "Character/effects/attack/back/007.png",
+            "Character/effects/attack/back/008.png",
+            "Character/effects/attack/back/009.png",
+            "Character/effects/attack/back/010.png",
+            "Character/effects/attack/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/attack_front.png",
+          "frames": [
+            "Character/effects/attack/front/000.png",
+            "Character/effects/attack/front/001.png",
+            "Character/effects/attack/front/002.png",
+            "Character/effects/attack/front/003.png",
+            "Character/effects/attack/front/004.png",
+            "Character/effects/attack/front/005.png",
+            "Character/effects/attack/front/006.png",
+            "Character/effects/attack/front/007.png",
+            "Character/effects/attack/front/008.png",
+            "Character/effects/attack/front/009.png",
+            "Character/effects/attack/front/010.png",
+            "Character/effects/attack/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            181.4,
+            69.0
+          ],
+          [
+            200.0,
+            114.5
+          ],
+          [
+            55.6,
+            105.6
+          ],
+          [
+            192.6,
+            153.9
+          ],
+          [
+            200.3,
+            142.7
+          ],
+          [
+            209.3,
+            148.2
+          ],
+          [
+            207.6,
+            144.4
+          ],
+          [
+            185.7,
+            131.4
+          ],
+          [
+            204.4,
+            106.9
+          ],
+          [
+            185.7,
+            78.0
+          ],
+          [
+            179.9,
+            87.8
+          ],
+          [
+            177.3,
+            75.1
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.12,
+        0.1686,
+        0.2891,
+        0.4709,
+        0.7089,
+        1,
+        0.6131,
+        0.3983,
+        0.279,
+        0.2127,
+        0.1759,
+        0.1555
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "hurt",
+      "name": "피격",
+      "group": "base",
+      "sheet": "Character/spritesheets/hurt.png",
+      "frames": [
+        "Character/frames/hurt/000.png",
+        "Character/frames/hurt/001.png",
+        "Character/frames/hurt/002.png",
+        "Character/frames/hurt/003.png",
+        "Character/frames/hurt/004.png",
+        "Character/frames/hurt/005.png"
+      ],
+      "frame_count": 6,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 3,
+        "rows": 2,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        83,
+        83,
+        83,
+        83,
+        83,
+        83
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/hurt_back.png",
+          "frames": [
+            "Character/effects/hurt/back/000.png",
+            "Character/effects/hurt/back/001.png",
+            "Character/effects/hurt/back/002.png",
+            "Character/effects/hurt/back/003.png",
+            "Character/effects/hurt/back/004.png",
+            "Character/effects/hurt/back/005.png"
+          ],
+          "frame_count": 6,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/hurt_front.png",
+          "frames": [
+            "Character/effects/hurt/front/000.png",
+            "Character/effects/hurt/front/001.png",
+            "Character/effects/hurt/front/002.png",
+            "Character/effects/hurt/front/003.png",
+            "Character/effects/hurt/front/004.png",
+            "Character/effects/hurt/front/005.png"
+          ],
+          "frame_count": 6,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            172.6,
+            73.9
+          ],
+          [
+            139.9,
+            72.5
+          ],
+          [
+            172.4,
+            81.8
+          ],
+          [
+            167.9,
+            70.8
+          ],
+          [
+            171.5,
+            70.1
+          ],
+          [
+            177.4,
+            68.0
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.15,
+        0.2709220259843842,
+        0.46657797401561574,
+        0.46657797401561585,
+        0.27092202598438425,
+        0.15
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "death",
+      "name": "사망",
+      "group": "base",
+      "sheet": "Character/spritesheets/death.png",
+      "frames": [
+        "Character/frames/death/000.png",
+        "Character/frames/death/001.png",
+        "Character/frames/death/002.png",
+        "Character/frames/death/003.png",
+        "Character/frames/death/004.png",
+        "Character/frames/death/005.png",
+        "Character/frames/death/006.png",
+        "Character/frames/death/007.png",
+        "Character/frames/death/008.png",
+        "Character/frames/death/009.png",
+        "Character/frames/death/010.png",
+        "Character/frames/death/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": false,
+      "end_state": "hold",
+      "events": [],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/death_back.png",
+          "frames": [
+            "Character/effects/death/back/000.png",
+            "Character/effects/death/back/001.png",
+            "Character/effects/death/back/002.png",
+            "Character/effects/death/back/003.png",
+            "Character/effects/death/back/004.png",
+            "Character/effects/death/back/005.png",
+            "Character/effects/death/back/006.png",
+            "Character/effects/death/back/007.png",
+            "Character/effects/death/back/008.png",
+            "Character/effects/death/back/009.png",
+            "Character/effects/death/back/010.png",
+            "Character/effects/death/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/death_front.png",
+          "frames": [
+            "Character/effects/death/front/000.png",
+            "Character/effects/death/front/001.png",
+            "Character/effects/death/front/002.png",
+            "Character/effects/death/front/003.png",
+            "Character/effects/death/front/004.png",
+            "Character/effects/death/front/005.png",
+            "Character/effects/death/front/006.png",
+            "Character/effects/death/front/007.png",
+            "Character/effects/death/front/008.png",
+            "Character/effects/death/front/009.png",
+            "Character/effects/death/front/010.png",
+            "Character/effects/death/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            180.6,
+            71.2
+          ],
+          [
+            187.5,
+            78.4
+          ],
+          [
+            196.3,
+            88.3
+          ],
+          [
+            199.0,
+            81.8
+          ],
+          [
+            201.0,
+            98.2
+          ],
+          [
+            191.4,
+            99.3
+          ],
+          [
+            181.2,
+            104.8
+          ],
+          [
+            196.6,
+            114.1
+          ],
+          [
+            53.3,
+            175.1
+          ],
+          [
+            147.8,
+            197.5
+          ],
+          [
+            150.1,
+            198.3
+          ],
+          [
+            25.4,
+            191.4
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.2,
+        0.18181818181818182,
+        0.16363636363636364,
+        0.14545454545454548,
+        0.1272727272727273,
+        0.10909090909090909,
+        0.09090909090909093,
+        0.07272727272727274,
+        0.05454545454545454,
+        0.036363636363636355,
+        0.02,
+        0.02
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "victory",
+      "name": "승리",
+      "group": "base",
+      "sheet": "Character/spritesheets/victory.png",
+      "frames": [
+        "Character/frames/victory/000.png",
+        "Character/frames/victory/001.png",
+        "Character/frames/victory/002.png",
+        "Character/frames/victory/003.png",
+        "Character/frames/victory/004.png",
+        "Character/frames/victory/005.png",
+        "Character/frames/victory/006.png",
+        "Character/frames/victory/007.png"
+      ],
+      "frame_count": 8,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 2,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": false,
+      "end_state": "hold",
+      "events": [],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/victory_back.png",
+          "frames": [
+            "Character/effects/victory/back/000.png",
+            "Character/effects/victory/back/001.png",
+            "Character/effects/victory/back/002.png",
+            "Character/effects/victory/back/003.png",
+            "Character/effects/victory/back/004.png",
+            "Character/effects/victory/back/005.png",
+            "Character/effects/victory/back/006.png",
+            "Character/effects/victory/back/007.png"
+          ],
+          "frame_count": 8,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/victory_front.png",
+          "frames": [
+            "Character/effects/victory/front/000.png",
+            "Character/effects/victory/front/001.png",
+            "Character/effects/victory/front/002.png",
+            "Character/effects/victory/front/003.png",
+            "Character/effects/victory/front/004.png",
+            "Character/effects/victory/front/005.png",
+            "Character/effects/victory/front/006.png",
+            "Character/effects/victory/front/007.png"
+          ],
+          "frame_count": 8,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            186.1,
+            73.6
+          ],
+          [
+            190.3,
+            75.4
+          ],
+          [
+            196.6,
+            74.2
+          ],
+          [
+            196.2,
+            84.0
+          ],
+          [
+            174.9,
+            79.5
+          ],
+          [
+            193.3,
+            81.7
+          ],
+          [
+            188.5,
+            82.6
+          ],
+          [
+            187.3,
+            84.1
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.15,
+        0.21588928467472163,
+        0.363941163442355,
+        0.4826695518829234,
+        0.4826695518829234,
+        0.36394116344235505,
+        0.21588928467472165,
+        0.15
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "skill_lance",
+      "name": "스킬 1 · 광휘의 창",
+      "group": "base",
+      "sheet": "Character/spritesheets/skill_lance.png",
+      "frames": [
+        "Character/frames/skill_lance/000.png",
+        "Character/frames/skill_lance/001.png",
+        "Character/frames/skill_lance/002.png",
+        "Character/frames/skill_lance/003.png",
+        "Character/frames/skill_lance/004.png",
+        "Character/frames/skill_lance/005.png",
+        "Character/frames/skill_lance/006.png",
+        "Character/frames/skill_lance/007.png",
+        "Character/frames/skill_lance/008.png",
+        "Character/frames/skill_lance/009.png",
+        "Character/frames/skill_lance/010.png",
+        "Character/frames/skill_lance/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [
+        {
+          "frame": 6,
+          "type": "projectile",
+          "id": "holy_lance",
+          "time_ms": 402,
+          "attachment": "staff_gem"
+        }
+      ],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/skill_lance_back.png",
+          "frames": [
+            "Character/effects/skill_lance/back/000.png",
+            "Character/effects/skill_lance/back/001.png",
+            "Character/effects/skill_lance/back/002.png",
+            "Character/effects/skill_lance/back/003.png",
+            "Character/effects/skill_lance/back/004.png",
+            "Character/effects/skill_lance/back/005.png",
+            "Character/effects/skill_lance/back/006.png",
+            "Character/effects/skill_lance/back/007.png",
+            "Character/effects/skill_lance/back/008.png",
+            "Character/effects/skill_lance/back/009.png",
+            "Character/effects/skill_lance/back/010.png",
+            "Character/effects/skill_lance/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/skill_lance_front.png",
+          "frames": [
+            "Character/effects/skill_lance/front/000.png",
+            "Character/effects/skill_lance/front/001.png",
+            "Character/effects/skill_lance/front/002.png",
+            "Character/effects/skill_lance/front/003.png",
+            "Character/effects/skill_lance/front/004.png",
+            "Character/effects/skill_lance/front/005.png",
+            "Character/effects/skill_lance/front/006.png",
+            "Character/effects/skill_lance/front/007.png",
+            "Character/effects/skill_lance/front/008.png",
+            "Character/effects/skill_lance/front/009.png",
+            "Character/effects/skill_lance/front/010.png",
+            "Character/effects/skill_lance/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            195.5,
+            74.4
+          ],
+          [
+            194.8,
+            80.8
+          ],
+          [
+            70.3,
+            78.9
+          ],
+          [
+            179.2,
+            68.0
+          ],
+          [
+            148.1,
+            46.3
+          ],
+          [
+            126.0,
+            52.2
+          ],
+          [
+            221.0,
+            129.3
+          ],
+          [
+            182.1,
+            58.0
+          ],
+          [
+            155.4,
+            56.6
+          ],
+          [
+            188.4,
+            70.2
+          ],
+          [
+            191.9,
+            56.6
+          ],
+          [
+            197.2,
+            71.9
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.12,
+        0.155,
+        0.2418,
+        0.3727,
+        0.5441,
+        0.7538,
+        1,
+        0.6131,
+        0.3983,
+        0.279,
+        0.2127,
+        0.1759
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "skill_aegis",
+      "name": "스킬 2 · 여명의 성벽",
+      "group": "base",
+      "sheet": "Character/spritesheets/skill_aegis.png",
+      "frames": [
+        "Character/frames/skill_aegis/000.png",
+        "Character/frames/skill_aegis/001.png",
+        "Character/frames/skill_aegis/002.png",
+        "Character/frames/skill_aegis/003.png",
+        "Character/frames/skill_aegis/004.png",
+        "Character/frames/skill_aegis/005.png",
+        "Character/frames/skill_aegis/006.png",
+        "Character/frames/skill_aegis/007.png",
+        "Character/frames/skill_aegis/008.png",
+        "Character/frames/skill_aegis/009.png",
+        "Character/frames/skill_aegis/010.png",
+        "Character/frames/skill_aegis/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [
+        {
+          "frame": 5,
+          "type": "shield",
+          "id": "dawn_aegis",
+          "time_ms": 415,
+          "attachment": "origin"
+        }
+      ],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/skill_aegis_back.png",
+          "frames": [
+            "Character/effects/skill_aegis/back/000.png",
+            "Character/effects/skill_aegis/back/001.png",
+            "Character/effects/skill_aegis/back/002.png",
+            "Character/effects/skill_aegis/back/003.png",
+            "Character/effects/skill_aegis/back/004.png",
+            "Character/effects/skill_aegis/back/005.png",
+            "Character/effects/skill_aegis/back/006.png",
+            "Character/effects/skill_aegis/back/007.png",
+            "Character/effects/skill_aegis/back/008.png",
+            "Character/effects/skill_aegis/back/009.png",
+            "Character/effects/skill_aegis/back/010.png",
+            "Character/effects/skill_aegis/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/skill_aegis_front.png",
+          "frames": [
+            "Character/effects/skill_aegis/front/000.png",
+            "Character/effects/skill_aegis/front/001.png",
+            "Character/effects/skill_aegis/front/002.png",
+            "Character/effects/skill_aegis/front/003.png",
+            "Character/effects/skill_aegis/front/004.png",
+            "Character/effects/skill_aegis/front/005.png",
+            "Character/effects/skill_aegis/front/006.png",
+            "Character/effects/skill_aegis/front/007.png",
+            "Character/effects/skill_aegis/front/008.png",
+            "Character/effects/skill_aegis/front/009.png",
+            "Character/effects/skill_aegis/front/010.png",
+            "Character/effects/skill_aegis/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            179.7,
+            67.5
+          ],
+          [
+            163.8,
+            68.5
+          ],
+          [
+            181.5,
+            78.8
+          ],
+          [
+            180.4,
+            73.0
+          ],
+          [
+            184.2,
+            69.4
+          ],
+          [
+            165.9,
+            70.3
+          ],
+          [
+            176.1,
+            75.3
+          ],
+          [
+            177.3,
+            73.4
+          ],
+          [
+            173.7,
+            72.2
+          ],
+          [
+            168.2,
+            68.6
+          ],
+          [
+            172.8,
+            72.0
+          ],
+          [
+            183.3,
+            68.8
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.12,
+        0.1686,
+        0.2891,
+        0.4709,
+        0.7089,
+        1,
+        0.6131,
+        0.3983,
+        0.279,
+        0.2127,
+        0.1759,
+        0.1555
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "skill_heal",
+      "name": "스킬 3 · 에메랄드의 축복",
+      "group": "base",
+      "sheet": "Character/spritesheets/skill_heal.png",
+      "frames": [
+        "Character/frames/skill_heal/000.png",
+        "Character/frames/skill_heal/001.png",
+        "Character/frames/skill_heal/002.png",
+        "Character/frames/skill_heal/003.png",
+        "Character/frames/skill_heal/004.png",
+        "Character/frames/skill_heal/005.png",
+        "Character/frames/skill_heal/006.png",
+        "Character/frames/skill_heal/007.png",
+        "Character/frames/skill_heal/008.png",
+        "Character/frames/skill_heal/009.png",
+        "Character/frames/skill_heal/010.png",
+        "Character/frames/skill_heal/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [
+        {
+          "frame": 6,
+          "type": "heal",
+          "id": "emerald_blessing",
+          "time_ms": 498,
+          "attachment": "origin"
+        }
+      ],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/skill_heal_back.png",
+          "frames": [
+            "Character/effects/skill_heal/back/000.png",
+            "Character/effects/skill_heal/back/001.png",
+            "Character/effects/skill_heal/back/002.png",
+            "Character/effects/skill_heal/back/003.png",
+            "Character/effects/skill_heal/back/004.png",
+            "Character/effects/skill_heal/back/005.png",
+            "Character/effects/skill_heal/back/006.png",
+            "Character/effects/skill_heal/back/007.png",
+            "Character/effects/skill_heal/back/008.png",
+            "Character/effects/skill_heal/back/009.png",
+            "Character/effects/skill_heal/back/010.png",
+            "Character/effects/skill_heal/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/skill_heal_front.png",
+          "frames": [
+            "Character/effects/skill_heal/front/000.png",
+            "Character/effects/skill_heal/front/001.png",
+            "Character/effects/skill_heal/front/002.png",
+            "Character/effects/skill_heal/front/003.png",
+            "Character/effects/skill_heal/front/004.png",
+            "Character/effects/skill_heal/front/005.png",
+            "Character/effects/skill_heal/front/006.png",
+            "Character/effects/skill_heal/front/007.png",
+            "Character/effects/skill_heal/front/008.png",
+            "Character/effects/skill_heal/front/009.png",
+            "Character/effects/skill_heal/front/010.png",
+            "Character/effects/skill_heal/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            190.7,
+            68.6
+          ],
+          [
+            186.5,
+            67.5
+          ],
+          [
+            190.4,
+            71.6
+          ],
+          [
+            185.7,
+            70.2
+          ],
+          [
+            187.6,
+            63.6
+          ],
+          [
+            191.6,
+            60.5
+          ],
+          [
+            190.4,
+            61.8
+          ],
+          [
+            189.0,
+            58.4
+          ],
+          [
+            189.0,
+            62.4
+          ],
+          [
+            191.4,
+            60.6
+          ],
+          [
+            184.2,
+            65.8
+          ],
+          [
+            188.1,
+            63.5
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.12,
+        0.155,
+        0.2418,
+        0.3727,
+        0.5441,
+        0.7538,
+        1,
+        0.6131,
+        0.3983,
+        0.279,
+        0.2127,
+        0.1759
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "skill_sanctuary",
+      "name": "스킬 4 · 정화의 성역",
+      "group": "base",
+      "sheet": "Character/spritesheets/skill_sanctuary.png",
+      "frames": [
+        "Character/frames/skill_sanctuary/000.png",
+        "Character/frames/skill_sanctuary/001.png",
+        "Character/frames/skill_sanctuary/002.png",
+        "Character/frames/skill_sanctuary/003.png",
+        "Character/frames/skill_sanctuary/004.png",
+        "Character/frames/skill_sanctuary/005.png",
+        "Character/frames/skill_sanctuary/006.png",
+        "Character/frames/skill_sanctuary/007.png",
+        "Character/frames/skill_sanctuary/008.png",
+        "Character/frames/skill_sanctuary/009.png",
+        "Character/frames/skill_sanctuary/010.png",
+        "Character/frames/skill_sanctuary/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [
+        {
+          "frame": 6,
+          "type": "cleanse",
+          "id": "sanctuary",
+          "time_ms": 426,
+          "attachment": "origin"
+        }
+      ],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/skill_sanctuary_back.png",
+          "frames": [
+            "Character/effects/skill_sanctuary/back/000.png",
+            "Character/effects/skill_sanctuary/back/001.png",
+            "Character/effects/skill_sanctuary/back/002.png",
+            "Character/effects/skill_sanctuary/back/003.png",
+            "Character/effects/skill_sanctuary/back/004.png",
+            "Character/effects/skill_sanctuary/back/005.png",
+            "Character/effects/skill_sanctuary/back/006.png",
+            "Character/effects/skill_sanctuary/back/007.png",
+            "Character/effects/skill_sanctuary/back/008.png",
+            "Character/effects/skill_sanctuary/back/009.png",
+            "Character/effects/skill_sanctuary/back/010.png",
+            "Character/effects/skill_sanctuary/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/skill_sanctuary_front.png",
+          "frames": [
+            "Character/effects/skill_sanctuary/front/000.png",
+            "Character/effects/skill_sanctuary/front/001.png",
+            "Character/effects/skill_sanctuary/front/002.png",
+            "Character/effects/skill_sanctuary/front/003.png",
+            "Character/effects/skill_sanctuary/front/004.png",
+            "Character/effects/skill_sanctuary/front/005.png",
+            "Character/effects/skill_sanctuary/front/006.png",
+            "Character/effects/skill_sanctuary/front/007.png",
+            "Character/effects/skill_sanctuary/front/008.png",
+            "Character/effects/skill_sanctuary/front/009.png",
+            "Character/effects/skill_sanctuary/front/010.png",
+            "Character/effects/skill_sanctuary/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            182.4,
+            74.1
+          ],
+          [
+            168.3,
+            69.6
+          ],
+          [
+            163.2,
+            59.1
+          ],
+          [
+            170.8,
+            73.3
+          ],
+          [
+            183.4,
+            58.5
+          ],
+          [
+            205.0,
+            82.3
+          ],
+          [
+            202.7,
+            74.8
+          ],
+          [
+            183.7,
+            72.1
+          ],
+          [
+            183.1,
+            70.0
+          ],
+          [
+            166.6,
+            66.0
+          ],
+          [
+            173.8,
+            66.4
+          ],
+          [
+            183.3,
+            71.2
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.12,
+        0.155,
+        0.2418,
+        0.3727,
+        0.5441,
+        0.7538,
+        1,
+        0.6131,
+        0.3983,
+        0.279,
+        0.2127,
+        0.1759
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "ultimate_dawn",
+      "name": "궁극기 · 라파엘의 새벽",
+      "group": "base",
+      "sheet": "Character/spritesheets/ultimate_dawn.png",
+      "frames": [
+        "Character/frames/ultimate_dawn/000.png",
+        "Character/frames/ultimate_dawn/001.png",
+        "Character/frames/ultimate_dawn/002.png",
+        "Character/frames/ultimate_dawn/003.png",
+        "Character/frames/ultimate_dawn/004.png",
+        "Character/frames/ultimate_dawn/005.png",
+        "Character/frames/ultimate_dawn/006.png",
+        "Character/frames/ultimate_dawn/007.png",
+        "Character/frames/ultimate_dawn/008.png",
+        "Character/frames/ultimate_dawn/009.png",
+        "Character/frames/ultimate_dawn/010.png",
+        "Character/frames/ultimate_dawn/011.png",
+        "Character/frames/ultimate_dawn/012.png",
+        "Character/frames/ultimate_dawn/013.png",
+        "Character/frames/ultimate_dawn/014.png",
+        "Character/frames/ultimate_dawn/015.png"
+      ],
+      "frame_count": 16,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 4,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        150,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [
+        {
+          "frame": 8,
+          "type": "ultimate",
+          "id": "dawn_burst",
+          "time_ms": 496,
+          "attachment": "origin"
+        },
+        {
+          "frame": 10,
+          "type": "heal",
+          "id": "dawn_restoration",
+          "time_ms": 708,
+          "attachment": "origin"
+        }
+      ],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/ultimate_dawn_back.png",
+          "frames": [
+            "Character/effects/ultimate_dawn/back/000.png",
+            "Character/effects/ultimate_dawn/back/001.png",
+            "Character/effects/ultimate_dawn/back/002.png",
+            "Character/effects/ultimate_dawn/back/003.png",
+            "Character/effects/ultimate_dawn/back/004.png",
+            "Character/effects/ultimate_dawn/back/005.png",
+            "Character/effects/ultimate_dawn/back/006.png",
+            "Character/effects/ultimate_dawn/back/007.png",
+            "Character/effects/ultimate_dawn/back/008.png",
+            "Character/effects/ultimate_dawn/back/009.png",
+            "Character/effects/ultimate_dawn/back/010.png",
+            "Character/effects/ultimate_dawn/back/011.png",
+            "Character/effects/ultimate_dawn/back/012.png",
+            "Character/effects/ultimate_dawn/back/013.png",
+            "Character/effects/ultimate_dawn/back/014.png",
+            "Character/effects/ultimate_dawn/back/015.png"
+          ],
+          "frame_count": 16,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/ultimate_dawn_front.png",
+          "frames": [
+            "Character/effects/ultimate_dawn/front/000.png",
+            "Character/effects/ultimate_dawn/front/001.png",
+            "Character/effects/ultimate_dawn/front/002.png",
+            "Character/effects/ultimate_dawn/front/003.png",
+            "Character/effects/ultimate_dawn/front/004.png",
+            "Character/effects/ultimate_dawn/front/005.png",
+            "Character/effects/ultimate_dawn/front/006.png",
+            "Character/effects/ultimate_dawn/front/007.png",
+            "Character/effects/ultimate_dawn/front/008.png",
+            "Character/effects/ultimate_dawn/front/009.png",
+            "Character/effects/ultimate_dawn/front/010.png",
+            "Character/effects/ultimate_dawn/front/011.png",
+            "Character/effects/ultimate_dawn/front/012.png",
+            "Character/effects/ultimate_dawn/front/013.png",
+            "Character/effects/ultimate_dawn/front/014.png",
+            "Character/effects/ultimate_dawn/front/015.png"
+          ],
+          "frame_count": 16,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            188.4,
+            74.1
+          ],
+          [
+            205.5,
+            71.2
+          ],
+          [
+            213.4,
+            99.6
+          ],
+          [
+            182.6,
+            123.5
+          ],
+          [
+            189.0,
+            64.7
+          ],
+          [
+            162.3,
+            50.6
+          ],
+          [
+            154.6,
+            50.4
+          ],
+          [
+            193.4,
+            43.4
+          ],
+          [
+            169.1,
+            34.5
+          ],
+          [
+            191.0,
+            44.8
+          ],
+          [
+            178.5,
+            55.5
+          ],
+          [
+            199.4,
+            63.8
+          ],
+          [
+            194.3,
+            90.4
+          ],
+          [
+            187.7,
+            65.0
+          ],
+          [
+            197.4,
+            88.4
+          ],
+          [
+            189.5,
+            67.1
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.12,
+        0.1408,
+        0.1926,
+        0.2706,
+        0.3727,
+        0.4976,
+        0.6443,
+        0.812,
+        1,
+        0.6131,
+        0.8,
+        0.3707,
+        0.2127,
+        0.1759,
+        0.1555,
+        0.1442
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "combat_idle",
+      "name": "전투 대기",
+      "group": "extension",
+      "sheet": "Character/spritesheets/combat_idle.png",
+      "frames": [
+        "Character/frames/combat_idle/000.png",
+        "Character/frames/combat_idle/001.png",
+        "Character/frames/combat_idle/002.png",
+        "Character/frames/combat_idle/003.png",
+        "Character/frames/combat_idle/004.png",
+        "Character/frames/combat_idle/005.png",
+        "Character/frames/combat_idle/006.png",
+        "Character/frames/combat_idle/007.png"
+      ],
+      "frame_count": 8,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 2,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125
+      ],
+      "loop": true,
+      "end_state": "combat_idle",
+      "events": [],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/combat_idle_back.png",
+          "frames": [
+            "Character/effects/combat_idle/back/000.png",
+            "Character/effects/combat_idle/back/001.png",
+            "Character/effects/combat_idle/back/002.png",
+            "Character/effects/combat_idle/back/003.png",
+            "Character/effects/combat_idle/back/004.png",
+            "Character/effects/combat_idle/back/005.png",
+            "Character/effects/combat_idle/back/006.png",
+            "Character/effects/combat_idle/back/007.png"
+          ],
+          "frame_count": 8,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/combat_idle_front.png",
+          "frames": [
+            "Character/effects/combat_idle/front/000.png",
+            "Character/effects/combat_idle/front/001.png",
+            "Character/effects/combat_idle/front/002.png",
+            "Character/effects/combat_idle/front/003.png",
+            "Character/effects/combat_idle/front/004.png",
+            "Character/effects/combat_idle/front/005.png",
+            "Character/effects/combat_idle/front/006.png",
+            "Character/effects/combat_idle/front/007.png"
+          ],
+          "frame_count": 8,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            183.4,
+            81.9
+          ],
+          [
+            183.1,
+            80.0
+          ],
+          [
+            186.1,
+            82.6
+          ],
+          [
+            185.6,
+            82.2
+          ],
+          [
+            184.7,
+            81.8
+          ],
+          [
+            187.1,
+            83.4
+          ],
+          [
+            187.7,
+            81.0
+          ],
+          [
+            186.7,
+            82.3
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.13,
+        0.14464466094067263,
+        0.18,
+        0.21535533905932738,
+        0.23,
+        0.2153553390593274,
+        0.18000000000000002,
+        0.14464466094067263
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "backward_walk",
+      "name": "뒤로 걷기",
+      "group": "extension",
+      "sheet": "Character/spritesheets/backward_walk.png",
+      "frames": [
+        "Character/frames/backward_walk/000.png",
+        "Character/frames/backward_walk/001.png",
+        "Character/frames/backward_walk/002.png",
+        "Character/frames/backward_walk/003.png",
+        "Character/frames/backward_walk/004.png",
+        "Character/frames/backward_walk/005.png",
+        "Character/frames/backward_walk/006.png",
+        "Character/frames/backward_walk/007.png",
+        "Character/frames/backward_walk/008.png",
+        "Character/frames/backward_walk/009.png",
+        "Character/frames/backward_walk/010.png",
+        "Character/frames/backward_walk/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83,
+        83
+      ],
+      "loop": true,
+      "end_state": "backward_walk",
+      "events": [],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/backward_walk_back.png",
+          "frames": [
+            "Character/effects/backward_walk/back/000.png",
+            "Character/effects/backward_walk/back/001.png",
+            "Character/effects/backward_walk/back/002.png",
+            "Character/effects/backward_walk/back/003.png",
+            "Character/effects/backward_walk/back/004.png",
+            "Character/effects/backward_walk/back/005.png",
+            "Character/effects/backward_walk/back/006.png",
+            "Character/effects/backward_walk/back/007.png",
+            "Character/effects/backward_walk/back/008.png",
+            "Character/effects/backward_walk/back/009.png",
+            "Character/effects/backward_walk/back/010.png",
+            "Character/effects/backward_walk/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/backward_walk_front.png",
+          "frames": [
+            "Character/effects/backward_walk/front/000.png",
+            "Character/effects/backward_walk/front/001.png",
+            "Character/effects/backward_walk/front/002.png",
+            "Character/effects/backward_walk/front/003.png",
+            "Character/effects/backward_walk/front/004.png",
+            "Character/effects/backward_walk/front/005.png",
+            "Character/effects/backward_walk/front/006.png",
+            "Character/effects/backward_walk/front/007.png",
+            "Character/effects/backward_walk/front/008.png",
+            "Character/effects/backward_walk/front/009.png",
+            "Character/effects/backward_walk/front/010.png",
+            "Character/effects/backward_walk/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            200.3,
+            74.0
+          ],
+          [
+            201.1,
+            80.4
+          ],
+          [
+            196.5,
+            79.4
+          ],
+          [
+            209.1,
+            80.5
+          ],
+          [
+            191.2,
+            73.2
+          ],
+          [
+            193.9,
+            77.1
+          ],
+          [
+            191.2,
+            74.3
+          ],
+          [
+            192.5,
+            75.4
+          ],
+          [
+            204.3,
+            85.7
+          ],
+          [
+            179.4,
+            84.8
+          ],
+          [
+            206.0,
+            83.4
+          ],
+          [
+            196.4,
+            84.1
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.13,
+        0.13669872981077807,
+        0.155,
+        0.18,
+        0.20500000000000002,
+        0.22330127018922197,
+        0.23,
+        0.22330127018922194,
+        0.20500000000000002,
+        0.18000000000000002,
+        0.155,
+        0.13669872981077807
+      ],
+      "nominal_speed_px_s": 60,
+      "foot_contacts": {
+        "left": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "right": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "sprint",
+      "name": "전력 질주",
+      "group": "extension",
+      "sheet": "Character/spritesheets/sprint.png",
+      "frames": [
+        "Character/frames/sprint/000.png",
+        "Character/frames/sprint/001.png",
+        "Character/frames/sprint/002.png",
+        "Character/frames/sprint/003.png",
+        "Character/frames/sprint/004.png",
+        "Character/frames/sprint/005.png",
+        "Character/frames/sprint/006.png",
+        "Character/frames/sprint/007.png",
+        "Character/frames/sprint/008.png",
+        "Character/frames/sprint/009.png",
+        "Character/frames/sprint/010.png",
+        "Character/frames/sprint/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56,
+        56
+      ],
+      "loop": true,
+      "end_state": "sprint",
+      "events": [],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/sprint_back.png",
+          "frames": [
+            "Character/effects/sprint/back/000.png",
+            "Character/effects/sprint/back/001.png",
+            "Character/effects/sprint/back/002.png",
+            "Character/effects/sprint/back/003.png",
+            "Character/effects/sprint/back/004.png",
+            "Character/effects/sprint/back/005.png",
+            "Character/effects/sprint/back/006.png",
+            "Character/effects/sprint/back/007.png",
+            "Character/effects/sprint/back/008.png",
+            "Character/effects/sprint/back/009.png",
+            "Character/effects/sprint/back/010.png",
+            "Character/effects/sprint/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/sprint_front.png",
+          "frames": [
+            "Character/effects/sprint/front/000.png",
+            "Character/effects/sprint/front/001.png",
+            "Character/effects/sprint/front/002.png",
+            "Character/effects/sprint/front/003.png",
+            "Character/effects/sprint/front/004.png",
+            "Character/effects/sprint/front/005.png",
+            "Character/effects/sprint/front/006.png",
+            "Character/effects/sprint/front/007.png",
+            "Character/effects/sprint/front/008.png",
+            "Character/effects/sprint/front/009.png",
+            "Character/effects/sprint/front/010.png",
+            "Character/effects/sprint/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            63.9,
+            83.6
+          ],
+          [
+            76.8,
+            154.1
+          ],
+          [
+            97.3,
+            163.3
+          ],
+          [
+            94.8,
+            150.9
+          ],
+          [
+            128.1,
+            88.2
+          ],
+          [
+            35.2,
+            155.3
+          ],
+          [
+            62.8,
+            95.2
+          ],
+          [
+            97.6,
+            103.8
+          ],
+          [
+            130.2,
+            91.8
+          ],
+          [
+            110.6,
+            81.1
+          ],
+          [
+            93.9,
+            143.2
+          ],
+          [
+            65.0,
+            93.7
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.13,
+        0.13669872981077807,
+        0.155,
+        0.18,
+        0.20500000000000002,
+        0.22330127018922197,
+        0.23,
+        0.22330127018922194,
+        0.20500000000000002,
+        0.18000000000000002,
+        0.155,
+        0.13669872981077807
+      ],
+      "nominal_speed_px_s": 270,
+      "foot_contacts": {
+        "left": [
+          0,
+          1,
+          2
+        ],
+        "right": [
+          6,
+          7,
+          8
+        ],
+        "airborne": [
+          3,
+          4,
+          9,
+          10
+        ]
+      },
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "combo",
+      "name": "연속 공격 · 삼연 성봉격",
+      "group": "extension",
+      "sheet": "Character/spritesheets/combo.png",
+      "frames": [
+        "Character/frames/combo/000.png",
+        "Character/frames/combo/001.png",
+        "Character/frames/combo/002.png",
+        "Character/frames/combo/003.png",
+        "Character/frames/combo/004.png",
+        "Character/frames/combo/005.png",
+        "Character/frames/combo/006.png",
+        "Character/frames/combo/007.png",
+        "Character/frames/combo/008.png",
+        "Character/frames/combo/009.png",
+        "Character/frames/combo/010.png",
+        "Character/frames/combo/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        56,
+        56,
+        56,
+        105,
+        56,
+        56,
+        105,
+        56,
+        56,
+        105,
+        56,
+        56
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [
+        {
+          "frame": 3,
+          "type": "hit",
+          "id": "combo_1",
+          "time_ms": 168,
+          "attachment": "origin"
+        },
+        {
+          "frame": 6,
+          "type": "hit",
+          "id": "combo_2",
+          "time_ms": 385,
+          "attachment": "origin"
+        },
+        {
+          "frame": 9,
+          "type": "hit",
+          "id": "combo_3",
+          "time_ms": 602,
+          "attachment": "origin"
+        }
+      ],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/combo_back.png",
+          "frames": [
+            "Character/effects/combo/back/000.png",
+            "Character/effects/combo/back/001.png",
+            "Character/effects/combo/back/002.png",
+            "Character/effects/combo/back/003.png",
+            "Character/effects/combo/back/004.png",
+            "Character/effects/combo/back/005.png",
+            "Character/effects/combo/back/006.png",
+            "Character/effects/combo/back/007.png",
+            "Character/effects/combo/back/008.png",
+            "Character/effects/combo/back/009.png",
+            "Character/effects/combo/back/010.png",
+            "Character/effects/combo/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/combo_front.png",
+          "frames": [
+            "Character/effects/combo/front/000.png",
+            "Character/effects/combo/front/001.png",
+            "Character/effects/combo/front/002.png",
+            "Character/effects/combo/front/003.png",
+            "Character/effects/combo/front/004.png",
+            "Character/effects/combo/front/005.png",
+            "Character/effects/combo/front/006.png",
+            "Character/effects/combo/front/007.png",
+            "Character/effects/combo/front/008.png",
+            "Character/effects/combo/front/009.png",
+            "Character/effects/combo/front/010.png",
+            "Character/effects/combo/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            206.5,
+            174.5
+          ],
+          [
+            52.5,
+            55.0
+          ],
+          [
+            123.5,
+            45.3
+          ],
+          [
+            71.9,
+            166.6
+          ],
+          [
+            44.4,
+            149.7
+          ],
+          [
+            54.6,
+            157.1
+          ],
+          [
+            67.0,
+            160.4
+          ],
+          [
+            211.5,
+            166.3
+          ],
+          [
+            81.5,
+            149.9
+          ],
+          [
+            46.7,
+            153.3
+          ],
+          [
+            68.8,
+            72.5
+          ],
+          [
+            207.9,
+            172.8
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.12,
+        0.2418,
+        0.5441,
+        1,
+        0.6131,
+        0.3983,
+        0.8,
+        0.3707,
+        0.3707,
+        0.8,
+        0.3707,
+        0.1718
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "heavy_hurt",
+      "name": "강한 피격",
+      "group": "extension",
+      "sheet": "Character/spritesheets/heavy_hurt.png",
+      "frames": [
+        "Character/frames/heavy_hurt/000.png",
+        "Character/frames/heavy_hurt/001.png",
+        "Character/frames/heavy_hurt/002.png",
+        "Character/frames/heavy_hurt/003.png",
+        "Character/frames/heavy_hurt/004.png",
+        "Character/frames/heavy_hurt/005.png"
+      ],
+      "frame_count": 6,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 3,
+        "rows": 2,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        83,
+        83,
+        83,
+        83,
+        83,
+        83
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/heavy_hurt_back.png",
+          "frames": [
+            "Character/effects/heavy_hurt/back/000.png",
+            "Character/effects/heavy_hurt/back/001.png",
+            "Character/effects/heavy_hurt/back/002.png",
+            "Character/effects/heavy_hurt/back/003.png",
+            "Character/effects/heavy_hurt/back/004.png",
+            "Character/effects/heavy_hurt/back/005.png"
+          ],
+          "frame_count": 6,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/heavy_hurt_front.png",
+          "frames": [
+            "Character/effects/heavy_hurt/front/000.png",
+            "Character/effects/heavy_hurt/front/001.png",
+            "Character/effects/heavy_hurt/front/002.png",
+            "Character/effects/heavy_hurt/front/003.png",
+            "Character/effects/heavy_hurt/front/004.png",
+            "Character/effects/heavy_hurt/front/005.png"
+          ],
+          "frame_count": 6,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            207.5,
+            73.1
+          ],
+          [
+            206.2,
+            74.3
+          ],
+          [
+            210.0,
+            73.2
+          ],
+          [
+            215.6,
+            77.6
+          ],
+          [
+            219.6,
+            73.9
+          ],
+          [
+            218.0,
+            72.7
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.15,
+        0.2709220259843842,
+        0.46657797401561574,
+        0.46657797401561585,
+        0.27092202598438425,
+        0.15
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "stun",
+      "name": "기절 · 무릎 꺾임",
+      "group": "extension",
+      "sheet": "Character/spritesheets/stun.png",
+      "frames": [
+        "Character/frames/stun/000.png",
+        "Character/frames/stun/001.png",
+        "Character/frames/stun/002.png",
+        "Character/frames/stun/003.png",
+        "Character/frames/stun/004.png",
+        "Character/frames/stun/005.png",
+        "Character/frames/stun/006.png",
+        "Character/frames/stun/007.png",
+        "Character/frames/stun/008.png",
+        "Character/frames/stun/009.png",
+        "Character/frames/stun/010.png",
+        "Character/frames/stun/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": false,
+      "end_state": "hold",
+      "events": [],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/stun_back.png",
+          "frames": [
+            "Character/effects/stun/back/000.png",
+            "Character/effects/stun/back/001.png",
+            "Character/effects/stun/back/002.png",
+            "Character/effects/stun/back/003.png",
+            "Character/effects/stun/back/004.png",
+            "Character/effects/stun/back/005.png",
+            "Character/effects/stun/back/006.png",
+            "Character/effects/stun/back/007.png",
+            "Character/effects/stun/back/008.png",
+            "Character/effects/stun/back/009.png",
+            "Character/effects/stun/back/010.png",
+            "Character/effects/stun/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/stun_front.png",
+          "frames": [
+            "Character/effects/stun/front/000.png",
+            "Character/effects/stun/front/001.png",
+            "Character/effects/stun/front/002.png",
+            "Character/effects/stun/front/003.png",
+            "Character/effects/stun/front/004.png",
+            "Character/effects/stun/front/005.png",
+            "Character/effects/stun/front/006.png",
+            "Character/effects/stun/front/007.png",
+            "Character/effects/stun/front/008.png",
+            "Character/effects/stun/front/009.png",
+            "Character/effects/stun/front/010.png",
+            "Character/effects/stun/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            187.8,
+            72.0
+          ],
+          [
+            180.9,
+            74.2
+          ],
+          [
+            187.2,
+            71.4
+          ],
+          [
+            195.7,
+            73.8
+          ],
+          [
+            188.7,
+            87.4
+          ],
+          [
+            199.3,
+            85.3
+          ],
+          [
+            188.0,
+            84.4
+          ],
+          [
+            193.2,
+            86.3
+          ],
+          [
+            218.7,
+            85.1
+          ],
+          [
+            200.4,
+            83.5
+          ],
+          [
+            212.5,
+            87.2
+          ],
+          [
+            207.7,
+            84.7
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.2,
+        0.18181818181818182,
+        0.16363636363636364,
+        0.14545454545454548,
+        0.1272727272727273,
+        0.10909090909090909,
+        0.09090909090909093,
+        0.07272727272727274,
+        0.05454545454545454,
+        0.036363636363636355,
+        0.02,
+        0.02
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "ceremony",
+      "name": "승리 세리머니",
+      "group": "extension",
+      "sheet": "Character/spritesheets/ceremony.png",
+      "frames": [
+        "Character/frames/ceremony/000.png",
+        "Character/frames/ceremony/001.png",
+        "Character/frames/ceremony/002.png",
+        "Character/frames/ceremony/003.png",
+        "Character/frames/ceremony/004.png",
+        "Character/frames/ceremony/005.png",
+        "Character/frames/ceremony/006.png",
+        "Character/frames/ceremony/007.png"
+      ],
+      "frame_count": 8,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 2,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": false,
+      "end_state": "hold",
+      "events": [],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/ceremony_back.png",
+          "frames": [
+            "Character/effects/ceremony/back/000.png",
+            "Character/effects/ceremony/back/001.png",
+            "Character/effects/ceremony/back/002.png",
+            "Character/effects/ceremony/back/003.png",
+            "Character/effects/ceremony/back/004.png",
+            "Character/effects/ceremony/back/005.png",
+            "Character/effects/ceremony/back/006.png",
+            "Character/effects/ceremony/back/007.png"
+          ],
+          "frame_count": 8,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/ceremony_front.png",
+          "frames": [
+            "Character/effects/ceremony/front/000.png",
+            "Character/effects/ceremony/front/001.png",
+            "Character/effects/ceremony/front/002.png",
+            "Character/effects/ceremony/front/003.png",
+            "Character/effects/ceremony/front/004.png",
+            "Character/effects/ceremony/front/005.png",
+            "Character/effects/ceremony/front/006.png",
+            "Character/effects/ceremony/front/007.png"
+          ],
+          "frame_count": 8,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            185.8,
+            68.7
+          ],
+          [
+            183.6,
+            86.5
+          ],
+          [
+            195.3,
+            61.2
+          ],
+          [
+            182.4,
+            58.5
+          ],
+          [
+            173.2,
+            57.3
+          ],
+          [
+            193.7,
+            61.6
+          ],
+          [
+            183.7,
+            53.2
+          ],
+          [
+            197.4,
+            55.8
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.15,
+        0.21588928467472163,
+        0.363941163442355,
+        0.4826695518829234,
+        0.4826695518829234,
+        0.36394116344235505,
+        0.21588928467472165,
+        0.15
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "skill_judgment",
+      "name": "추가 스킬 1 · 천광 심판",
+      "group": "extension",
+      "sheet": "Character/spritesheets/skill_judgment.png",
+      "frames": [
+        "Character/frames/skill_judgment/000.png",
+        "Character/frames/skill_judgment/001.png",
+        "Character/frames/skill_judgment/002.png",
+        "Character/frames/skill_judgment/003.png",
+        "Character/frames/skill_judgment/004.png",
+        "Character/frames/skill_judgment/005.png",
+        "Character/frames/skill_judgment/006.png",
+        "Character/frames/skill_judgment/007.png",
+        "Character/frames/skill_judgment/008.png",
+        "Character/frames/skill_judgment/009.png",
+        "Character/frames/skill_judgment/010.png",
+        "Character/frames/skill_judgment/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        105,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [
+        {
+          "frame": 7,
+          "type": "hit",
+          "id": "heaven_judgment",
+          "time_ms": 434,
+          "attachment": "origin"
+        }
+      ],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/skill_judgment_back.png",
+          "frames": [
+            "Character/effects/skill_judgment/back/000.png",
+            "Character/effects/skill_judgment/back/001.png",
+            "Character/effects/skill_judgment/back/002.png",
+            "Character/effects/skill_judgment/back/003.png",
+            "Character/effects/skill_judgment/back/004.png",
+            "Character/effects/skill_judgment/back/005.png",
+            "Character/effects/skill_judgment/back/006.png",
+            "Character/effects/skill_judgment/back/007.png",
+            "Character/effects/skill_judgment/back/008.png",
+            "Character/effects/skill_judgment/back/009.png",
+            "Character/effects/skill_judgment/back/010.png",
+            "Character/effects/skill_judgment/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/skill_judgment_front.png",
+          "frames": [
+            "Character/effects/skill_judgment/front/000.png",
+            "Character/effects/skill_judgment/front/001.png",
+            "Character/effects/skill_judgment/front/002.png",
+            "Character/effects/skill_judgment/front/003.png",
+            "Character/effects/skill_judgment/front/004.png",
+            "Character/effects/skill_judgment/front/005.png",
+            "Character/effects/skill_judgment/front/006.png",
+            "Character/effects/skill_judgment/front/007.png",
+            "Character/effects/skill_judgment/front/008.png",
+            "Character/effects/skill_judgment/front/009.png",
+            "Character/effects/skill_judgment/front/010.png",
+            "Character/effects/skill_judgment/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            178.0,
+            77.9
+          ],
+          [
+            164.7,
+            78.0
+          ],
+          [
+            165.3,
+            67.7
+          ],
+          [
+            54.7,
+            71.3
+          ],
+          [
+            117.4,
+            45.7
+          ],
+          [
+            115.5,
+            55.7
+          ],
+          [
+            164.5,
+            77.9
+          ],
+          [
+            68.8,
+            124.6
+          ],
+          [
+            152.0,
+            61.9
+          ],
+          [
+            153.4,
+            62.1
+          ],
+          [
+            132.8,
+            57.7
+          ],
+          [
+            182.2,
+            79.5
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.12,
+        0.1465,
+        0.2123,
+        0.3115,
+        0.4414,
+        0.6002,
+        0.7868,
+        1,
+        0.6131,
+        0.3983,
+        0.279,
+        0.2127
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "skill_reflect",
+      "name": "추가 스킬 2 · 성익의 반격",
+      "group": "extension",
+      "sheet": "Character/spritesheets/skill_reflect.png",
+      "frames": [
+        "Character/frames/skill_reflect/000.png",
+        "Character/frames/skill_reflect/001.png",
+        "Character/frames/skill_reflect/002.png",
+        "Character/frames/skill_reflect/003.png",
+        "Character/frames/skill_reflect/004.png",
+        "Character/frames/skill_reflect/005.png",
+        "Character/frames/skill_reflect/006.png",
+        "Character/frames/skill_reflect/007.png",
+        "Character/frames/skill_reflect/008.png",
+        "Character/frames/skill_reflect/009.png",
+        "Character/frames/skill_reflect/010.png",
+        "Character/frames/skill_reflect/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        105,
+        62,
+        62,
+        62,
+        62
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [
+        {
+          "frame": 3,
+          "type": "parry",
+          "id": "seraph_guard",
+          "time_ms": 186,
+          "attachment": "origin"
+        },
+        {
+          "frame": 7,
+          "type": "hit",
+          "id": "seraph_counter",
+          "time_ms": 434,
+          "attachment": "origin"
+        }
+      ],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/skill_reflect_back.png",
+          "frames": [
+            "Character/effects/skill_reflect/back/000.png",
+            "Character/effects/skill_reflect/back/001.png",
+            "Character/effects/skill_reflect/back/002.png",
+            "Character/effects/skill_reflect/back/003.png",
+            "Character/effects/skill_reflect/back/004.png",
+            "Character/effects/skill_reflect/back/005.png",
+            "Character/effects/skill_reflect/back/006.png",
+            "Character/effects/skill_reflect/back/007.png",
+            "Character/effects/skill_reflect/back/008.png",
+            "Character/effects/skill_reflect/back/009.png",
+            "Character/effects/skill_reflect/back/010.png",
+            "Character/effects/skill_reflect/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/skill_reflect_front.png",
+          "frames": [
+            "Character/effects/skill_reflect/front/000.png",
+            "Character/effects/skill_reflect/front/001.png",
+            "Character/effects/skill_reflect/front/002.png",
+            "Character/effects/skill_reflect/front/003.png",
+            "Character/effects/skill_reflect/front/004.png",
+            "Character/effects/skill_reflect/front/005.png",
+            "Character/effects/skill_reflect/front/006.png",
+            "Character/effects/skill_reflect/front/007.png",
+            "Character/effects/skill_reflect/front/008.png",
+            "Character/effects/skill_reflect/front/009.png",
+            "Character/effects/skill_reflect/front/010.png",
+            "Character/effects/skill_reflect/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            173.6,
+            75.3
+          ],
+          [
+            184.9,
+            173.1
+          ],
+          [
+            170.6,
+            146.6
+          ],
+          [
+            183.4,
+            142.0
+          ],
+          [
+            94.0,
+            184.3
+          ],
+          [
+            137.5,
+            50.1
+          ],
+          [
+            62.5,
+            74.7
+          ],
+          [
+            192.3,
+            179.0
+          ],
+          [
+            63.2,
+            101.5
+          ],
+          [
+            174.1,
+            129.0
+          ],
+          [
+            155.6,
+            62.3
+          ],
+          [
+            174.4,
+            77.4
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.12,
+        0.2418,
+        0.5441,
+        1,
+        0.6131,
+        0.3983,
+        0.3707,
+        0.8,
+        0.3707,
+        0.1718,
+        0.1442,
+        0.1379
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "skill_haste",
+      "name": "추가 스킬 3 · 찬란한 서약",
+      "group": "extension",
+      "sheet": "Character/spritesheets/skill_haste.png",
+      "frames": [
+        "Character/frames/skill_haste/000.png",
+        "Character/frames/skill_haste/001.png",
+        "Character/frames/skill_haste/002.png",
+        "Character/frames/skill_haste/003.png",
+        "Character/frames/skill_haste/004.png",
+        "Character/frames/skill_haste/005.png",
+        "Character/frames/skill_haste/006.png",
+        "Character/frames/skill_haste/007.png",
+        "Character/frames/skill_haste/008.png",
+        "Character/frames/skill_haste/009.png",
+        "Character/frames/skill_haste/010.png",
+        "Character/frames/skill_haste/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71,
+        71
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [
+        {
+          "frame": 5,
+          "type": "buff",
+          "id": "radiant_oath",
+          "time_ms": 355,
+          "attachment": "origin"
+        }
+      ],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/skill_haste_back.png",
+          "frames": [
+            "Character/effects/skill_haste/back/000.png",
+            "Character/effects/skill_haste/back/001.png",
+            "Character/effects/skill_haste/back/002.png",
+            "Character/effects/skill_haste/back/003.png",
+            "Character/effects/skill_haste/back/004.png",
+            "Character/effects/skill_haste/back/005.png",
+            "Character/effects/skill_haste/back/006.png",
+            "Character/effects/skill_haste/back/007.png",
+            "Character/effects/skill_haste/back/008.png",
+            "Character/effects/skill_haste/back/009.png",
+            "Character/effects/skill_haste/back/010.png",
+            "Character/effects/skill_haste/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/skill_haste_front.png",
+          "frames": [
+            "Character/effects/skill_haste/front/000.png",
+            "Character/effects/skill_haste/front/001.png",
+            "Character/effects/skill_haste/front/002.png",
+            "Character/effects/skill_haste/front/003.png",
+            "Character/effects/skill_haste/front/004.png",
+            "Character/effects/skill_haste/front/005.png",
+            "Character/effects/skill_haste/front/006.png",
+            "Character/effects/skill_haste/front/007.png",
+            "Character/effects/skill_haste/front/008.png",
+            "Character/effects/skill_haste/front/009.png",
+            "Character/effects/skill_haste/front/010.png",
+            "Character/effects/skill_haste/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            179.4,
+            71.4
+          ],
+          [
+            170.4,
+            60.1
+          ],
+          [
+            178.1,
+            63.0
+          ],
+          [
+            172.7,
+            71.6
+          ],
+          [
+            183.7,
+            59.8
+          ],
+          [
+            185.4,
+            163.2
+          ],
+          [
+            177.2,
+            56.9
+          ],
+          [
+            172.3,
+            58.5
+          ],
+          [
+            177.6,
+            65.1
+          ],
+          [
+            179.6,
+            64.8
+          ],
+          [
+            172.7,
+            69.4
+          ],
+          [
+            178.1,
+            69.7
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.12,
+        0.1686,
+        0.2891,
+        0.4709,
+        0.7089,
+        1,
+        0.6131,
+        0.3983,
+        0.279,
+        0.2127,
+        0.1759,
+        0.1555
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "skill_bind",
+      "name": "추가 스킬 4 · 광휘의 속박",
+      "group": "extension",
+      "sheet": "Character/spritesheets/skill_bind.png",
+      "frames": [
+        "Character/frames/skill_bind/000.png",
+        "Character/frames/skill_bind/001.png",
+        "Character/frames/skill_bind/002.png",
+        "Character/frames/skill_bind/003.png",
+        "Character/frames/skill_bind/004.png",
+        "Character/frames/skill_bind/005.png",
+        "Character/frames/skill_bind/006.png",
+        "Character/frames/skill_bind/007.png",
+        "Character/frames/skill_bind/008.png",
+        "Character/frames/skill_bind/009.png",
+        "Character/frames/skill_bind/010.png",
+        "Character/frames/skill_bind/011.png"
+      ],
+      "frame_count": 12,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [
+        {
+          "frame": 6,
+          "type": "bind",
+          "id": "radiance_bind",
+          "time_ms": 402,
+          "attachment": "origin"
+        }
+      ],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/skill_bind_back.png",
+          "frames": [
+            "Character/effects/skill_bind/back/000.png",
+            "Character/effects/skill_bind/back/001.png",
+            "Character/effects/skill_bind/back/002.png",
+            "Character/effects/skill_bind/back/003.png",
+            "Character/effects/skill_bind/back/004.png",
+            "Character/effects/skill_bind/back/005.png",
+            "Character/effects/skill_bind/back/006.png",
+            "Character/effects/skill_bind/back/007.png",
+            "Character/effects/skill_bind/back/008.png",
+            "Character/effects/skill_bind/back/009.png",
+            "Character/effects/skill_bind/back/010.png",
+            "Character/effects/skill_bind/back/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/skill_bind_front.png",
+          "frames": [
+            "Character/effects/skill_bind/front/000.png",
+            "Character/effects/skill_bind/front/001.png",
+            "Character/effects/skill_bind/front/002.png",
+            "Character/effects/skill_bind/front/003.png",
+            "Character/effects/skill_bind/front/004.png",
+            "Character/effects/skill_bind/front/005.png",
+            "Character/effects/skill_bind/front/006.png",
+            "Character/effects/skill_bind/front/007.png",
+            "Character/effects/skill_bind/front/008.png",
+            "Character/effects/skill_bind/front/009.png",
+            "Character/effects/skill_bind/front/010.png",
+            "Character/effects/skill_bind/front/011.png"
+          ],
+          "frame_count": 12,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            171.3,
+            82.8
+          ],
+          [
+            181.3,
+            195.5
+          ],
+          [
+            180.4,
+            197.3
+          ],
+          [
+            179.4,
+            197.2
+          ],
+          [
+            85.0,
+            170.6
+          ],
+          [
+            79.6,
+            171.1
+          ],
+          [
+            193.7,
+            194.6
+          ],
+          [
+            177.2,
+            190.2
+          ],
+          [
+            190.9,
+            196.1
+          ],
+          [
+            197.2,
+            193.6
+          ],
+          [
+            190.8,
+            43.7
+          ],
+          [
+            171.3,
+            83.7
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.12,
+        0.155,
+        0.2418,
+        0.3727,
+        0.5441,
+        0.7538,
+        1,
+        0.6131,
+        0.3983,
+        0.279,
+        0.2127,
+        0.1759
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    },
+    {
+      "id": "ultimate_seraph",
+      "name": "추가 궁극기 · 세라핌 대성가",
+      "group": "extension",
+      "sheet": "Character/spritesheets/ultimate_seraph.png",
+      "frames": [
+        "Character/frames/ultimate_seraph/000.png",
+        "Character/frames/ultimate_seraph/001.png",
+        "Character/frames/ultimate_seraph/002.png",
+        "Character/frames/ultimate_seraph/003.png",
+        "Character/frames/ultimate_seraph/004.png",
+        "Character/frames/ultimate_seraph/005.png",
+        "Character/frames/ultimate_seraph/006.png",
+        "Character/frames/ultimate_seraph/007.png",
+        "Character/frames/ultimate_seraph/008.png",
+        "Character/frames/ultimate_seraph/009.png",
+        "Character/frames/ultimate_seraph/010.png",
+        "Character/frames/ultimate_seraph/011.png",
+        "Character/frames/ultimate_seraph/012.png",
+        "Character/frames/ultimate_seraph/013.png",
+        "Character/frames/ultimate_seraph/014.png",
+        "Character/frames/ultimate_seraph/015.png"
+      ],
+      "frame_count": 16,
+      "frame_size": [
+        256,
+        256
+      ],
+      "grid": {
+        "columns": 4,
+        "rows": 4,
+        "order": "row-major"
+      },
+      "pivot": [
+        128,
+        224
+      ],
+      "durations_ms": [
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        67,
+        150,
+        67,
+        67,
+        67,
+        67,
+        67
+      ],
+      "loop": false,
+      "end_state": "combat_idle",
+      "events": [
+        {
+          "frame": 7,
+          "type": "shield",
+          "id": "seraph_vow",
+          "time_ms": 469,
+          "attachment": "origin"
+        },
+        {
+          "frame": 10,
+          "type": "ultimate",
+          "id": "seraph_chorus",
+          "time_ms": 670,
+          "attachment": "origin"
+        },
+        {
+          "frame": 10,
+          "type": "heal",
+          "id": "seraph_grace",
+          "time_ms": 670,
+          "attachment": "origin"
+        }
+      ],
+      "effects": [
+        {
+          "layer": "back",
+          "sheet": "Character/effects/spritesheets/ultimate_seraph_back.png",
+          "frames": [
+            "Character/effects/ultimate_seraph/back/000.png",
+            "Character/effects/ultimate_seraph/back/001.png",
+            "Character/effects/ultimate_seraph/back/002.png",
+            "Character/effects/ultimate_seraph/back/003.png",
+            "Character/effects/ultimate_seraph/back/004.png",
+            "Character/effects/ultimate_seraph/back/005.png",
+            "Character/effects/ultimate_seraph/back/006.png",
+            "Character/effects/ultimate_seraph/back/007.png",
+            "Character/effects/ultimate_seraph/back/008.png",
+            "Character/effects/ultimate_seraph/back/009.png",
+            "Character/effects/ultimate_seraph/back/010.png",
+            "Character/effects/ultimate_seraph/back/011.png",
+            "Character/effects/ultimate_seraph/back/012.png",
+            "Character/effects/ultimate_seraph/back/013.png",
+            "Character/effects/ultimate_seraph/back/014.png",
+            "Character/effects/ultimate_seraph/back/015.png"
+          ],
+          "frame_count": 16,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        },
+        {
+          "layer": "front",
+          "sheet": "Character/effects/spritesheets/ultimate_seraph_front.png",
+          "frames": [
+            "Character/effects/ultimate_seraph/front/000.png",
+            "Character/effects/ultimate_seraph/front/001.png",
+            "Character/effects/ultimate_seraph/front/002.png",
+            "Character/effects/ultimate_seraph/front/003.png",
+            "Character/effects/ultimate_seraph/front/004.png",
+            "Character/effects/ultimate_seraph/front/005.png",
+            "Character/effects/ultimate_seraph/front/006.png",
+            "Character/effects/ultimate_seraph/front/007.png",
+            "Character/effects/ultimate_seraph/front/008.png",
+            "Character/effects/ultimate_seraph/front/009.png",
+            "Character/effects/ultimate_seraph/front/010.png",
+            "Character/effects/ultimate_seraph/front/011.png",
+            "Character/effects/ultimate_seraph/front/012.png",
+            "Character/effects/ultimate_seraph/front/013.png",
+            "Character/effects/ultimate_seraph/front/014.png",
+            "Character/effects/ultimate_seraph/front/015.png"
+          ],
+          "frame_count": 16,
+          "sync": "character_frame",
+          "pivot": [
+            128,
+            224
+          ],
+          "blend": "source-over"
+        }
+      ],
+      "attachments": {
+        "staff_gem": [
+          [
+            189.5,
+            71.1
+          ],
+          [
+            175.4,
+            70.0
+          ],
+          [
+            181.7,
+            72.8
+          ],
+          [
+            198.2,
+            77.5
+          ],
+          [
+            176.7,
+            67.5
+          ],
+          [
+            178.0,
+            66.2
+          ],
+          [
+            190.4,
+            76.9
+          ],
+          [
+            178.0,
+            65.9
+          ],
+          [
+            180.0,
+            51.3
+          ],
+          [
+            190.6,
+            63.8
+          ],
+          [
+            196.0,
+            46.0
+          ],
+          [
+            197.9,
+            68.0
+          ],
+          [
+            193.6,
+            71.6
+          ],
+          [
+            102.7,
+            165.6
+          ],
+          [
+            184.5,
+            71.1
+          ],
+          [
+            180.9,
+            72.7
+          ]
+        ],
+        "origin": [
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ],
+          [
+            128,
+            224
+          ]
+        ]
+      },
+      "radiance": [
+        0.12,
+        0.1465,
+        0.2123,
+        0.3115,
+        0.4414,
+        0.6002,
+        0.7868,
+        1,
+        0.6131,
+        0.3983,
+        0.8,
+        0.3707,
+        0.1759,
+        0.1555,
+        0.1442,
+        0.1379
+      ],
+      "nominal_speed_px_s": 0,
+      "foot_contacts": {},
+      "motion_source": "independently generated articulated frames; no whole-image tweening"
+    }
+  ],
+  "render_order": [
+    "effects.back",
+    "character",
+    "effects.front"
+  ],
+  "timing_note": "durations_ms authoritative; GIF rounds to 10 ms. Events fire upon entering the indexed frame.",
+  "root_motion": "in-place; world movement is driven by engine velocity",
+  "source_pose_limitations": "AI-generated sequential artwork; stance and ornaments may vary between independently generated sheets. Foot-contact metadata records intended choreography and is not a motion-capture measurement."
+}

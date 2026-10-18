@@ -1,0 +1,546 @@
+{
+  "frames": {
+    "spirit_guard_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_01.png": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_02.png": {
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_03.png": {
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_04.png": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_05.png": {
+      "frame": {
+        "x": 256,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_06.png": {
+      "frame": {
+        "x": 512,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_07.png": {
+      "frame": {
+        "x": 768,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_08.png": {
+      "frame": {
+        "x": 0,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_09.png": {
+      "frame": {
+        "x": 256,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_10.png": {
+      "frame": {
+        "x": 512,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_11.png": {
+      "frame": {
+        "x": 768,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_12.png": {
+      "frame": {
+        "x": 0,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_13.png": {
+      "frame": {
+        "x": 256,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_14.png": {
+      "frame": {
+        "x": 512,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "spirit_guard_15.png": {
+      "frame": {
+        "x": 768,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    }
+  },
+  "meta": {
+    "image": "spirit_guard_sheet.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "alphaMode": "straight",
+    "grid": [
+      4,
+      4
+    ],
+    "coordinates": "top-left origin, x right, y down"
+  }
+}

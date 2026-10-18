@@ -1,0 +1,135 @@
+/* Battle presentation is isolated from lobby and management pages. */
+body.illustration-game:has(.game-window[data-screen=battle]) .shell{display:flex;align-items:center;justify-content:center}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]{--adventure-gold:#e5ca91;--adventure-ink:#e6ede5;--adventure-muted:#b7c9c4;--adventure-teal:#8ac8c9;position:relative;isolation:isolate;flex:none;width:100%;max-width:min(1440px,calc((100dvh - 24px)*16/9));height:auto!important;aspect-ratio:16/9;min-height:0;border:1px solid #d6bf874d;border-radius:6px;background:#142521;box-shadow:0 16px 48px #0006}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]>header.game-top,body.illustration-game .game-window.illustration-shell[data-screen=battle]>.game-screen-bar{display:none!important}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]>#game-content{position:absolute;inset:0;flex:none;min-height:0;width:100%;height:100%;padding:0;overflow:hidden;background:transparent}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view{display:block;height:100%;min-height:0;padding:0;background:transparent}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .adventure-grid{display:block;width:100%;height:100%;max-width:none;margin:0;gap:0}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .field{width:100%;height:100%;padding:0;margin:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .scene{position:relative;display:block;width:100%;height:100%;margin:0;border:0;border-radius:0;background:transparent;overflow:hidden}
+/* Only the upper HUD is shaded. The lower character field stays untouched. */
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .scene::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,#061a2099 0%,#0a242b52 17%,transparent 35%)}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view #scene{position:absolute;inset:0;display:block;width:100%;height:100%!important;aspect-ratio:auto!important;min-height:0;border:0;background:url('assets/backgrounds/dawn-expedition-v2.webp') center/cover no-repeat}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view #scene canvas{position:absolute;inset:0;width:100%!important;height:100%!important;max-height:none;max-width:100%;aspect-ratio:auto;margin:0!important;object-fit:fill;background:transparent}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view #scene[data-loading=true] canvas{opacity:0}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view #scene[data-loading=true]::after{content:attr(data-load-message);position:absolute;left:24px;bottom:82px;padding:7px 12px;background:#09222bcc;border:1px solid #d6bf8740;border-radius:4px;color:var(--adventure-ink);font:12px/1.4 var(--font-ui)}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view :is(.battle-dock,.scene-caption,.field-status,.field .section-top,.scene .enemy-label){display:none!important}
+.adventure-icon{display:inline-flex;align-items:center;justify-content:center;color:inherit}
+.adventure-icon svg{display:block;width:100%;height:100%;stroke:currentColor}
+#lobby-battle-host :is(.adventure-difficulties,.adventure-actions,.adventure-brand,.adventure-next-region){display:none!important}
+
+/* Small, consistent text and quiet gold/teal markers keep the field dominant. */
+.adventure-encounter{position:absolute;z-index:4;left:38%;top:17.5%;width:24%;max-width:350px;pointer-events:none;color:var(--adventure-ink);text-shadow:0 1px 4px #031719}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .scene .adventure-sound{position:absolute;z-index:7;top:14px;right:112px;display:grid;place-items:center;width:44px;height:44px;min-height:44px;margin:0;padding:0;border:1px solid #d6bf8763;border-radius:50%;background:#09242ba6;color:var(--adventure-gold);font:23px/1 var(--font-ui);box-shadow:none}
+.adventure-sound svg{display:block;width:22px;height:22px;pointer-events:none}
+.adventure-sound.muted::after{content:'';position:absolute;width:21px;height:1px;background:currentColor;transform:rotate(-45deg)}
+.adventure-sound:focus-visible{outline:2px solid var(--adventure-teal);outline-offset:2px}
+.adventure-sound:disabled{opacity:.4}
+.adventure-foe-title{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;font:11px/1.5 var(--font-ui);letter-spacing:.03em}
+.adventure-foe-title strong{max-width:72%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}
+.adventure-foe-title>span{font-size:9px;color:var(--adventure-muted);white-space:nowrap}
+.adventure-foe-rail{height:3px;margin-top:5px;background:#071a1b80;overflow:hidden;border-radius:2px;box-shadow:0 1px 3px #071c1b66}
+.adventure-foe-rail i{display:block;height:100%;background:linear-gradient(90deg,#70aaa4,#b0d4b8);transform:scaleX(var(--foe-health,1));transform-origin:left}
+.adventure-encounter.boss .adventure-foe-title>span{color:var(--adventure-gold)}
+.adventure-encounter.boss .adventure-foe-rail i{background:linear-gradient(90deg,#b88e57,#e5ca91)}
+.adventure-milestone{position:absolute;z-index:5;top:25%;left:25%;width:50%;margin:0;padding:8px 12px;text-align:center;pointer-events:none;background:linear-gradient(90deg,transparent,#09232ba8 25%,#09232ba8 75%,transparent);color:var(--adventure-gold);font:500 clamp(11px,1.2vw,17px)/1.5 var(--font-display,var(--font-ui));letter-spacing:.09em;text-shadow:0 1px 5px #031719}
+.adventure-receipt{position:absolute;z-index:5;left:2.4%;bottom:max(61px,calc(10.5% + 9px));max-width:30%;margin:0;padding:7px 10px;border-left:1px solid #d6bf8763;background:linear-gradient(90deg,#08232bc9,transparent);color:var(--adventure-gold);font:11px/1.5 var(--font-ui);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;pointer-events:none;text-shadow:0 1px 3px #031719}
+.adventure-encounter[hidden],.adventure-milestone[hidden],.adventure-receipt[hidden]{display:none!important}
+#lobby-battle-host :is(.adventure-encounter,.adventure-milestone,.adventure-receipt,.adventure-sound){display:none!important}
+@media(max-height:600px){.adventure-encounter{top:18%;width:30%;left:35%}.adventure-foe-title{font-size:10px}.adventure-milestone{top:27%;padding:5px 8px}.adventure-receipt{font-size:10px;max-width:30%;padding:5px 7px}}
+.adventure-brand{position:absolute;z-index:6;left:1.8%;top:1.6%;display:flex;align-items:flex-start;gap:9px;pointer-events:none;color:var(--adventure-gold);text-shadow:0 1px 2px #05181c,0 2px 10px #05181ccc}
+.adventure-brand>.adventure-icon{width:40px;height:40px;padding:2px;flex:none}
+.adventure-brand h1{margin:2px 0 5px;padding-bottom:5px;border-bottom:1px solid #d8bc7866;color:var(--adventure-gold);font-family:Batang,Georgia,serif;font-size:clamp(16px,2vw,26px);font-weight:550;letter-spacing:.025em;line-height:1.2}
+.adventure-brand p{margin:0;color:var(--adventure-ink);font-size:clamp(10px,1vw,13px);font-weight:450;letter-spacing:.015em;text-align:left}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .journey-ribbon{position:absolute;z-index:5;left:32.7%;top:1.2%;width:34.7%;gap:14px;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .journey-ribbon>#journey-status{display:none}
+.adventure-difficulties{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;gap:3px}
+.adventure-difficulty-panel{position:absolute;z-index:13;top:16%;left:50%;transform:translateX(-50%);width:min(390px,calc(100% - 24px));max-height:calc(84% - 64px);overflow:auto;padding:12px 16px;border:1px solid #d6bf8780;border-radius:6px;background:linear-gradient(125deg,#08232bf5,#102d30ed);color:var(--adventure-ink);box-shadow:0 8px 25px #02141777;font:12px/1.6 var(--font-ui);text-shadow:none}
+.adventure-difficulty-panel[hidden]{display:none!important}
+.adventure-difficulty-panel>header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0;background:transparent;border:0;min-height:44px}
+.adventure-difficulty-panel h2{margin:0;color:var(--adventure-gold);font:500 17px/1.4 var(--font-display,var(--font-ui))}
+.adventure-difficulty-panel p{margin:7px 0;color:var(--adventure-ink)}
+.adventure-difficulty-panel .adventure-difficulty-facts{padding:7px 0;border-block:1px solid #d6bf8733;white-space:pre-line;color:#bad4cd}
+#adventure-difficulty-note{min-height:3.2em;color:var(--adventure-muted)}
+.adventure-difficulty-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:10px}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-difficulty-panel button{min-width:68px;min-height:44px;margin:0;padding:6px 12px;border:1px solid #d6bf8763;border-radius:4px;background:#173b3e;color:var(--adventure-gold);font:500 12px/1.4 var(--font-ui);box-shadow:none}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-difficulty-panel .adventure-difficulty-close{min-width:44px;width:44px;padding:0;border:0;background:transparent;font-size:25px}
+.adventure-difficulty-panel button:disabled{opacity:.5}
+.adventure-difficulty-panel :is(button,h2):focus-visible{outline:2px solid var(--adventure-teal);outline-offset:2px}
+#lobby-battle-host .adventure-difficulty-panel{display:none!important}
+@media(max-height:600px){.adventure-difficulty-panel{top:15%;padding:6px 12px;font-size:11px}.adventure-difficulty-panel h2{font-size:15px}.adventure-difficulty-panel p{margin:3px 0}.adventure-difficulty-panel .adventure-difficulty-facts{padding:3px 0}.adventure-difficulty-actions{margin-top:5px}}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-difficulty{position:relative;min-width:0;min-height:44px;height:44px;padding:3px 2px;border:0;border-radius:2px;background:transparent;color:var(--adventure-ink);font-size:clamp(10px,1.05vw,13px);font-weight:500;text-shadow:0 1px 3px #05181c,0 2px 8px #05181c;box-shadow:none}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-difficulty:hover:not(:disabled){background:#d5bd7b14;color:#f3dfb4}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-difficulty.selected{color:var(--adventure-gold);background:#d5bd7b0d}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-difficulty.selected::after{content:'';position:absolute;bottom:1px;left:20%;right:20%;height:2px;background:var(--adventure-gold)}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-difficulty.locked{color:var(--adventure-muted);opacity:.72}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .battle-progress{display:flex!important;position:relative;justify-content:space-between;align-items:center;gap:0;height:26px;width:100%;margin:0;padding:0 1px}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .battle-progress::before{top:50%;left:0;right:0;height:1px;background:linear-gradient(90deg,#c9b582a6,#abc7bf66)}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .battle-progress i{flex:none;position:relative;width:9px;height:9px;border:1px solid #d5ddca99;border-radius:50%;transform:none;background:#193330;box-shadow:0 0 0 2px #0c292733}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .battle-progress i::before{content:attr(data-round);position:absolute;bottom:16px;left:50%;transform:translateX(-50%);font:10px/1 var(--font-ui,'Malgun Gothic',sans-serif);color:#dbe5d4;text-shadow:0 1px 4px #05181c}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .battle-progress i.complete{background:#d8c393;border-color:#e7d8b2;box-shadow:none}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .battle-progress i.current{width:11px;height:11px;background:var(--adventure-teal);border-color:#c4e9df;box-shadow:0 0 7px #70b8b65e}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .battle-progress i.boss{width:22px;height:26px;border:0;background:transparent;box-shadow:none}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .battle-progress i.boss::before{bottom:24px}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .battle-progress i.boss::after{content:'☠';position:absolute;inset:0;text-align:center;font:19px/26px serif;color:var(--adventure-gold)}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .battle-progress i.boss.current::after{color:var(--adventure-teal)}
+
+/* One route control keeps the next name and real entry gate below the field,
+   instead of placing another dark card over the distant landscape. */
+.adventure-route-copy{display:flex;flex-direction:column;gap:3px;min-width:0;text-align:left}
+.adventure-route-heading{display:flex;align-items:baseline;gap:9px;min-width:0}
+.adventure-next-region strong{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border:0;color:var(--adventure-gold);font-size:clamp(12px,1.05vw,14px);font-weight:550;letter-spacing:.01em;line-height:1.2}
+.adventure-action-label{flex:none;font-size:10px;font-weight:400;color:var(--adventure-muted);line-height:1.2}
+.adventure-next-region small{font-size:clamp(9px,.8vw,11px);line-height:1.2;letter-spacing:0;color:var(--adventure-muted);white-space:nowrap}
+.adventure-next-region.route-ready small{color:#a1d3c8}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .scene-pause,body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .scene .lobby-exit-combat{position:absolute;z-index:12;top:2%;bottom:auto;width:44px;height:44px;min-height:44px;padding:0;display:flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:transparent;box-shadow:none;color:var(--adventure-gold);font-size:20px}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .scene-pause{right:6.1%}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .scene .lobby-exit-combat{right:2%;font-size:0}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .scene-pause::before{content:'';position:absolute;inset:5px;z-index:-1;border:1px solid #d6bf8780;border-radius:50%;background:#09242ba6}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .scene .lobby-exit-combat::before{content:'×';position:absolute;inset:5px;display:flex;align-items:center;justify-content:center;border:1px solid #d6bf8780;border-radius:50%;background:#09242ba6;font-size:27px;line-height:1}
+.adventure-actions{position:absolute;z-index:5;right:2.4%;bottom:max(61px,calc(10.5% + 9px));display:flex;align-items:center;gap:8px}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-actions button{display:flex;align-items:center;justify-content:center;gap:9px;min-width:110px;height:44px;min-height:44px;padding:6px 14px;border:1px solid #d6bf8763;border-radius:5px;background:linear-gradient(105deg,#0a242bdd,#0a242ba6);color:var(--adventure-ink);font-family:var(--font-ui,'Malgun Gothic',sans-serif);font-size:clamp(11px,1vw,13px);font-weight:500;box-shadow:inset 0 1px #f7e5bb0a;text-shadow:0 1px 3px #05181c}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-actions .adventure-next-region{position:static;justify-content:flex-start;min-width:220px;max-width:280px;text-align:left}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-actions button>span[aria-hidden=true]{font-size:20px;line-height:1;color:var(--adventure-gold)}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-actions button.selected{border-color:#d6bf87a6;background:#283c35d1;color:var(--adventure-gold)}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] :is(.adventure-actions button,.adventure-next-region):hover:not(:disabled){border-color:#d6bf87a6;background-color:#173c3f}
+
+/* Legacy global nav styles use !important cream surfaces. Contain that reset
+   here so battle's dedicated dock keeps one restrained selection treatment. */
+.game-window>nav.adventure-navigation{display:none}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]>nav.bottom-navigation{display:none!important}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]>.adventure-navigation{position:absolute;z-index:10;inset:auto 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));height:10.5%;min-height:52px;width:100%;max-width:none;margin:0;padding:3px 3%;transform:none;border:0;border-top:1px solid #d6bf873d;border-radius:0;background:linear-gradient(180deg,#082027a3,#061820e6);box-shadow:none;backdrop-filter:none;overflow:hidden}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]>.adventure-navigation button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:0;min-height:44px;padding:0;border:0;border-radius:0;background:transparent!important;box-shadow:none!important;color:var(--adventure-muted)!important;font-size:11px;font-weight:500;transform:none;text-shadow:0 1px 3px #05181c}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]>.adventure-navigation button>span{margin:0;padding:0;border:0;border-radius:0;background:transparent!important;color:inherit;font:inherit;box-shadow:none}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]>.adventure-navigation .adventure-icon{width:22px;height:22px}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]>.adventure-navigation button svg{width:100%;height:100%;margin:0;padding:0;border:0;border-radius:0;background:none!important;color:inherit!important;box-shadow:none;transform:none;stroke-width:1.65}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]>.adventure-navigation button.active{color:var(--adventure-gold)!important;background:linear-gradient(0deg,#d2b77914,transparent 72%)!important;box-shadow:none!important}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]>.adventure-navigation button.active::before{content:none;display:none}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]>.adventure-navigation button.active::after{content:'';position:absolute;bottom:3px;width:36%;min-width:44px;max-width:88px;height:2px;background:var(--adventure-gold);box-shadow:none}
+body.illustration-game .game-window.illustration-shell[data-screen=battle]>.adventure-navigation button:hover:not(:disabled){color:var(--adventure-ink)!important;background:#b4c9b90d!important;transform:none}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] :is(.adventure-difficulty,.adventure-actions button,.adventure-next-region,.scene-pause,.lobby-exit-combat,.adventure-navigation button):focus-visible{outline:2px solid var(--adventure-teal);outline-offset:-3px}
+
+@media(max-width:700px){
+ body.illustration-game .game-window.illustration-shell[data-screen=battle]{max-width:calc((100dvh - 12px)*16/9);border-radius:6px}
+ .adventure-brand{gap:5px;left:1.7%;top:1.4%}
+ .adventure-brand>.adventure-icon{width:30px;height:30px}
+ .adventure-brand h1{font-size:14px;padding-bottom:4px}
+ .adventure-brand p{font-size:9px;max-width:160px}
+ body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .journey-ribbon{left:34%;top:8px;width:43%;gap:8px}
+ body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-difficulty{font-size:10px}
+ body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .scene-pause,body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .scene .lobby-exit-combat{top:9px;right:10px}
+ body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .scene-pause{right:61px}
+ .adventure-next-region strong{font-size:11px}
+ .adventure-next-region small{font-size:9px}
+ .adventure-action-label{font-size:9px}
+ body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-actions{right:12px;bottom:63px;gap:6px}
+ body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-actions button{min-width:94px;padding:6px 10px;gap:7px;font-size:10px}
+ body.illustration-game .game-window.illustration-shell[data-screen=battle] .adventure-actions .adventure-next-region{min-width:196px;max-width:230px}
+ body.illustration-game .game-window.illustration-shell[data-screen=battle]>.adventure-navigation button{gap:3px;font-size:10px}
+ body.illustration-game .game-window.illustration-shell[data-screen=battle]>.adventure-navigation .adventure-icon{width:20px;height:20px}
+}
+/* Quick battle HUD: opt the real battle screen back in after the legacy hide rule above.
+   The lobby preview remains hidden; only the active battle screen shows these elements. */
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .battle-dock.battle-dock{display:grid!important}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .adventure-actions{top:20%;bottom:auto}
+body.illustration-game .game-window.illustration-shell[data-screen=battle] #battle-view .battle-dock.battle-dock{bottom:calc(10.5% + 7px)}

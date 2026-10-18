@@ -1,0 +1,7632 @@
+{
+  "date": "2026-10-11",
+  "canvasSize": 192,
+  "artworkSize": 160,
+  "alphaThreshold": 8,
+  "generation": {
+    "mode": "built-in imagegen edit",
+    "prompt": "Use case: background-extraction. Remove only the uniform white background of this equipment atlas and output genuine transparent alpha. Preserve all 40 icons in the same 8-column by 5-row order, positions, designs, colors, sharp outlines and glows. Preserve white cloth and white metal inside each item. Do not add, replace or redraw equipment; no backdrop, checkerboard, text, frames or extra shadows.",
+    "sources": [
+      {
+        "original": "incoming/divine-set-pack/assets/atlases/divine-1.png",
+        "generated": "C:/Users/tlfka/.codex/generated_images/01a0f3f0-8ff1-7561-8486-12ee2174f2df/exec-f9d83d4a-98c3-45da-806b-a7bbc3618e2c.png",
+        "saved": "assets/item-icons/source-divine-1.png"
+      },
+      {
+        "original": "incoming/divine-set-pack/assets/atlases/divine-2.png",
+        "generated": "C:/Users/tlfka/.codex/generated_images/01a0f3f0-8ff1-7561-8486-12ee2174f2df/exec-2768556f-8644-427d-bdba-73e9003bad7f.png",
+        "saved": "assets/item-icons/source-divine-2.png"
+      }
+    ]
+  },
+  "records": [
+    {
+      "source": "assets/divine-white/apollo_weapon.png",
+      "file": "assets/item-icons/divine-apollo_weapon.png",
+      "originalRegion": {
+        "left": 0,
+        "top": 0,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 53,
+        "top": 68,
+        "width": 136,
+        "height": 125
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 25,
+        "width": 156,
+        "height": 143
+      }
+    },
+    {
+      "source": "assets/divine-white/apollo_helmet.png",
+      "file": "assets/item-icons/divine-apollo_helmet.png",
+      "originalRegion": {
+        "left": 198,
+        "top": 0,
+        "width": 199,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 64,
+        "top": 77,
+        "width": 92,
+        "height": 108
+      },
+      "visibleBounds": {
+        "left": 31,
+        "top": 20,
+        "width": 130,
+        "height": 153
+      }
+    },
+    {
+      "source": "assets/divine-white/apollo_armor.png",
+      "file": "assets/item-icons/divine-apollo_armor.png",
+      "originalRegion": {
+        "left": 397,
+        "top": 0,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 34,
+        "top": 76,
+        "width": 129,
+        "height": 112
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 29,
+        "width": 156,
+        "height": 135
+      }
+    },
+    {
+      "source": "assets/divine-white/apollo_gloves.png",
+      "file": "assets/item-icons/divine-apollo_gloves.png",
+      "originalRegion": {
+        "left": 595,
+        "top": 0,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 46,
+        "top": 94,
+        "width": 111,
+        "height": 88
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 35,
+        "width": 155,
+        "height": 123
+      }
+    },
+    {
+      "source": "assets/divine-white/apollo_boots.png",
+      "file": "assets/item-icons/divine-apollo_boots.png",
+      "originalRegion": {
+        "left": 793,
+        "top": 0,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 31,
+        "top": 82,
+        "width": 111,
+        "height": 106
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 23,
+        "width": 154,
+        "height": 147
+      }
+    },
+    {
+      "source": "assets/divine-white/apollo_belt.png",
+      "file": "assets/item-icons/divine-apollo_belt.png",
+      "originalRegion": {
+        "left": 991,
+        "top": 0,
+        "width": 190,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 27,
+        "top": 106,
+        "width": 126,
+        "height": 61
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 58,
+        "width": 155,
+        "height": 76
+      }
+    },
+    {
+      "source": "assets/divine-white/apollo_cape.png",
+      "file": "assets/item-icons/divine-apollo_cape.png",
+      "originalRegion": {
+        "left": 1181,
+        "top": 0,
+        "width": 207,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 20,
+        "top": 72,
+        "width": 153,
+        "height": 119
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 36,
+        "width": 156,
+        "height": 121
+      }
+    },
+    {
+      "source": "assets/divine-white/apollo_charm.png",
+      "file": "assets/item-icons/divine-apollo_charm.png",
+      "originalRegion": {
+        "left": 1388,
+        "top": 0,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 44,
+        "top": 82,
+        "width": 85,
+        "height": 105
+      },
+      "visibleBounds": {
+        "left": 34,
+        "top": 19,
+        "width": 124,
+        "height": 154
+      }
+    },
+    {
+      "source": "assets/divine-white/ares_weapon.png",
+      "file": "assets/item-icons/divine-ares_weapon.png",
+      "originalRegion": {
+        "left": 0,
+        "top": 198,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 48,
+        "top": 48,
+        "width": 129,
+        "height": 135
+      },
+      "visibleBounds": {
+        "left": 22,
+        "top": 19,
+        "width": 149,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/ares_helmet.png",
+      "file": "assets/item-icons/divine-ares_helmet.png",
+      "originalRegion": {
+        "left": 198,
+        "top": 198,
+        "width": 199,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 58,
+        "top": 53,
+        "width": 97,
+        "height": 125
+      },
+      "visibleBounds": {
+        "left": 34,
+        "top": 19,
+        "width": 124,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/ares_armor.png",
+      "file": "assets/item-icons/divine-ares_armor.png",
+      "originalRegion": {
+        "left": 397,
+        "top": 198,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 31,
+        "top": 55,
+        "width": 140,
+        "height": 119
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 30,
+        "width": 157,
+        "height": 132
+      }
+    },
+    {
+      "source": "assets/divine-white/ares_gloves.png",
+      "file": "assets/item-icons/divine-ares_gloves.png",
+      "originalRegion": {
+        "left": 595,
+        "top": 198,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 39,
+        "top": 72,
+        "width": 111,
+        "height": 101
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 26,
+        "width": 155,
+        "height": 141
+      }
+    },
+    {
+      "source": "assets/divine-white/ares_boots.png",
+      "file": "assets/item-icons/divine-ares_boots.png",
+      "originalRegion": {
+        "left": 793,
+        "top": 198,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 30,
+        "top": 61,
+        "width": 115,
+        "height": 115
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 19,
+        "width": 154,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/ares_belt.png",
+      "file": "assets/item-icons/divine-ares_belt.png",
+      "originalRegion": {
+        "left": 991,
+        "top": 198,
+        "width": 190,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 22,
+        "top": 86,
+        "width": 131,
+        "height": 84
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 46,
+        "width": 155,
+        "height": 100
+      }
+    },
+    {
+      "source": "assets/divine-white/ares_cape.png",
+      "file": "assets/item-icons/divine-ares_cape.png",
+      "originalRegion": {
+        "left": 1181,
+        "top": 198,
+        "width": 207,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 22,
+        "top": 53,
+        "width": 160,
+        "height": 128
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 34,
+        "width": 156,
+        "height": 125
+      }
+    },
+    {
+      "source": "assets/divine-white/ares_charm.png",
+      "file": "assets/item-icons/divine-ares_charm.png",
+      "originalRegion": {
+        "left": 1388,
+        "top": 198,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 45,
+        "top": 64,
+        "width": 82,
+        "height": 110
+      },
+      "visibleBounds": {
+        "left": 39,
+        "top": 19,
+        "width": 115,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/hermes_weapon.png",
+      "file": "assets/item-icons/divine-hermes_weapon.png",
+      "originalRegion": {
+        "left": 0,
+        "top": 397,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 60,
+        "top": 41,
+        "width": 117,
+        "height": 123
+      },
+      "visibleBounds": {
+        "left": 22,
+        "top": 19,
+        "width": 148,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/hermes_helmet.png",
+      "file": "assets/item-icons/divine-hermes_helmet.png",
+      "originalRegion": {
+        "left": 198,
+        "top": 397,
+        "width": 199,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 47,
+        "top": 45,
+        "width": 110,
+        "height": 111
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 19,
+        "width": 154,
+        "height": 154
+      }
+    },
+    {
+      "source": "assets/divine-white/hermes_armor.png",
+      "file": "assets/item-icons/divine-hermes_armor.png",
+      "originalRegion": {
+        "left": 397,
+        "top": 397,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 33,
+        "top": 40,
+        "width": 144,
+        "height": 122
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 30,
+        "width": 154,
+        "height": 132
+      }
+    },
+    {
+      "source": "assets/divine-white/hermes_gloves.png",
+      "file": "assets/item-icons/divine-hermes_gloves.png",
+      "originalRegion": {
+        "left": 595,
+        "top": 397,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 39,
+        "top": 64,
+        "width": 121,
+        "height": 90
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 38,
+        "width": 155,
+        "height": 116
+      }
+    },
+    {
+      "source": "assets/divine-white/hermes_boots.png",
+      "file": "assets/item-icons/divine-hermes_boots.png",
+      "originalRegion": {
+        "left": 793,
+        "top": 397,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 22,
+        "top": 49,
+        "width": 130,
+        "height": 115
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 27,
+        "width": 157,
+        "height": 138
+      }
+    },
+    {
+      "source": "assets/divine-white/hermes_belt.png",
+      "file": "assets/item-icons/divine-hermes_belt.png",
+      "originalRegion": {
+        "left": 991,
+        "top": 397,
+        "width": 190,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 19,
+        "top": 75,
+        "width": 141,
+        "height": 66
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 60,
+        "width": 156,
+        "height": 73
+      }
+    },
+    {
+      "source": "assets/divine-white/hermes_cape.png",
+      "file": "assets/item-icons/divine-hermes_cape.png",
+      "originalRegion": {
+        "left": 1181,
+        "top": 397,
+        "width": 207,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 17,
+        "top": 44,
+        "width": 166,
+        "height": 124
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 38,
+        "width": 156,
+        "height": 117
+      }
+    },
+    {
+      "source": "assets/divine-white/hermes_charm.png",
+      "file": "assets/item-icons/divine-hermes_charm.png",
+      "originalRegion": {
+        "left": 1388,
+        "top": 397,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 41,
+        "top": 48,
+        "width": 85,
+        "height": 115
+      },
+      "visibleBounds": {
+        "left": 39,
+        "top": 19,
+        "width": 114,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/athena_weapon.png",
+      "file": "assets/item-icons/divine-athena_weapon.png",
+      "originalRegion": {
+        "left": 0,
+        "top": 595,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 47,
+        "top": 21,
+        "width": 135,
+        "height": 125
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 24,
+        "width": 156,
+        "height": 144
+      }
+    },
+    {
+      "source": "assets/divine-white/athena_helmet.png",
+      "file": "assets/item-icons/divine-athena_helmet.png",
+      "originalRegion": {
+        "left": 198,
+        "top": 595,
+        "width": 199,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 57,
+        "top": 26,
+        "width": 101,
+        "height": 117
+      },
+      "visibleBounds": {
+        "left": 30,
+        "top": 19,
+        "width": 133,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/athena_armor.png",
+      "file": "assets/item-icons/divine-athena_armor.png",
+      "originalRegion": {
+        "left": 397,
+        "top": 595,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 25,
+        "top": 28,
+        "width": 154,
+        "height": 114
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 38,
+        "width": 156,
+        "height": 116
+      }
+    },
+    {
+      "source": "assets/divine-white/athena_gloves.png",
+      "file": "assets/item-icons/divine-athena_gloves.png",
+      "originalRegion": {
+        "left": 595,
+        "top": 595,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 39,
+        "top": 42,
+        "width": 112,
+        "height": 99
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 28,
+        "width": 155,
+        "height": 136
+      }
+    },
+    {
+      "source": "assets/divine-white/athena_boots.png",
+      "file": "assets/item-icons/divine-athena_boots.png",
+      "originalRegion": {
+        "left": 793,
+        "top": 595,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 20,
+        "top": 33,
+        "width": 120,
+        "height": 112
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 24,
+        "width": 155,
+        "height": 145
+      }
+    },
+    {
+      "source": "assets/divine-white/athena_belt.png",
+      "file": "assets/item-icons/divine-athena_belt.png",
+      "originalRegion": {
+        "left": 991,
+        "top": 595,
+        "width": 190,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 15,
+        "top": 60,
+        "width": 144,
+        "height": 61
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 63,
+        "width": 156,
+        "height": 67
+      }
+    },
+    {
+      "source": "assets/divine-white/athena_cape.png",
+      "file": "assets/item-icons/divine-athena_cape.png",
+      "originalRegion": {
+        "left": 1181,
+        "top": 595,
+        "width": 207,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 8,
+        "top": 27,
+        "width": 178,
+        "height": 121
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 43,
+        "width": 156,
+        "height": 107
+      }
+    },
+    {
+      "source": "assets/divine-white/athena_charm.png",
+      "file": "assets/item-icons/divine-athena_charm.png",
+      "originalRegion": {
+        "left": 1388,
+        "top": 595,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 43,
+        "top": 36,
+        "width": 84,
+        "height": 108
+      },
+      "visibleBounds": {
+        "left": 36,
+        "top": 20,
+        "width": 120,
+        "height": 153
+      }
+    },
+    {
+      "source": "assets/divine-white/poseidon_weapon.png",
+      "file": "assets/item-icons/divine-poseidon_weapon.png",
+      "originalRegion": {
+        "left": 0,
+        "top": 794,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 43,
+        "top": 2,
+        "width": 142,
+        "height": 129
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 25,
+        "width": 157,
+        "height": 142
+      }
+    },
+    {
+      "source": "assets/divine-white/poseidon_helmet.png",
+      "file": "assets/item-icons/divine-poseidon_helmet.png",
+      "originalRegion": {
+        "left": 198,
+        "top": 794,
+        "width": 199,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 60,
+        "top": 6,
+        "width": 106,
+        "height": 120
+      },
+      "visibleBounds": {
+        "left": 28,
+        "top": 19,
+        "width": 137,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/poseidon_armor.png",
+      "file": "assets/item-icons/divine-poseidon_armor.png",
+      "originalRegion": {
+        "left": 397,
+        "top": 794,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 28,
+        "top": 7,
+        "width": 149,
+        "height": 120
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 34,
+        "width": 156,
+        "height": 125
+      }
+    },
+    {
+      "source": "assets/divine-white/poseidon_gloves.png",
+      "file": "assets/item-icons/divine-poseidon_gloves.png",
+      "originalRegion": {
+        "left": 595,
+        "top": 794,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 36,
+        "top": 20,
+        "width": 122,
+        "height": 110
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 27,
+        "width": 156,
+        "height": 139
+      }
+    },
+    {
+      "source": "assets/divine-white/poseidon_boots.png",
+      "file": "assets/item-icons/divine-poseidon_boots.png",
+      "originalRegion": {
+        "left": 793,
+        "top": 794,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 19,
+        "top": 17,
+        "width": 122,
+        "height": 115
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 23,
+        "width": 154,
+        "height": 146
+      }
+    },
+    {
+      "source": "assets/divine-white/poseidon_belt.png",
+      "file": "assets/item-icons/divine-poseidon_belt.png",
+      "originalRegion": {
+        "left": 991,
+        "top": 794,
+        "width": 190,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 19,
+        "top": 40,
+        "width": 138,
+        "height": 85
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 48,
+        "width": 155,
+        "height": 97
+      }
+    },
+    {
+      "source": "assets/divine-white/poseidon_cape.png",
+      "file": "assets/item-icons/divine-poseidon_cape.png",
+      "originalRegion": {
+        "left": 1181,
+        "top": 794,
+        "width": 207,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 1,
+        "top": 14,
+        "width": 201,
+        "height": 123
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 48,
+        "width": 157,
+        "height": 96
+      }
+    },
+    {
+      "source": "assets/divine-white/poseidon_charm.png",
+      "file": "assets/item-icons/divine-poseidon_charm.png",
+      "originalRegion": {
+        "left": 1388,
+        "top": 794,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 46,
+        "top": 12,
+        "width": 79,
+        "height": 121
+      },
+      "visibleBounds": {
+        "left": 46,
+        "top": 19,
+        "width": 101,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/hades_weapon.png",
+      "file": "assets/item-icons/divine-hades_weapon.png",
+      "originalRegion": {
+        "left": 0,
+        "top": 0,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 62,
+        "top": 74,
+        "width": 127,
+        "height": 120
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 23,
+        "width": 155,
+        "height": 147
+      }
+    },
+    {
+      "source": "assets/divine-white/hades_helmet.png",
+      "file": "assets/item-icons/divine-hades_helmet.png",
+      "originalRegion": {
+        "left": 198,
+        "top": 0,
+        "width": 199,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 61,
+        "top": 72,
+        "width": 94,
+        "height": 120
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": 19,
+        "width": 122,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/hades_armor.png",
+      "file": "assets/item-icons/divine-hades_armor.png",
+      "originalRegion": {
+        "left": 397,
+        "top": 0,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 32,
+        "top": 73,
+        "width": 137,
+        "height": 119
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 29,
+        "width": 155,
+        "height": 135
+      }
+    },
+    {
+      "source": "assets/divine-white/hades_gloves.png",
+      "file": "assets/item-icons/divine-hades_gloves.png",
+      "originalRegion": {
+        "left": 595,
+        "top": 0,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 42,
+        "top": 81,
+        "width": 112,
+        "height": 109
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 21,
+        "width": 152,
+        "height": 151
+      }
+    },
+    {
+      "source": "assets/divine-white/hades_boots.png",
+      "file": "assets/item-icons/divine-hades_boots.png",
+      "originalRegion": {
+        "left": 793,
+        "top": 0,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 26,
+        "top": 75,
+        "width": 126,
+        "height": 116
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 25,
+        "width": 155,
+        "height": 142
+      }
+    },
+    {
+      "source": "assets/divine-white/hades_belt.png",
+      "file": "assets/item-icons/divine-hades_belt.png",
+      "originalRegion": {
+        "left": 991,
+        "top": 0,
+        "width": 199,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 20,
+        "top": 104,
+        "width": 133,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 55,
+        "width": 156,
+        "height": 83
+      }
+    },
+    {
+      "source": "assets/divine-white/hades_cape.png",
+      "file": "assets/item-icons/divine-hades_cape.png",
+      "originalRegion": {
+        "left": 1190,
+        "top": 0,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 19,
+        "top": 74,
+        "width": 159,
+        "height": 115
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 40,
+        "width": 156,
+        "height": 113
+      }
+    },
+    {
+      "source": "assets/divine-white/hades_charm.png",
+      "file": "assets/item-icons/divine-hades_charm.png",
+      "originalRegion": {
+        "left": 1388,
+        "top": 0,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 54,
+        "top": 71,
+        "width": 64,
+        "height": 122
+      },
+      "visibleBounds": {
+        "left": 56,
+        "top": 18,
+        "width": 81,
+        "height": 156
+      }
+    },
+    {
+      "source": "assets/divine-white/thor_weapon.png",
+      "file": "assets/item-icons/divine-thor_weapon.png",
+      "originalRegion": {
+        "left": 0,
+        "top": 198,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 50,
+        "top": 58,
+        "width": 136,
+        "height": 130
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 21,
+        "width": 155,
+        "height": 150
+      }
+    },
+    {
+      "source": "assets/divine-white/thor_helmet.png",
+      "file": "assets/item-icons/divine-thor_helmet.png",
+      "originalRegion": {
+        "left": 198,
+        "top": 198,
+        "width": 199,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 58,
+        "top": 65,
+        "width": 99,
+        "height": 121
+      },
+      "visibleBounds": {
+        "left": 33,
+        "top": 19,
+        "width": 127,
+        "height": 154
+      }
+    },
+    {
+      "source": "assets/divine-white/thor_armor.png",
+      "file": "assets/item-icons/divine-thor_armor.png",
+      "originalRegion": {
+        "left": 397,
+        "top": 198,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 29,
+        "top": 60,
+        "width": 142,
+        "height": 127
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 26,
+        "width": 155,
+        "height": 140
+      }
+    },
+    {
+      "source": "assets/divine-white/thor_gloves.png",
+      "file": "assets/item-icons/divine-thor_gloves.png",
+      "originalRegion": {
+        "left": 595,
+        "top": 198,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 33,
+        "top": 74,
+        "width": 128,
+        "height": 108
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 31,
+        "width": 156,
+        "height": 131
+      }
+    },
+    {
+      "source": "assets/divine-white/thor_boots.png",
+      "file": "assets/item-icons/divine-thor_boots.png",
+      "originalRegion": {
+        "left": 793,
+        "top": 198,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 22,
+        "top": 61,
+        "width": 134,
+        "height": 122
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 26,
+        "width": 156,
+        "height": 141
+      }
+    },
+    {
+      "source": "assets/divine-white/thor_belt.png",
+      "file": "assets/item-icons/divine-thor_belt.png",
+      "originalRegion": {
+        "left": 991,
+        "top": 198,
+        "width": 199,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 18,
+        "top": 92,
+        "width": 140,
+        "height": 78
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 53,
+        "width": 156,
+        "height": 86
+      }
+    },
+    {
+      "source": "assets/divine-white/thor_cape.png",
+      "file": "assets/item-icons/divine-thor_cape.png",
+      "originalRegion": {
+        "left": 1190,
+        "top": 198,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 13,
+        "top": 59,
+        "width": 169,
+        "height": 125
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 38,
+        "width": 157,
+        "height": 116
+      }
+    },
+    {
+      "source": "assets/divine-white/thor_charm.png",
+      "file": "assets/item-icons/divine-thor_charm.png",
+      "originalRegion": {
+        "left": 1388,
+        "top": 198,
+        "width": 198,
+        "height": 199
+      },
+      "originalVisibleBounds": {
+        "left": 37,
+        "top": 60,
+        "width": 93,
+        "height": 125
+      },
+      "visibleBounds": {
+        "left": 39,
+        "top": 19,
+        "width": 115,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/odin_weapon.png",
+      "file": "assets/item-icons/divine-odin_weapon.png",
+      "originalRegion": {
+        "left": 0,
+        "top": 397,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 49,
+        "top": 29,
+        "width": 129,
+        "height": 146
+      },
+      "visibleBounds": {
+        "left": 27,
+        "top": 18,
+        "width": 138,
+        "height": 157
+      }
+    },
+    {
+      "source": "assets/divine-white/odin_helmet.png",
+      "file": "assets/item-icons/divine-odin_helmet.png",
+      "originalRegion": {
+        "left": 198,
+        "top": 397,
+        "width": 199,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 51,
+        "top": 36,
+        "width": 110,
+        "height": 132
+      },
+      "visibleBounds": {
+        "left": 32,
+        "top": 19,
+        "width": 129,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/odin_armor.png",
+      "file": "assets/item-icons/divine-odin_armor.png",
+      "originalRegion": {
+        "left": 397,
+        "top": 397,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 16,
+        "top": 34,
+        "width": 166,
+        "height": 135
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 33,
+        "width": 157,
+        "height": 127
+      }
+    },
+    {
+      "source": "assets/divine-white/odin_gloves.png",
+      "file": "assets/item-icons/divine-odin_gloves.png",
+      "originalRegion": {
+        "left": 595,
+        "top": 397,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 39,
+        "top": 45,
+        "width": 113,
+        "height": 123
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 19,
+        "width": 143,
+        "height": 154
+      }
+    },
+    {
+      "source": "assets/divine-white/odin_boots.png",
+      "file": "assets/item-icons/divine-odin_boots.png",
+      "originalRegion": {
+        "left": 793,
+        "top": 397,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 21,
+        "top": 40,
+        "width": 136,
+        "height": 128
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 22,
+        "width": 156,
+        "height": 148
+      }
+    },
+    {
+      "source": "assets/divine-white/odin_belt.png",
+      "file": "assets/item-icons/divine-odin_belt.png",
+      "originalRegion": {
+        "left": 991,
+        "top": 397,
+        "width": 199,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 19,
+        "top": 67,
+        "width": 139,
+        "height": 89
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 47,
+        "width": 155,
+        "height": 99
+      }
+    },
+    {
+      "source": "assets/divine-white/odin_cape.png",
+      "file": "assets/item-icons/divine-odin_cape.png",
+      "originalRegion": {
+        "left": 1190,
+        "top": 397,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 5,
+        "top": 36,
+        "width": 182,
+        "height": 134
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 39,
+        "width": 156,
+        "height": 115
+      }
+    },
+    {
+      "source": "assets/divine-white/odin_charm.png",
+      "file": "assets/item-icons/divine-odin_charm.png",
+      "originalRegion": {
+        "left": 1388,
+        "top": 397,
+        "width": 198,
+        "height": 198
+      },
+      "originalVisibleBounds": {
+        "left": 41,
+        "top": 37,
+        "width": 86,
+        "height": 130
+      },
+      "visibleBounds": {
+        "left": 44,
+        "top": 19,
+        "width": 104,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/ra_weapon.png",
+      "file": "assets/item-icons/divine-ra_weapon.png",
+      "originalRegion": {
+        "left": 0,
+        "top": 595,
+        "width": 198,
+        "height": 187
+      },
+      "originalVisibleBounds": {
+        "left": 47,
+        "top": 16,
+        "width": 139,
+        "height": 142
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 18,
+        "width": 152,
+        "height": 156
+      }
+    },
+    {
+      "source": "assets/divine-white/ra_helmet.png",
+      "file": "assets/item-icons/divine-ra_helmet.png",
+      "originalRegion": {
+        "left": 198,
+        "top": 595,
+        "width": 199,
+        "height": 187
+      },
+      "originalVisibleBounds": {
+        "left": 48,
+        "top": 19,
+        "width": 108,
+        "height": 131
+      },
+      "visibleBounds": {
+        "left": 32,
+        "top": 18,
+        "width": 129,
+        "height": 157
+      }
+    },
+    {
+      "source": "assets/divine-white/ra_armor.png",
+      "file": "assets/item-icons/divine-ra_armor.png",
+      "originalRegion": {
+        "left": 397,
+        "top": 595,
+        "width": 198,
+        "height": 187
+      },
+      "originalVisibleBounds": {
+        "left": 23,
+        "top": 15,
+        "width": 151,
+        "height": 134
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 27,
+        "width": 155,
+        "height": 139
+      }
+    },
+    {
+      "source": "assets/divine-white/ra_gloves.png",
+      "file": "assets/item-icons/divine-ra_gloves.png",
+      "originalRegion": {
+        "left": 595,
+        "top": 595,
+        "width": 198,
+        "height": 187
+      },
+      "originalVisibleBounds": {
+        "left": 33,
+        "top": 28,
+        "width": 126,
+        "height": 122
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 21,
+        "width": 155,
+        "height": 150
+      }
+    },
+    {
+      "source": "assets/divine-white/ra_boots.png",
+      "file": "assets/item-icons/divine-ra_boots.png",
+      "originalRegion": {
+        "left": 793,
+        "top": 595,
+        "width": 198,
+        "height": 187
+      },
+      "originalVisibleBounds": {
+        "left": 17,
+        "top": 17,
+        "width": 142,
+        "height": 134
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 23,
+        "width": 156,
+        "height": 146
+      }
+    },
+    {
+      "source": "assets/divine-white/ra_belt.png",
+      "file": "assets/item-icons/divine-ra_belt.png",
+      "originalRegion": {
+        "left": 991,
+        "top": 595,
+        "width": 199,
+        "height": 187
+      },
+      "originalVisibleBounds": {
+        "left": 18,
+        "top": 50,
+        "width": 141,
+        "height": 90
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 47,
+        "width": 156,
+        "height": 99
+      }
+    },
+    {
+      "source": "assets/divine-white/ra_cape.png",
+      "file": "assets/item-icons/divine-ra_cape.png",
+      "originalRegion": {
+        "left": 1190,
+        "top": 595,
+        "width": 198,
+        "height": 187
+      },
+      "originalVisibleBounds": {
+        "left": 2,
+        "top": 19,
+        "width": 188,
+        "height": 132
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 41,
+        "width": 156,
+        "height": 110
+      }
+    },
+    {
+      "source": "assets/divine-white/ra_charm.png",
+      "file": "assets/item-icons/divine-ra_charm.png",
+      "originalRegion": {
+        "left": 1388,
+        "top": 595,
+        "width": 198,
+        "height": 187
+      },
+      "originalVisibleBounds": {
+        "left": 30,
+        "top": 15,
+        "width": 106,
+        "height": 133
+      },
+      "visibleBounds": {
+        "left": 34,
+        "top": 18,
+        "width": 124,
+        "height": 156
+      }
+    },
+    {
+      "source": "assets/divine-white/zeus_weapon.png",
+      "file": "assets/item-icons/divine-zeus_weapon.png",
+      "originalRegion": {
+        "left": 0,
+        "top": 782,
+        "width": 198,
+        "height": 210
+      },
+      "originalVisibleBounds": {
+        "left": 35,
+        "top": 1,
+        "width": 134,
+        "height": 147
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 17,
+        "width": 142,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/divine-white/zeus_helmet.png",
+      "file": "assets/item-icons/divine-zeus_helmet.png",
+      "originalRegion": {
+        "left": 198,
+        "top": 782,
+        "width": 199,
+        "height": 210
+      },
+      "originalVisibleBounds": {
+        "left": 47,
+        "top": 12,
+        "width": 113,
+        "height": 137
+      },
+      "visibleBounds": {
+        "left": 33,
+        "top": 18,
+        "width": 127,
+        "height": 157
+      }
+    },
+    {
+      "source": "assets/divine-white/zeus_armor.png",
+      "file": "assets/item-icons/divine-zeus_armor.png",
+      "originalRegion": {
+        "left": 397,
+        "top": 782,
+        "width": 198,
+        "height": 210
+      },
+      "originalVisibleBounds": {
+        "left": 21,
+        "top": 11,
+        "width": 156,
+        "height": 134
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 29,
+        "width": 156,
+        "height": 134
+      }
+    },
+    {
+      "source": "assets/divine-white/zeus_gloves.png",
+      "file": "assets/item-icons/divine-zeus_gloves.png",
+      "originalRegion": {
+        "left": 595,
+        "top": 782,
+        "width": 198,
+        "height": 210
+      },
+      "originalVisibleBounds": {
+        "left": 36,
+        "top": 18,
+        "width": 120,
+        "height": 128
+      },
+      "visibleBounds": {
+        "left": 23,
+        "top": 18,
+        "width": 146,
+        "height": 156
+      }
+    },
+    {
+      "source": "assets/divine-white/zeus_boots.png",
+      "file": "assets/item-icons/divine-zeus_boots.png",
+      "originalRegion": {
+        "left": 793,
+        "top": 782,
+        "width": 198,
+        "height": 210
+      },
+      "originalVisibleBounds": {
+        "left": 17,
+        "top": 8,
+        "width": 137,
+        "height": 136
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 19,
+        "width": 156,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/divine-white/zeus_belt.png",
+      "file": "assets/item-icons/divine-zeus_belt.png",
+      "originalRegion": {
+        "left": 991,
+        "top": 782,
+        "width": 199,
+        "height": 210
+      },
+      "originalVisibleBounds": {
+        "left": 18,
+        "top": 44,
+        "width": 141,
+        "height": 77
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 54,
+        "width": 156,
+        "height": 85
+      }
+    },
+    {
+      "source": "assets/divine-white/zeus_cape.png",
+      "file": "assets/item-icons/divine-zeus_cape.png",
+      "originalRegion": {
+        "left": 1190,
+        "top": 782,
+        "width": 198,
+        "height": 210
+      },
+      "originalVisibleBounds": {
+        "left": 10,
+        "top": 12,
+        "width": 180,
+        "height": 134
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 38,
+        "width": 157,
+        "height": 117
+      }
+    },
+    {
+      "source": "assets/divine-white/zeus_charm.png",
+      "file": "assets/item-icons/divine-zeus_charm.png",
+      "originalRegion": {
+        "left": 1388,
+        "top": 782,
+        "width": 198,
+        "height": 210
+      },
+      "originalVisibleBounds": {
+        "left": 44,
+        "top": 9,
+        "width": 79,
+        "height": 141
+      },
+      "visibleBounds": {
+        "left": 52,
+        "top": 18,
+        "width": 88,
+        "height": 157
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-00.png",
+      "file": "assets/item-icons/catalog-magic-01-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 60,
+        "height": 77
+      },
+      "visibleBounds": {
+        "left": 34,
+        "top": 16,
+        "width": 125,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-01.png",
+      "file": "assets/item-icons/catalog-magic-01-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 75
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 119,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-02.png",
+      "file": "assets/item-icons/catalog-magic-01-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 69,
+        "height": 74
+      },
+      "visibleBounds": {
+        "left": 22,
+        "top": 16,
+        "width": 149,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-03.png",
+      "file": "assets/item-icons/catalog-magic-01-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 67,
+        "height": 76
+      },
+      "visibleBounds": {
+        "left": 26,
+        "top": 16,
+        "width": 141,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-04.png",
+      "file": "assets/item-icons/catalog-magic-01-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 72,
+        "height": 75
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 16,
+        "width": 154,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-05.png",
+      "file": "assets/item-icons/catalog-magic-01-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 70,
+        "height": 77
+      },
+      "visibleBounds": {
+        "left": 24,
+        "top": 16,
+        "width": 145,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-06.png",
+      "file": "assets/item-icons/catalog-magic-01-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 76
+      },
+      "visibleBounds": {
+        "left": 30,
+        "top": 16,
+        "width": 133,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-07.png",
+      "file": "assets/item-icons/catalog-magic-01-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 68,
+        "height": 63
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 22,
+        "width": 160,
+        "height": 148
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-08.png",
+      "file": "assets/item-icons/catalog-magic-01-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 62,
+        "height": 76
+      },
+      "visibleBounds": {
+        "left": 31,
+        "top": 16,
+        "width": 131,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-09.png",
+      "file": "assets/item-icons/catalog-magic-01-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 16,
+        "width": 155,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-10.png",
+      "file": "assets/item-icons/catalog-magic-01-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 55,
+        "height": 76
+      },
+      "visibleBounds": {
+        "left": 38,
+        "top": 16,
+        "width": 116,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-11.png",
+      "file": "assets/item-icons/catalog-magic-01-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 53,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 119,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-12.png",
+      "file": "assets/item-icons/catalog-magic-01-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 23,
+        "top": 16,
+        "width": 146,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-13.png",
+      "file": "assets/item-icons/catalog-magic-01-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 67,
+        "height": 60
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 25,
+        "width": 160,
+        "height": 143
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-14.png",
+      "file": "assets/item-icons/catalog-magic-01-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 16,
+        "width": 142,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-15.png",
+      "file": "assets/item-icons/catalog-magic-01-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 39
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 43,
+        "width": 160,
+        "height": 106
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-16.png",
+      "file": "assets/item-icons/catalog-magic-01-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 55,
+        "height": 69
+      },
+      "visibleBounds": {
+        "left": 32,
+        "top": 16,
+        "width": 128,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-17.png",
+      "file": "assets/item-icons/catalog-magic-01-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 50,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 39,
+        "top": 16,
+        "width": 114,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-18.png",
+      "file": "assets/item-icons/catalog-magic-01-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 27,
+        "top": 16,
+        "width": 139,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-19.png",
+      "file": "assets/item-icons/catalog-magic-01-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 55
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 22,
+        "width": 160,
+        "height": 149
+      }
+    },
+    {
+      "source": "assets/item-list/magic-01-20.png",
+      "file": "assets/item-icons/catalog-magic-01-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 48,
+        "height": 76
+      },
+      "visibleBounds": {
+        "left": 46,
+        "top": 16,
+        "width": 101,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-00.png",
+      "file": "assets/item-icons/catalog-magic-02-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 75
+      },
+      "visibleBounds": {
+        "left": 29,
+        "top": 16,
+        "width": 134,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-01.png",
+      "file": "assets/item-icons/catalog-magic-02-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 53,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 118,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-02.png",
+      "file": "assets/item-icons/catalog-magic-02-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 76,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 20,
+        "width": 160,
+        "height": 152
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-03.png",
+      "file": "assets/item-icons/catalog-magic-02-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 69,
+        "height": 77
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 16,
+        "width": 143,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-04.png",
+      "file": "assets/item-icons/catalog-magic-02-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 72,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 16,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-05.png",
+      "file": "assets/item-icons/catalog-magic-02-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 68,
+        "height": 73
+      },
+      "visibleBounds": {
+        "left": 22,
+        "top": 16,
+        "width": 149,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-06.png",
+      "file": "assets/item-icons/catalog-magic-02-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 23,
+        "top": 16,
+        "width": 147,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-07.png",
+      "file": "assets/item-icons/catalog-magic-02-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 67,
+        "height": 61
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 23,
+        "width": 160,
+        "height": 146
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-08.png",
+      "file": "assets/item-icons/catalog-magic-02-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 76
+      },
+      "visibleBounds": {
+        "left": 34,
+        "top": 16,
+        "width": 124,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-09.png",
+      "file": "assets/item-icons/catalog-magic-02-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 63
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 17,
+        "width": 160,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-10.png",
+      "file": "assets/item-icons/catalog-magic-02-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 75
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 119,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-11.png",
+      "file": "assets/item-icons/catalog-magic-02-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 48,
+        "height": 75
+      },
+      "visibleBounds": {
+        "left": 45,
+        "top": 16,
+        "width": 102,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-12.png",
+      "file": "assets/item-icons/catalog-magic-02-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 54,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": 16,
+        "width": 123,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-13.png",
+      "file": "assets/item-icons/catalog-magic-02-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 70,
+        "height": 64
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 23,
+        "width": 160,
+        "height": 146
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-14.png",
+      "file": "assets/item-icons/catalog-magic-02-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 26,
+        "top": 16,
+        "width": 140,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-15.png",
+      "file": "assets/item-icons/catalog-magic-02-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 40
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 42,
+        "width": 160,
+        "height": 108
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-16.png",
+      "file": "assets/item-icons/catalog-magic-02-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 58,
+        "height": 78
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 119,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-17.png",
+      "file": "assets/item-icons/catalog-magic-02-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 51,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": 16,
+        "width": 122,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-18.png",
+      "file": "assets/item-icons/catalog-magic-02-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 24,
+        "top": 16,
+        "width": 144,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-19.png",
+      "file": "assets/item-icons/catalog-magic-02-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 54,
+        "height": 55
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 16,
+        "width": 157,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-02-20.png",
+      "file": "assets/item-icons/catalog-magic-02-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 48,
+        "height": 76
+      },
+      "visibleBounds": {
+        "left": 46,
+        "top": 16,
+        "width": 101,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-00.png",
+      "file": "assets/item-icons/catalog-magic-03-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 81
+      },
+      "visibleBounds": {
+        "left": 34,
+        "top": 16,
+        "width": 124,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-01.png",
+      "file": "assets/item-icons/catalog-magic-03-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 58,
+        "height": 80
+      },
+      "visibleBounds": {
+        "left": 38,
+        "top": 16,
+        "width": 116,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-02.png",
+      "file": "assets/item-icons/catalog-magic-03-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 77,
+        "height": 83
+      },
+      "visibleBounds": {
+        "left": 22,
+        "top": 16,
+        "width": 148,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-03.png",
+      "file": "assets/item-icons/catalog-magic-03-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 72,
+        "height": 82
+      },
+      "visibleBounds": {
+        "left": 26,
+        "top": 16,
+        "width": 140,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-04.png",
+      "file": "assets/item-icons/catalog-magic-03-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 74,
+        "height": 80
+      },
+      "visibleBounds": {
+        "left": 22,
+        "top": 16,
+        "width": 148,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-05.png",
+      "file": "assets/item-icons/catalog-magic-03-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 69,
+        "height": 80
+      },
+      "visibleBounds": {
+        "left": 27,
+        "top": 16,
+        "width": 138,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-06.png",
+      "file": "assets/item-icons/catalog-magic-03-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 81
+      },
+      "visibleBounds": {
+        "left": 32,
+        "top": 16,
+        "width": 128,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-07.png",
+      "file": "assets/item-icons/catalog-magic-03-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 69,
+        "height": 58
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 29,
+        "width": 160,
+        "height": 134
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-08.png",
+      "file": "assets/item-icons/catalog-magic-03-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 85
+      },
+      "visibleBounds": {
+        "left": 39,
+        "top": 16,
+        "width": 115,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-09.png",
+      "file": "assets/item-icons/catalog-magic-03-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 16,
+        "width": 150,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-10.png",
+      "file": "assets/item-icons/catalog-magic-03-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 58,
+        "height": 86
+      },
+      "visibleBounds": {
+        "left": 42,
+        "top": 16,
+        "width": 108,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-11.png",
+      "file": "assets/item-icons/catalog-magic-03-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 48,
+        "height": 75
+      },
+      "visibleBounds": {
+        "left": 45,
+        "top": 16,
+        "width": 102,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-12.png",
+      "file": "assets/item-icons/catalog-magic-03-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 60,
+        "height": 75
+      },
+      "visibleBounds": {
+        "left": 32,
+        "top": 16,
+        "width": 128,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-13.png",
+      "file": "assets/item-icons/catalog-magic-03-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 70,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 16,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-14.png",
+      "file": "assets/item-icons/catalog-magic-03-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 62,
+        "height": 79
+      },
+      "visibleBounds": {
+        "left": 33,
+        "top": 16,
+        "width": 126,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-15.png",
+      "file": "assets/item-icons/catalog-magic-03-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 62,
+        "height": 45
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 38,
+        "width": 160,
+        "height": 116
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-16.png",
+      "file": "assets/item-icons/catalog-magic-03-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 58,
+        "height": 77
+      },
+      "visibleBounds": {
+        "left": 36,
+        "top": 16,
+        "width": 121,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-17.png",
+      "file": "assets/item-icons/catalog-magic-03-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 51,
+        "height": 74
+      },
+      "visibleBounds": {
+        "left": 41,
+        "top": 16,
+        "width": 110,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-18.png",
+      "file": "assets/item-icons/catalog-magic-03-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 74
+      },
+      "visibleBounds": {
+        "left": 27,
+        "top": 16,
+        "width": 138,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-19.png",
+      "file": "assets/item-icons/catalog-magic-03-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 56
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 23,
+        "width": 160,
+        "height": 147
+      }
+    },
+    {
+      "source": "assets/item-list/magic-03-20.png",
+      "file": "assets/item-icons/catalog-magic-03-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 39,
+        "height": 82
+      },
+      "visibleBounds": {
+        "left": 58,
+        "top": 16,
+        "width": 76,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-00.png",
+      "file": "assets/item-icons/catalog-normal-01-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 62,
+        "height": 66
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 16,
+        "width": 150,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-01.png",
+      "file": "assets/item-icons/catalog-normal-01-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 60,
+        "height": 64
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 16,
+        "width": 150,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-02.png",
+      "file": "assets/item-icons/catalog-normal-01-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 69,
+        "height": 65
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 21,
+        "width": 160,
+        "height": 151
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-03.png",
+      "file": "assets/item-icons/catalog-normal-01-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 22,
+        "top": 16,
+        "width": 148,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-04.png",
+      "file": "assets/item-icons/catalog-normal-01-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 67,
+        "height": 66
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 17,
+        "width": 160,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-05.png",
+      "file": "assets/item-icons/catalog-normal-01-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 67,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 16,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-06.png",
+      "file": "assets/item-icons/catalog-normal-01-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 16,
+        "width": 151,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-07.png",
+      "file": "assets/item-icons/catalog-normal-01-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 62,
+        "height": 51
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 30,
+        "width": 160,
+        "height": 132
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-08.png",
+      "file": "assets/item-icons/catalog-normal-01-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 24,
+        "top": 16,
+        "width": 144,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-09.png",
+      "file": "assets/item-icons/catalog-normal-01-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 62,
+        "height": 60
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 19,
+        "width": 160,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-10.png",
+      "file": "assets/item-icons/catalog-normal-01-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 52,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 34,
+        "top": 16,
+        "width": 124,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-11.png",
+      "file": "assets/item-icons/catalog-normal-01-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 42,
+        "height": 64
+      },
+      "visibleBounds": {
+        "left": 44,
+        "top": 16,
+        "width": 105,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-12.png",
+      "file": "assets/item-icons/catalog-normal-01-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 62,
+        "height": 59
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 20,
+        "width": 160,
+        "height": 152
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-13.png",
+      "file": "assets/item-icons/catalog-normal-01-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 58
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 23,
+        "width": 160,
+        "height": 147
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-14.png",
+      "file": "assets/item-icons/catalog-normal-01-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 63
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 16,
+        "width": 155,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-15.png",
+      "file": "assets/item-icons/catalog-normal-01-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 40
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 44,
+        "width": 160,
+        "height": 105
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-16.png",
+      "file": "assets/item-icons/catalog-normal-01-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 47,
+        "height": 63
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 119,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-17.png",
+      "file": "assets/item-icons/catalog-normal-01-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 48,
+        "height": 64
+      },
+      "visibleBounds": {
+        "left": 36,
+        "top": 16,
+        "width": 120,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-18.png",
+      "file": "assets/item-icons/catalog-normal-01-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 53,
+        "height": 52
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 18,
+        "width": 160,
+        "height": 157
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-19.png",
+      "file": "assets/item-icons/catalog-normal-01-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 50
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 25,
+        "width": 160,
+        "height": 143
+      }
+    },
+    {
+      "source": "assets/item-list/normal-01-20.png",
+      "file": "assets/item-icons/catalog-normal-01-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 46,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 41,
+        "top": 16,
+        "width": 110,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-00.png",
+      "file": "assets/item-icons/catalog-normal-02-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 60,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 16,
+        "width": 143,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-01.png",
+      "file": "assets/item-icons/catalog-normal-02-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 53,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 34,
+        "top": 16,
+        "width": 125,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-02.png",
+      "file": "assets/item-icons/catalog-normal-02-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 71,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 20,
+        "width": 160,
+        "height": 153
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-03.png",
+      "file": "assets/item-icons/catalog-normal-02-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 62,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 22,
+        "top": 16,
+        "width": 148,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-04.png",
+      "file": "assets/item-icons/catalog-normal-02-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 16,
+        "width": 155,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-05.png",
+      "file": "assets/item-icons/catalog-normal-02-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 16,
+        "width": 151,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-06.png",
+      "file": "assets/item-icons/catalog-normal-02-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 16,
+        "width": 151,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-07.png",
+      "file": "assets/item-icons/catalog-normal-02-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 50
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 33,
+        "width": 160,
+        "height": 127
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-08.png",
+      "file": "assets/item-icons/catalog-normal-02-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 58,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 28,
+        "top": 16,
+        "width": 136,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-09.png",
+      "file": "assets/item-icons/catalog-normal-02-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 61
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 19,
+        "width": 160,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-10.png",
+      "file": "assets/item-icons/catalog-normal-02-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 65
+      },
+      "visibleBounds": {
+        "left": 27,
+        "top": 16,
+        "width": 138,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-11.png",
+      "file": "assets/item-icons/catalog-normal-02-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 44,
+        "height": 66
+      },
+      "visibleBounds": {
+        "left": 43,
+        "top": 16,
+        "width": 107,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-12.png",
+      "file": "assets/item-icons/catalog-normal-02-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 62
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 16,
+        "width": 157,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-13.png",
+      "file": "assets/item-icons/catalog-normal-02-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 58
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 25,
+        "width": 160,
+        "height": 143
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-14.png",
+      "file": "assets/item-icons/catalog-normal-02-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 62,
+        "height": 65
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 16,
+        "width": 153,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-15.png",
+      "file": "assets/item-icons/catalog-normal-02-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 40
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 44,
+        "width": 160,
+        "height": 105
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-16.png",
+      "file": "assets/item-icons/catalog-normal-02-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 50,
+        "height": 65
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": 16,
+        "width": 123,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-17.png",
+      "file": "assets/item-icons/catalog-normal-02-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 46,
+        "height": 60
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": 16,
+        "width": 123,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-18.png",
+      "file": "assets/item-icons/catalog-normal-02-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 51,
+        "height": 61
+      },
+      "visibleBounds": {
+        "left": 29,
+        "top": 16,
+        "width": 134,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-19.png",
+      "file": "assets/item-icons/catalog-normal-02-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 52
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 22,
+        "width": 160,
+        "height": 149
+      }
+    },
+    {
+      "source": "assets/item-list/normal-02-20.png",
+      "file": "assets/item-icons/catalog-normal-02-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 46,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 41,
+        "top": 16,
+        "width": 110,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-00.png",
+      "file": "assets/item-icons/catalog-normal-03-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 58,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 31,
+        "top": 16,
+        "width": 131,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-01.png",
+      "file": "assets/item-icons/catalog-normal-03-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 51,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 38,
+        "top": 16,
+        "width": 117,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-02.png",
+      "file": "assets/item-icons/catalog-normal-03-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 74,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 19,
+        "width": 160,
+        "height": 154
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-03.png",
+      "file": "assets/item-icons/catalog-normal-03-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 73
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 16,
+        "width": 142,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-04.png",
+      "file": "assets/item-icons/catalog-normal-03-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 68,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 16,
+        "width": 153,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-05.png",
+      "file": "assets/item-icons/catalog-normal-03-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 16,
+        "width": 151,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-06.png",
+      "file": "assets/item-icons/catalog-normal-03-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 28,
+        "top": 16,
+        "width": 137,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-07.png",
+      "file": "assets/item-icons/catalog-normal-03-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 53
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 30,
+        "width": 160,
+        "height": 133
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-08.png",
+      "file": "assets/item-icons/catalog-normal-03-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 31,
+        "top": 16,
+        "width": 131,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-09.png",
+      "file": "assets/item-icons/catalog-normal-03-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 61
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 19,
+        "width": 160,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-10.png",
+      "file": "assets/item-icons/catalog-normal-03-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 50,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 41,
+        "top": 16,
+        "width": 111,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-11.png",
+      "file": "assets/item-icons/catalog-normal-03-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 44,
+        "height": 65
+      },
+      "visibleBounds": {
+        "left": 42,
+        "top": 16,
+        "width": 108,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-12.png",
+      "file": "assets/item-icons/catalog-normal-03-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 60
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 22,
+        "width": 160,
+        "height": 148
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-13.png",
+      "file": "assets/item-icons/catalog-normal-03-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 58
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 23,
+        "width": 160,
+        "height": 147
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-14.png",
+      "file": "assets/item-icons/catalog-normal-03-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 60,
+        "height": 61
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 16,
+        "width": 157,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-15.png",
+      "file": "assets/item-icons/catalog-normal-03-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 38
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 45,
+        "width": 160,
+        "height": 103
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-16.png",
+      "file": "assets/item-icons/catalog-normal-03-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 53,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 33,
+        "top": 16,
+        "width": 127,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-17.png",
+      "file": "assets/item-icons/catalog-normal-03-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 46,
+        "height": 69
+      },
+      "visibleBounds": {
+        "left": 43,
+        "top": 16,
+        "width": 107,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-18.png",
+      "file": "assets/item-icons/catalog-normal-03-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 55,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 32,
+        "top": 16,
+        "width": 129,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-19.png",
+      "file": "assets/item-icons/catalog-normal-03-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 57,
+        "height": 50
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 26,
+        "width": 160,
+        "height": 140
+      }
+    },
+    {
+      "source": "assets/item-list/normal-03-20.png",
+      "file": "assets/item-icons/catalog-normal-03-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 48,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 40,
+        "top": 16,
+        "width": 113,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-00.png",
+      "file": "assets/item-icons/catalog-normal-04-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 60,
+        "height": 73
+      },
+      "visibleBounds": {
+        "left": 30,
+        "top": 16,
+        "width": 132,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-01.png",
+      "file": "assets/item-icons/catalog-normal-04-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 52,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 38,
+        "top": 16,
+        "width": 117,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-02.png",
+      "file": "assets/item-icons/catalog-normal-04-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 68,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 16,
+        "width": 153,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-03.png",
+      "file": "assets/item-icons/catalog-normal-04-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 24,
+        "top": 16,
+        "width": 144,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-04.png",
+      "file": "assets/item-icons/catalog-normal-04-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 68,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 16,
+        "width": 153,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-05.png",
+      "file": "assets/item-icons/catalog-normal-04-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 22,
+        "top": 16,
+        "width": 149,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-06.png",
+      "file": "assets/item-icons/catalog-normal-04-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 16,
+        "width": 151,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-07.png",
+      "file": "assets/item-icons/catalog-normal-04-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 67,
+        "height": 54
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 32,
+        "width": 160,
+        "height": 129
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-08.png",
+      "file": "assets/item-icons/catalog-normal-04-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 69
+      },
+      "visibleBounds": {
+        "left": 26,
+        "top": 16,
+        "width": 141,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-09.png",
+      "file": "assets/item-icons/catalog-normal-04-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 61
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 16,
+        "width": 155,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-10.png",
+      "file": "assets/item-icons/catalog-normal-04-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 53,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 36,
+        "top": 16,
+        "width": 121,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-11.png",
+      "file": "assets/item-icons/catalog-normal-04-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 40,
+        "height": 63
+      },
+      "visibleBounds": {
+        "left": 45,
+        "top": 16,
+        "width": 102,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-12.png",
+      "file": "assets/item-icons/catalog-normal-04-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 59
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 16,
+        "width": 152,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-13.png",
+      "file": "assets/item-icons/catalog-normal-04-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 58
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 24,
+        "width": 160,
+        "height": 145
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-14.png",
+      "file": "assets/item-icons/catalog-normal-04-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 65
+      },
+      "visibleBounds": {
+        "left": 27,
+        "top": 16,
+        "width": 138,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-15.png",
+      "file": "assets/item-icons/catalog-normal-04-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 43
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 40,
+        "width": 160,
+        "height": 113
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-16.png",
+      "file": "assets/item-icons/catalog-normal-04-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 51,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 39,
+        "top": 16,
+        "width": 115,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-17.png",
+      "file": "assets/item-icons/catalog-normal-04-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 48,
+        "height": 64
+      },
+      "visibleBounds": {
+        "left": 36,
+        "top": 16,
+        "width": 120,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-18.png",
+      "file": "assets/item-icons/catalog-normal-04-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 51,
+        "height": 65
+      },
+      "visibleBounds": {
+        "left": 33,
+        "top": 16,
+        "width": 126,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-19.png",
+      "file": "assets/item-icons/catalog-normal-04-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 53,
+        "height": 48
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 24,
+        "width": 160,
+        "height": 145
+      }
+    },
+    {
+      "source": "assets/item-list/normal-04-20.png",
+      "file": "assets/item-icons/catalog-normal-04-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 46,
+        "height": 74
+      },
+      "visibleBounds": {
+        "left": 47,
+        "top": 16,
+        "width": 99,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-00.png",
+      "file": "assets/item-icons/catalog-normal-05-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 69
+      },
+      "visibleBounds": {
+        "left": 31,
+        "top": 16,
+        "width": 130,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-01.png",
+      "file": "assets/item-icons/catalog-normal-05-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 51,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 36,
+        "top": 16,
+        "width": 120,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-02.png",
+      "file": "assets/item-icons/catalog-normal-05-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 76,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 20,
+        "width": 160,
+        "height": 152
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-03.png",
+      "file": "assets/item-icons/catalog-normal-05-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 22,
+        "top": 16,
+        "width": 149,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-04.png",
+      "file": "assets/item-icons/catalog-normal-05-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 70,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 16,
+        "width": 158,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-05.png",
+      "file": "assets/item-icons/catalog-normal-05-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 23,
+        "top": 16,
+        "width": 146,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-06.png",
+      "file": "assets/item-icons/catalog-normal-05-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 23,
+        "top": 16,
+        "width": 146,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-07.png",
+      "file": "assets/item-icons/catalog-normal-05-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 51
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 29,
+        "width": 160,
+        "height": 134
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-08.png",
+      "file": "assets/item-icons/catalog-normal-05-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 55,
+        "height": 69
+      },
+      "visibleBounds": {
+        "left": 32,
+        "top": 16,
+        "width": 128,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-09.png",
+      "file": "assets/item-icons/catalog-normal-05-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 63
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 16,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-10.png",
+      "file": "assets/item-icons/catalog-normal-05-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 53,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 118,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-11.png",
+      "file": "assets/item-icons/catalog-normal-05-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 44,
+        "height": 66
+      },
+      "visibleBounds": {
+        "left": 43,
+        "top": 16,
+        "width": 107,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-12.png",
+      "file": "assets/item-icons/catalog-normal-05-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 63
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 17,
+        "width": 160,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-13.png",
+      "file": "assets/item-icons/catalog-normal-05-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 67,
+        "height": 59
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 26,
+        "width": 160,
+        "height": 141
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-14.png",
+      "file": "assets/item-icons/catalog-normal-05-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 63
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 16,
+        "width": 150,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-15.png",
+      "file": "assets/item-icons/catalog-normal-05-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 40
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 42,
+        "width": 160,
+        "height": 108
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-16.png",
+      "file": "assets/item-icons/catalog-normal-05-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 51,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 36,
+        "top": 16,
+        "width": 120,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-17.png",
+      "file": "assets/item-icons/catalog-normal-05-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 46,
+        "height": 63
+      },
+      "visibleBounds": {
+        "left": 38,
+        "top": 16,
+        "width": 117,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-18.png",
+      "file": "assets/item-icons/catalog-normal-05-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 57,
+        "height": 65
+      },
+      "visibleBounds": {
+        "left": 26,
+        "top": 16,
+        "width": 140,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-19.png",
+      "file": "assets/item-icons/catalog-normal-05-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 51
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 23,
+        "width": 160,
+        "height": 146
+      }
+    },
+    {
+      "source": "assets/item-list/normal-05-20.png",
+      "file": "assets/item-icons/catalog-normal-05-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 41,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 48,
+        "top": 16,
+        "width": 96,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-00.png",
+      "file": "assets/item-icons/catalog-normal-06-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 28,
+        "top": 16,
+        "width": 137,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-01.png",
+      "file": "assets/item-icons/catalog-normal-06-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 50,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 118,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-02.png",
+      "file": "assets/item-icons/catalog-normal-06-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 69,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 16,
+        "width": 153,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-03.png",
+      "file": "assets/item-icons/catalog-normal-06-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 22,
+        "top": 16,
+        "width": 149,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-04.png",
+      "file": "assets/item-icons/catalog-normal-06-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 71,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 16,
+        "width": 158,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-05.png",
+      "file": "assets/item-icons/catalog-normal-06-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 23,
+        "top": 16,
+        "width": 146,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-06.png",
+      "file": "assets/item-icons/catalog-normal-06-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 68,
+        "height": 69
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 16,
+        "width": 158,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-07.png",
+      "file": "assets/item-icons/catalog-normal-06-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 58
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 24,
+        "width": 160,
+        "height": 145
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-08.png",
+      "file": "assets/item-icons/catalog-normal-06-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 57,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 31,
+        "top": 16,
+        "width": 130,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-09.png",
+      "file": "assets/item-icons/catalog-normal-06-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 65
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 16,
+        "width": 158,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-10.png",
+      "file": "assets/item-icons/catalog-normal-06-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 54,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 36,
+        "top": 16,
+        "width": 120,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-11.png",
+      "file": "assets/item-icons/catalog-normal-06-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 45,
+        "height": 65
+      },
+      "visibleBounds": {
+        "left": 41,
+        "top": 16,
+        "width": 111,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-12.png",
+      "file": "assets/item-icons/catalog-normal-06-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 67,
+        "height": 64
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 20,
+        "width": 160,
+        "height": 153
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-13.png",
+      "file": "assets/item-icons/catalog-normal-06-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 60
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 22,
+        "width": 160,
+        "height": 148
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-14.png",
+      "file": "assets/item-icons/catalog-normal-06-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 16,
+        "width": 153,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-15.png",
+      "file": "assets/item-icons/catalog-normal-06-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 60,
+        "height": 38
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 46,
+        "width": 160,
+        "height": 101
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-16.png",
+      "file": "assets/item-icons/catalog-normal-06-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 50,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 118,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-17.png",
+      "file": "assets/item-icons/catalog-normal-06-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 47,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 40,
+        "top": 16,
+        "width": 112,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-18.png",
+      "file": "assets/item-icons/catalog-normal-06-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 27,
+        "top": 16,
+        "width": 139,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-19.png",
+      "file": "assets/item-icons/catalog-normal-06-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 53
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 21,
+        "width": 160,
+        "height": 151
+      }
+    },
+    {
+      "source": "assets/item-list/normal-06-20.png",
+      "file": "assets/item-icons/catalog-normal-06-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 52,
+        "height": 73
+      },
+      "visibleBounds": {
+        "left": 39,
+        "top": 16,
+        "width": 114,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-00.png",
+      "file": "assets/item-icons/catalog-normal-07-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 57,
+        "height": 69
+      },
+      "visibleBounds": {
+        "left": 30,
+        "top": 16,
+        "width": 132,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-01.png",
+      "file": "assets/item-icons/catalog-normal-07-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 58,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 30,
+        "top": 16,
+        "width": 133,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-02.png",
+      "file": "assets/item-icons/catalog-normal-07-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 73,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 22,
+        "width": 160,
+        "height": 149
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-03.png",
+      "file": "assets/item-icons/catalog-normal-07-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 69
+      },
+      "visibleBounds": {
+        "left": 23,
+        "top": 16,
+        "width": 146,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-04.png",
+      "file": "assets/item-icons/catalog-normal-07-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 70,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 16,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-05.png",
+      "file": "assets/item-icons/catalog-normal-07-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 67,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 16,
+        "width": 153,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-06.png",
+      "file": "assets/item-icons/catalog-normal-07-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 16,
+        "width": 142,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-07.png",
+      "file": "assets/item-icons/catalog-normal-07-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 55
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 29,
+        "width": 160,
+        "height": 135
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-08.png",
+      "file": "assets/item-icons/catalog-normal-07-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 29,
+        "top": 16,
+        "width": 134,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-09.png",
+      "file": "assets/item-icons/catalog-normal-07-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 64
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 19,
+        "width": 160,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-10.png",
+      "file": "assets/item-icons/catalog-normal-07-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 75
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 119,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-11.png",
+      "file": "assets/item-icons/catalog-normal-07-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 42,
+        "height": 61
+      },
+      "visibleBounds": {
+        "left": 41,
+        "top": 16,
+        "width": 110,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-12.png",
+      "file": "assets/item-icons/catalog-normal-07-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 60
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 18,
+        "width": 160,
+        "height": 157
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-13.png",
+      "file": "assets/item-icons/catalog-normal-07-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 58
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 25,
+        "width": 160,
+        "height": 143
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-14.png",
+      "file": "assets/item-icons/catalog-normal-07-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 65
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 16,
+        "width": 150,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-15.png",
+      "file": "assets/item-icons/catalog-normal-07-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 40
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 44,
+        "width": 160,
+        "height": 105
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-16.png",
+      "file": "assets/item-icons/catalog-normal-07-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 53,
+        "height": 69
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": 16,
+        "width": 123,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-17.png",
+      "file": "assets/item-icons/catalog-normal-07-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 47,
+        "height": 66
+      },
+      "visibleBounds": {
+        "left": 39,
+        "top": 16,
+        "width": 114,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-18.png",
+      "file": "assets/item-icons/catalog-normal-07-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 55,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 31,
+        "top": 16,
+        "width": 131,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-19.png",
+      "file": "assets/item-icons/catalog-normal-07-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 53,
+        "height": 48
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 24,
+        "width": 160,
+        "height": 145
+      }
+    },
+    {
+      "source": "assets/item-list/normal-07-20.png",
+      "file": "assets/item-icons/catalog-normal-07-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 40,
+        "height": 73
+      },
+      "visibleBounds": {
+        "left": 52,
+        "top": 16,
+        "width": 88,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-00.png",
+      "file": "assets/item-icons/catalog-normal-08-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 55,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 33,
+        "top": 16,
+        "width": 126,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-01.png",
+      "file": "assets/item-icons/catalog-normal-08-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 57,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 31,
+        "top": 16,
+        "width": 130,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-02.png",
+      "file": "assets/item-icons/catalog-normal-08-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 72,
+        "height": 69
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 20,
+        "width": 160,
+        "height": 153
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-03.png",
+      "file": "assets/item-icons/catalog-normal-08-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 73
+      },
+      "visibleBounds": {
+        "left": 24,
+        "top": 16,
+        "width": 145,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-04.png",
+      "file": "assets/item-icons/catalog-normal-08-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 71,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 16,
+        "width": 158,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-05.png",
+      "file": "assets/item-icons/catalog-normal-08-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 69,
+        "height": 71
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 16,
+        "width": 155,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-06.png",
+      "file": "assets/item-icons/catalog-normal-08-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 73
+      },
+      "visibleBounds": {
+        "left": 24,
+        "top": 16,
+        "width": 145,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-07.png",
+      "file": "assets/item-icons/catalog-normal-08-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 55
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 27,
+        "width": 160,
+        "height": 138
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-08.png",
+      "file": "assets/item-icons/catalog-normal-08-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 57,
+        "height": 74
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": 16,
+        "width": 123,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-09.png",
+      "file": "assets/item-icons/catalog-normal-08-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 63
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 17,
+        "width": 160,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-10.png",
+      "file": "assets/item-icons/catalog-normal-08-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 51,
+        "height": 75
+      },
+      "visibleBounds": {
+        "left": 42,
+        "top": 16,
+        "width": 109,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-11.png",
+      "file": "assets/item-icons/catalog-normal-08-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 44,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 46,
+        "top": 16,
+        "width": 101,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-12.png",
+      "file": "assets/item-icons/catalog-normal-08-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 67,
+        "height": 66
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 17,
+        "width": 160,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-13.png",
+      "file": "assets/item-icons/catalog-normal-08-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 67,
+        "height": 60
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 25,
+        "width": 160,
+        "height": 143
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-14.png",
+      "file": "assets/item-icons/catalog-normal-08-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 60,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 26,
+        "top": 16,
+        "width": 141,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-15.png",
+      "file": "assets/item-icons/catalog-normal-08-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 60,
+        "height": 38
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 46,
+        "width": 160,
+        "height": 101
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-16.png",
+      "file": "assets/item-icons/catalog-normal-08-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 53,
+        "height": 70
+      },
+      "visibleBounds": {
+        "left": 36,
+        "top": 16,
+        "width": 121,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-17.png",
+      "file": "assets/item-icons/catalog-normal-08-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 47,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 40,
+        "top": 16,
+        "width": 112,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-18.png",
+      "file": "assets/item-icons/catalog-normal-08-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 29,
+        "top": 16,
+        "width": 134,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-19.png",
+      "file": "assets/item-icons/catalog-normal-08-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 54,
+        "height": 49
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 24,
+        "width": 160,
+        "height": 145
+      }
+    },
+    {
+      "source": "assets/item-list/normal-08-20.png",
+      "file": "assets/item-icons/catalog-normal-08-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 46,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 42,
+        "top": 16,
+        "width": 108,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-00.png",
+      "file": "assets/item-icons/catalog-rare-01-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 60,
+        "height": 84
+      },
+      "visibleBounds": {
+        "left": 39,
+        "top": 16,
+        "width": 114,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-01.png",
+      "file": "assets/item-icons/catalog-rare-01-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 82
+      },
+      "visibleBounds": {
+        "left": 39,
+        "top": 16,
+        "width": 115,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-02.png",
+      "file": "assets/item-icons/catalog-rare-01-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 78,
+        "height": 84
+      },
+      "visibleBounds": {
+        "left": 22,
+        "top": 16,
+        "width": 149,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-03.png",
+      "file": "assets/item-icons/catalog-rare-01-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 76,
+        "height": 89
+      },
+      "visibleBounds": {
+        "left": 28,
+        "top": 16,
+        "width": 137,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-04.png",
+      "file": "assets/item-icons/catalog-rare-01-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 77,
+        "height": 86
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 16,
+        "width": 143,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-05.png",
+      "file": "assets/item-icons/catalog-rare-01-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 73,
+        "height": 87
+      },
+      "visibleBounds": {
+        "left": 29,
+        "top": 16,
+        "width": 134,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-06.png",
+      "file": "assets/item-icons/catalog-rare-01-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 70,
+        "height": 81
+      },
+      "visibleBounds": {
+        "left": 27,
+        "top": 16,
+        "width": 138,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-07.png",
+      "file": "assets/item-icons/catalog-rare-01-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 71,
+        "height": 68
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 20,
+        "width": 160,
+        "height": 153
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-08.png",
+      "file": "assets/item-icons/catalog-rare-01-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 83
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": 16,
+        "width": 123,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-09.png",
+      "file": "assets/item-icons/catalog-rare-01-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 66
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 16,
+        "width": 158,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-10.png",
+      "file": "assets/item-icons/catalog-rare-01-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 82
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 119,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-11.png",
+      "file": "assets/item-icons/catalog-rare-01-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 50,
+        "height": 78
+      },
+      "visibleBounds": {
+        "left": 45,
+        "top": 16,
+        "width": 103,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-12.png",
+      "file": "assets/item-icons/catalog-rare-01-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 78,
+        "height": 74
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 20,
+        "width": 160,
+        "height": 152
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-13.png",
+      "file": "assets/item-icons/catalog-rare-01-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 83,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 32,
+        "width": 160,
+        "height": 129
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-14.png",
+      "file": "assets/item-icons/catalog-rare-01-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 80
+      },
+      "visibleBounds": {
+        "left": 31,
+        "top": 16,
+        "width": 130,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-15.png",
+      "file": "assets/item-icons/catalog-rare-01-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 44
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 41,
+        "width": 160,
+        "height": 110
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-16.png",
+      "file": "assets/item-icons/catalog-rare-01-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 60,
+        "height": 79
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": 16,
+        "width": 122,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-17.png",
+      "file": "assets/item-icons/catalog-rare-01-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 54,
+        "height": 73
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 118,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-18.png",
+      "file": "assets/item-icons/catalog-rare-01-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 77
+      },
+      "visibleBounds": {
+        "left": 28,
+        "top": 16,
+        "width": 137,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-19.png",
+      "file": "assets/item-icons/catalog-rare-01-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 54
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 23,
+        "width": 160,
+        "height": 146
+      }
+    },
+    {
+      "source": "assets/item-list/rare-01-20.png",
+      "file": "assets/item-icons/catalog-rare-01-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 53,
+        "height": 81
+      },
+      "visibleBounds": {
+        "left": 44,
+        "top": 16,
+        "width": 105,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-00.png",
+      "file": "assets/item-icons/catalog-rare-02-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 62,
+        "height": 84
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 118,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-01.png",
+      "file": "assets/item-icons/catalog-rare-02-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 83
+      },
+      "visibleBounds": {
+        "left": 33,
+        "top": 16,
+        "width": 127,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-02.png",
+      "file": "assets/item-icons/catalog-rare-02-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 71,
+        "height": 85
+      },
+      "visibleBounds": {
+        "left": 29,
+        "top": 16,
+        "width": 134,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-03.png",
+      "file": "assets/item-icons/catalog-rare-02-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 70,
+        "height": 87
+      },
+      "visibleBounds": {
+        "left": 32,
+        "top": 16,
+        "width": 129,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-04.png",
+      "file": "assets/item-icons/catalog-rare-02-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 70,
+        "height": 88
+      },
+      "visibleBounds": {
+        "left": 33,
+        "top": 16,
+        "width": 127,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-05.png",
+      "file": "assets/item-icons/catalog-rare-02-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 68,
+        "height": 92
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 118,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-06.png",
+      "file": "assets/item-icons/catalog-rare-02-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 68,
+        "height": 82
+      },
+      "visibleBounds": {
+        "left": 30,
+        "top": 16,
+        "width": 133,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-07.png",
+      "file": "assets/item-icons/catalog-rare-02-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 73,
+        "height": 72
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 17,
+        "width": 160,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-08.png",
+      "file": "assets/item-icons/catalog-rare-02-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 68,
+        "height": 89
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": 16,
+        "width": 122,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-09.png",
+      "file": "assets/item-icons/catalog-rare-02-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 80,
+        "height": 69
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 27,
+        "width": 160,
+        "height": 138
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-10.png",
+      "file": "assets/item-icons/catalog-rare-02-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 74,
+        "height": 83
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 16,
+        "width": 143,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-11.png",
+      "file": "assets/item-icons/catalog-rare-02-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 52,
+        "height": 82
+      },
+      "visibleBounds": {
+        "left": 46,
+        "top": 16,
+        "width": 101,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-12.png",
+      "file": "assets/item-icons/catalog-rare-02-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 78,
+        "height": 81
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 16,
+        "width": 154,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-13.png",
+      "file": "assets/item-icons/catalog-rare-02-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 83,
+        "height": 74
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 25,
+        "width": 160,
+        "height": 143
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-14.png",
+      "file": "assets/item-icons/catalog-rare-02-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 81
+      },
+      "visibleBounds": {
+        "left": 31,
+        "top": 16,
+        "width": 130,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-15.png",
+      "file": "assets/item-icons/catalog-rare-02-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 64,
+        "height": 47
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 37,
+        "width": 160,
+        "height": 118
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-16.png",
+      "file": "assets/item-icons/catalog-rare-02-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 62,
+        "height": 88
+      },
+      "visibleBounds": {
+        "left": 40,
+        "top": 16,
+        "width": 113,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-17.png",
+      "file": "assets/item-icons/catalog-rare-02-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 52,
+        "height": 74
+      },
+      "visibleBounds": {
+        "left": 40,
+        "top": 16,
+        "width": 112,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-18.png",
+      "file": "assets/item-icons/catalog-rare-02-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 59,
+        "height": 81
+      },
+      "visibleBounds": {
+        "left": 38,
+        "top": 16,
+        "width": 117,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-19.png",
+      "file": "assets/item-icons/catalog-rare-02-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 62,
+        "height": 58
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 21,
+        "width": 160,
+        "height": 150
+      }
+    },
+    {
+      "source": "assets/item-list/rare-02-20.png",
+      "file": "assets/item-icons/catalog-rare-02-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 54,
+        "height": 88
+      },
+      "visibleBounds": {
+        "left": 47,
+        "top": 16,
+        "width": 98,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-00.png",
+      "file": "assets/item-icons/catalog-unique-01-00.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 66,
+        "height": 106
+      },
+      "visibleBounds": {
+        "left": 46,
+        "top": 16,
+        "width": 100,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-01.png",
+      "file": "assets/item-icons/catalog-unique-01-01.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 65,
+        "height": 100
+      },
+      "visibleBounds": {
+        "left": 44,
+        "top": 16,
+        "width": 104,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-02.png",
+      "file": "assets/item-icons/catalog-unique-01-02.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 74,
+        "height": 97
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": 16,
+        "width": 122,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-03.png",
+      "file": "assets/item-icons/catalog-unique-01-03.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 76,
+        "height": 103
+      },
+      "visibleBounds": {
+        "left": 37,
+        "top": 16,
+        "width": 118,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-04.png",
+      "file": "assets/item-icons/catalog-unique-01-04.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 78,
+        "height": 102
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": 16,
+        "width": 122,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-05.png",
+      "file": "assets/item-icons/catalog-unique-01-05.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 71,
+        "height": 106
+      },
+      "visibleBounds": {
+        "left": 43,
+        "top": 16,
+        "width": 107,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-06.png",
+      "file": "assets/item-icons/catalog-unique-01-06.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 72,
+        "height": 108
+      },
+      "visibleBounds": {
+        "left": 43,
+        "top": 16,
+        "width": 107,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-07.png",
+      "file": "assets/item-icons/catalog-unique-01-07.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 72,
+        "height": 88
+      },
+      "visibleBounds": {
+        "left": 31,
+        "top": 16,
+        "width": 131,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-08.png",
+      "file": "assets/item-icons/catalog-unique-01-08.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 63,
+        "height": 108
+      },
+      "visibleBounds": {
+        "left": 50,
+        "top": 16,
+        "width": 93,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-09.png",
+      "file": "assets/item-icons/catalog-unique-01-09.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 84,
+        "height": 84
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 16,
+        "width": 160,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-10.png",
+      "file": "assets/item-icons/catalog-unique-01-10.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 76,
+        "height": 97
+      },
+      "visibleBounds": {
+        "left": 34,
+        "top": 16,
+        "width": 125,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-11.png",
+      "file": "assets/item-icons/catalog-unique-01-11.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 56,
+        "height": 104
+      },
+      "visibleBounds": {
+        "left": 53,
+        "top": 16,
+        "width": 86,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-12.png",
+      "file": "assets/item-icons/catalog-unique-01-12.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 80,
+        "height": 92
+      },
+      "visibleBounds": {
+        "left": 27,
+        "top": 16,
+        "width": 139,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-13.png",
+      "file": "assets/item-icons/catalog-unique-01-13.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 86,
+        "height": 80
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 22,
+        "width": 160,
+        "height": 149
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-14.png",
+      "file": "assets/item-icons/catalog-unique-01-14.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 69,
+        "height": 88
+      },
+      "visibleBounds": {
+        "left": 34,
+        "top": 16,
+        "width": 125,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-15.png",
+      "file": "assets/item-icons/catalog-unique-01-15.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 58,
+        "height": 61
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 16,
+        "width": 152,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-16.png",
+      "file": "assets/item-icons/catalog-unique-01-16.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 55,
+        "height": 104
+      },
+      "visibleBounds": {
+        "left": 54,
+        "top": 16,
+        "width": 85,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-17.png",
+      "file": "assets/item-icons/catalog-unique-01-17.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 61,
+        "height": 88
+      },
+      "visibleBounds": {
+        "left": 41,
+        "top": 16,
+        "width": 111,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-18.png",
+      "file": "assets/item-icons/catalog-unique-01-18.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 72,
+        "height": 112
+      },
+      "visibleBounds": {
+        "left": 45,
+        "top": 16,
+        "width": 103,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-19.png",
+      "file": "assets/item-icons/catalog-unique-01-19.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 60,
+        "height": 67
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 16,
+        "width": 143,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/item-list/unique-01-20.png",
+      "file": "assets/item-icons/catalog-unique-01-20.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 55,
+        "height": 93
+      },
+      "visibleBounds": {
+        "left": 49,
+        "top": 16,
+        "width": 95,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/equipment-grades/magic-0.png",
+      "file": "assets/item-icons/grade-magic-0.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 344,
+        "height": 265
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 35,
+        "width": 158,
+        "height": 122
+      }
+    },
+    {
+      "source": "assets/equipment-grades/magic-1.png",
+      "file": "assets/item-icons/grade-magic-1.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 5,
+        "top": 6,
+        "width": 301,
+        "height": 334
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 17,
+        "width": 143,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/magic-2.png",
+      "file": "assets/item-icons/grade-magic-2.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 328,
+        "height": 364
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 17,
+        "width": 143,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/magic-3.png",
+      "file": "assets/item-icons/grade-magic-3.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 5,
+        "top": 5,
+        "width": 355,
+        "height": 332
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 22,
+        "width": 158,
+        "height": 148
+      }
+    },
+    {
+      "source": "assets/equipment-grades/magic-4.png",
+      "file": "assets/item-icons/grade-magic-4.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 268,
+        "height": 320
+      },
+      "visibleBounds": {
+        "left": 30,
+        "top": 17,
+        "width": 132,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/magic-5.png",
+      "file": "assets/item-icons/grade-magic-5.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 351,
+        "height": 361
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 17,
+        "width": 154,
+        "height": 159
+      }
+    },
+    {
+      "source": "assets/equipment-grades/magic-6.png",
+      "file": "assets/item-icons/grade-magic-6.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 325,
+        "height": 279
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 28,
+        "width": 158,
+        "height": 136
+      }
+    },
+    {
+      "source": "assets/equipment-grades/magic-7.png",
+      "file": "assets/item-icons/grade-magic-7.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 5,
+        "top": 6,
+        "width": 297,
+        "height": 329
+      },
+      "visibleBounds": {
+        "left": 25,
+        "top": 17,
+        "width": 143,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/magic-8.png",
+      "file": "assets/item-icons/grade-magic-8.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 229,
+        "height": 318
+      },
+      "visibleBounds": {
+        "left": 39,
+        "top": 17,
+        "width": 114,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/magic-9.png",
+      "file": "assets/item-icons/grade-magic-9.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 4,
+        "width": 246,
+        "height": 255
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 18,
+        "width": 152,
+        "height": 157
+      }
+    },
+    {
+      "source": "assets/equipment-grades/normal-0.png",
+      "file": "assets/item-icons/grade-normal-0.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 349,
+        "height": 249
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 39,
+        "width": 159,
+        "height": 115
+      }
+    },
+    {
+      "source": "assets/equipment-grades/normal-1.png",
+      "file": "assets/item-icons/grade-normal-1.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 6,
+        "width": 359,
+        "height": 341
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 21,
+        "width": 160,
+        "height": 151
+      }
+    },
+    {
+      "source": "assets/equipment-grades/normal-2.png",
+      "file": "assets/item-icons/grade-normal-2.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 5,
+        "width": 335,
+        "height": 367
+      },
+      "visibleBounds": {
+        "left": 23,
+        "top": 17,
+        "width": 146,
+        "height": 159
+      }
+    },
+    {
+      "source": "assets/equipment-grades/normal-3.png",
+      "file": "assets/item-icons/grade-normal-3.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 310,
+        "height": 297
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 21,
+        "width": 158,
+        "height": 151
+      }
+    },
+    {
+      "source": "assets/equipment-grades/normal-4.png",
+      "file": "assets/item-icons/grade-normal-4.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 278,
+        "height": 323
+      },
+      "visibleBounds": {
+        "left": 28,
+        "top": 17,
+        "width": 136,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/normal-5.png",
+      "file": "assets/item-icons/grade-normal-5.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 5,
+        "width": 347,
+        "height": 315
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 24,
+        "width": 159,
+        "height": 145
+      }
+    },
+    {
+      "source": "assets/equipment-grades/normal-6.png",
+      "file": "assets/item-icons/grade-normal-6.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 4,
+        "width": 396,
+        "height": 261
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 44,
+        "width": 160,
+        "height": 105
+      }
+    },
+    {
+      "source": "assets/equipment-grades/normal-7.png",
+      "file": "assets/item-icons/grade-normal-7.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 0,
+        "width": 354,
+        "height": 357
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 17,
+        "width": 158,
+        "height": 159
+      }
+    },
+    {
+      "source": "assets/equipment-grades/normal-8.png",
+      "file": "assets/item-icons/grade-normal-8.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 0,
+        "width": 223,
+        "height": 347
+      },
+      "visibleBounds": {
+        "left": 45,
+        "top": 17,
+        "width": 103,
+        "height": 159
+      }
+    },
+    {
+      "source": "assets/equipment-grades/normal-9.png",
+      "file": "assets/item-icons/grade-normal-9.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 5,
+        "top": 6,
+        "width": 243,
+        "height": 191
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 34,
+        "width": 157,
+        "height": 124
+      }
+    },
+    {
+      "source": "assets/equipment-grades/rare-0.png",
+      "file": "assets/item-icons/grade-rare-0.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 5,
+        "width": 350,
+        "height": 233
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 43,
+        "width": 159,
+        "height": 106
+      }
+    },
+    {
+      "source": "assets/equipment-grades/rare-1.png",
+      "file": "assets/item-icons/grade-rare-1.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 5,
+        "width": 349,
+        "height": 330
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 21,
+        "width": 159,
+        "height": 150
+      }
+    },
+    {
+      "source": "assets/equipment-grades/rare-2.png",
+      "file": "assets/item-icons/grade-rare-2.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 343,
+        "height": 362
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 17,
+        "width": 150,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/rare-3.png",
+      "file": "assets/item-icons/grade-rare-3.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 335,
+        "height": 306
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 24,
+        "width": 158,
+        "height": 145
+      }
+    },
+    {
+      "source": "assets/equipment-grades/rare-4.png",
+      "file": "assets/item-icons/grade-rare-4.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 292,
+        "height": 314
+      },
+      "visibleBounds": {
+        "left": 23,
+        "top": 17,
+        "width": 147,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/rare-5.png",
+      "file": "assets/item-icons/grade-rare-5.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 347,
+        "height": 334
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 20,
+        "width": 158,
+        "height": 152
+      }
+    },
+    {
+      "source": "assets/equipment-grades/rare-6.png",
+      "file": "assets/item-icons/grade-rare-6.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 343,
+        "height": 309
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 25,
+        "width": 158,
+        "height": 142
+      }
+    },
+    {
+      "source": "assets/equipment-grades/rare-7.png",
+      "file": "assets/item-icons/grade-rare-7.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 5,
+        "width": 322,
+        "height": 329
+      },
+      "visibleBounds": {
+        "left": 19,
+        "top": 17,
+        "width": 155,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/rare-8.png",
+      "file": "assets/item-icons/grade-rare-8.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 232,
+        "height": 318
+      },
+      "visibleBounds": {
+        "left": 38,
+        "top": 17,
+        "width": 116,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/rare-9.png",
+      "file": "assets/item-icons/grade-rare-9.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 236,
+        "height": 248
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 17,
+        "width": 150,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/unique-0.png",
+      "file": "assets/item-icons/grade-unique-0.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 4,
+        "top": 6,
+        "width": 369,
+        "height": 277
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 36,
+        "width": 159,
+        "height": 121
+      }
+    },
+    {
+      "source": "assets/equipment-grades/unique-1.png",
+      "file": "assets/item-icons/grade-unique-1.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 5,
+        "top": 6,
+        "width": 308,
+        "height": 349
+      },
+      "visibleBounds": {
+        "left": 27,
+        "top": 17,
+        "width": 139,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/unique-2.png",
+      "file": "assets/item-icons/grade-unique-2.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 6,
+        "width": 338,
+        "height": 373
+      },
+      "visibleBounds": {
+        "left": 24,
+        "top": 17,
+        "width": 144,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/unique-3.png",
+      "file": "assets/item-icons/grade-unique-3.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 6,
+        "width": 380,
+        "height": 341
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 25,
+        "width": 160,
+        "height": 143
+      }
+    },
+    {
+      "source": "assets/equipment-grades/unique-4.png",
+      "file": "assets/item-icons/grade-unique-4.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 5,
+        "width": 296,
+        "height": 375
+      },
+      "visibleBounds": {
+        "left": 34,
+        "top": 17,
+        "width": 125,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/unique-5.png",
+      "file": "assets/item-icons/grade-unique-5.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 6,
+        "top": 5,
+        "width": 383,
+        "height": 337
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 26,
+        "width": 159,
+        "height": 140
+      }
+    },
+    {
+      "source": "assets/equipment-grades/unique-6.png",
+      "file": "assets/item-icons/grade-unique-6.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 6,
+        "width": 396,
+        "height": 324
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 31,
+        "width": 160,
+        "height": 131
+      }
+    },
+    {
+      "source": "assets/equipment-grades/unique-7.png",
+      "file": "assets/item-icons/grade-unique-7.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 0,
+        "top": 6,
+        "width": 386,
+        "height": 346
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 25,
+        "width": 159,
+        "height": 143
+      }
+    },
+    {
+      "source": "assets/equipment-grades/unique-8.png",
+      "file": "assets/item-icons/grade-unique-8.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 5,
+        "top": 6,
+        "width": 305,
+        "height": 347
+      },
+      "visibleBounds": {
+        "left": 27,
+        "top": 17,
+        "width": 139,
+        "height": 158
+      }
+    },
+    {
+      "source": "assets/equipment-grades/unique-9.png",
+      "file": "assets/item-icons/grade-unique-9.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 5,
+        "top": 6,
+        "width": 276,
+        "height": 275
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 18,
+        "width": 157,
+        "height": 157
+      }
+    },
+    {
+      "source": "assets/mythic/armor.png",
+      "file": "assets/item-icons/mythic-armor.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 15,
+        "top": 52,
+        "width": 1223,
+        "height": 1147
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 21,
+        "width": 160,
+        "height": 150
+      }
+    },
+    {
+      "source": "assets/mythic/belt.png",
+      "file": "assets/item-icons/mythic-belt.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 13,
+        "top": 220,
+        "width": 1227,
+        "height": 817
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 43,
+        "width": 160,
+        "height": 107
+      }
+    },
+    {
+      "source": "assets/mythic/boots.png",
+      "file": "assets/item-icons/mythic-boots.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 92,
+        "top": 64,
+        "width": 1141,
+        "height": 1145
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 16,
+        "width": 159,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/mythic/cape.png",
+      "file": "assets/item-icons/mythic-cape.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 54,
+        "top": 17,
+        "width": 1190,
+        "height": 1194
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 19,
+        "width": 159,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/mythic/charm.png",
+      "file": "assets/item-icons/mythic-charm.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 77,
+        "top": 46,
+        "width": 1111,
+        "height": 1135
+      },
+      "visibleBounds": {
+        "left": 18,
+        "top": 16,
+        "width": 157,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/mythic/gloves.png",
+      "file": "assets/item-icons/mythic-gloves.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 32,
+        "top": 45,
+        "width": 1198,
+        "height": 1170
+      },
+      "visibleBounds": {
+        "left": 16,
+        "top": 19,
+        "width": 160,
+        "height": 155
+      }
+    },
+    {
+      "source": "assets/mythic/helmet.png",
+      "file": "assets/item-icons/mythic-helmet.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 82,
+        "top": 19,
+        "width": 1170,
+        "height": 1218
+      },
+      "visibleBounds": {
+        "left": 20,
+        "top": 17,
+        "width": 153,
+        "height": 159
+      }
+    },
+    {
+      "source": "assets/mythic/offhand.png",
+      "file": "assets/item-icons/mythic-offhand.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 48,
+        "top": 24,
+        "width": 1180,
+        "height": 1186
+      },
+      "visibleBounds": {
+        "left": 17,
+        "top": 16,
+        "width": 159,
+        "height": 160
+      }
+    },
+    {
+      "source": "assets/mythic/ring.png",
+      "file": "assets/item-icons/mythic-ring.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 86,
+        "top": 27,
+        "width": 1148,
+        "height": 1203
+      },
+      "visibleBounds": {
+        "left": 21,
+        "top": 17,
+        "width": 151,
+        "height": 159
+      }
+    },
+    {
+      "source": "assets/mythic/weapon.png",
+      "file": "assets/item-icons/mythic-weapon.png",
+      "originalRegion": null,
+      "originalVisibleBounds": {
+        "left": 138,
+        "top": 25,
+        "width": 1096,
+        "height": 1215
+      },
+      "visibleBounds": {
+        "left": 24,
+        "top": 16,
+        "width": 144,
+        "height": 160
+      }
+    }
+  ]
+}

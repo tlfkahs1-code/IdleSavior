@@ -1,0 +1,6 @@
+#scene{width:100%;aspect-ratio:760/430;position:relative;overflow:hidden;touch-action:pan-y;background:#527466}
+#scene canvas{display:block!important;max-width:100%;margin:auto!important;touch-action:pan-y;outline:none}
+.scene:has(#scene){min-height:0;isolation:isolate}
+@media(max-width:600px){#scene{aspect-ratio:760/430}.scene .enemy-label{top:10px;left:10px;max-width:44%;font-size:11px}.scene-caption{font-size:9px;bottom:5px}.presentation-controls{gap:8px;flex-wrap:wrap}.presentation-controls button{min-height:44px}.hero-card{min-height:44px}}
+
+.equipment-hover{position:fixed;z-index:10000;width:350px;max-width:calc(100vw - 16px);max-height:calc(100vh - 16px);overflow:hidden;padding:18px;background:rgba(17,46,33,.88);border:1px solid #88b79a;border-radius:14px;box-shadow:0 12px 38px #0008;backdrop-filter:blur(10px);color:#edf4e6;pointer-events:none;font-size:12px}.equipment-hover[hidden]{display:none}.equipment-hover .affix-list{margin:8px 0}.equipment-hover .comparison{font-size:12px}

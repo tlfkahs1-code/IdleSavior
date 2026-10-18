@@ -1,0 +1,191 @@
+{
+  "ok": true,
+  "embedded_html_executed": true,
+  "real_png_decoding": true,
+  "frames_rendered": 268,
+  "clips": [
+    {
+      "character": "paladin",
+      "id": "idle",
+      "frames": 8,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "paladin",
+      "id": "walk",
+      "frames": 12,
+      "end_state": "walk",
+      "hold": false
+    },
+    {
+      "character": "paladin",
+      "id": "run",
+      "frames": 12,
+      "end_state": "run",
+      "hold": false
+    },
+    {
+      "character": "paladin",
+      "id": "attack",
+      "frames": 12,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "paladin",
+      "id": "hit",
+      "frames": 6,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "paladin",
+      "id": "death",
+      "frames": 12,
+      "end_state": "death",
+      "hold": true
+    },
+    {
+      "character": "paladin",
+      "id": "victory",
+      "frames": 8,
+      "end_state": "victory",
+      "hold": true
+    },
+    {
+      "character": "paladin",
+      "id": "holy_strike",
+      "frames": 12,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "paladin",
+      "id": "light_judgment",
+      "frames": 12,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "paladin",
+      "id": "holy_shield",
+      "frames": 12,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "paladin",
+      "id": "sacred_heal",
+      "frames": 12,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "paladin",
+      "id": "heaven_judgment",
+      "frames": 16,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "shaman",
+      "id": "idle",
+      "frames": 8,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "shaman",
+      "id": "walk",
+      "frames": 12,
+      "end_state": "walk",
+      "hold": false
+    },
+    {
+      "character": "shaman",
+      "id": "run",
+      "frames": 12,
+      "end_state": "run",
+      "hold": false
+    },
+    {
+      "character": "shaman",
+      "id": "attack",
+      "frames": 12,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "shaman",
+      "id": "hit",
+      "frames": 6,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "shaman",
+      "id": "death",
+      "frames": 12,
+      "end_state": "death",
+      "hold": true
+    },
+    {
+      "character": "shaman",
+      "id": "victory",
+      "frames": 8,
+      "end_state": "victory",
+      "hold": true
+    },
+    {
+      "character": "shaman",
+      "id": "soul_arrow",
+      "frames": 12,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "shaman",
+      "id": "hex_burst",
+      "frames": 12,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "shaman",
+      "id": "soul_barrier",
+      "frames": 12,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "shaman",
+      "id": "spirit_summon",
+      "frames": 12,
+      "end_state": "idle",
+      "hold": false
+    },
+    {
+      "character": "shaman",
+      "id": "abyss_ritual",
+      "frames": 16,
+      "end_state": "idle",
+      "hold": false
+    }
+  ],
+  "controls": [
+    "character_switch",
+    "motion_selection",
+    "pause_resume",
+    "frame_scrub_without_gameplay_events",
+    "speed",
+    "effects",
+    "checkerboard",
+    "origin"
+  ],
+  "environment": "JavaScript VM + minimal DOM + native Canvas rasterizer",
+  "unverified": [
+    "browser_CSS_layout_and_mobile_viewport",
+    "existing_game_project_no_source"
+  ]
+}

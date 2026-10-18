@@ -1,0 +1,454 @@
+/* Lobby-only presentation. The original art, video, live canvas and data remain
+   owned by their existing modules. Load after the established UI styles. */
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] {
+  --lobby-glass-edge: rgb(226 240 255 / 29%);
+  --lobby-glass-ink: #fffefa;
+  --lobby-glass-muted: #e2eaf6;
+  --lobby-glass-gold: #f6e4bf;
+  --lobby-glass-radius: 20px;
+  --lobby-glass-blur: 8px;
+  border-color: rgb(221 235 255 / 57%);
+  box-shadow: 0 18px 54px rgb(1 6 19 / 42%), inset 0 0 0 1px rgb(226 237 255 / 9%);
+}
+
+/* The former right-hand shade and opaque card face compounded into a dark
+   slab. Keep the art untouched, letting its palace light reach the glass. */
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"]::after {
+  background: linear-gradient(90deg, rgb(8 18 27 / 2%) 28%, rgb(9 19 28 / 7%) 53%, rgb(9 19 28 / 16%) 100%),
+    linear-gradient(180deg, rgb(7 17 28 / 19%), transparent 23%, rgb(7 17 28 / 3%) 56%, rgb(7 17 28 / 30%));
+}
+
+/* No filter is applied to the character or the full background. Only the
+   three bounded cards and navigation sample the scene beneath them. */
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] :is(.lobby-battle-card, .lobby-reward-card, .lobby-mission-card) {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid var(--lobby-glass-edge);
+  border-radius: var(--lobby-glass-radius);
+  background: linear-gradient(132deg, rgb(122 161 218 / 15%), rgb(37 70 116 / 36%) 48%, rgb(22 51 94 / 38%) 78%, rgb(99 144 207 / 16%)), rgb(10 31 64 / 12%);
+  box-shadow: 0 14px 30px rgb(0 7 21 / 25%), 0 2px 4px rgb(0 7 21 / 18%), 0 0 1px rgb(236 246 255 / 28%), inset 0 1px 0 rgb(255 255 255 / 58%), inset 1px 0 0 rgb(255 255 255 / 12%), inset -1px -1px 0 rgb(193 222 255 / 23%), inset 0 -5px 10px rgb(5 17 34 / 14%);
+  color: var(--lobby-glass-ink);
+  -webkit-backdrop-filter: blur(var(--lobby-glass-blur)) saturate(1.1);
+  backdrop-filter: blur(var(--lobby-glass-blur)) saturate(1.1);
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] :is(.lobby-battle-card, .lobby-reward-card, .lobby-mission-card)::before {
+  content: "";
+  position: absolute;
+  display: block;
+  z-index: -1;
+  inset: 0;
+  width: auto;
+  height: auto;
+  border: 0;
+  border-radius: inherit;
+  background: radial-gradient(ellipse 90px 18px at 16% 0, rgb(255 244 219 / 25%), transparent 72%), radial-gradient(ellipse 65px 30px at 96% 100%, rgb(177 218 255 / 17%), transparent 72%), linear-gradient(118deg, rgb(255 255 255 / 3%), transparent 24%, transparent 72%, rgb(206 231 255 / 3%));
+  pointer-events: none;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] :is(.lobby-battle-card, .lobby-reward-card, .lobby-mission-card)::after {
+  content: "";
+  position: absolute;
+  display: block;
+  z-index: 2;
+  inset: 0;
+  width: auto;
+  height: auto;
+  padding: 1px;
+  border: 0;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgb(255 250 231 / 95%), rgb(255 255 255 / 39%) 12%, rgb(255 255 255 / 3%) 35%, rgb(219 238 255 / 8%) 65%, rgb(201 230 255 / 64%) 88%, rgb(243 249 255 / 89%));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-battle-card {
+  border-color: rgb(232 243 255 / 39%);
+  box-shadow: 0 16px 36px rgb(0 6 20 / 27%), 0 2px 5px rgb(0 6 20 / 17%), 0 0 9px rgb(205 228 255 / 11%), inset 0 1px 0 rgb(255 253 245 / 71%), inset 1px 0 0 rgb(255 255 255 / 14%), inset 0 -1px 0 rgb(189 220 255 / 27%), inset 0 -5px 10px rgb(5 17 34 / 13%);
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-mission-card {
+  --lobby-glass-blur: 7px;
+  width: min(100%, 460px);
+  background: linear-gradient(132deg, rgb(117 153 209 / 14%), rgb(25 47 82 / 33%) 70%, rgb(124 166 223 / 12%)), rgb(10 27 50 / 10%);
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-right { gap: 18px; }
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-card-heading {
+  min-height: 57px;
+  gap: 8px 12px;
+  padding: 12px 18px;
+  border-bottom: 1px solid rgb(238 248 255 / 14%);
+  background: linear-gradient(180deg, rgb(11 33 67 / 22%), rgb(20 49 90 / 6%));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 4%);
+  text-shadow: 0 1px 5px rgb(0 5 15 / 70%);
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-view .lobby-card-heading :is(h2, h3, b, strong) {
+  color: var(--lobby-glass-ink);
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: -.025em;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-icon { color: var(--lobby-glass-gold); }
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-battle-place {
+  max-width: 48%;
+  margin: 0;
+  color: var(--lobby-glass-muted);
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-battle-host {
+  margin: 10px;
+  border: 1px solid rgb(243 250 255 / 35%);
+  border-radius: 15px;
+  box-shadow: 0 4px 13px rgb(1 8 22 / 20%), inset 0 0 0 1px rgb(1 8 22 / 14%);
+}
+/* Only the read-only lobby thumbnail fills its glass window. The original
+   canvas, battle rendering and full-screen fit keep their existing owners. */
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-battle-host #scene canvas {
+  object-fit: cover;
+  object-position: 50% 100%;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-battle-footer {
+  align-items: center;
+  gap: 10px;
+  padding: 1px 13px 12px;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-battle-state {
+  color: #d0eadf;
+  font-size: 11px;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-battle-state::before {
+  background: #c5e9da;
+  box-shadow: 0 0 6px rgb(174 225 209 / 25%);
+}
+
+/* Keep the server-provided labels and all three real reward values. */
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-card { padding-bottom: 14px; }
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-card .lobby-card-heading {
+  min-height: 50px;
+  padding: 9px 18px;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-paid {
+  padding: 4px 8px;
+  border: 1px solid rgb(219 247 235 / 42%);
+  border-radius: 99px;
+  background: rgb(15 48 43 / 30%);
+  color: #effff5;
+  font-size: 10px;
+  white-space: nowrap;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-reward-summary {
+  margin: 11px 18px 0;
+  color: var(--lobby-glass-muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items {
+  gap: 8px;
+  padding: 12px 15px;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items > * {
+  grid-template-columns: 24px minmax(0, 1fr);
+  min-height: 65px;
+  gap: 4px 7px;
+  padding: 9px 8px;
+  border: 1px solid rgb(239 248 255 / 28%);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgb(244 250 255 / 17%), rgb(230 243 255 / 4%) 44%, rgb(14 29 49 / 17%));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 54%), inset 0 -1px 0 rgb(214 237 255 / 17%), 0 2px 6px rgb(0 10 25 / 10%);
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items small {
+  color: #f2f5fc;
+  font-size: 10px;
+  letter-spacing: 0;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] :is(#lobby-gold-earned, #lobby-essence-earned, #lobby-item-earned) {
+  color: #fff8e9;
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: normal;
+  word-break: normal;
+  white-space: nowrap;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items .lobby-icon {
+  width: 24px;
+  height: 28px;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-actions { padding: 0 15px; }
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-mission-card .lobby-card-heading {
+  min-height: 55px;
+  padding: 8px 14px;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-view .lobby-mission-card .lobby-card-heading h2 { font-size: 17px; }
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-mission-title {
+  margin: 12px 15px 10px;
+  color: #fffaf0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-mission-status { padding: 0 15px 15px; }
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-mission-count {
+  color: #fff0cd;
+  font-size: 11px;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-mission-progress {
+  height: 4px;
+  border-radius: 4px;
+  background: rgb(229 236 255 / 15%);
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-mission-progress::-webkit-progress-bar { background: rgb(229 236 255 / 15%); }
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-mission-progress::-webkit-progress-value { background: linear-gradient(90deg, #b79b68, #f3deb0); }
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-mission-progress::-moz-progress-bar { background: linear-gradient(90deg, #b79b68, #f3deb0); }
+
+/* Controls have reflected edges without adding a second backdrop filter. */
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid rgb(239 249 255 / 62%);
+  border-radius: 14px;
+  background: linear-gradient(160deg, rgb(220 237 255 / 15%), rgb(123 161 217 / 7%) 48%, rgb(23 49 87 / 27%) 55%, rgb(140 181 233 / 13%));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 74%), inset 0 -1px 0 rgb(178 215 255 / 30%), 0 4px 10px rgb(0 8 26 / 22%);
+  color: #fffefa;
+  font-size: 12px;
+  font-weight: 600;
+  text-shadow: 0 1px 4px rgb(0 4 15 / 68%);
+  transition: background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease, transform 120ms ease;
+  touch-action: manipulation;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] :is(button.primary, button[data-lobby-action="open-battle"]) {
+  border-color: rgb(255 235 190 / 88%);
+  background: linear-gradient(160deg, rgb(255 245 215 / 20%), rgb(209 220 233 / 8%) 46%, rgb(32 52 82 / 33%) 55%, rgb(140 169 207 / 17%));
+  box-shadow: inset 0 1.5px 0 rgb(255 251 233 / 91%), inset 0 -1px 0 rgb(250 229 179 / 32%), 0 3px 7px rgb(0 8 24 / 22%), 0 0 8px rgb(255 234 181 / 13%);
+  color: #fff2d1;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] button:active:not(:disabled):not([aria-disabled="true"]) {
+  transform: translateY(1px);
+  background-color: rgb(224 236 255 / 14%);
+  box-shadow: inset 0 1px 5px rgb(0 9 27 / 22%);
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] button:is(:disabled, [aria-disabled="true"]) {
+  opacity: .55;
+  border-color: rgb(202 218 240 / 20%);
+  box-shadow: none;
+  cursor: not-allowed;
+  transform: none;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] :is(button, a, input, select, summary):focus-visible {
+  outline: 2px solid #f2dfb6;
+  outline-offset: 3px;
+}
+@media (hover: hover) and (pointer: fine) {
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] button:hover:not(:active):not(:disabled):not([aria-disabled="true"]) {
+    border-color: rgb(255 255 255 / 95%);
+    background-color: rgb(239 249 255 / 17%);
+    box-shadow: inset 0 1.5px 0 rgb(255 255 255 / 95%), inset 0 -1px 0 rgb(230 245 255 / 37%), 0 5px 15px rgb(0 8 25 / 22%);
+    transform: none;
+  }
+}
+
+/* Header capsules keep the existing live currency and connection elements. */
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > .game-top {
+  padding-right: 25px;
+  padding-left: 25px;
+  gap: 12px;
+  background: linear-gradient(180deg, rgb(9 19 38 / 9%), transparent);
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .wallet { gap: 12px; text-shadow: 0 1px 4px rgb(6 17 32 / 72%); }
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .wallet > span:not(.connection) {
+  min-height: 38px;
+  gap: 8px;
+  padding: 5px 12px;
+  border: 1px solid rgb(238 248 255 / 57%);
+  border-radius: 99px;
+  background: linear-gradient(145deg, rgb(155 190 239 / 16%), rgb(79 121 179 / 9%) 48%, rgb(16 40 79 / 30%));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 72%), inset 0 -1px 0 rgb(222 240 255 / 23%), 0 3px 8px rgb(0 8 26 / 16%);
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .wallet b { color: #fff9ed; font-size: 15px; }
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .wallet small { color: #e5ecf6; }
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .wallet .connection { color: #d1e3dc; font-size: 10px; }
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-settings { border-radius: 14px; }
+
+/* A floating dock remains inside the existing frame and owns no new links. */
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > nav.bottom-navigation {
+  z-index: 5;
+  width: auto;
+  min-height: 66px;
+  margin: 0 16px 12px;
+  padding: 7px;
+  gap: 7px;
+  border: 1px solid rgb(246 251 255 / 69%);
+  border-radius: 24px;
+  background: linear-gradient(155deg, rgb(137 177 230 / 20%), rgb(85 128 186 / 12%) 38%, rgb(18 44 83 / 39%) 68%, rgb(123 166 224 / 21%));
+  box-shadow: 0 11px 27px rgb(0 5 19 / 23%), 0 2px 4px rgb(0 5 19 / 15%), inset 0 1.5px 0 rgb(255 255 255 / 82%), inset 1px 0 0 rgb(255 255 255 / 24%), inset 0 -1px 0 rgb(216 238 255 / 38%), inset 0 -4px 9px rgb(8 22 43 / 10%);
+  -webkit-backdrop-filter: blur(8px) saturate(1.1);
+  backdrop-filter: blur(8px) saturate(1.1);
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > nav.bottom-navigation button {
+  min-height: 48px;
+  gap: 8px;
+  border: 1px solid transparent;
+  border-radius: 17px;
+  background: transparent;
+  box-shadow: none;
+  color: #e0e7f2;
+  font-size: 13px;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > nav.bottom-navigation button.active {
+  border-color: rgb(255 239 202 / 64%) !important;
+  border-radius: 999px;
+  background: linear-gradient(155deg, rgb(255 246 219 / 23%), rgb(224 239 255 / 9%) 47%, rgb(123 168 227 / 22%)) !important;
+  color: #fff0c8 !important;
+  box-shadow: inset 0 1.5px 0 rgb(255 255 255 / 85%), inset 0 -1px 0 rgb(244 225 180 / 33%), 0 2px 5px rgb(2 9 25 / 19%), 0 6px 14px rgb(2 9 25 / 9%) !important;
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > nav.bottom-navigation button.active::before {
+  top: auto;
+  bottom: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 36%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgb(255 236 187 / 58%), transparent);
+  box-shadow: 0 1px 4px rgb(255 236 187 / 12%);
+  pointer-events: none;
+}
+
+/* Keep the existing character crop and position. Compact dimensions only
+   adjust information spacing; the live canvas remains the same instance. */
+@media (min-width: 1000px) and (max-height: 800px) {
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > .game-top { min-height: 65px; max-height: 65px; flex-basis: 65px; padding-top: 8px; padding-bottom: 8px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-grid { padding-top: 16px; padding-bottom: 16px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-right { gap: 12px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-card-heading { min-height: 46px; padding: 7px 15px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-view .lobby-card-heading h2 { font-size: 19px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-battle-host { height: clamp(132px, calc((100dvh - 360px) * .46), 190px); margin: 8px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-battle-footer { padding-bottom: 9px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-card .lobby-card-heading { min-height: 44px; padding: 7px 15px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-reward-summary { margin: 8px 15px 0; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items { padding: 8px 12px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items > * { min-height: 54px; padding: 7px 6px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-mission-card .lobby-card-heading { min-height: 53px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > nav.bottom-navigation { min-height: 64px; margin-bottom: 10px; }
+}
+@media (max-height: 540px) and (min-width: 661px) {
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] { --lobby-glass-blur: 4px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-mission-card { --lobby-glass-blur: 4px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > .game-top { min-height: 54px; padding: 5px 16px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .wallet { gap: 8px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .wallet > span:not(.connection) { min-height: 34px; padding: 4px 9px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-view.illustration-lobby { height: auto; min-height: 0; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-grid { min-height: 0; height: auto; padding: 12px 17px 16px; gap: 16px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-left { padding-top: 140px; gap: 14px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-right { align-self: start; gap: 12px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-card-heading { min-height: 50px; padding: 8px 12px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-view .lobby-card-heading h2 { font-size: 16px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-battle-host { margin: 7px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-battle-footer { padding: 0 10px 9px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items { gap: 6px; padding: 10px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items > * { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 4px; padding: 8px 3px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items > * > * { grid-column: 1; grid-row: auto; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > nav.bottom-navigation { min-height: 56px; margin: 0 9px 6px; padding: 4px; gap: 5px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > nav.bottom-navigation button { min-height: 44px; font-size: 12px; }
+}
+@media (max-width: 660px) {
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] { --lobby-glass-blur: 4px; --lobby-glass-radius: 15px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-mission-card { --lobby-glass-blur: 4px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > .game-top { padding: 8px 10px; gap: 6px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .brand h1 { font-size: 14px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .wallet { gap: 5px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .wallet > span:not(.connection) { min-height: 33px; gap: 4px; padding: 4px 6px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .wallet b { font-size: 11px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .wallet small { font-size: 9px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-left { padding-right: 14px; padding-left: 14px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-mission-card { width: 100%; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-right { padding: 0 14px 20px; gap: 15px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-card-heading { padding: 10px 13px; min-height: 55px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-view .lobby-card-heading h2 { font-size: 17px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] #lobby-battle-place { font-size: 10px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items { gap: 7px; padding: 11px 12px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items > * { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 5px; padding: 10px 4px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items > * > * { grid-column: 1; grid-row: auto; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items small { font-size: 10px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] :is(#lobby-gold-earned, #lobby-essence-earned, #lobby-item-earned) { font-size: 17px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > nav.bottom-navigation { margin: 0 7px 7px; padding: 4px; gap: 3px; min-height: 61px; border-radius: 16px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > nav.bottom-navigation button { flex-direction: column; min-height: 50px; gap: 2px; font-size: 11px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] > nav.bottom-navigation button .ui-icon { width: 23px; height: 23px; }
+}
+
+/* The same icon/label baseline and full-width amount are used in all three
+   existing tiles. No reward field or outer card position is changed. */
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items > * {
+    grid-template-columns: 24px auto;
+    grid-template-rows: 22px auto;
+    justify-content: center;
+    justify-items: center;
+    gap: 2px 6px;
+    align-items: center;
+  }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items .lobby-icon {
+    grid-column: 1;
+    grid-row: 1;
+    width: 24px;
+    height: 22px;
+  }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items .lobby-icon svg { width: 22px; height: 22px; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] .lobby-reward-items > * > small {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+  }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] :is(#lobby-gold-earned, #lobby-essence-earned, #lobby-item-earned) {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    min-width: 0;
+    width: 100%;
+    font-size: 20px;
+    line-height: 1.1;
+    text-align: center;
+  }
+
+/* Only the verified desktop renderer opts into the edge-normal filter. The
+   controller owns these four presentation surfaces, never their children. */
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"] :is(.lobby-battle-card, .lobby-reward-card, .lobby-mission-card, nav.bottom-navigation).lobby-glass-lens {
+  -webkit-backdrop-filter: var(--lobby-lens-filter) saturate(1.1);
+  backdrop-filter: var(--lobby-lens-filter) saturate(1.1);
+}
+
+/* Readable fallbacks keep the same controls and layout on older WebViews. */
+@supports not ((mask-composite: exclude) or (-webkit-mask-composite: xor)) {
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] :is(.lobby-battle-card, .lobby-reward-card, .lobby-mission-card)::after {
+    padding: 0;
+    background: none;
+    border: 1px solid rgb(255 255 255 / 55%);
+  }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] :is(.lobby-battle-card, .lobby-reward-card, .lobby-mission-card, nav.bottom-navigation) {
+    background: linear-gradient(135deg, rgb(40 63 100 / 90%), rgb(11 24 45 / 94%));
+  }
+}
+body.illustration-game .game-window.illustration-shell[data-screen="lobby"]:has(#lobby-background-quality option:is([value="low"], [value="off"]):checked) :is(.lobby-battle-card, .lobby-reward-card, .lobby-mission-card, nav.bottom-navigation) {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  background: linear-gradient(135deg, rgb(43 64 100 / 84%), rgb(10 24 46 / 91%));
+}
+@media (prefers-reduced-motion: reduce) {
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] button { transition: none; }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] button:active:not(:disabled) { transform: none; }
+}
+@media (prefers-contrast: more), (prefers-reduced-transparency: reduce) {
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] :is(.lobby-battle-card, .lobby-reward-card, .lobby-mission-card, nav.bottom-navigation) {
+    border-color: rgb(229 239 255 / 70%);
+    background: #12213a;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  body.illustration-game .game-window.illustration-shell[data-screen="lobby"] button { border-color: #c1d2eb; }
+}

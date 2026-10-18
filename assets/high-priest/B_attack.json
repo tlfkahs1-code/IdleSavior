@@ -1,0 +1,452 @@
+{
+  "frames": {
+    "basic_attack_body_01.png": {
+      "filename": "basic_attack_body_01.png",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 120,
+      "image": "frames/basic_attack_body/basic_attack_body_01.png"
+    },
+    "basic_attack_body_02.png": {
+      "filename": "basic_attack_body_02.png",
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 90,
+      "image": "frames/basic_attack_body/basic_attack_body_02.png"
+    },
+    "basic_attack_body_03.png": {
+      "filename": "basic_attack_body_03.png",
+      "frame": {
+        "x": 1024,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 160,
+      "image": "frames/basic_attack_body/basic_attack_body_03.png"
+    },
+    "basic_attack_body_04.png": {
+      "filename": "basic_attack_body_04.png",
+      "frame": {
+        "x": 1536,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 220,
+      "image": "frames/basic_attack_body/basic_attack_body_04.png"
+    },
+    "basic_attack_fx_01.png": {
+      "filename": "basic_attack_fx_01.png",
+      "frame": {
+        "x": 0,
+        "y": 512,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 120,
+      "image": "frames/basic_attack_fx/basic_attack_fx_01.png"
+    },
+    "basic_attack_fx_02.png": {
+      "filename": "basic_attack_fx_02.png",
+      "frame": {
+        "x": 512,
+        "y": 512,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 90,
+      "image": "frames/basic_attack_fx/basic_attack_fx_02.png"
+    },
+    "basic_attack_fx_03.png": {
+      "filename": "basic_attack_fx_03.png",
+      "frame": {
+        "x": 1024,
+        "y": 512,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 160,
+      "image": "frames/basic_attack_fx/basic_attack_fx_03.png"
+    },
+    "basic_attack_fx_04.png": {
+      "filename": "basic_attack_fx_04.png",
+      "frame": {
+        "x": 1536,
+        "y": 512,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 220,
+      "image": "frames/basic_attack_fx/basic_attack_fx_04.png"
+    },
+    "combo_attack_body_01.png": {
+      "filename": "combo_attack_body_01.png",
+      "frame": {
+        "x": 0,
+        "y": 1024,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 110,
+      "image": "frames/combo_attack_body/combo_attack_body_01.png"
+    },
+    "combo_attack_body_02.png": {
+      "filename": "combo_attack_body_02.png",
+      "frame": {
+        "x": 512,
+        "y": 1024,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 100,
+      "image": "frames/combo_attack_body/combo_attack_body_02.png"
+    },
+    "combo_attack_body_03.png": {
+      "filename": "combo_attack_body_03.png",
+      "frame": {
+        "x": 1024,
+        "y": 1024,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 160,
+      "image": "frames/combo_attack_body/combo_attack_body_03.png"
+    },
+    "combo_attack_body_04.png": {
+      "filename": "combo_attack_body_04.png",
+      "frame": {
+        "x": 1536,
+        "y": 1024,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 220,
+      "image": "frames/combo_attack_body/combo_attack_body_04.png"
+    },
+    "combo_attack_fx_01.png": {
+      "filename": "combo_attack_fx_01.png",
+      "frame": {
+        "x": 0,
+        "y": 1536,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 110,
+      "image": "frames/combo_attack_fx/combo_attack_fx_01.png"
+    },
+    "combo_attack_fx_02.png": {
+      "filename": "combo_attack_fx_02.png",
+      "frame": {
+        "x": 512,
+        "y": 1536,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 100,
+      "image": "frames/combo_attack_fx/combo_attack_fx_02.png"
+    },
+    "combo_attack_fx_03.png": {
+      "filename": "combo_attack_fx_03.png",
+      "frame": {
+        "x": 1024,
+        "y": 1536,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 160,
+      "image": "frames/combo_attack_fx/combo_attack_fx_03.png"
+    },
+    "combo_attack_fx_04.png": {
+      "filename": "combo_attack_fx_04.png",
+      "frame": {
+        "x": 1536,
+        "y": 1536,
+        "w": 512,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 512
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "duration": 220,
+      "image": "frames/combo_attack_fx/combo_attack_fx_04.png"
+    }
+  },
+  "meta": {
+    "image": "B_attack.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 2048
+    },
+    "scale": "1",
+    "cell_size": 512,
+    "columns": 4,
+    "rows": 4,
+    "pivot_pixels_top_left": [
+      256,
+      432
+    ]
+  }
+}

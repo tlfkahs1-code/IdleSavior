@@ -1,0 +1,1 @@
+제공된 3장 RGBA 시트를 4열×5행으로 등록, 원본 보존. 1~4단 나이트 / 5~7단 가디언 / 8~9단 로열 가디언에 매핑. 각 20개 고유 프레임으로 idle/walk/dash/attack/skill/ultimate 구성. 별도 피격·사망 프레임이 없어 숙인 자세를 재사용하며 기존 위치/회전/투명도 반응으로 보완. Phaser native atlas와 Sprite Animation, UI 초상화도 교체. 전투·장비·성장 수치는 변경하지 않음.

@@ -1,0 +1,20 @@
+/* UI tokens. Scope this class to the existing .game-window. No external fonts. */
+.premium-ui {
+  --font-ui: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", system-ui, sans-serif;
+  --ink: #202c35; --muted: #5e6a70; --subtle: #747d80;
+  --paper: #f3f1e9; --surface: #fffef9; --surface-soft: #eae9e1;
+  --navy: #152932; --navy-deep: #101d25; --hud: #132733f2;
+  --gold: #806536; --gold-light: #e5d1a5; --gold-fill: #d8c193;
+  --line: #d7d9d0; --line-dark: #ffffff22;
+  --positive: #287260; --negative: #a8423f; --focus: #246b98;
+  --rare: #4468a0; --epic: #786197; --legendary: #946a31;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px;
+  --text-xs: 12px; --text-sm: 13px; --text-base: 14px; --text-lg: 16px;
+  --text-title: 24px; --text-display: clamp(30px, 4vw, 48px);
+  --radius-sm: 6px; --radius: 12px; --radius-lg: 20px;
+  --shadow: 0 12px 36px #14273112; --touch: 44px;
+  --z-hud: 2; --z-nav: 5;
+  color: var(--ink); font: 400 var(--text-base)/1.55 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}

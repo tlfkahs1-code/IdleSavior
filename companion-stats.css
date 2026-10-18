@@ -1,0 +1,25 @@
+/* Existing native dialog and management theme, with readable engine values. */
+.game-window #companions-view .companion-stats-open{align-self:flex-start;min-height:44px;padding:8px 12px;margin:2px 0 4px;border:1px solid #ffffff30;border-radius:5px;background:transparent;color:#efdbb2;box-shadow:none;font-family:var(--font-ui,"SUIT Variable","Malgun Gothic",sans-serif);font-size:12px}
+.game-window #companions-view .companion-stats-open:hover{background:#ffffff0b;border-color:#d7c29973}
+body.illustration-game dialog.companion-stats-dialog,dialog.companion-stats-dialog{width:min(860px,calc(100vw - 32px));max-width:calc(100vw - 32px);max-height:calc(100dvh - 40px);box-sizing:border-box;padding:20px 24px;border:1px solid #ffffff30;border-radius:8px;background:#0d1926f5;color:#f1eee7;font-family:var(--font-ui,"SUIT Variable","Malgun Gothic",sans-serif);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#ffffff35 transparent}
+.companion-stats-dialog::backdrop{background:#030810b8}
+.companion-stats-dialog h2{font-size:22px;line-height:1.35;font-weight:600;letter-spacing:-.025em;margin:0 40px 6px 0;color:#efdbb2}
+.companion-detail-subtitle{font-size:12px;line-height:1.6;color:#b9c0ba;margin:0 0 18px}
+.companion-detail-content>section{padding:14px 0;border-top:1px solid #ffffff20}
+.companion-detail-content h3{font-size:14px;font-weight:600;margin:0 0 10px;color:#ded3bc}
+.companion-detail-current p{font-size:12px;line-height:1.7;color:#c0c4c0;margin:3px 0}
+.companion-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;margin:0}
+.companion-detail-grid>div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 0;min-width:0;border-bottom:1px solid #ffffff12}
+.companion-detail-grid dt{font-size:12px;line-height:1.5;color:#bcc4bd;overflow-wrap:anywhere}
+.companion-detail-grid dd{font-size:13px;font-variant-numeric:tabular-nums;line-height:1.5;color:#f1eee7;margin:0;text-align:right;overflow-wrap:anywhere}
+.companion-detail-note{font-size:11px;line-height:1.7;color:#a9b6ac;margin:12px 0 0}
+.companion-detail-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.companion-detail-list article{min-width:0;padding:10px 12px;border:1px solid #ffffff1a;border-radius:5px;background:#ffffff04}
+.companion-detail-list article b{display:block;font-size:12px;line-height:1.5;font-weight:500;color:#ded3bc}
+.companion-detail-list article b>span{font-size:10px;color:#bfd0b9;margin-left:5px}
+.companion-detail-list article small{display:block;font-size:11px;line-height:1.7;color:#bac4bb;margin-top:4px}
+.companion-detail-list article p{font-size:11px;line-height:1.7;color:#aebbb0;margin:5px 0 0}
+.companion-detail-list article.detail-locked{opacity:.65}.companion-detail-empty{font-size:12px;color:#aebbb0;margin:2px 0}
+.companion-stats-dialog .dialog-actions{margin-top:14px;padding-top:12px;border-top:1px solid #ffffff20;justify-content:flex-end}
+.companion-stats-dialog .dialog-actions button{min-height:44px;min-width:92px;padding:8px 16px;background:transparent;border:1px solid #ffffff30;border-radius:5px;color:#efdbb2;font-size:12px;box-shadow:none}
+@media(max-width:600px){body.illustration-game dialog.companion-stats-dialog,dialog.companion-stats-dialog{width:calc(100vw - 20px);max-width:calc(100vw - 20px);max-height:calc(100dvh - 20px);padding:16px}.companion-stats-dialog h2{font-size:19px}.companion-detail-grid,.companion-detail-list{grid-template-columns:1fr}.companion-detail-subtitle{font-size:11px}.companion-detail-grid>div{padding:7px 0}}

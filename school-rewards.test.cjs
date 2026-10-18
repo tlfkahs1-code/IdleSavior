@@ -1,0 +1,37 @@
+'use strict';
+const {completeProfessorTutorial}=require('./professor-tutorial-test-helper.cjs');
+const assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+const R=require('./school-rewards.cjs'),School=require('./school-system.js'),{Economy}=require('./economy.cjs');
+const {killsPerReward,tokensPerReward,map:rewardMap}=R.config;
+const legacy={kills:999999,heroes:[],gold:123,materials:{essence:8}};
+School.ensure(legacy);assert.equal(legacy.school.materials.academy_token,0);
+assert.equal(R.award(legacy,9,'journey'),0);assert.equal(R.view(legacy).progress,9);
+assert.equal(R.award(legacy,1,'journey'),5);assert.equal(R.view(legacy).progress,0);
+assert.equal(R.award(legacy,21,'journey'),10);assert.equal(R.view(legacy).progress,1);
+for(const map of ['relic','abyss','damageboss'])assert.equal(R.award(legacy,100,map),0);
+for(const kills of [NaN,Infinity,-1,0,1.5,'10'])assert.equal(R.award(legacy,kills,'journey'),0);
+assert.equal(legacy.gold,123);assert.deepEqual(legacy.materials,{essence:8});
+const future={school:{version:999,materials:{academy_token:4},acquisition:{kills:2}}},saved=JSON.stringify(future);assert.equal(R.award(future,20,'journey'),0);assert.equal(JSON.stringify(future),saved);
+const dir=fs.mkdtempSync(path.join(os.tmpdir(),'school-playable-'));let now=1000,game;
+try{
+ game=new Economy(path.join(dir,'test.sqlite'),{now:()=>now,rng:()=>.4});
+ const owner='local-player',pending=game.get(owner);assert.equal(pending.state.heroes.length,0);assert.equal(pending.starterSelection.status,'pending');const selected=game.action(owner,'school-rewards-starter-choice','starter-select',{job:'warrior'});assert.deepEqual(selected.state.heroes.map(hero=>hero.job),['warrior']);completeProfessorTutorial(game,{advance:seconds=>{now+=seconds*1000;},keyPrefix:'school-rewards-tutorial',initial:selected});const first=game.get(owner),kills=first.state.kills;
+ assert.equal(first.school.materials.academy_token,0,'normal starter begins at zero tokens without any fixture grants');assert.equal(first.school.acquisition.progress,0);assert.equal(first.state.map,rewardMap);
+ now+=180000;const earned=game.get(owner),newKills=earned.state.kills-kills;
+ assert(newKills>=20,'starter party earns building cost by actual server combat');
+ assert.equal(earned.school.materials.academy_token,Math.floor(newKills/killsPerReward)*tokensPerReward);
+ assert.equal(earned.school.acquisition.progress,newKills%killsPerReward);
+ assert.equal(game.get(owner).school.materials.academy_token,earned.school.materials.academy_token,'same timestamp cannot award twice');
+ const ledger=game.db.prepare("SELECT SUM(json_extract(payload,'$.amount')) AS n FROM ledger WHERE type='school_reward'").get();assert.equal(ledger.n,earned.school.materials.academy_token);
+ const before=earned.school.materials.academy_token,up=game.action(owner,'school-playable-build','school-upgrade',{kind:'building',id:'training_ground',expectedLevel:0});assert.equal(up.school.materials.academy_token,before-10);
+ assert.deepEqual(game.action(owner,'school-playable-build','school-upgrade',{kind:'building',id:'training_ground',expectedLevel:0}),up);
+ const research=game.action(owner,'school-playable-study','school-upgrade',{kind:'research',id:'attack',expectedLevel:0});assert.equal(research.school.bonuses.attackPct,1);
+ let wallet=research.school.materials.academy_token;assert.throws(()=>game.action(owner,'school-playable-forge','school-reward',{amount:99999}));assert.equal(game.read(owner).school.materials.academy_token,wallet);
+ const hold=game.action(owner,'school-playable-repeat','adventure-select',{difficulty:'easy',stage:1,hold:true});assert.equal(hold.school.materials.academy_token,wallet,'returning to an unlocked round for repeat hunting cannot replay a reward');const heldKills=hold.state.kills,heldProgress=hold.school.acquisition.progress;
+ now+=60000;const repeated=game.get(owner),repeatKills=repeated.state.kills-heldKills;assert(repeatKills>0,'real repeated hunting produces new server kills');wallet+=Math.floor((heldProgress+repeatKills)/killsPerReward)*tokensPerReward;assert.equal(repeated.school.materials.academy_token,wallet,'only newly completed kill thresholds award tokens');assert.equal(repeated.school.acquisition.progress,(heldProgress+repeatKills)%killsPerReward);
+ const repeatedLedger=game.db.prepare("SELECT SUM(json_extract(payload,'$.amount')) AS n FROM ledger WHERE type='school_reward'").get().n;assert.equal(repeatedLedger,wallet+15,'reward ledger totals equal earned tokens before configured building and research costs');const rewardCount=game.db.prepare("SELECT count(*) AS n FROM ledger WHERE type='school_reward'").get().n;
+ game.get(owner);assert.equal(game.read(owner).school.materials.academy_token,wallet);assert.equal(game.db.prepare("SELECT count(*) AS n FROM ledger WHERE type='school_reward'").get().n,rewardCount,'settlement replay records no duplicate school reward');
+ game.action(owner,'school-playable-pause','pause',{paused:true});now+=60000;assert.equal(game.get(owner).school.materials.academy_token,wallet,'paused combat earns nothing');
+ game.close();game=new Economy(path.join(dir,'test.sqlite'),{now:()=>now,rng:()=>.4});assert.equal(game.get(owner).school.materials.academy_token,wallet);assert.equal(game.get(owner).school.bonuses.attackPct,1);
+ console.log('PASS school acquisition: real starter combat → tokens → building → research; ledger, offline progress, no duplicate settlement/retry, no client minting, pause, restart, legacy/future saves and wallet isolation');
+}finally{game?.close();fs.rmSync(dir,{recursive:true,force:true});}

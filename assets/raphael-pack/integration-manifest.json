@@ -1,0 +1,969 @@
+{
+  "source_archive": "Raphael_Tier10_24motions_268frames.zip",
+  "runtime_character_frames": 268,
+  "motions": 24,
+  "source_files": [
+    {
+      "path": "animation_data/raphael.json",
+      "bytes": 122723,
+      "sha256": "6e93fbccaaa8a698cad5793be48895ddc1302071e7c2f23dd5a2b9ef94bab875"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6431,
+      "sha256": "34a372ae7c276132f16274f712903fbfa591b80ff4b1e8ca7d1baae5c727f92e"
+    },
+    {
+      "path": "integration/INSTALL.md",
+      "bytes": 5622,
+      "sha256": "14df753f4e8c29ba5ab3f7cfccf26b75ebebd4ef693464cc8c8b36b40acfdc57"
+    },
+    {
+      "path": "Character/spritesheets/idle.png",
+      "bytes": 548089,
+      "sha256": "5bd18e605a59fbf81e2f058cc1bee87a3ebcd10e819d116aed6b76f37d3d8de8"
+    },
+    {
+      "path": "Character/effects/spritesheets/idle_back.png",
+      "bytes": 53089,
+      "sha256": "40bdf0fefe7d5bfa8a9f4737604150429cd8ba6f6a562bf97ebcbefd90648ab9"
+    },
+    {
+      "path": "Character/effects/spritesheets/idle_front.png",
+      "bytes": 3158,
+      "sha256": "7c7ea7cc9dc343cf2fcf55f80d8e57f38fd63659ea0742ba08a72da8989ecc03"
+    },
+    {
+      "path": "Character/spritesheets/walk.png",
+      "bytes": 748507,
+      "sha256": "e70547642dae1ffc0e2e5149542c16ea01028eeff52ddccd14bdf73e4dfc00ca"
+    },
+    {
+      "path": "Character/effects/spritesheets/walk_back.png",
+      "bytes": 72903,
+      "sha256": "b2f9fe025d4cc26496dc054ccc05546f33151b28cb30e1009c8637334eedade4"
+    },
+    {
+      "path": "Character/effects/spritesheets/walk_front.png",
+      "bytes": 4778,
+      "sha256": "5ded27fbac4eb8461c4e0c05e0e36446f6a7589db8176e24fe300b498bfd47cc"
+    },
+    {
+      "path": "Character/spritesheets/run.png",
+      "bytes": 722615,
+      "sha256": "d159d7cf4df676bc19de02e817497db1b64bb1ce66ade31a0dbb81daf24329b2"
+    },
+    {
+      "path": "Character/effects/spritesheets/run_back.png",
+      "bytes": 72903,
+      "sha256": "b2f9fe025d4cc26496dc054ccc05546f33151b28cb30e1009c8637334eedade4"
+    },
+    {
+      "path": "Character/effects/spritesheets/run_front.png",
+      "bytes": 5401,
+      "sha256": "833d2e0b2634863f2f26c8b647c7841d79a89edb72cf99c8671b79628326abaa"
+    },
+    {
+      "path": "Character/spritesheets/attack.png",
+      "bytes": 651484,
+      "sha256": "649f97a27aa90591ac31244ee4d829f33197283b43436b4fc921b7a8b4013d9b"
+    },
+    {
+      "path": "Character/effects/spritesheets/attack_back.png",
+      "bytes": 120725,
+      "sha256": "2eb9930b3815421fe44083e676dc3dcca808c8626e4351562908782ab5418ee4"
+    },
+    {
+      "path": "Character/effects/spritesheets/attack_front.png",
+      "bytes": 21378,
+      "sha256": "ff2c1b03bb96b6bc6602c63207a58bcb48597cd446f116fbf58a73bba3373095"
+    },
+    {
+      "path": "Character/spritesheets/hurt.png",
+      "bytes": 378552,
+      "sha256": "794fb71932f4e4f98c8d8efc924dbd76999f065a2c5a90c6d739cd0debb7053d"
+    },
+    {
+      "path": "Character/effects/spritesheets/hurt_back.png",
+      "bytes": 54485,
+      "sha256": "2ebd8ab8fe7a9ed09cdcc1dbdecda51dd33dedfaf073aa3f2ddb6aaf048d403b"
+    },
+    {
+      "path": "Character/effects/spritesheets/hurt_front.png",
+      "bytes": 3318,
+      "sha256": "242d14433cd1c25bca4500cc627a70b161c3c6b40bb492dbcc00f8654cedd8e9"
+    },
+    {
+      "path": "Character/spritesheets/death.png",
+      "bytes": 522000,
+      "sha256": "b009e885330135cf0d44a72fc0e3d88e104886cd0737364bc1ef1be1205f7f3a"
+    },
+    {
+      "path": "Character/effects/spritesheets/death_back.png",
+      "bytes": 53148,
+      "sha256": "252876750181db43aa5640fba34b38b88b41e9a61687fa35b2155e6322cb1f79"
+    },
+    {
+      "path": "Character/effects/spritesheets/death_front.png",
+      "bytes": 4359,
+      "sha256": "b3979546a2003406d8da2b70b3499629132e528fbd912bfed6e2449562fbc47f"
+    },
+    {
+      "path": "Character/spritesheets/victory.png",
+      "bytes": 510208,
+      "sha256": "a794a948a8909fb1bdcee1a784fd4ae72f45bbefa26dc57eedd0a035dca143bd"
+    },
+    {
+      "path": "Character/effects/spritesheets/victory_back.png",
+      "bytes": 72216,
+      "sha256": "374e9f2f5efcc96ef598def7711f9c83d97867cdc53fc9e9a1a6f2249e836cce"
+    },
+    {
+      "path": "Character/effects/spritesheets/victory_front.png",
+      "bytes": 4462,
+      "sha256": "a65a1f41d063af18732e12c6961ebf31d1625b3415d9d234525fabbe9d898410"
+    },
+    {
+      "path": "Character/spritesheets/skill_lance.png",
+      "bytes": 878099,
+      "sha256": "f44f784a6de1898637a45173ee7f684abf56fdd09697aece099a641f85327ad5"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_lance_back.png",
+      "bytes": 124889,
+      "sha256": "ff8b3f82c22693e85197f5252403d7742e506f001c856837fa9566a1d04ca181"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_lance_front.png",
+      "bytes": 10350,
+      "sha256": "4caed866d8018562e464381346194fe21bf7e9e1c5c22bfcc4cf52bc8d253c11"
+    },
+    {
+      "path": "Character/spritesheets/skill_aegis.png",
+      "bytes": 746720,
+      "sha256": "f268be941741e375902513813653e7cd1da4cac68b5f33f10612ea8b2233a273"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_aegis_back.png",
+      "bytes": 120725,
+      "sha256": "2eb9930b3815421fe44083e676dc3dcca808c8626e4351562908782ab5418ee4"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_aegis_front.png",
+      "bytes": 38379,
+      "sha256": "e6362d89bd56c2dd2bc6c2dbc4d777cba80f1b91838f8b4446a545eceed64ddd"
+    },
+    {
+      "path": "Character/spritesheets/skill_heal.png",
+      "bytes": 870606,
+      "sha256": "df79edf6fce3c95f93a734fd9aed4ec5474c8fe151865c1b38ab2f74a26b5fe7"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_heal_back.png",
+      "bytes": 140120,
+      "sha256": "645ed45c7435658ec0a88246765b75e3469332bb00c69c1326e02f698d7a8da0"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_heal_front.png",
+      "bytes": 18218,
+      "sha256": "fef47c897f8b6034deaede634a96d530a29cb0702b8892081d17e5bcaf871348"
+    },
+    {
+      "path": "Character/spritesheets/skill_sanctuary.png",
+      "bytes": 742784,
+      "sha256": "711ed45b3e2e6ea65892fb9e4198658c5eefd281cd7e4c17aef04dd673c1da0a"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_sanctuary_back.png",
+      "bytes": 168935,
+      "sha256": "478048f5383f4f2d5701f48502afa88243cdb8aad9d6de0db43ade3877d118f4"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_sanctuary_front.png",
+      "bytes": 18626,
+      "sha256": "ab116a221d4fb729a7282c97d069912303524d0d07f79600457e0cd65bdc2b77"
+    },
+    {
+      "path": "Character/spritesheets/ultimate_dawn.png",
+      "bytes": 1051453,
+      "sha256": "c06b286f76a54c53ed8e04920aab4e22ec7b8b3267928aa1c44084d31c13abab"
+    },
+    {
+      "path": "Character/effects/spritesheets/ultimate_dawn_back.png",
+      "bytes": 279281,
+      "sha256": "694550b95095d2a93eaf761ea731b20a6d4bcea893c4614ed05abec6e00b2b5f"
+    },
+    {
+      "path": "Character/effects/spritesheets/ultimate_dawn_front.png",
+      "bytes": 24456,
+      "sha256": "bf151335a6e08aef8f7d67350889d242b0f5929954985a340cb447474dc209d6"
+    },
+    {
+      "path": "Character/spritesheets/combat_idle.png",
+      "bytes": 471530,
+      "sha256": "3542e86fe0760f3b8614c4201734a7c464695e72fdf808349300fbfff85c61b0"
+    },
+    {
+      "path": "Character/effects/spritesheets/combat_idle_back.png",
+      "bytes": 53089,
+      "sha256": "40bdf0fefe7d5bfa8a9f4737604150429cd8ba6f6a562bf97ebcbefd90648ab9"
+    },
+    {
+      "path": "Character/effects/spritesheets/combat_idle_front.png",
+      "bytes": 3250,
+      "sha256": "8c53a7f56b2fe26b7aca6eecbe92b6f702c5a0c48cbfc3875bf55f56b9476809"
+    },
+    {
+      "path": "Character/spritesheets/backward_walk.png",
+      "bytes": 848580,
+      "sha256": "4a03b9c16ef4dfa0c7ab9c8c13f9b5653264aeb5faf23b7e37243a50a7adeb5f"
+    },
+    {
+      "path": "Character/effects/spritesheets/backward_walk_back.png",
+      "bytes": 72903,
+      "sha256": "b2f9fe025d4cc26496dc054ccc05546f33151b28cb30e1009c8637334eedade4"
+    },
+    {
+      "path": "Character/effects/spritesheets/backward_walk_front.png",
+      "bytes": 4981,
+      "sha256": "03501ee50e82af1bc0831569342c885d357cd5e0d198c436f9d064d7a5de832b"
+    },
+    {
+      "path": "Character/spritesheets/sprint.png",
+      "bytes": 718663,
+      "sha256": "1c9e04ae2bf6612caa2b04cc52d061135b1762aa46db49f1aa5ca5005a0e0d85"
+    },
+    {
+      "path": "Character/effects/spritesheets/sprint_back.png",
+      "bytes": 72903,
+      "sha256": "b2f9fe025d4cc26496dc054ccc05546f33151b28cb30e1009c8637334eedade4"
+    },
+    {
+      "path": "Character/effects/spritesheets/sprint_front.png",
+      "bytes": 5596,
+      "sha256": "770b3238107d3707b4f60c1baa1b66e5a59c4b00e5bc8260a5d340ac90451543"
+    },
+    {
+      "path": "Character/spritesheets/combo.png",
+      "bytes": 719056,
+      "sha256": "c5f2e1e0b0e6df5c40218baa96f34ece669eb431cf96cb7548e2adfe3433840d"
+    },
+    {
+      "path": "Character/effects/spritesheets/combo_back.png",
+      "bytes": 136038,
+      "sha256": "242a57955dd2bde7e375b69d618cf3e637d26b9b59bdbdb9c20bcfb70301f2b3"
+    },
+    {
+      "path": "Character/effects/spritesheets/combo_front.png",
+      "bytes": 36397,
+      "sha256": "f607184b43a4efbae44ba51de812c10cd3ed61682d739908428e0205abbe4af5"
+    },
+    {
+      "path": "Character/spritesheets/heavy_hurt.png",
+      "bytes": 383758,
+      "sha256": "885d64912ff86efc2150504ddf39e6a321cd2e516fa6436e5920298e68788d81"
+    },
+    {
+      "path": "Character/effects/spritesheets/heavy_hurt_back.png",
+      "bytes": 54485,
+      "sha256": "2ebd8ab8fe7a9ed09cdcc1dbdecda51dd33dedfaf073aa3f2ddb6aaf048d403b"
+    },
+    {
+      "path": "Character/effects/spritesheets/heavy_hurt_front.png",
+      "bytes": 3257,
+      "sha256": "ce468b5ed50a9cdda7d56dc3ced5e67649c8cd6cd1ff227f1ab4b55c07ec65cd"
+    },
+    {
+      "path": "Character/spritesheets/stun.png",
+      "bytes": 689519,
+      "sha256": "0e6709d2a1865876f066bca9f677821e3ea4cb0d5a3b05d9d44daa437009cc86"
+    },
+    {
+      "path": "Character/effects/spritesheets/stun_back.png",
+      "bytes": 53148,
+      "sha256": "252876750181db43aa5640fba34b38b88b41e9a61687fa35b2155e6322cb1f79"
+    },
+    {
+      "path": "Character/effects/spritesheets/stun_front.png",
+      "bytes": 4124,
+      "sha256": "a0f8599ea8905d16f9eccbb1267b776963e64d581b279476603ba8bac4306bed"
+    },
+    {
+      "path": "Character/spritesheets/ceremony.png",
+      "bytes": 471541,
+      "sha256": "88b0abc5b5d62088e443e1c60a736a3ba15a8ca3a502841367d6a7af2be8c196"
+    },
+    {
+      "path": "Character/effects/spritesheets/ceremony_back.png",
+      "bytes": 72216,
+      "sha256": "374e9f2f5efcc96ef598def7711f9c83d97867cdc53fc9e9a1a6f2249e836cce"
+    },
+    {
+      "path": "Character/effects/spritesheets/ceremony_front.png",
+      "bytes": 4605,
+      "sha256": "a19fcda2481d9d44e1eadfee43bd4c94f0962d2ad4f8ab84997659531c2c4eb4"
+    },
+    {
+      "path": "Character/spritesheets/skill_judgment.png",
+      "bytes": 683135,
+      "sha256": "4d096a3dac988bee6e56c89f319b4ccde83dbfbea647b26ca5f560d8e491d959"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_judgment_back.png",
+      "bytes": 130563,
+      "sha256": "437eb35d54bf95fae6897af853790ad9d10a7b6193e70ce818b507e367610720"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_judgment_front.png",
+      "bytes": 25166,
+      "sha256": "1db633ee0140973432e465cb06c041ef1118cf828eeb077097505caef482e62b"
+    },
+    {
+      "path": "Character/spritesheets/skill_reflect.png",
+      "bytes": 660957,
+      "sha256": "a5f9fd24a35058b9319710059e87bea7048b9a812dd12e736097bef8f01cca52"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_reflect_back.png",
+      "bytes": 126263,
+      "sha256": "acb2f7270b42d6f2aa17cc68dc03e704a12e626fda0e7d670a99363ddd2302e5"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_reflect_front.png",
+      "bytes": 31460,
+      "sha256": "6c8705333c0049420514bd855874f6873bb17cce2df1e1d1017957836e12254e"
+    },
+    {
+      "path": "Character/spritesheets/skill_haste.png",
+      "bytes": 783175,
+      "sha256": "d9d23cbcc73a80a8a3b608c03ad24551afb2b4362953854872b36acb15c73e5e"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_haste_back.png",
+      "bytes": 135073,
+      "sha256": "a753500fffd4ec281c9254d52363ac3a72ed38d67a5ba8160d37f8d749c95a89"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_haste_front.png",
+      "bytes": 18050,
+      "sha256": "ffee0286f40f32ea7a09e12680abe1b7977da3889aa0312f3763781f846bf205"
+    },
+    {
+      "path": "Character/spritesheets/skill_bind.png",
+      "bytes": 571343,
+      "sha256": "7e738e94e2fde3ccffc17ba66e2ab50453eee8c7c1dea65b0d197f5c3a70b839"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_bind_back.png",
+      "bytes": 150577,
+      "sha256": "5237fed12cc07a05a24d92e62ef7d212920e938e65c48b35466c8be4349179c4"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_bind_front.png",
+      "bytes": 31041,
+      "sha256": "922fc350cf7f6563ad91f1c0a8daf6c4ccda264667f4ac17553f32b18589ae9f"
+    },
+    {
+      "path": "Character/spritesheets/ultimate_seraph.png",
+      "bytes": 1020898,
+      "sha256": "630bdb2cb89f76902369d6ac7d3119bcf2bb36b7d075c9f5292b79dbc4159d08"
+    },
+    {
+      "path": "Character/effects/spritesheets/ultimate_seraph_back.png",
+      "bytes": 362170,
+      "sha256": "cd344215772bbc600db0df622c739b553f2a4dc5f22844b0dc263467c94fc38e"
+    },
+    {
+      "path": "Character/effects/spritesheets/ultimate_seraph_front.png",
+      "bytes": 24478,
+      "sha256": "7bb3f58f926e735e4f906cb7e75bca2143703aa9c93d958478ae6bf94b71d234"
+    }
+  ],
+  "verified_png_sheets": [
+    {
+      "path": "Character/spritesheets/idle.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/idle_back.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/idle_front.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/walk.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/walk_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/walk_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/run.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/run_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/run_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/attack.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/attack_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/attack_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/hurt.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/hurt_back.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/hurt_front.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/death.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/death_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/death_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/victory.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/victory_back.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/victory_front.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/skill_lance.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_lance_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_lance_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/skill_aegis.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_aegis_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_aegis_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/skill_heal.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_heal_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_heal_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/skill_sanctuary.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_sanctuary_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_sanctuary_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/ultimate_dawn.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/ultimate_dawn_back.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/ultimate_dawn_front.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/combat_idle.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/combat_idle_back.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/combat_idle_front.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/backward_walk.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/backward_walk_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/backward_walk_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/sprint.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/sprint_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/sprint_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/combo.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/combo_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/combo_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/heavy_hurt.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/heavy_hurt_back.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/heavy_hurt_front.png",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/stun.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/stun_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/stun_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/ceremony.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/ceremony_back.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/ceremony_front.png",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/skill_judgment.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_judgment_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_judgment_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/skill_reflect.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_reflect_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_reflect_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/skill_haste.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_haste_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_haste_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/skill_bind.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_bind_back.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/skill_bind_front.png",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/spritesheets/ultimate_seraph.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/ultimate_seraph_back.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Character/effects/spritesheets/ultimate_seraph_front.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    }
+  ],
+  "generated_atlases": 72,
+  "source_code_executed": false,
+  "omitted": [
+    "individual frames",
+    "authoring",
+    "preview",
+    "tools",
+    "source integration player"
+  ]
+}

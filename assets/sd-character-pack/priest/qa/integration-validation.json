@@ -1,0 +1,732 @@
+{
+  "archive": "Priest_SD_Animation_Pack.zip",
+  "archiveSha256": "845f4f41a88abc8d62cced4b62b88114f009d4e041a39d19cbbffe809aea8968",
+  "archiveMembers": 768,
+  "crc": "all members verified",
+  "motions": 24,
+  "characterFrames": 268,
+  "sheets": [
+    {
+      "clip": "idle",
+      "layer": "body",
+      "sheet": "Character/spritesheets/idle.png",
+      "sha256": "f515a690e9201ebe98e1d28988d4a51a863ca6ebc2859cc4644a53b2c9ca9ec5",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "walk",
+      "layer": "body",
+      "sheet": "Character/spritesheets/walk.png",
+      "sha256": "a2fab5a11b43beed58547748779b0fd2f0228de08dc8c3cf5397f76e26f12b0d",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "run",
+      "layer": "body",
+      "sheet": "Character/spritesheets/run.png",
+      "sha256": "96c5872f7ee6288b468e0cd3634e9bc12441f3cb2e3a6b48dc40518b60df14a4",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "attack",
+      "layer": "body",
+      "sheet": "Character/spritesheets/attack.png",
+      "sha256": "ebbfae63ac9a87801a093f50d8ab41f8c25841332e12cb560632da2ad9e77f4e",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "attack",
+      "layer": "back",
+      "sheet": "Character/effects/attack/back_sheet.png",
+      "sha256": "f3ecc01bb01a798dd22e3c51f0a91902e470bfccc475dbaa2be038a7c2d371f7",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "attack",
+      "layer": "front",
+      "sheet": "Character/effects/attack/front_sheet.png",
+      "sha256": "14f9a5c4216e1e80f946656701bb62f50a8d90210852ea0e4d7707ca37b31958",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        250
+      ]
+    },
+    {
+      "clip": "hit",
+      "layer": "body",
+      "sheet": "Character/spritesheets/hit.png",
+      "sha256": "3e4865110a6b09f708b775284cc538732b11472144f52916200d693b0bca9dde",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "death",
+      "layer": "body",
+      "sheet": "Character/spritesheets/death.png",
+      "sha256": "e817a4b524e6adc32fde3c14a4b460cb4264a43a6ef8918655e5a1c40f88d927",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "victory",
+      "layer": "body",
+      "sheet": "Character/spritesheets/victory.png",
+      "sha256": "57f53f58f494bbe0b5eac3c3a47f49048e734235be1d8e519feea2506ef711f3",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_holy_bolt",
+      "layer": "body",
+      "sheet": "Character/spritesheets/skill_holy_bolt.png",
+      "sha256": "c6fd1fe0394e50f6e966152c3a992da738be1a9541a575637d9e67758bf559cf",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_holy_bolt",
+      "layer": "back",
+      "sheet": "Character/effects/skill_holy_bolt/back_sheet.png",
+      "sha256": "f3ecc01bb01a798dd22e3c51f0a91902e470bfccc475dbaa2be038a7c2d371f7",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_holy_bolt",
+      "layer": "front",
+      "sheet": "Character/effects/skill_holy_bolt/front_sheet.png",
+      "sha256": "bc9007175789ffe27fed538e2bc9a1b629b6f245e85eba784e04452dc4e9032b",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        252
+      ]
+    },
+    {
+      "clip": "skill_radiant_judgment",
+      "layer": "body",
+      "sheet": "Character/spritesheets/skill_radiant_judgment.png",
+      "sha256": "c3a0e2238f4c4ebac9086752307b119f7cc09bebf1840f8188944a7a6c10222b",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_radiant_judgment",
+      "layer": "back",
+      "sheet": "Character/effects/skill_radiant_judgment/back_sheet.png",
+      "sha256": "c2f6e961fa768627b016655e2ab78a12ca6544f8b12c92cb330d6a71165dc1b3",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_radiant_judgment",
+      "layer": "front",
+      "sheet": "Character/effects/skill_radiant_judgment/front_sheet.png",
+      "sha256": "d156a3aaead32cb18b911fbafb74336e43a434764becb066c9722f7e384302ae",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        250
+      ]
+    },
+    {
+      "clip": "skill_sanctuary",
+      "layer": "body",
+      "sheet": "Character/spritesheets/skill_sanctuary.png",
+      "sha256": "680124282f5c998e6aa9d0b89da5e1ac05ef7823bb18f520d443bd1a44ef4ecb",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_sanctuary",
+      "layer": "back",
+      "sheet": "Character/effects/skill_sanctuary/back_sheet.png",
+      "sha256": "f172ff1a41cd069f8292a69fb224b2856c138612cd5ec75fba12f0ed46ad02a8",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        253
+      ]
+    },
+    {
+      "clip": "skill_sanctuary",
+      "layer": "front",
+      "sheet": "Character/effects/skill_sanctuary/front_sheet.png",
+      "sha256": "91e77953aac02b36c86682674829aca4513b7b9daa7b4898ade2d60720605ffe",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        253
+      ]
+    },
+    {
+      "clip": "skill_grace_heal",
+      "layer": "body",
+      "sheet": "Character/spritesheets/skill_grace_heal.png",
+      "sha256": "0e242360ce1ae07897ff2fd1c36c95bc2ded03f39cd3e53f1c0ee291b664915c",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_grace_heal",
+      "layer": "back",
+      "sheet": "Character/effects/skill_grace_heal/back_sheet.png",
+      "sha256": "931698cd60557e1eef1ad1b92824506e9c1f65868f9f7383c412c5db06bd5a5b",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_grace_heal",
+      "layer": "front",
+      "sheet": "Character/effects/skill_grace_heal/front_sheet.png",
+      "sha256": "0c819983006d4c7a7493d5064d716f7b81488b5d822f18309ed4ec6711852569",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        247
+      ]
+    },
+    {
+      "clip": "ultimate_divine_dawn",
+      "layer": "body",
+      "sheet": "Character/spritesheets/ultimate_divine_dawn.png",
+      "sha256": "e2e7e6aed55a27f33266d2931f7004eee0b42cf4ba401cd448fc0cdc8086e4ee",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "ultimate_divine_dawn",
+      "layer": "back",
+      "sheet": "Character/effects/ultimate_divine_dawn/back_sheet.png",
+      "sha256": "a4ec3117b5062537e98a16d868e65291e40a887c2616c47f8543679526603acd",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "ultimate_divine_dawn",
+      "layer": "front",
+      "sheet": "Character/effects/ultimate_divine_dawn/front_sheet.png",
+      "sha256": "f9d5b85a261509597fcfa7dd08c562200b574ab7dcaf6c60da5d90d551e515b3",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        250
+      ]
+    },
+    {
+      "clip": "battle_idle",
+      "layer": "body",
+      "sheet": "Character/spritesheets/battle_idle.png",
+      "sha256": "339db5656836c30b5cd997d1a127861531e453defeb38700177d030d868d0bd7",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "back_walk",
+      "layer": "body",
+      "sheet": "Character/spritesheets/back_walk.png",
+      "sha256": "9b070f512647eab9f06032a4318bbac89b2ae71797b59de7bcde27e704b6d98f",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "sprint",
+      "layer": "body",
+      "sheet": "Character/spritesheets/sprint.png",
+      "sha256": "1e50ff05c561160b6d36d33abf5087c15aeda19d4c7645ed3df21fd22524528d",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "combo_attack",
+      "layer": "body",
+      "sheet": "Character/spritesheets/combo_attack.png",
+      "sha256": "76c2b4c32ad8e445679c8dfe4dc06815619d05084af47f383171058fe70306cd",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "combo_attack",
+      "layer": "back",
+      "sheet": "Character/effects/combo_attack/back_sheet.png",
+      "sha256": "7d6803cfb148b6e5a4a6ef6aae4c21fc3c337757ed6467324043881a38fd046f",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "combo_attack",
+      "layer": "front",
+      "sheet": "Character/effects/combo_attack/front_sheet.png",
+      "sha256": "8d8fae656c50dbc7ebf0e7a9d8a3bf30af205754702a843ba876fc768c027413",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        250
+      ]
+    },
+    {
+      "clip": "heavy_hit",
+      "layer": "body",
+      "sheet": "Character/spritesheets/heavy_hit.png",
+      "sha256": "dcea45837509459dd46e8b82e84ddc8235d9155bb86eaef3bf568e453df7d2e5",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "knockdown",
+      "layer": "body",
+      "sheet": "Character/spritesheets/knockdown.png",
+      "sha256": "57bacfd9b5b953c4440b6e34129c8a5d6f0a603c2afeed116cbfb68879a9a9cf",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "victory_celebration",
+      "layer": "body",
+      "sheet": "Character/spritesheets/victory_celebration.png",
+      "sha256": "33b2d9431d899d877ba6d1ed8aac3f99bcdf0a1569b0ade7f678919e1d194c71",
+      "size": [
+        1024,
+        512
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_purifying_wave",
+      "layer": "body",
+      "sheet": "Character/spritesheets/skill_purifying_wave.png",
+      "sha256": "8ec473f097867ccae8c148ea796d160e2ed1d02eae9d168e39a06b7f32825432",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_purifying_wave",
+      "layer": "back",
+      "sheet": "Character/effects/skill_purifying_wave/back_sheet.png",
+      "sha256": "c2f6e961fa768627b016655e2ab78a12ca6544f8b12c92cb330d6a71165dc1b3",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_purifying_wave",
+      "layer": "front",
+      "sheet": "Character/effects/skill_purifying_wave/front_sheet.png",
+      "sha256": "d2b6a7ef64c33b2488eefcc6d2828d822d7914cd10d4cbeac9a58726d4c69868",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        247
+      ]
+    },
+    {
+      "clip": "skill_life_blessing",
+      "layer": "body",
+      "sheet": "Character/spritesheets/skill_life_blessing.png",
+      "sha256": "0d94d0b508b3188f71bfa3471162fd277475e1881f03d5b0667b728a6d6aa7d2",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_life_blessing",
+      "layer": "back",
+      "sheet": "Character/effects/skill_life_blessing/back_sheet.png",
+      "sha256": "931698cd60557e1eef1ad1b92824506e9c1f65868f9f7383c412c5db06bd5a5b",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_life_blessing",
+      "layer": "front",
+      "sheet": "Character/effects/skill_life_blessing/front_sheet.png",
+      "sha256": "0c819983006d4c7a7493d5064d716f7b81488b5d822f18309ed4ec6711852569",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        247
+      ]
+    },
+    {
+      "clip": "skill_oath_aegis",
+      "layer": "body",
+      "sheet": "Character/spritesheets/skill_oath_aegis.png",
+      "sha256": "181845d96ab2c5047bd3a9ea6a1f00934f1d81ae91ac074bfdae9ec14befabea",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_oath_aegis",
+      "layer": "back",
+      "sheet": "Character/effects/skill_oath_aegis/back_sheet.png",
+      "sha256": "f172ff1a41cd069f8292a69fb224b2856c138612cd5ec75fba12f0ed46ad02a8",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        253
+      ]
+    },
+    {
+      "clip": "skill_oath_aegis",
+      "layer": "front",
+      "sheet": "Character/effects/skill_oath_aegis/front_sheet.png",
+      "sha256": "91e77953aac02b36c86682674829aca4513b7b9daa7b4898ade2d60720605ffe",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        253
+      ]
+    },
+    {
+      "clip": "skill_resurrection_prayer",
+      "layer": "body",
+      "sheet": "Character/spritesheets/skill_resurrection_prayer.png",
+      "sha256": "9b81c930c564f69f86ed5593f128de8d9af0b9f574fed3ea084e39951c942c9a",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_resurrection_prayer",
+      "layer": "back",
+      "sheet": "Character/effects/skill_resurrection_prayer/back_sheet.png",
+      "sha256": "3073f8ad1c2dda4b9fc90ee752ac49dd837c6899440e1ec0167e39c1d282ac50",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "skill_resurrection_prayer",
+      "layer": "front",
+      "sheet": "Character/effects/skill_resurrection_prayer/front_sheet.png",
+      "sha256": "60b54fd1ef75702e397c5c9515f0f8a2f76cbef8505d11612d3d8ec9d504fafe",
+      "size": [
+        1024,
+        768
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        247
+      ]
+    },
+    {
+      "clip": "ultimate_eternal_sanctuary",
+      "layer": "body",
+      "sheet": "Character/spritesheets/ultimate_eternal_sanctuary.png",
+      "sha256": "50b6f5116948124291b65dadef0712232ca12ed0f22ccf41b91dfe292df834e7",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "ultimate_eternal_sanctuary",
+      "layer": "back",
+      "sheet": "Character/effects/ultimate_eternal_sanctuary/back_sheet.png",
+      "sha256": "4022a91462c7f84cb3b8147d519c0978deb7c37333e098863066614349903e8b",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ]
+    },
+    {
+      "clip": "ultimate_eternal_sanctuary",
+      "layer": "front",
+      "sheet": "Character/effects/ultimate_eternal_sanctuary/front_sheet.png",
+      "sha256": "a2e5bd57f0da863567812c26d9f2b4356c35876600c8af7ba9ffcb8d1752ad48",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        250
+      ]
+    }
+  ],
+  "matchingSourceFrameCells": 572,
+  "bodyEdgeContactFrames": []
+}

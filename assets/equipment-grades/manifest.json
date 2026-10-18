@@ -1,0 +1,234 @@
+[
+  {
+    "id": "normal",
+    "name": "노말",
+    "color": "#9da7ad",
+    "plannedCount": 500,
+    "icons": [
+      {
+        "name": "건틀릿",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/normal-0.png"
+      },
+      {
+        "name": "메이스",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/normal-1.png"
+      },
+      {
+        "name": "지팡이",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/normal-2.png"
+      },
+      {
+        "name": "마도서",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/normal-3.png"
+      },
+      {
+        "name": "투구",
+        "slot": "helmet",
+        "file": "assets/equipment-grades/normal-4.png"
+      },
+      {
+        "name": "갑옷",
+        "slot": "armor",
+        "file": "assets/equipment-grades/normal-5.png"
+      },
+      {
+        "name": "장갑",
+        "slot": "gloves",
+        "file": "assets/equipment-grades/normal-6.png"
+      },
+      {
+        "name": "장화",
+        "slot": "boots",
+        "file": "assets/equipment-grades/normal-7.png"
+      },
+      {
+        "name": "목걸이",
+        "slot": "charm",
+        "file": "assets/equipment-grades/normal-8.png"
+      },
+      {
+        "name": "반지",
+        "slot": "ring",
+        "file": "assets/equipment-grades/normal-9.png"
+      }
+    ]
+  },
+  {
+    "id": "magic",
+    "name": "매직",
+    "color": "#4c91e8",
+    "plannedCount": 200,
+    "icons": [
+      {
+        "name": "건틀릿",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/magic-0.png"
+      },
+      {
+        "name": "메이스",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/magic-1.png"
+      },
+      {
+        "name": "지팡이",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/magic-2.png"
+      },
+      {
+        "name": "마도서",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/magic-3.png"
+      },
+      {
+        "name": "투구",
+        "slot": "helmet",
+        "file": "assets/equipment-grades/magic-4.png"
+      },
+      {
+        "name": "갑옷",
+        "slot": "armor",
+        "file": "assets/equipment-grades/magic-5.png"
+      },
+      {
+        "name": "장갑",
+        "slot": "gloves",
+        "file": "assets/equipment-grades/magic-6.png"
+      },
+      {
+        "name": "장화",
+        "slot": "boots",
+        "file": "assets/equipment-grades/magic-7.png"
+      },
+      {
+        "name": "목걸이",
+        "slot": "charm",
+        "file": "assets/equipment-grades/magic-8.png"
+      },
+      {
+        "name": "반지",
+        "slot": "ring",
+        "file": "assets/equipment-grades/magic-9.png"
+      }
+    ]
+  },
+  {
+    "id": "rare",
+    "name": "레어",
+    "color": "#dfb82e",
+    "plannedCount": 100,
+    "icons": [
+      {
+        "name": "건틀릿",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/rare-0.png"
+      },
+      {
+        "name": "메이스",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/rare-1.png"
+      },
+      {
+        "name": "지팡이",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/rare-2.png"
+      },
+      {
+        "name": "마도서",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/rare-3.png"
+      },
+      {
+        "name": "투구",
+        "slot": "helmet",
+        "file": "assets/equipment-grades/rare-4.png"
+      },
+      {
+        "name": "갑옷",
+        "slot": "armor",
+        "file": "assets/equipment-grades/rare-5.png"
+      },
+      {
+        "name": "장갑",
+        "slot": "gloves",
+        "file": "assets/equipment-grades/rare-6.png"
+      },
+      {
+        "name": "장화",
+        "slot": "boots",
+        "file": "assets/equipment-grades/rare-7.png"
+      },
+      {
+        "name": "목걸이",
+        "slot": "charm",
+        "file": "assets/equipment-grades/rare-8.png"
+      },
+      {
+        "name": "반지",
+        "slot": "ring",
+        "file": "assets/equipment-grades/rare-9.png"
+      }
+    ]
+  },
+  {
+    "id": "unique",
+    "name": "유니크",
+    "color": "#ed852e",
+    "plannedCount": 50,
+    "icons": [
+      {
+        "name": "건틀릿",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/unique-0.png"
+      },
+      {
+        "name": "메이스",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/unique-1.png"
+      },
+      {
+        "name": "지팡이",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/unique-2.png"
+      },
+      {
+        "name": "마도서",
+        "slot": "weapon",
+        "file": "assets/equipment-grades/unique-3.png"
+      },
+      {
+        "name": "투구",
+        "slot": "helmet",
+        "file": "assets/equipment-grades/unique-4.png"
+      },
+      {
+        "name": "갑옷",
+        "slot": "armor",
+        "file": "assets/equipment-grades/unique-5.png"
+      },
+      {
+        "name": "장갑",
+        "slot": "gloves",
+        "file": "assets/equipment-grades/unique-6.png"
+      },
+      {
+        "name": "장화",
+        "slot": "boots",
+        "file": "assets/equipment-grades/unique-7.png"
+      },
+      {
+        "name": "목걸이",
+        "slot": "charm",
+        "file": "assets/equipment-grades/unique-8.png"
+      },
+      {
+        "name": "반지",
+        "slot": "ring",
+        "file": "assets/equipment-grades/unique-9.png"
+      }
+    ]
+  }
+]

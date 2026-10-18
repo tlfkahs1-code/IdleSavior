@@ -1,0 +1,544 @@
+/* Management shares the lobby's single frame artwork. Load after lobby-seamless.css.
+   The existing renderers, selected companion, ten slots and native dialogs stay intact. */
+body.illustration-game .game-window.illustration-shell:not([data-screen=lobby]):not([data-screen=battle]),
+body.illustration-game #fantasy-menu,
+body.illustration-game dialog:not(#fantasy-menu) {
+  --font-ui: "SUIT Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --ink: #f1eee7;
+  --muted: #c0c4c0;
+  --subtle: #9ba59f;
+  --gold: #d7c299;
+  --gold-light: #efdbb2;
+  --line: #ffffff20;
+  --line-dark: #ffffff18;
+  --paper: transparent;
+  --surface: #0d1926a6;
+  --surface-soft: #0b17217d;
+  --positive: #bdd0b9;
+  --negative: #dfa7a0;
+  font-family: var(--font-ui);
+  color: var(--ink);
+}
+
+/* Reuse the identical cached art URL on the same frame pseudo-element; no
+   page-specific images, duplicated DOM or blur layers are needed. */
+body.illustration-game .game-window.illustration-shell:not([data-screen=lobby]):not([data-screen=battle]) {
+  position: relative;
+  isolation: isolate;
+  background: #0e1721;
+  border-color: #ffffff12;
+  box-shadow: 0 16px 50px #0005;
+}
+body.illustration-game .game-window.illustration-shell:not([data-screen=lobby]):not([data-screen=battle])::before,
+body.illustration-game .game-window.illustration-shell:not([data-screen=lobby]):not([data-screen=battle])::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+body.illustration-game .game-window.illustration-shell:not([data-screen=lobby]):not([data-screen=battle])::before {
+  z-index: -2;
+  background: url("assets/lobby/lobby-scene-v1.webp") 35% 44% / cover no-repeat;
+}
+body.illustration-game .game-window.illustration-shell:not([data-screen=lobby]):not([data-screen=battle])::after {
+  z-index: -1;
+  background: linear-gradient(90deg, #08121b99, #09131ca3 48%, #09131cd1),
+    linear-gradient(180deg, #07111c80, #07111c20 35%, #07111ca3);
+}
+body.illustration-game .game-window.illustration-shell:not([data-screen=battle]) :is(.game-top, .game-screen-bar, #game-content),
+body.illustration-game .game-window.illustration-shell:not([data-screen=battle]) > nav.bottom-navigation,
+body.illustration-game .game-window.illustration-shell #game-content > .page:not(#lobby-view):not(#battle-view) {
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+}
+body.illustration-game .game-window.illustration-shell #game-content {
+  scrollbar-color: #ffffff35 transparent;
+}
+body.illustration-game .game-window.illustration-shell #game-content > .page:not(#lobby-view):not(#battle-view) {
+  color: var(--ink);
+  padding: 24px 30px 30px;
+}
+
+/* A quiet breadcrumb row and the same unfilled navigation as the lobby. */
+body.illustration-game .game-window.illustration-shell .game-screen-bar {
+  min-height: 62px;
+  padding: 6px 30px;
+  gap: 18px;
+  border-bottom: 1px solid #ffffff12;
+}
+body.illustration-game .game-window.illustration-shell .game-screen-bar .game-return {
+  color: #d7c299;
+  padding: 8px 0;
+  background: transparent;
+  border: 0;
+}
+body.illustration-game .game-window.illustration-shell .premium-screen-heading { gap: 3px; }
+body.illustration-game .game-window.illustration-shell .premium-screen-heading small {
+  color: #b9c0ba;
+  font-size: 11px;
+  letter-spacing: 0;
+}
+body.illustration-game .game-window.illustration-shell #game-screen-title {
+  color: #f1eee7;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -.025em;
+}
+body.illustration-game .game-window.illustration-shell .game-screen-bar .game-menu {
+  background: transparent;
+  border-color: #ffffff35;
+  color: #efdbb2;
+}
+body.illustration-game .game-window.illustration-shell .game-screen-bar .game-menu small { color: inherit; }
+body.illustration-game .game-window.illustration-shell .game-screen-bar .game-screen-close {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  color: #d7c299;
+  border: 1px solid #ffffff2b;
+  border-radius: 5px;
+  box-shadow: none;
+}
+body.illustration-game .game-window.illustration-shell .game-screen-bar .game-screen-close:hover { background: #ffffff0d; border-color: #d7c29973; }
+body.illustration-game .game-window.illustration-shell:not([data-screen=battle]) > nav.bottom-navigation button {
+  background: transparent;
+  border: 0;
+  color: #e2e2dd;
+  font-size: 13px;
+  text-shadow: 0 1px 5px #000a;
+}
+/* The legacy inventory state uses :has(#inventory-view), giving its important
+   fill an ID of specificity. Match that ID weight with the existing content
+   node so every management destination keeps the lobby's unfilled state. */
+body.illustration-game:has(#game-content) .game-window.illustration-shell:is([data-screen=inventory], [data-screen=missions], [data-screen=gacha], [data-screen=companions], [data-screen=journey], [data-screen=regions], [data-screen=craft], [data-screen=classes], [data-screen=loot], [data-screen=saints], [data-screen=fusion], [data-screen=more]) > nav.bottom-navigation button.active,
+body.illustration-game .game-window.illustration-shell[data-screen=lobby] > nav.bottom-navigation button.active {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  color: #f3dfb4 !important;
+}
+body.illustration-game:has(#game-content) .game-window.illustration-shell:is([data-screen=inventory], [data-screen=missions], [data-screen=gacha], [data-screen=companions], [data-screen=journey], [data-screen=regions], [data-screen=craft], [data-screen=classes], [data-screen=loot], [data-screen=saints], [data-screen=fusion], [data-screen=more]) > nav.bottom-navigation button.active::before,
+body.illustration-game .game-window.illustration-shell[data-screen=lobby] > nav.bottom-navigation button.active::before {
+  width: 24px;
+  background: #ead4a9;
+  box-shadow: none;
+}
+body.illustration-game .game-window.illustration-shell:not([data-screen=battle]) .wallet .connection {
+  background: transparent;
+  border: 0;
+  color: #c0c9bd;
+}
+body.illustration-game .game-window.illustration-shell .lobby-settings { background: transparent; }
+
+/* Shared typography and 44px controls, including every internal management page. */
+body.illustration-game .game-window.illustration-shell #game-content > .page:not(#lobby-view):not(#battle-view) :is(button, input, select, textarea, summary),
+body.illustration-game :is(#fantasy-menu, dialog) :is(button, input, select, textarea, summary, h1, h2, h3, h4) {
+  font-family: var(--font-ui) !important;
+}
+body.illustration-game .game-window.illustration-shell #game-content > .page:not(#lobby-view):not(#battle-view) :is(h2, h3, h4) {
+  color: #f1eee7;
+  font-weight: 600;
+  letter-spacing: -.025em;
+}
+body.illustration-game .game-window.illustration-shell #game-content > .page:not(#lobby-view):not(#battle-view) > h2,
+body.illustration-game .game-window.illustration-shell #game-content .section-heading h2 { font-size: 22px; line-height: 1.35; }
+body.illustration-game .game-window.illustration-shell #game-content .section-heading {
+  padding: 0 0 16px;
+  margin: 0 0 20px;
+  border: 0;
+  border-bottom: 1px solid #ffffff18;
+  background: transparent;
+  box-shadow: none;
+}
+body.illustration-game .game-window.illustration-shell #game-content :is(.section-help, .section-heading p) {
+  color: #c0c4c0;
+  font-size: 13px;
+  line-height: 1.65;
+}
+body.illustration-game .game-window.illustration-shell #game-content > .page:not(#lobby-view):not(#battle-view) :is(button, select, input[type=search], input[type=number], summary) {
+  min-height: 44px;
+}
+body.illustration-game .game-window.illustration-shell #game-content > .page:not(#lobby-view):not(#battle-view) button,
+body.illustration-game :is(#fantasy-menu, dialog) button {
+  background: transparent;
+  border: 1px solid #ffffff35;
+  border-radius: 5px;
+  box-shadow: none;
+  color: #f1eee7;
+  font-size: 12px;
+  font-weight: 500;
+  text-shadow: none;
+}
+body.illustration-game .game-window.illustration-shell #game-content > .page:not(#lobby-view):not(#battle-view) button.primary,
+body.illustration-game :is(#fantasy-menu, dialog) button.primary {
+  background: transparent;
+  border-color: #e5d0a57a;
+  color: #efdbb2;
+}
+body.illustration-game .game-window.illustration-shell #game-content > .page:not(#lobby-view):not(#battle-view) button:hover:not(:disabled),
+body.illustration-game :is(#fantasy-menu, dialog) button:hover:not(:disabled) {
+  background: #ffffff0d;
+  border-color: #f5e5c288;
+  transform: none;
+  box-shadow: none;
+}
+body.illustration-game .game-window.illustration-shell #game-content > .page:not(#lobby-view):not(#battle-view) :is(select, input[type=search], input[type=number], textarea),
+body.illustration-game dialog:not(#fantasy-menu) :is(select, input[type=search], input[type=number]) {
+  background: #0b1721b3;
+  color: #f1eee7;
+  border: 1px solid #ffffff2b;
+  border-radius: 5px;
+  font-size: 13px;
+}
+body.illustration-game .game-window.illustration-shell select option { background: #101c28; color: #f1eee7; }
+body.illustration-game .game-window.illustration-shell input::placeholder { color: #9da8a3; opacity: 1; }
+body.illustration-game .game-window.illustration-shell input[type=checkbox] { accent-color: #cfb886; }
+body.illustration-game :is(.game-window.illustration-shell, #fantasy-menu, dialog) :is(button, input, select, textarea, summary, a):focus-visible {
+  outline: 2px solid #efd498;
+  outline-offset: 3px;
+}
+
+/* Thin reading surfaces replace white/blue opaque legacy cards. */
+body.illustration-game .game-window.illustration-shell #game-content :is(.item-card, .equipment-profile, .slot, .companion-gear, .hero-card, .recruit-card, .class-card, .class-controls, .craft-card, .fusion-card, .fusion-inputs article, .recipe-card, .future, .menu-card, .map-card, .gacha-banner, .materials > span, .materials > div, .god-set-card, .set-piece, .ui-disclosure, .equipment-grade-catalog, .target-forge, .saint-poses, .saint-spells article, .recent-section),
+body.illustration-game .game-window.illustration-shell #saint-gallery details {
+  background: #0d1926a6 !important;
+  border: 1px solid #ffffff20 !important;
+  border-radius: 6px;
+  color: #f1eee7;
+  box-shadow: none;
+}
+body.illustration-game .game-window.illustration-shell #game-content :is(.recruit-card.ready, .hero-card.selected, .map-card.selected, .gacha-banner.active) {
+  background: #14212cb3 !important;
+  border-color: #d9c09273 !important;
+  box-shadow: none;
+}
+body.illustration-game .game-window.illustration-shell #game-content :is(.class-card, .craft-card, .fusion-card, .fusion-inputs article, .recipe-card, .future, .menu-card, .map-card, .god-set-card, .set-piece, .saint-feature, .saint-spells article) :is(p, small),
+body.illustration-game .game-window.illustration-shell #game-content :is(.class-step, .class-card li, .hidden-class, .craft-chance) { color: #c0c4c0; }
+body.illustration-game .game-window.illustration-shell #game-content :is(.ui-disclosure, .equipment-grade-catalog) > summary {
+  color: #e7e5dd;
+  font-weight: 500;
+  font-size: 13px;
+  min-height: 44px;
+  padding: 12px 16px;
+}
+body.illustration-game .game-window.illustration-shell #game-content :is(.ui-disclosure, .equipment-grade-catalog)[open] > summary { border-bottom-color: #ffffff18; }
+body.illustration-game .game-window.illustration-shell #game-content :is(.ui-disclosure, .equipment-grade-catalog) > summary small { color: #b9c0ba; }
+body.illustration-game .game-window.illustration-shell #game-content :is(.release-tag, .rank-tag, .slot-enhance) {
+  background: #d3bd8914 !important;
+  color: #d7c299;
+  border-color: #d7c29930;
+}
+body.illustration-game .game-window.illustration-shell #game-content :is(.fusion-warning, #offline-summary) {
+  background: #0d1926a6;
+  color: #d9cdb6;
+  border-color: #d7c29930;
+  border-radius: 6px;
+}
+body.illustration-game .game-window.illustration-shell #game-content .menu-card > .menu-icon {
+  color: #d7c299;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+}
+body.illustration-game .game-window.illustration-shell #game-content .menu-card b { color: #f1eee7; }
+body.illustration-game .game-window.illustration-shell #game-content .materials b { color: #e2d7bd; }
+body.illustration-game .game-window.illustration-shell #game-content .saint-feature > img { border: 1px solid #ffffff20; border-radius: 6px; box-shadow: none; }
+body.illustration-game .game-window.illustration-shell #game-content #mythic-showcase > div { background: #0d192680 !important; border: 1px solid #ffffff20; border-radius: 6px !important; }
+body.illustration-game .game-window.illustration-shell #game-content #mythic-showcase strong { color: #e2d7bd !important; }
+body.illustration-game .game-window.illustration-shell #journey-view :is(.field-bottom, .battle-toolbar, .battle-options, .battle-log) {
+  background: #0d19268c;
+  color: #e7e5dd;
+  border: 1px solid #ffffff20;
+  border-radius: 6px;
+  box-shadow: none;
+}
+body.illustration-game .game-window.illustration-shell #journey-view :is(.battle-options, .battle-log) > summary { color: #e7e5dd; }
+
+/* Storage: retain the selected companion at right and all ten equipment slots. */
+body.illustration-game .game-window.illustration-shell #inventory-view .equipment-profile { padding: 18px; }
+body.illustration-game .game-window.illustration-shell #inventory-view .equipment-stage {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+body.illustration-game .game-window.illustration-shell #inventory-view .stage-orbit { display: none; }
+body.illustration-game .game-window.illustration-shell #inventory-view .equipment-stats span {
+  background: transparent;
+  color: #b9c0ba;
+  border: 0;
+  padding: 4px;
+}
+body.illustration-game .game-window.illustration-shell #inventory-view :is(.equipment-stats b, .item-primary-stats b) { color: #f1eee7; font-variant-numeric: tabular-nums; }
+body.illustration-game .game-window.illustration-shell #inventory-view :is(.companion-select, .equipment-stage > span:last-child, .equipment-slot-hint, .slot-caption, .slot small, #inventory-count, .item-top small, .item-open > span, .item-primary-stats, .affix-list, .worn-set-summary p, .worn-set-summary small) { color: #b9c0ba; }
+body.illustration-game .game-window.illustration-shell #inventory-view .item-card {
+  border-top-width: 1px;
+  border-top-color: color-mix(in srgb, var(--rarity, #d7c299) 55%, transparent) !important;
+  padding: 10px;
+}
+body.illustration-game .game-window.illustration-shell #inventory-view .item-card .item-top { color: #d7c299; }
+body.illustration-game .game-window.illustration-shell #inventory-view .item-card > .item-icon-wrap {
+  height: 82px;
+  background: transparent !important;
+  border: 0;
+  border-radius: 0;
+  display: grid;
+  place-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  margin: 6px 0;
+  box-shadow: none;
+}
+body.illustration-game .game-window.illustration-shell #inventory-view .inventory-art { height: 78px; max-width: 100%; object-fit: contain; }
+body.illustration-game .game-window.illustration-shell :is(#inventory-view, #companions-view) .item-icon-placeholder {
+  background: transparent;
+  color: #b9ad8f;
+  border: 0;
+  box-shadow: none;
+}
+body.illustration-game .game-window.illustration-shell #inventory-view .item-open { border: 0; border-radius: 0; background: transparent; padding: 5px 0; }
+body.illustration-game .game-window.illustration-shell #inventory-view .item-open h3 { font-size: 12px; color: #f1eee7; line-height: 1.5; }
+body.illustration-game .game-window.illustration-shell #inventory-view .item-quick-actions button { padding: 6px; }
+body.illustration-game .game-window.illustration-shell #inventory-view .item-card-details { border-color: #ffffff18; }
+body.illustration-game .game-window.illustration-shell #inventory-view .item-card-details summary { color: #bcc4bd !important; }
+body.illustration-game .game-window.illustration-shell #inventory-view .slot button { min-height: 44px; min-width: 44px; border: 0; background: transparent; }
+body.illustration-game .game-window.illustration-shell #inventory-view .slot-empty-icon { color: #8c9c94; }
+body.illustration-game .game-window.illustration-shell #inventory-view .worn-set-summary { border-color: #ffffff20; }
+body.illustration-game .game-window.illustration-shell #inventory-view .worn-set-summary > div { background: transparent; border: 0; padding: 8px 0; }
+body.illustration-game .game-window.illustration-shell #inventory-view .worn-set-summary :is(h4, b) { color: #c6d5c0; }
+body.illustration-game .game-window.illustration-shell #inventory-view :is(.auto-dismantle, .inventory-cleanup) {
+  padding: 0;
+  background: #0d19268c !important;
+  border: 1px solid #ffffff20 !important;
+  border-radius: 6px;
+  color: #f1eee7;
+}
+body.illustration-game .game-window.illustration-shell #inventory-view :is(.auto-dismantle, .inventory-cleanup) > summary {
+  padding: 12px 16px;
+  min-height: 44px;
+  color: #e7e5dd !important;
+  font-size: 13px !important;
+  font-weight: 500;
+}
+body.illustration-game .game-window.illustration-shell #inventory-view :is(.auto-dismantle, .inventory-cleanup)[open] > summary { border-bottom: 1px solid #ffffff18; }
+body.illustration-game .game-window.illustration-shell #inventory-view :is(.auto-room, .inventory-management, .cleanup-room) { background: transparent; color: #f1eee7; }
+body.illustration-game .game-window.illustration-shell #inventory-view .auto-room { border-top: 0; }
+body.illustration-game .game-window.illustration-shell #inventory-view :is(.auto-switch b, .auto-preview strong) { color: #d9ddcf; }
+body.illustration-game .game-window.illustration-shell #inventory-view :is(.auto-switch small, .auto-core small, #auto-settings-note, .auto-preview small, .auto-results small, .auto-recent small, .auto-options p, .cleanup-protection, .enhanced-protection) { color: #b9c0ba; }
+body.illustration-game .game-window.illustration-shell #inventory-view :is(.auto-options, .auto-recent, .cleanup-advanced, .cleanup-manual) > summary { color: #c7c9be; }
+body.illustration-game .game-window.illustration-shell #inventory-view .auto-core span { background: #d7c2990e; color: #d7c299; border: 1px solid #d7c29924; border-radius: 4px; }
+body.illustration-game .game-window.illustration-shell #inventory-view #auto-status { background: #ffffff0d; color: #bcc4bd; border-radius: 4px; }
+body.illustration-game .game-window.illustration-shell #inventory-view #auto-status.enabled { background: #b4c4ae12; color: #c1d0ba; }
+body.illustration-game .game-window.illustration-shell #inventory-view .auto-actions .primary { background: transparent !important; border-color: #e5d0a57a !important; color: #efdbb2 !important; box-shadow: none !important; }
+body.illustration-game .game-window.illustration-shell #inventory-view :is(.auto-results, .auto-recent li) { border-color: #ffffff18; }
+body.illustration-game .game-window.illustration-shell #inventory-view .auto-results b { color: #c1d0ba; }
+body.illustration-game .game-window.illustration-shell #inventory-view :is(.auto-core, .auto-preview, .cleanup-preview) {
+  background: #0b182080;
+  border-color: #b4c4ae2b;
+  color: #bdcbb6;
+  border-radius: 5px;
+}
+body.illustration-game .game-window.illustration-shell #inventory-view :is(.cleanup-preview strong, .cleanup-preview b) { color: #d1ddc9; }
+body.illustration-game .game-window.illustration-shell #inventory-view .cleanup-grades label {
+  min-height: 44px;
+  background: transparent;
+  border-color: #ffffff24;
+  color: #c0c4c0;
+  border-radius: 5px;
+}
+body.illustration-game .game-window.illustration-shell #inventory-view .cleanup-grades label:has(input:checked) {
+  background: #d7c29912;
+  border-color: #d7c29969;
+  color: #efdbb2;
+}
+
+/* Mission state is conveyed by copy, a fine border and progress, not a heavy card. */
+body.illustration-game .game-window.illustration-shell #missions-view .class-controls {
+  padding: 0 0 14px;
+  background: transparent !important;
+  border: 0 !important;
+  border-bottom: 1px solid #ffffff18 !important;
+  border-radius: 0;
+  color: #c0c4c0;
+}
+body.illustration-game .game-window.illustration-shell #missions-view .recruit-card { padding: 20px; }
+body.illustration-game .game-window.illustration-shell #missions-view .recruit-card :is(p, small) { color: #c0c4c0; }
+body.illustration-game .game-window.illustration-shell #missions-view .recruit-card h3 { font-size: 20px; }
+body.illustration-game .game-window.illustration-shell #missions-view .recruit-card.owned { background: #0d192680 !important; }
+body.illustration-game .game-window.illustration-shell #missions-view .recruit-card.ready .class-card-header small { color: #efdbb2; }
+body.illustration-game .game-window.illustration-shell #missions-view .mission-condition { color: #b9c0ba; }
+body.illustration-game .game-window.illustration-shell #missions-view .mission-condition b { color: #e2e4da; font-variant-numeric: tabular-nums; }
+body.illustration-game .game-window.illustration-shell #missions-view .mission-progress { height: 3px; background: #ffffff18; }
+body.illustration-game .game-window.illustration-shell #missions-view .mission-progress i { background: #cdb78b; }
+body.illustration-game .game-window.illustration-shell #missions-view .missions-done { background: #0d19268c; border: 1px solid #ffffff20; border-radius: 6px; color: #c1d0ba; }
+
+/* The summon artwork remains the focus with one quiet call-to-action area. */
+body.illustration-game .game-window.illustration-shell #gacha-view .gacha-banner { padding: 16px 20px; }
+body.illustration-game .game-window.illustration-shell #gacha-view .gacha-banner small { color: #d7c299; }
+body.illustration-game .game-window.illustration-shell #gacha-view .gacha-banner p { color: #c0c4c0; }
+body.illustration-game .game-window.illustration-shell #gacha-view .gacha-stage {
+  background: #0c17247a;
+  border: 1px solid #ffffff18;
+  border-radius: 6px;
+  box-shadow: none;
+}
+body.illustration-game .game-window.illustration-shell #gacha-view .summon-call h2 { font-size: 28px; font-weight: 600; }
+body.illustration-game .game-window.illustration-shell #gacha-view .summon-companion img { filter: none; }
+body.illustration-game .game-window.illustration-shell #gacha-view .summon-companion figcaption { color: #d7c299; font-size: 12px; }
+body.illustration-game .game-window.illustration-shell #gacha-view .gacha-actions button { min-height: 58px; color: #efdbb2; border-color: #e5d0a57a; }
+body.illustration-game .game-window.illustration-shell #gacha-view .gacha-actions button small { color: #d0c2a6; }
+body.illustration-game .game-window.illustration-shell #gacha-view :is(#gacha-description, #gacha-space, .draw-history-row small) { color: #c0c4c0; }
+body.illustration-game .game-window.illustration-shell #gacha-view :is(.rate-row, .draw-history-row) { border-color: #ffffff20; color: #e7e5dd; }
+body.illustration-game .game-window.illustration-shell #gacha-view .rate-row b { color: #d7c299; }
+
+/* Companion illustration is preserved; only its surrounding UI surfaces change. */
+body.illustration-game .game-window.illustration-shell #companions-view .companion-illustration { background: transparent; border: 0; box-shadow: none; }
+body.illustration-game .game-window.illustration-shell #companions-view .companion-illustration::before { display: none; }
+body.illustration-game .game-window.illustration-shell #companions-view .companion-sheet { padding: 14px 20px; background: #0d192680; border-radius: 6px; }
+body.illustration-game .game-window.illustration-shell #companions-view .companion-art-footer > span { font-family: var(--font-ui); font-size: 24px; font-weight: 500; color: #ded3bc; }
+body.illustration-game .game-window.illustration-shell #companions-view .companion-rank #hero-tier { background: #d7c29914 !important; color: #d7c299; }
+body.illustration-game .game-window.illustration-shell #companions-view .companion-tabs button { background: transparent; border: 0; border-bottom: 1px solid transparent; border-radius: 0; color: #bcc4bd; }
+body.illustration-game .game-window.illustration-shell #companions-view .companion-tabs button[aria-selected=true] { border-bottom-color: #d7c299; color: #efdbb2; }
+body.illustration-game .game-window.illustration-shell #companions-view .companion-equipment .companion-gear { border-bottom-width: 1px; }
+body.illustration-game .game-window.illustration-shell #companions-view .companion-equipment .companion-gear:hover { background: #ffffff0d !important; border-color: #d7c29973 !important; }
+body.illustration-game .game-window.illustration-shell #companions-view :is(.next-evolution, .hero-spell) { background: #0b172180; border: 1px solid #ffffff20; border-radius: 5px; }
+body.illustration-game .game-window.illustration-shell #companions-view .companion-roster #summon { min-height: 44px; }
+body.illustration-game .game-window.illustration-shell #companions-view :is(.companion-roster, .companion-actions, .hero-stats, .companion-tabs) { border-color: #ffffff20; }
+
+/* Native top-layer menu uses the existing frame art behind a translucent plane. */
+body.illustration-game #fantasy-menu {
+  background: #0a1521eb;
+  border: 1px solid #ffffff2b;
+  border-radius: 8px;
+  box-shadow: 0 20px 60px #0005;
+}
+body.illustration-game #fantasy-menu::backdrop { background: #05101b75; backdrop-filter: none; }
+body.illustration-game #fantasy-menu :is(.fantasy-menu-header, .fantasy-menu-footer) { background: transparent; border-color: #ffffff18; }
+body.illustration-game #fantasy-menu .fantasy-menu-header { padding: 18px 24px; border-bottom: 1px solid #ffffff18; }
+body.illustration-game #fantasy-menu .fantasy-menu-header small { display: none; }
+body.illustration-game #fantasy-menu .fantasy-menu-header h2 { font-size: 22px; font-weight: 600; color: #f1eee7; }
+body.illustration-game #fantasy-menu :is(.fantasy-profile, .fantasy-resource, .premium-menu-tile) {
+  background: transparent;
+  border: 1px solid #ffffff20;
+  border-radius: 5px;
+  box-shadow: none;
+}
+body.illustration-game #fantasy-menu .fantasy-portrait { background: transparent; }
+body.illustration-game #fantasy-menu .fantasy-resource { padding: 10px 12px; }
+body.illustration-game #fantasy-menu .premium-menu-tile { min-height: 88px; padding: 14px; }
+body.illustration-game #fantasy-menu .premium-menu-tile:hover { background: #ffffff0d; border-color: #d7c29973; }
+body.illustration-game #fantasy-menu :is(.premium-menu-symbol, .fantasy-resource > .premium-icon, .fantasy-menu-header > div) { color: #d7c299; }
+body.illustration-game #fantasy-menu .fantasy-xp { background: #ffffff18; }
+body.illustration-game #fantasy-menu .fantasy-xp i { background: #cdb78b; }
+body.illustration-game #fantasy-menu .fantasy-badge { background: #d7c29914; color: #efdbb2; }
+body.illustration-game #fantasy-menu .fantasy-menu-footer button { background: transparent; border-color: #d7c29969; color: #efdbb2; }
+body.illustration-game #fantasy-menu .fantasy-profile-copy button { border: 0; color: #d7c299; }
+
+/* All native dialogs inherit a readable plane, including original unclassed
+   dialogs and the dynamically created equipment-grade art dialog. */
+body.illustration-game dialog:not(#fantasy-menu) {
+  background: #0b1722f2;
+  border: 1px solid #ffffff2b;
+  border-radius: 8px;
+  box-shadow: 0 20px 60px #0005;
+  padding: 20px 24px 24px;
+  max-height: calc(100dvh - 48px);
+  overflow: auto;
+  scrollbar-color: #ffffff35 transparent;
+}
+body.illustration-game dialog:not(#fantasy-menu)::backdrop { background: #05101ba3; backdrop-filter: none; }
+body.illustration-game dialog:not(#fantasy-menu) :is(h2, h3, h4) { color: #f1eee7; font-weight: 600; letter-spacing: -.025em; }
+body.illustration-game dialog:not(#fantasy-menu) h2 { font-size: 22px; line-height: 1.45; }
+body.illustration-game dialog:not(#fantasy-menu) :is(p, small, .comparison-owner, .comparison-note, .comparison-effects small, #item-detail-condition, #item-confirm-protection, #item-confirm-description) { color: #c0c4c0; line-height: 1.7; }
+body.illustration-game dialog:not(#fantasy-menu) button { min-height: 44px; }
+body.illustration-game dialog:not(#fantasy-menu) :is(#item-detail-art, .enhance-showcase) { background: #ffffff03; border-color: #ffffff20; border-radius: 5px; }
+body.illustration-game dialog:not(#fantasy-menu) :is(#item-detail-art, .enhance-showcase) .item-icon-wrap {
+  display: inline-grid;
+  place-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  background: transparent;
+}
+body.illustration-game dialog:not(#fantasy-menu) .item-icon-wrap > :is(.item-art, .item-icon-placeholder) { grid-area: 1 / 1; place-self: center; margin: 0; background: transparent; }
+body.illustration-game dialog:not(#fantasy-menu) .item-icon-placeholder { color: #d7c299; border-radius: 0; }
+body.illustration-game dialog:not(#fantasy-menu) :is(#item-art-large, #summon-art),
+body.illustration-game dialog.grade-art-dialog > img { margin-inline: auto; object-fit: contain; object-position: center; background: transparent; }
+body.illustration-game dialog:not(#fantasy-menu) :is(#item-confirm-reward, .enhance-stat-preview) { background: #b4c4ae0c; color: #c1d0ba; border: 1px solid #b4c4ae20; border-radius: 5px; }
+body.illustration-game dialog:not(#fantasy-menu) .enhance-stat-preview :is(strong, span) { color: #d4d6c9; }
+body.illustration-game dialog:not(#fantasy-menu) .enhance-steps b { color: #d5d8ce; }
+body.illustration-game dialog:not(#fantasy-menu) .enhance-steps b:last-child { color: #efdbb2; }
+body.illustration-game dialog:not(#fantasy-menu) .enhance-steps span { color: #aab6b0; }
+body.illustration-game dialog:not(#fantasy-menu) .enhance-guarantee { background: #b4c4ae0c; color: #c1d0ba; border-radius: 4px; }
+body.illustration-game dialog:not(#fantasy-menu) #item-detail-options .affix-list { background: #ffffff04; border: 1px solid #ffffff18; border-radius: 5px; color: #d3d8d0; }
+body.illustration-game dialog:not(#fantasy-menu) :is(#item-detail-compare, #item-detail-options .item-primary-stats) { color: #d3d8d0; }
+body.illustration-game dialog:not(#fantasy-menu) #item-detail-options .item-primary-stats b { color: #f1eee7; }
+body.illustration-game dialog:not(#fantasy-menu) .comparison-table thead { background: #ffffff04; color: #d7c299; }
+body.illustration-game dialog:not(#fantasy-menu) .comparison-table :is(th, td) { border-color: #ffffff18; }
+body.illustration-game dialog:not(#fantasy-menu) :is(.comparison-table .gain, .comparison-effects .gain) { color: #b8d0ac; }
+body.illustration-game dialog:not(#fantasy-menu) :is(.comparison-table .loss, .comparison-effects .loss) { color: #dda49a; }
+body.illustration-game dialog:not(#fantasy-menu) .comparison-table .same { color: #adb9ae; }
+body.illustration-game dialog:not(#fantasy-menu) .comparison-sets { background: #ffffff04; color: #d3d8d0; border: 1px solid #ffffff18; border-radius: 5px; }
+body.illustration-game dialog:not(#fantasy-menu) .detail-actions { bottom: -24px; margin: 18px -24px -24px; padding: 14px 24px; background: #0b1722f5; border-color: #ffffff18; box-shadow: none; }
+body.illustration-game dialog:not(#fantasy-menu) .draw-card { background: #0d192680 !important; border: 1px solid #ffffff20 !important; border-radius: 5px !important; }
+body.illustration-game dialog:not(#fantasy-menu) .draw-card.new { background: #d7c2990a !important; border-color: #d7c29969 !important; box-shadow: none; }
+body.illustration-game dialog .dialog-chrome-bar {
+  position: sticky;
+  top: -20px;
+  z-index: 3;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin: -20px -24px 14px;
+  padding: 6px 12px;
+  background: #0b1722f5;
+  border-bottom: 1px solid #ffffff18;
+}
+body.illustration-game dialog .dialog-chrome-bar .dialog-dismiss {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  color: #d7c299;
+  background: transparent;
+  border: 1px solid #ffffff2b;
+  border-radius: 5px;
+  box-shadow: none;
+}
+body.illustration-game dialog .dialog-chrome-bar .dialog-dismiss:hover { background: #ffffff0d; border-color: #d7c29973; }
+body.illustration-game dialog :is(.dialog-dismiss, .dialog-chrome-bar) svg { display: block; width: 20px; height: 20px; }
+
+/* Desktop and landscape are the supported layout pass; portrait composition
+   continues to use its established layout rules. Lists still scroll internally. */
+@media (min-width: 661px) {
+  body.illustration-game .game-window.illustration-shell #inventory-view .equipment-room { grid-template-columns: minmax(0, 1fr) 310px; gap: 24px; }
+  body.illustration-game .game-window.illustration-shell #inventory-view #slots { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  body.illustration-game .game-window.illustration-shell #inventory-view #inventory { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  body.illustration-game .game-window.illustration-shell #companions-view .companion-equipment { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  body.illustration-game .game-window.illustration-shell #missions-view #recruit-missions { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+}
+@media (min-width: 661px) and (max-width: 1050px) {
+  body.illustration-game .game-window.illustration-shell #game-content > .page:not(#lobby-view):not(#battle-view) { padding: 20px 24px 24px; }
+  body.illustration-game .game-window.illustration-shell .game-screen-bar { padding-inline: 24px; }
+  body.illustration-game .game-window.illustration-shell #inventory-view .equipment-room { grid-template-columns: minmax(0, 1fr) 270px; gap: 18px; }
+  body.illustration-game .game-window.illustration-shell #inventory-view #inventory { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  body.illustration-game .game-window.illustration-shell #missions-view #recruit-missions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  body.illustration-game .game-window.illustration-shell #companions-view .hero-panel.companion-layout { gap: 20px; }
+  body.illustration-game .game-window.illustration-shell #companions-view .companion-sheet { padding: 12px 16px; }
+}
+@media (min-width: 661px) and (max-height: 540px) {
+  body.illustration-game .game-window.illustration-shell .game-screen-bar { min-height: 52px; padding-block: 4px; }
+  body.illustration-game .game-window.illustration-shell #game-content > .page:not(#lobby-view):not(#battle-view) { padding-top: 16px; }
+  body.illustration-game #fantasy-menu { max-height: calc(100dvh - 24px); }
+  body.illustration-game #fantasy-menu .fantasy-menu-header { padding: 10px 20px; }
+  body.illustration-game #fantasy-menu .fantasy-menu-body { padding: 16px 20px; }
+  body.illustration-game #fantasy-menu .premium-menu-tile { min-height: 78px; padding: 10px 14px; }
+}

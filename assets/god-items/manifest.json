@@ -1,0 +1,272 @@
+{
+  "apollo_weapon": {
+    "file": "apollo-weapon.webp",
+    "box": [
+      0,
+      90,
+      154,
+      470
+    ]
+  },
+  "apollo_armor": {
+    "file": "apollo-armor.webp",
+    "box": [
+      0,
+      470,
+      154,
+      813
+    ]
+  },
+  "apollo_charm": {
+    "file": "apollo-charm.webp",
+    "box": [
+      0,
+      813,
+      154,
+      1024
+    ]
+  },
+  "ares_weapon": {
+    "file": "ares-weapon.webp",
+    "box": [
+      154,
+      90,
+      307,
+      470
+    ]
+  },
+  "ares_armor": {
+    "file": "ares-armor.webp",
+    "box": [
+      154,
+      470,
+      307,
+      813
+    ]
+  },
+  "ares_charm": {
+    "file": "ares-charm.webp",
+    "box": [
+      154,
+      813,
+      307,
+      1024
+    ]
+  },
+  "hermes_weapon": {
+    "file": "hermes-weapon.webp",
+    "box": [
+      307,
+      90,
+      461,
+      470
+    ]
+  },
+  "hermes_armor": {
+    "file": "hermes-armor.webp",
+    "box": [
+      307,
+      470,
+      461,
+      813
+    ]
+  },
+  "hermes_charm": {
+    "file": "hermes-charm.webp",
+    "box": [
+      307,
+      813,
+      461,
+      1024
+    ]
+  },
+  "athena_weapon": {
+    "file": "athena-weapon.webp",
+    "box": [
+      461,
+      90,
+      614,
+      470
+    ]
+  },
+  "athena_armor": {
+    "file": "athena-armor.webp",
+    "box": [
+      461,
+      470,
+      614,
+      813
+    ]
+  },
+  "athena_charm": {
+    "file": "athena-charm.webp",
+    "box": [
+      461,
+      813,
+      614,
+      1024
+    ]
+  },
+  "poseidon_weapon": {
+    "file": "poseidon-weapon.webp",
+    "box": [
+      614,
+      90,
+      768,
+      470
+    ]
+  },
+  "poseidon_armor": {
+    "file": "poseidon-armor.webp",
+    "box": [
+      614,
+      470,
+      768,
+      813
+    ]
+  },
+  "poseidon_charm": {
+    "file": "poseidon-charm.webp",
+    "box": [
+      614,
+      813,
+      768,
+      1024
+    ]
+  },
+  "hades_weapon": {
+    "file": "hades-weapon.webp",
+    "box": [
+      768,
+      90,
+      922,
+      470
+    ]
+  },
+  "hades_armor": {
+    "file": "hades-armor.webp",
+    "box": [
+      768,
+      470,
+      922,
+      813
+    ]
+  },
+  "hades_charm": {
+    "file": "hades-charm.webp",
+    "box": [
+      768,
+      813,
+      922,
+      1024
+    ]
+  },
+  "thor_weapon": {
+    "file": "thor-weapon.webp",
+    "box": [
+      922,
+      90,
+      1075,
+      470
+    ]
+  },
+  "thor_armor": {
+    "file": "thor-armor.webp",
+    "box": [
+      922,
+      470,
+      1075,
+      813
+    ]
+  },
+  "thor_charm": {
+    "file": "thor-charm.webp",
+    "box": [
+      922,
+      813,
+      1075,
+      1024
+    ]
+  },
+  "odin_weapon": {
+    "file": "odin-weapon.webp",
+    "box": [
+      1075,
+      90,
+      1229,
+      470
+    ]
+  },
+  "odin_armor": {
+    "file": "odin-armor.webp",
+    "box": [
+      1075,
+      470,
+      1229,
+      813
+    ]
+  },
+  "odin_charm": {
+    "file": "odin-charm.webp",
+    "box": [
+      1075,
+      813,
+      1229,
+      1024
+    ]
+  },
+  "ra_weapon": {
+    "file": "ra-weapon.webp",
+    "box": [
+      1229,
+      90,
+      1382,
+      470
+    ]
+  },
+  "ra_armor": {
+    "file": "ra-armor.webp",
+    "box": [
+      1229,
+      470,
+      1382,
+      813
+    ]
+  },
+  "ra_charm": {
+    "file": "ra-charm.webp",
+    "box": [
+      1229,
+      813,
+      1382,
+      1024
+    ]
+  },
+  "zeus_weapon": {
+    "file": "zeus-weapon.webp",
+    "box": [
+      1382,
+      90,
+      1536,
+      470
+    ]
+  },
+  "zeus_armor": {
+    "file": "zeus-armor.webp",
+    "box": [
+      1382,
+      470,
+      1536,
+      813
+    ]
+  },
+  "zeus_charm": {
+    "file": "zeus-charm.webp",
+    "box": [
+      1382,
+      813,
+      1536,
+      1024
+    ]
+  }
+}

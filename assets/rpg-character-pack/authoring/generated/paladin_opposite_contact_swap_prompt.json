@@ -1,0 +1,5 @@
+{
+  "character": "paladin",
+  "id": "walk_contact_swap",
+  "prompt": "Modify the lower legs of this SINGLE RPG character. Exchange the TWO BOOTS' SCREEN X positions: the boot currently on the LEFT must move behind to the RIGHT; the boot currently on the RIGHT must step forward to the LEFT. Their shapes, sizes and colors stay attached to their original respective legs. Draw proper bent knees and crossed/passing thighs so each boot remains anatomically attached. Keep the head, face, hair, weapons, arms, costume and camera UNCHANGED. Do not flip or mirror the character. This must clearly show the OTHER foot leading, rather than keep the same foot placement. The feet should be spaced apart with both visible. ONE full character on transparent square canvas, no labels or skeleton."
+}

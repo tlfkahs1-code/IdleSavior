@@ -1,0 +1,2729 @@
+{
+  "config": {
+    "schema_version": "1.0.0",
+    "character_id": "dragon_knight",
+    "display_name": "홍염의 용기사",
+    "facing": "right",
+    "frame_size": [
+      1024,
+      1024
+    ],
+    "anchor_px": [
+      512,
+      928
+    ],
+    "event_index_base": 0,
+    "frame_filename_index_base": 1,
+    "project_integration": "standalone_adapter_no_existing_project_source",
+    "animations": {
+      "idle": {
+        "name": "대기",
+        "frame_count": 4,
+        "columns": 4,
+        "rows": 1,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-idle.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/idle/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/idle/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/idle/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/idle/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          250,
+          250,
+          250,
+          250
+        ],
+        "loop": true,
+        "end_behavior": "loop",
+        "next_animation": "idle",
+        "events": [],
+        "effects": {},
+        "preview": "preview/gifs/idle.gif"
+      },
+      "walk": {
+        "name": "걷기",
+        "frame_count": 6,
+        "columns": 4,
+        "rows": 2,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-walk.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/walk/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/walk/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/walk/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/walk/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 4,
+            "file": "assets/dragon-knight-reborn-v1/body/walk/04.png",
+            "rect": [
+              0,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 5,
+            "file": "assets/dragon-knight-reborn-v1/body/walk/05.png",
+            "rect": [
+              1024,
+              1024,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          125,
+          125,
+          125,
+          125,
+          125,
+          125
+        ],
+        "loop": true,
+        "end_behavior": "loop",
+        "next_animation": "idle",
+        "events": [],
+        "effects": {},
+        "locomotion": {
+          "cycle_ms": 750,
+          "stride_px": 180,
+          "nominal_speed_px_s": 240.0,
+          "calibration": "initial_profile_tune_to_project_world_scale"
+        },
+        "preview": "preview/gifs/walk.gif"
+      },
+      "run": {
+        "name": "달리기",
+        "frame_count": 6,
+        "columns": 4,
+        "rows": 2,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-run.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/run/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/run/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/run/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/run/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 4,
+            "file": "assets/dragon-knight-reborn-v1/body/run/04.png",
+            "rect": [
+              0,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 5,
+            "file": "assets/dragon-knight-reborn-v1/body/run/05.png",
+            "rect": [
+              1024,
+              1024,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          80,
+          85,
+          85,
+          80,
+          85,
+          85
+        ],
+        "loop": true,
+        "end_behavior": "loop",
+        "next_animation": "idle",
+        "events": [],
+        "effects": {},
+        "locomotion": {
+          "cycle_ms": 500,
+          "stride_px": 288,
+          "nominal_speed_px_s": 576.0,
+          "calibration": "initial_profile_tune_to_project_world_scale"
+        },
+        "preview": "preview/gifs/run.gif"
+      },
+      "attack": {
+        "name": "일반 공격",
+        "frame_count": 6,
+        "columns": 4,
+        "rows": 2,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-attack.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/attack/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/attack/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/attack/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/attack/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 4,
+            "file": "assets/dragon-knight-reborn-v1/body/attack/04.png",
+            "rect": [
+              0,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 5,
+            "file": "assets/dragon-knight-reborn-v1/body/attack/05.png",
+            "rect": [
+              1024,
+              1024,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          100,
+          90,
+          65,
+          110,
+          90,
+          115
+        ],
+        "loop": false,
+        "end_behavior": "idle",
+        "next_animation": "idle",
+        "events": [
+          {
+            "frame": 2,
+            "type": "melee_impact",
+            "name": "attack_impact"
+          }
+        ],
+        "effects": {
+          "front": {
+            "sheet": "assets/dragon-knight-reborn-v1/atlases/front-attack.png",
+            "frames": [
+              "assets/dragon-knight-reborn-v1/front/attack/00.png",
+              "assets/dragon-knight-reborn-v1/front/attack/01.png",
+              "assets/dragon-knight-reborn-v1/front/attack/02.png",
+              "assets/dragon-knight-reborn-v1/front/attack/03.png",
+              "assets/dragon-knight-reborn-v1/front/attack/04.png",
+              "assets/dragon-knight-reborn-v1/front/attack/05.png"
+            ],
+            "frame_size": [
+              512,
+              512
+            ],
+            "columns": 4,
+            "anchor_px": [
+              256,
+              464
+            ],
+            "scale": 2,
+            "synchronized_to": "character_frame",
+            "blend": "source-over"
+          }
+        },
+        "preview": "preview/gifs/attack.gif"
+      },
+      "hit": {
+        "name": "피격",
+        "frame_count": 4,
+        "columns": 4,
+        "rows": 1,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-hit.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/hit/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/hit/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/hit/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/hit/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          70,
+          100,
+          85,
+          110
+        ],
+        "loop": false,
+        "end_behavior": "idle",
+        "next_animation": "idle",
+        "events": [],
+        "effects": {},
+        "preview": "preview/gifs/hit.gif"
+      },
+      "death": {
+        "name": "사망",
+        "frame_count": 6,
+        "columns": 4,
+        "rows": 2,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-death.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/death/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/death/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/death/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/death/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 4,
+            "file": "assets/dragon-knight-reborn-v1/body/death/04.png",
+            "rect": [
+              0,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 5,
+            "file": "assets/dragon-knight-reborn-v1/body/death/05.png",
+            "rect": [
+              1024,
+              1024,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          100,
+          130,
+          150,
+          150,
+          180,
+          300
+        ],
+        "loop": false,
+        "end_behavior": "hold",
+        "next_animation": null,
+        "events": [
+          {
+            "frame": 5,
+            "type": "state",
+            "name": "incapacitated"
+          }
+        ],
+        "effects": {},
+        "preview": "preview/gifs/death.gif"
+      },
+      "victory": {
+        "name": "승리",
+        "frame_count": 4,
+        "columns": 4,
+        "rows": 1,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-victory.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/victory/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/victory/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/victory/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/victory/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          130,
+          150,
+          180,
+          450
+        ],
+        "loop": false,
+        "end_behavior": "hold",
+        "next_animation": null,
+        "events": [],
+        "effects": {},
+        "preview": "preview/gifs/victory.gif"
+      },
+      "dragon_lance_combo": {
+        "name": "용창 연격",
+        "frame_count": 6,
+        "columns": 4,
+        "rows": 2,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-dragon_lance_combo.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/dragon_lance_combo/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/dragon_lance_combo/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/dragon_lance_combo/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/dragon_lance_combo/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 4,
+            "file": "assets/dragon-knight-reborn-v1/body/dragon_lance_combo/04.png",
+            "rect": [
+              0,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 5,
+            "file": "assets/dragon-knight-reborn-v1/body/dragon_lance_combo/05.png",
+            "rect": [
+              1024,
+              1024,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          110,
+          65,
+          65,
+          130,
+          100,
+          130
+        ],
+        "loop": false,
+        "end_behavior": "idle",
+        "next_animation": "idle",
+        "events": [
+          {
+            "frame": 1,
+            "type": "melee_impact",
+            "name": "combo_hit_1"
+          },
+          {
+            "frame": 2,
+            "type": "melee_impact",
+            "name": "combo_hit_2"
+          },
+          {
+            "frame": 3,
+            "type": "melee_impact",
+            "name": "combo_finisher"
+          }
+        ],
+        "effects": {
+          "front": {
+            "sheet": "assets/dragon-knight-reborn-v1/atlases/front-dragon_lance_combo.png",
+            "frames": [
+              "assets/dragon-knight-reborn-v1/front/dragon_lance_combo/00.png",
+              "assets/dragon-knight-reborn-v1/front/dragon_lance_combo/01.png",
+              "assets/dragon-knight-reborn-v1/front/dragon_lance_combo/02.png",
+              "assets/dragon-knight-reborn-v1/front/dragon_lance_combo/03.png",
+              "assets/dragon-knight-reborn-v1/front/dragon_lance_combo/04.png",
+              "assets/dragon-knight-reborn-v1/front/dragon_lance_combo/05.png"
+            ],
+            "frame_size": [
+              512,
+              512
+            ],
+            "columns": 4,
+            "anchor_px": [
+              256,
+              464
+            ],
+            "scale": 2,
+            "synchronized_to": "character_frame",
+            "blend": "source-over"
+          }
+        },
+        "preview": "preview/gifs/dragon_lance_combo.gif"
+      },
+      "crimson_breath": {
+        "name": "홍염의 숨결",
+        "frame_count": 6,
+        "columns": 4,
+        "rows": 2,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-crimson_breath.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_breath/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_breath/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_breath/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_breath/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 4,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_breath/04.png",
+            "rect": [
+              0,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 5,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_breath/05.png",
+            "rect": [
+              1024,
+              1024,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          120,
+          160,
+          90,
+          180,
+          130,
+          130
+        ],
+        "loop": false,
+        "end_behavior": "idle",
+        "next_animation": "idle",
+        "events": [
+          {
+            "frame": 2,
+            "type": "breath_start",
+            "name": "breath_start"
+          },
+          {
+            "frame": 4,
+            "type": "breath_stop",
+            "name": "breath_stop"
+          }
+        ],
+        "effects": {
+          "front": {
+            "sheet": "assets/dragon-knight-reborn-v1/atlases/front-crimson_breath.png",
+            "frames": [
+              "assets/dragon-knight-reborn-v1/front/crimson_breath/00.png",
+              "assets/dragon-knight-reborn-v1/front/crimson_breath/01.png",
+              "assets/dragon-knight-reborn-v1/front/crimson_breath/02.png",
+              "assets/dragon-knight-reborn-v1/front/crimson_breath/03.png",
+              "assets/dragon-knight-reborn-v1/front/crimson_breath/04.png",
+              "assets/dragon-knight-reborn-v1/front/crimson_breath/05.png"
+            ],
+            "frame_size": [
+              512,
+              512
+            ],
+            "columns": 4,
+            "anchor_px": [
+              256,
+              464
+            ],
+            "scale": 2,
+            "synchronized_to": "character_frame",
+            "blend": "source-over"
+          }
+        },
+        "preview": "preview/gifs/crimson_breath.gif"
+      },
+      "wyvern_charge": {
+        "name": "비룡 돌진",
+        "frame_count": 6,
+        "columns": 4,
+        "rows": 2,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-wyvern_charge.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/wyvern_charge/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/wyvern_charge/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/wyvern_charge/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/wyvern_charge/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 4,
+            "file": "assets/dragon-knight-reborn-v1/body/wyvern_charge/04.png",
+            "rect": [
+              0,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 5,
+            "file": "assets/dragon-knight-reborn-v1/body/wyvern_charge/05.png",
+            "rect": [
+              1024,
+              1024,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          130,
+          100,
+          65,
+          100,
+          140,
+          150
+        ],
+        "loop": false,
+        "end_behavior": "idle",
+        "next_animation": "idle",
+        "events": [
+          {
+            "frame": 2,
+            "type": "dash_start",
+            "name": "charge_start"
+          },
+          {
+            "frame": 3,
+            "type": "melee_impact",
+            "name": "charge_impact"
+          },
+          {
+            "frame": 4,
+            "type": "dash_stop",
+            "name": "charge_stop"
+          }
+        ],
+        "effects": {
+          "front": {
+            "sheet": "assets/dragon-knight-reborn-v1/atlases/front-wyvern_charge.png",
+            "frames": [
+              "assets/dragon-knight-reborn-v1/front/wyvern_charge/00.png",
+              "assets/dragon-knight-reborn-v1/front/wyvern_charge/01.png",
+              "assets/dragon-knight-reborn-v1/front/wyvern_charge/02.png",
+              "assets/dragon-knight-reborn-v1/front/wyvern_charge/03.png",
+              "assets/dragon-knight-reborn-v1/front/wyvern_charge/04.png",
+              "assets/dragon-knight-reborn-v1/front/wyvern_charge/05.png"
+            ],
+            "frame_size": [
+              512,
+              512
+            ],
+            "columns": 4,
+            "anchor_px": [
+              256,
+              464
+            ],
+            "scale": 2,
+            "synchronized_to": "character_frame",
+            "blend": "source-over"
+          }
+        },
+        "root_motion_px": [
+          0,
+          0,
+          60,
+          88,
+          32,
+          0
+        ],
+        "preview": "preview/gifs/wyvern_charge.gif"
+      },
+      "life_dragon_vein": {
+        "name": "생명의 용맥",
+        "frame_count": 6,
+        "columns": 4,
+        "rows": 2,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-life_dragon_vein.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/life_dragon_vein/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/life_dragon_vein/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/life_dragon_vein/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/life_dragon_vein/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 4,
+            "file": "assets/dragon-knight-reborn-v1/body/life_dragon_vein/04.png",
+            "rect": [
+              0,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 5,
+            "file": "assets/dragon-knight-reborn-v1/body/life_dragon_vein/05.png",
+            "rect": [
+              1024,
+              1024,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          140,
+          150,
+          170,
+          200,
+          150,
+          150
+        ],
+        "loop": false,
+        "end_behavior": "idle",
+        "next_animation": "idle",
+        "events": [
+          {
+            "frame": 3,
+            "type": "heal",
+            "name": "healing_pulse"
+          }
+        ],
+        "effects": {
+          "front": {
+            "sheet": "assets/dragon-knight-reborn-v1/atlases/front-life_dragon_vein.png",
+            "frames": [
+              "assets/dragon-knight-reborn-v1/front/life_dragon_vein/00.png",
+              "assets/dragon-knight-reborn-v1/front/life_dragon_vein/01.png",
+              "assets/dragon-knight-reborn-v1/front/life_dragon_vein/02.png",
+              "assets/dragon-knight-reborn-v1/front/life_dragon_vein/03.png",
+              "assets/dragon-knight-reborn-v1/front/life_dragon_vein/04.png",
+              "assets/dragon-knight-reborn-v1/front/life_dragon_vein/05.png"
+            ],
+            "frame_size": [
+              512,
+              512
+            ],
+            "columns": 4,
+            "anchor_px": [
+              256,
+              464
+            ],
+            "scale": 2,
+            "synchronized_to": "character_frame",
+            "blend": "source-over"
+          }
+        },
+        "preview": "preview/gifs/life_dragon_vein.gif"
+      },
+      "dragon_scale_barrier": {
+        "name": "용린 결계",
+        "frame_count": 6,
+        "columns": 4,
+        "rows": 2,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-dragon_scale_barrier.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/dragon_scale_barrier/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/dragon_scale_barrier/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/dragon_scale_barrier/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/dragon_scale_barrier/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 4,
+            "file": "assets/dragon-knight-reborn-v1/body/dragon_scale_barrier/04.png",
+            "rect": [
+              0,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 5,
+            "file": "assets/dragon-knight-reborn-v1/body/dragon_scale_barrier/05.png",
+            "rect": [
+              1024,
+              1024,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          120,
+          140,
+          180,
+          260,
+          150,
+          150
+        ],
+        "loop": false,
+        "end_behavior": "idle",
+        "next_animation": "idle",
+        "events": [
+          {
+            "frame": 2,
+            "type": "barrier_start",
+            "name": "barrier_start"
+          },
+          {
+            "frame": 4,
+            "type": "barrier_visual_release",
+            "name": "barrier_visual_release"
+          }
+        ],
+        "effects": {
+          "front": {
+            "sheet": "assets/dragon-knight-reborn-v1/atlases/front-dragon_scale_barrier.png",
+            "frames": [
+              "assets/dragon-knight-reborn-v1/front/dragon_scale_barrier/00.png",
+              "assets/dragon-knight-reborn-v1/front/dragon_scale_barrier/01.png",
+              "assets/dragon-knight-reborn-v1/front/dragon_scale_barrier/02.png",
+              "assets/dragon-knight-reborn-v1/front/dragon_scale_barrier/03.png",
+              "assets/dragon-knight-reborn-v1/front/dragon_scale_barrier/04.png",
+              "assets/dragon-knight-reborn-v1/front/dragon_scale_barrier/05.png"
+            ],
+            "frame_size": [
+              512,
+              512
+            ],
+            "columns": 4,
+            "anchor_px": [
+              256,
+              464
+            ],
+            "scale": 2,
+            "synchronized_to": "character_frame",
+            "blend": "source-over"
+          }
+        },
+        "preview": "preview/gifs/dragon_scale_barrier.gif"
+      },
+      "heaven_dragon_judgment": {
+        "name": "천룡의 심판",
+        "frame_count": 6,
+        "columns": 4,
+        "rows": 2,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-heaven_dragon_judgment.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/heaven_dragon_judgment/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/heaven_dragon_judgment/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/heaven_dragon_judgment/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/heaven_dragon_judgment/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 4,
+            "file": "assets/dragon-knight-reborn-v1/body/heaven_dragon_judgment/04.png",
+            "rect": [
+              0,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 5,
+            "file": "assets/dragon-knight-reborn-v1/body/heaven_dragon_judgment/05.png",
+            "rect": [
+              1024,
+              1024,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          120,
+          150,
+          180,
+          140,
+          130,
+          150
+        ],
+        "loop": false,
+        "end_behavior": "idle",
+        "next_animation": "idle",
+        "events": [
+          {
+            "frame": 3,
+            "type": "magic_impact",
+            "name": "judgment_impact"
+          }
+        ],
+        "effects": {
+          "front": {
+            "sheet": "assets/dragon-knight-reborn-v1/atlases/front-heaven_dragon_judgment.png",
+            "frames": [
+              "assets/dragon-knight-reborn-v1/front/heaven_dragon_judgment/00.png",
+              "assets/dragon-knight-reborn-v1/front/heaven_dragon_judgment/01.png",
+              "assets/dragon-knight-reborn-v1/front/heaven_dragon_judgment/02.png",
+              "assets/dragon-knight-reborn-v1/front/heaven_dragon_judgment/03.png",
+              "assets/dragon-knight-reborn-v1/front/heaven_dragon_judgment/04.png",
+              "assets/dragon-knight-reborn-v1/front/heaven_dragon_judgment/05.png"
+            ],
+            "frame_size": [
+              512,
+              512
+            ],
+            "columns": 4,
+            "anchor_px": [
+              256,
+              464
+            ],
+            "scale": 2,
+            "synchronized_to": "character_frame",
+            "blend": "source-over"
+          }
+        },
+        "preview": "preview/gifs/heaven_dragon_judgment.gif"
+      },
+      "crimson_celestial_slash": {
+        "name": "홍염천룡참",
+        "frame_count": 8,
+        "columns": 4,
+        "rows": 2,
+        "sheet": "assets/dragon-knight-reborn-v1/atlases/body-crimson_celestial_slash.png",
+        "frames": [
+          {
+            "index": 0,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_celestial_slash/00.png",
+            "rect": [
+              0,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 1,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_celestial_slash/01.png",
+            "rect": [
+              1024,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 2,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_celestial_slash/02.png",
+            "rect": [
+              2048,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 3,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_celestial_slash/03.png",
+            "rect": [
+              3072,
+              0,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 4,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_celestial_slash/04.png",
+            "rect": [
+              0,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 5,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_celestial_slash/05.png",
+            "rect": [
+              1024,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 6,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_celestial_slash/06.png",
+            "rect": [
+              2048,
+              1024,
+              1024,
+              1024
+            ]
+          },
+          {
+            "index": 7,
+            "file": "assets/dragon-knight-reborn-v1/body/crimson_celestial_slash/07.png",
+            "rect": [
+              3072,
+              1024,
+              1024,
+              1024
+            ]
+          }
+        ],
+        "durations_ms": [
+          130,
+          160,
+          140,
+          70,
+          160,
+          110,
+          120,
+          160
+        ],
+        "loop": false,
+        "end_behavior": "idle",
+        "next_animation": "idle",
+        "events": [
+          {
+            "frame": 4,
+            "type": "ultimate_impact",
+            "name": "ultimate_impact"
+          }
+        ],
+        "effects": {
+          "front": {
+            "sheet": "assets/dragon-knight-reborn-v1/atlases/front-crimson_celestial_slash.png",
+            "frames": [
+              "assets/dragon-knight-reborn-v1/front/crimson_celestial_slash/00.png",
+              "assets/dragon-knight-reborn-v1/front/crimson_celestial_slash/01.png",
+              "assets/dragon-knight-reborn-v1/front/crimson_celestial_slash/02.png",
+              "assets/dragon-knight-reborn-v1/front/crimson_celestial_slash/03.png",
+              "assets/dragon-knight-reborn-v1/front/crimson_celestial_slash/04.png",
+              "assets/dragon-knight-reborn-v1/front/crimson_celestial_slash/05.png",
+              "assets/dragon-knight-reborn-v1/front/crimson_celestial_slash/06.png",
+              "assets/dragon-knight-reborn-v1/front/crimson_celestial_slash/07.png"
+            ],
+            "frame_size": [
+              512,
+              512
+            ],
+            "columns": 4,
+            "anchor_px": [
+              256,
+              464
+            ],
+            "scale": 2,
+            "synchronized_to": "character_frame",
+            "blend": "source-over"
+          }
+        },
+        "preview": "preview/gifs/crimson_celestial_slash.gif"
+      }
+    },
+    "source_version": "dragon-knight-reborn-v1",
+    "presentation_only": true
+  },
+  "definition": {
+    "texture": "dragon-pack-idle",
+    "actions": {
+      "idle": [
+        {
+          "texture": "dragon-pack-idle",
+          "frame": "0",
+          "duration": 250,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-idle",
+          "frame": "1",
+          "duration": 250,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-idle",
+          "frame": "2",
+          "duration": 250,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-idle",
+          "frame": "3",
+          "duration": 250,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "walk": [
+        {
+          "texture": "dragon-pack-walk",
+          "frame": "0",
+          "duration": 125,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-walk",
+          "frame": "1",
+          "duration": 125,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-walk",
+          "frame": "2",
+          "duration": 125,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-walk",
+          "frame": "3",
+          "duration": 125,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-walk",
+          "frame": "4",
+          "duration": 125,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-walk",
+          "frame": "5",
+          "duration": 125,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "run": [
+        {
+          "texture": "dragon-pack-run",
+          "frame": "0",
+          "duration": 80,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-run",
+          "frame": "1",
+          "duration": 85,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-run",
+          "frame": "2",
+          "duration": 85,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-run",
+          "frame": "3",
+          "duration": 80,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-run",
+          "frame": "4",
+          "duration": 85,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-run",
+          "frame": "5",
+          "duration": 85,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "attack": [
+        {
+          "texture": "dragon-pack-attack",
+          "frame": "0",
+          "duration": 100,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-attack",
+          "frame": "1",
+          "duration": 90,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-attack",
+          "frame": "2",
+          "duration": 65,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-attack",
+          "frame": "3",
+          "duration": 110,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-attack",
+          "frame": "4",
+          "duration": 90,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-attack",
+          "frame": "5",
+          "duration": 115,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "hit": [
+        {
+          "texture": "dragon-pack-hit",
+          "frame": "0",
+          "duration": 70,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-hit",
+          "frame": "1",
+          "duration": 100,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-hit",
+          "frame": "2",
+          "duration": 85,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-hit",
+          "frame": "3",
+          "duration": 110,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "death": [
+        {
+          "texture": "dragon-pack-death",
+          "frame": "0",
+          "duration": 100,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-death",
+          "frame": "1",
+          "duration": 130,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-death",
+          "frame": "2",
+          "duration": 150,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-death",
+          "frame": "3",
+          "duration": 150,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-death",
+          "frame": "4",
+          "duration": 180,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-death",
+          "frame": "5",
+          "duration": 300,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "victory": [
+        {
+          "texture": "dragon-pack-victory",
+          "frame": "0",
+          "duration": 130,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-victory",
+          "frame": "1",
+          "duration": 150,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-victory",
+          "frame": "2",
+          "duration": 180,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-victory",
+          "frame": "3",
+          "duration": 450,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "dragon_lance_combo": [
+        {
+          "texture": "dragon-pack-dragon_lance_combo",
+          "frame": "0",
+          "duration": 110,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-dragon_lance_combo",
+          "frame": "1",
+          "duration": 65,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-dragon_lance_combo",
+          "frame": "2",
+          "duration": 65,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-dragon_lance_combo",
+          "frame": "3",
+          "duration": 130,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-dragon_lance_combo",
+          "frame": "4",
+          "duration": 100,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-dragon_lance_combo",
+          "frame": "5",
+          "duration": 130,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "crimson_breath": [
+        {
+          "texture": "dragon-pack-crimson_breath",
+          "frame": "0",
+          "duration": 120,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-crimson_breath",
+          "frame": "1",
+          "duration": 160,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-crimson_breath",
+          "frame": "2",
+          "duration": 90,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-crimson_breath",
+          "frame": "3",
+          "duration": 180,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-crimson_breath",
+          "frame": "4",
+          "duration": 130,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-crimson_breath",
+          "frame": "5",
+          "duration": 130,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "wyvern_charge": [
+        {
+          "texture": "dragon-pack-wyvern_charge",
+          "frame": "0",
+          "duration": 130,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-wyvern_charge",
+          "frame": "1",
+          "duration": 100,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-wyvern_charge",
+          "frame": "2",
+          "duration": 65,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-wyvern_charge",
+          "frame": "3",
+          "duration": 100,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-wyvern_charge",
+          "frame": "4",
+          "duration": 140,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-wyvern_charge",
+          "frame": "5",
+          "duration": 150,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "life_dragon_vein": [
+        {
+          "texture": "dragon-pack-life_dragon_vein",
+          "frame": "0",
+          "duration": 140,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-life_dragon_vein",
+          "frame": "1",
+          "duration": 150,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-life_dragon_vein",
+          "frame": "2",
+          "duration": 170,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-life_dragon_vein",
+          "frame": "3",
+          "duration": 200,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-life_dragon_vein",
+          "frame": "4",
+          "duration": 150,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-life_dragon_vein",
+          "frame": "5",
+          "duration": 150,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "dragon_scale_barrier": [
+        {
+          "texture": "dragon-pack-dragon_scale_barrier",
+          "frame": "0",
+          "duration": 120,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-dragon_scale_barrier",
+          "frame": "1",
+          "duration": 140,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-dragon_scale_barrier",
+          "frame": "2",
+          "duration": 180,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-dragon_scale_barrier",
+          "frame": "3",
+          "duration": 260,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-dragon_scale_barrier",
+          "frame": "4",
+          "duration": 150,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-dragon_scale_barrier",
+          "frame": "5",
+          "duration": 150,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "heaven_dragon_judgment": [
+        {
+          "texture": "dragon-pack-heaven_dragon_judgment",
+          "frame": "0",
+          "duration": 120,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-heaven_dragon_judgment",
+          "frame": "1",
+          "duration": 150,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-heaven_dragon_judgment",
+          "frame": "2",
+          "duration": 180,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-heaven_dragon_judgment",
+          "frame": "3",
+          "duration": 140,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-heaven_dragon_judgment",
+          "frame": "4",
+          "duration": 130,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-heaven_dragon_judgment",
+          "frame": "5",
+          "duration": 150,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ],
+      "crimson_celestial_slash": [
+        {
+          "texture": "dragon-pack-crimson_celestial_slash",
+          "frame": "0",
+          "duration": 130,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-crimson_celestial_slash",
+          "frame": "1",
+          "duration": 160,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-crimson_celestial_slash",
+          "frame": "2",
+          "duration": 140,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-crimson_celestial_slash",
+          "frame": "3",
+          "duration": 70,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-crimson_celestial_slash",
+          "frame": "4",
+          "duration": 160,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-crimson_celestial_slash",
+          "frame": "5",
+          "duration": 110,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-crimson_celestial_slash",
+          "frame": "6",
+          "duration": 120,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        },
+        {
+          "texture": "dragon-pack-crimson_celestial_slash",
+          "frame": "7",
+          "duration": 160,
+          "origin": [
+            0.5,
+            0.90625
+          ],
+          "width": 1024,
+          "height": 1024,
+          "scale": 1,
+          "sourceFacing": "right",
+          "authoredFlip": false
+        }
+      ]
+    },
+    "baseSize": 130,
+    "displayScale": 0.4700132890365448,
+    "sourceVisibleHeight": 301,
+    "idleVisibleHeight": 141.474,
+    "idleBounds": {
+      "left": -65.33184717607973,
+      "top": -141.00398671096346,
+      "right": 86.48244518272425,
+      "bottom": 0.4700132890365448,
+      "width": 151.81429235880398,
+      "height": 141.474
+    },
+    "nameplateHeight": 155.00398671096346,
+    "sourceVersion": "dragon-knight-reborn-v1"
+  },
+  "atlases": [
+    {
+      "texture": "dragon-pack-idle",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-idle.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-idle.json"
+    },
+    {
+      "texture": "dragon-pack-walk",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-walk.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-walk.json"
+    },
+    {
+      "texture": "dragon-pack-run",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-run.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-run.json"
+    },
+    {
+      "texture": "dragon-pack-attack",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-attack.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-attack.json"
+    },
+    {
+      "texture": "dragon-pack-attack-front",
+      "png": "assets/dragon-knight-reborn-v1/atlases/front-attack.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/front-attack.json"
+    },
+    {
+      "texture": "dragon-pack-hit",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-hit.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-hit.json"
+    },
+    {
+      "texture": "dragon-pack-death",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-death.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-death.json"
+    },
+    {
+      "texture": "dragon-pack-victory",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-victory.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-victory.json"
+    },
+    {
+      "texture": "dragon-pack-dragon_lance_combo",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-dragon_lance_combo.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-dragon_lance_combo.json"
+    },
+    {
+      "texture": "dragon-pack-dragon_lance_combo-front",
+      "png": "assets/dragon-knight-reborn-v1/atlases/front-dragon_lance_combo.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/front-dragon_lance_combo.json"
+    },
+    {
+      "texture": "dragon-pack-crimson_breath",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-crimson_breath.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-crimson_breath.json"
+    },
+    {
+      "texture": "dragon-pack-crimson_breath-front",
+      "png": "assets/dragon-knight-reborn-v1/atlases/front-crimson_breath.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/front-crimson_breath.json"
+    },
+    {
+      "texture": "dragon-pack-wyvern_charge",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-wyvern_charge.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-wyvern_charge.json"
+    },
+    {
+      "texture": "dragon-pack-wyvern_charge-front",
+      "png": "assets/dragon-knight-reborn-v1/atlases/front-wyvern_charge.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/front-wyvern_charge.json"
+    },
+    {
+      "texture": "dragon-pack-life_dragon_vein",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-life_dragon_vein.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-life_dragon_vein.json"
+    },
+    {
+      "texture": "dragon-pack-life_dragon_vein-front",
+      "png": "assets/dragon-knight-reborn-v1/atlases/front-life_dragon_vein.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/front-life_dragon_vein.json"
+    },
+    {
+      "texture": "dragon-pack-dragon_scale_barrier",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-dragon_scale_barrier.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-dragon_scale_barrier.json"
+    },
+    {
+      "texture": "dragon-pack-dragon_scale_barrier-front",
+      "png": "assets/dragon-knight-reborn-v1/atlases/front-dragon_scale_barrier.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/front-dragon_scale_barrier.json"
+    },
+    {
+      "texture": "dragon-pack-heaven_dragon_judgment",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-heaven_dragon_judgment.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-heaven_dragon_judgment.json"
+    },
+    {
+      "texture": "dragon-pack-heaven_dragon_judgment-front",
+      "png": "assets/dragon-knight-reborn-v1/atlases/front-heaven_dragon_judgment.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/front-heaven_dragon_judgment.json"
+    },
+    {
+      "texture": "dragon-pack-crimson_celestial_slash",
+      "png": "assets/dragon-knight-reborn-v1/atlases/body-crimson_celestial_slash.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/body-crimson_celestial_slash.json"
+    },
+    {
+      "texture": "dragon-pack-crimson_celestial_slash-front",
+      "png": "assets/dragon-knight-reborn-v1/atlases/front-crimson_celestial_slash.png",
+      "atlas": "assets/dragon-knight-reborn-v1/atlases/front-crimson_celestial_slash.json"
+    }
+  ],
+  "icons": {
+    "attack": "assets/dragon-knight-reborn-v1/icons/attack.png",
+    "dragon_lance_combo": "assets/dragon-knight-reborn-v1/icons/dragon_lance_combo.png",
+    "crimson_breath": "assets/dragon-knight-reborn-v1/icons/crimson_breath.png",
+    "wyvern_charge": "assets/dragon-knight-reborn-v1/icons/wyvern_charge.png",
+    "life_dragon_vein": "assets/dragon-knight-reborn-v1/icons/life_dragon_vein.png",
+    "dragon_scale_barrier": "assets/dragon-knight-reborn-v1/icons/dragon_scale_barrier.png",
+    "heaven_dragon_judgment": "assets/dragon-knight-reborn-v1/icons/heaven_dragon_judgment.png",
+    "crimson_celestial_slash": "assets/dragon-knight-reborn-v1/icons/crimson_celestial_slash.png"
+  },
+  "portrait": "assets/dragon-knight-reborn-v1/body/idle/00.png"
+}

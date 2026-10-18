@@ -1,0 +1,18 @@
+{
+  "released": [
+    "warrior",
+    "knight",
+    "priest",
+    "mage",
+    "saint",
+    "fallen",
+    "grandmaster",
+    "high_priest",
+    "paladin",
+    "shaman"
+  ],
+  "banners": [
+    "hidden"
+  ],
+  "activeOnly": true
+}

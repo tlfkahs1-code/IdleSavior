@@ -1,0 +1,24 @@
+/* Landscape HUD: choose regions through its actual title, keep the scene visible. */
+body.illustration-game .game-window .world-region-shortcut {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 6px;
+ width: 100%;
+ min-height: 44px;
+ padding: 0;
+ border: 0;
+ border-radius: 4px;
+ background: transparent;
+ color: inherit;
+ font: inherit;
+ text-align: left;
+ letter-spacing: inherit;
+ cursor: pointer;
+}
+body.illustration-game .game-window .world-region-shortcut:hover { color: #fff9e7; }
+body.illustration-game .game-window .world-region-shortcut:focus-visible { outline: 2px solid #f4d698; outline-offset: 3px; }
+body.illustration-game .game-window .world-region-shortcut #zone-name { overflow: hidden; text-overflow: ellipsis; }
+#battle-view .battle-progress i.boss { border-color: #f1ca88; background: #5f4030; }
+#battle-view .battle-progress i.boss.complete { background: #89dae6; border-color: #e8f7f6; }
+#battle-view .battle-progress i.boss.current { background: #ffd58d; border-color: #fff5d2; }

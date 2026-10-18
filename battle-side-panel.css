@@ -1,0 +1,528 @@
+/* The battle keeps its original canvas. Only the moved management view scrolls. */
+#battle-side-panel {
+  --font-ui: "SUIT Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --ink: #edf0e9;
+  --muted: #bdcbc5;
+  --subtle: #a4b9b3;
+  --gold: #d9c191;
+  --gold-light: #f0dcae;
+  --line: #d7c29930;
+  --line-dark: #ffffff1c;
+  --ui-line: #d7c29930;
+  --paper: transparent;
+  --surface: #10252db8;
+  --surface-soft: #0b1b238c;
+  --positive: #bed5bc;
+  --negative: #e5aaa0;
+  --navy: #17343a;
+  position: absolute;
+  z-index: 30;
+  top: 10px;
+  right: 10px;
+  bottom: calc(10.5% + 10px);
+  display: none;
+  flex-direction: column;
+  width: clamp(300px, 30%, 420px);
+  max-width: calc(100% - 20px);
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #d7c29970;
+  border-radius: 7px;
+  background: linear-gradient(145deg, #0e252ded, #081920f5);
+  color: var(--ink);
+  box-shadow: -12px 8px 34px #03101465, inset 0 1px #ffffff08;
+  font: 12px/1.55 var(--font-ui);
+  text-align: left;
+  color-scheme: dark;
+}
+.game-window[data-screen="battle"][data-battle-panel] #battle-side-panel { display: flex; }
+#battle-side-panel[hidden],
+#battle-side-panel [hidden] { display: none !important; }
+#battle-side-panel,
+#battle-side-panel * { box-sizing: border-box; }
+
+#battle-side-panel .battle-side-panel-header {
+  position: static;
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 58px;
+  margin: 0;
+  padding: 7px 10px 7px 16px;
+  border: 0;
+  border-bottom: 1px solid #d7c29926;
+  border-radius: 0;
+  background: #1831383d;
+  box-shadow: none;
+}
+#battle-side-panel #battle-side-panel-title {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  color: var(--gold-light);
+  font: 600 17px/1.4 var(--font-ui);
+  letter-spacing: -.025em;
+}
+#battle-side-panel #battle-side-panel-close {
+  display: grid;
+  flex: 0 0 44px;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #d7c29938;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--gold-light);
+  font: 28px/1 var(--font-ui);
+}
+#battle-side-panel .battle-side-panel-content {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  padding: 14px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #94b4ad66 transparent;
+  scroll-padding: 12px;
+}
+#battle-side-panel .battle-side-panel-content > .page {
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  box-shadow: none;
+}
+#battle-side-panel .page-back { display: none; }
+#battle-side-panel :is(h2, h3, h4) {
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-weight: 600;
+  letter-spacing: -.025em;
+}
+#battle-side-panel :is(p, small, .subtle, .section-help) { color: var(--muted); }
+#battle-side-panel :is(p, small, dt, dd, b, strong) { overflow-wrap: anywhere; }
+#battle-side-panel :is(button, select, input, textarea, summary) { font-family: var(--font-ui); }
+#battle-side-panel :is(button, select, input[type="search"], input[type="number"], summary) { min-height: 44px; }
+#battle-side-panel button {
+  max-width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ffffff30;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--ink);
+  box-shadow: none;
+  font-size: 12px;
+  font-weight: 500;
+  text-shadow: none;
+}
+#battle-side-panel button.primary {
+  border-color: #d7c29973;
+  background: #d7c2990d;
+  color: var(--gold-light);
+}
+#battle-side-panel button:hover:not(:disabled) {
+  border-color: #d7c299a3;
+  background: #d7c29914;
+  box-shadow: none;
+  transform: none;
+}
+#battle-side-panel button:disabled { color: #99aaa4; opacity: .65; cursor: default; }
+#battle-side-panel :is(select, input[type="search"], input[type="number"], textarea) {
+  min-width: 0;
+  max-width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ffffff30;
+  border-radius: 5px;
+  background: #071820b3;
+  color: var(--ink);
+  font-size: 12px;
+}
+#battle-side-panel select option { background: #10232c; color: var(--ink); }
+#battle-side-panel input::placeholder { color: #a1b6ae; opacity: 1; }
+#battle-side-panel input[type="checkbox"] { accent-color: var(--gold); }
+#battle-side-panel :is(button, select, input, textarea, summary, a):focus-visible {
+  outline: 2px solid #8ac8c9;
+  outline-offset: -2px;
+}
+#battle-side-panel .section-heading {
+  margin: 0 0 12px;
+  padding: 0 0 10px;
+  border: 0;
+  border-bottom: 1px solid #ffffff1c;
+  background: transparent;
+}
+#battle-side-panel .section-heading h2 { margin: 0 0 5px; font-size: 16px; }
+#battle-side-panel :is(.section-heading p, .section-help) { font-size: 11px; line-height: 1.65; }
+
+/* Companion details retain all tabs, gear, formation slots and actions. */
+#battle-side-panel #companions-view .battle-hero-info {
+  margin: 0 0 14px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+#battle-side-panel #companions-view .hero-panel.companion-layout {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 !important;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+#battle-side-panel #companions-view .companion-illustration { display: none; }
+#battle-side-panel #companions-view .companion-sheet { min-width: 0; padding: 0; background: transparent; }
+#battle-side-panel #companions-view .companion-rank #hero-tier { background: #d7c29914 !important; color: var(--gold-light); }
+#battle-side-panel #companions-view .companion-rank #hero-level { font-size: 12px; color: var(--muted); }
+#battle-side-panel #companions-view .companion-identity #hero-name { margin: 6px 0 4px; font-size: 22px; color: var(--gold-light); }
+#battle-side-panel #companions-view .companion-identity #hero-role { font-size: 11px; line-height: 1.6; color: var(--muted); }
+#battle-side-panel #companions-view .companion-sheet .hero-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 12px 0 8px;
+  padding: 10px 0;
+  border-color: #ffffff1c;
+}
+#battle-side-panel #companions-view .companion-sheet .hero-stats > span { min-width: 0; padding: 0; background: transparent; border: 0; font-size: 11px; }
+#battle-side-panel #companions-view .companion-sheet .hero-stats b { font-size: 20px; color: var(--ink); }
+#battle-side-panel #companions-view .companion-sheet #hero-secondary { margin: 8px 0; color: var(--muted); font-size: 11px; }
+#battle-side-panel #companions-view .companion-tabs { margin: 10px 0; padding: 0; border-color: #ffffff25; }
+#battle-side-panel #companions-view .companion-tabs button { flex: 1; padding: 8px 5px; border: 0; border-bottom: 2px solid transparent; border-radius: 0; color: var(--muted); }
+#battle-side-panel #companions-view .companion-tabs button[aria-selected="true"] { background: #d7c2990a; border-bottom-color: var(--gold); color: var(--gold-light); }
+#battle-side-panel #companions-view .companion-equipment { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
+#battle-side-panel #companions-view .companion-equipment .companion-gear { min-width: 0; min-height: 76px; padding: 5px 2px; gap: 3px; border-color: #ffffff25; background: #10252d99; border-radius: 5px; }
+#battle-side-panel #companions-view .companion-gear-label { color: var(--muted); font-size: 9px; }
+#battle-side-panel #companions-view .companion-gear-grade { color: var(--gold); font-size: 9px; }
+#battle-side-panel #companions-view :is(.companion-section-hint, #set-summary) { font-size: 11px; line-height: 1.65; }
+#battle-side-panel #companions-view #companion-panel-skills { max-height: none; overflow: visible; }
+#battle-side-panel #companions-view :is(.hero-spell-list, .companion-tab-panels .hero-spell-list) { grid-template-columns: minmax(0, 1fr); max-height: none; overflow: visible; }
+#battle-side-panel #companions-view .companion-tab-panels .next-evolution { padding: 10px; background: #10252d80; border-color: #ffffff25; }
+#battle-side-panel #companions-view .companion-actions { gap: 6px; margin-top: 10px; padding-top: 10px; }
+#battle-side-panel #companions-view .companion-actions button { flex: 1 1 calc(50% - 6px); min-height: 44px; padding: 8px 5px; font-size: 11px; }
+#battle-side-panel #companions-view .companion-actions :is(.primary, #deploy) { background: #d7c2990d; border-color: #d7c29973; color: var(--gold-light); }
+#battle-side-panel #companions-view .companion-formation { margin: 12px 0; }
+#battle-side-panel #companions-view .formation-heading { gap: 6px; flex-wrap: wrap; }
+#battle-side-panel #companions-view .formation-heading h3 { font-size: 14px; }
+#battle-side-panel #companions-view .formation-slots { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+#battle-side-panel #companions-view .formation-slot { min-height: 89px; padding: 2px; }
+#battle-side-panel #companions-view .formation-slot:nth-child(2) { margin-right: 2px; }
+#battle-side-panel #companions-view .companion-formation :is(.hero-card, .formation-empty) { min-height: 83px; padding: 4px 2px; }
+#battle-side-panel #companions-view .companion-formation .hero-card canvas { height: 40px; }
+#battle-side-panel #companions-view .companion-formation .hero-card b { font-size: 9px; }
+#battle-side-panel #companions-view .companion-formation .hero-card small { font-size: 9px; }
+#battle-side-panel #companions-view .companion-roster { margin: 0; padding-top: 10px; }
+#battle-side-panel #companions-view .companion-roster .section-top { flex-wrap: wrap; gap: 8px; padding-bottom: 8px; }
+#battle-side-panel #companions-view .companion-roster h2 { font-size: 14px; }
+#battle-side-panel #companions-view .companion-roster #summon { min-height: 44px; font-size: 11px; }
+#battle-side-panel #companions-view .companion-roster #roster { gap: 6px; padding-bottom: 8px; }
+#battle-side-panel #companions-view .companion-roster .hero-card { flex-basis: 96px; min-height: 80px; }
+
+/* The skill roster and tree have their own short lists; details remain full text. */
+#battle-side-panel #skills-view .skill-tree-heading { align-items: flex-start; gap: 10px; margin-bottom: 12px; }
+#battle-side-panel #skills-view .skill-tree-heading h2 { font-size: 16px; margin: 0 0 5px; }
+#battle-side-panel #skills-view .skill-eyebrow { display: none; }
+#battle-side-panel #skills-view .skill-tree-subtitle { font-size: 11px; line-height: 1.6; }
+#battle-side-panel #skills-view .skill-point-total { flex: 0 0 auto; gap: 6px; padding: 4px 0 4px 10px; }
+#battle-side-panel #skills-view .skill-point-total .skill-symbol { display: none; }
+#battle-side-panel #skills-view .skill-point-total small { max-width: 80px; font-size: 10px; }
+#battle-side-panel #skills-view .skill-point-total strong { font-size: 20px; white-space: nowrap; }
+#battle-side-panel #skills-view .skill-tree-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+#battle-side-panel #skills-view .skill-party-rail { min-width: 0; padding: 0 0 12px; border: 0; border-bottom: 1px solid #ffffff1c; }
+#battle-side-panel #skills-view .skill-party-rail > b { margin-bottom: 7px; font-size: 11px; }
+#battle-side-panel #skills-view .skill-party-rail > p { margin: 6px 0 0; }
+#battle-side-panel #skills-view .skill-roster { display: flex; gap: 5px; max-height: none; padding-bottom: 6px; overflow-x: auto; }
+#battle-side-panel #skills-view .skill-roster-hero { display: grid; flex: 0 0 118px; grid-template-columns: minmax(0, 1fr); min-height: 70px; padding: 7px 7px 20px; }
+#battle-side-panel #skills-view .skill-roster-hero canvas { display: none; }
+#battle-side-panel #skills-view .skill-roster-hero.selected { border-color: #d7c29980; background: #d7c29912; }
+#battle-side-panel #skills-view .skill-tree-center { min-width: 0; max-height: 270px; padding: 0 6px 0 0; overflow: auto; scrollbar-width: thin; scrollbar-color: #94b4ad66 transparent; }
+#battle-side-panel #skills-view .skill-training-summary { gap: 5px 12px; margin-bottom: 8px; padding-bottom: 10px; font-size: 11px; }
+#battle-side-panel #skills-view .skill-branches { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+#battle-side-panel #skills-view .skill-branch-heading { margin: 0 0 7px; }
+#battle-side-panel #skills-view .skill-node-chain { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+#battle-side-panel #skills-view .skill-node { min-height: 65px; padding: 8px; grid-template-columns: 36px minmax(0, 1fr) auto; gap: 8px; }
+#battle-side-panel #skills-view .skill-node.selected { border-color: var(--gold); background: #d7c29912; box-shadow: inset 2px 0 var(--gold); }
+#battle-side-panel #skills-view .skill-node + .skill-node::before { display: none; }
+#battle-side-panel #skills-view .skill-node-art { width: 36px; height: 36px; }
+#battle-side-panel #skills-view .skill-node-copy b { font-size: 12px; }
+#battle-side-panel #skills-view .skill-node-copy small { font-size: 10px; }
+#battle-side-panel #skills-view .skill-detail { position: static; min-width: 0; min-height: 0; padding: 14px; background: #10252d80; }
+#battle-side-panel #skills-view .skill-detail-crest { gap: 10px; margin-bottom: 10px; }
+#battle-side-panel #skills-view .skill-node-art.large { width: 44px; height: 44px; }
+#battle-side-panel #skills-view .skill-detail h3 { font-size: 18px; }
+#battle-side-panel #skills-view .skill-detail-description { margin: 12px 0; font-size: 12px; line-height: 1.75; }
+#battle-side-panel #skills-view :is(.skill-effect-comparison, .skill-requirements) { gap: 8px; margin-block: 12px; padding-block: 10px; }
+#battle-side-panel #skills-view .skill-tree-footer { flex-wrap: wrap; gap: 10px; margin-top: 14px; padding: 10px 0; }
+#battle-side-panel #skills-view .skill-tree-footer > span { font-size: 10px; }
+
+/* One equipment profile and one-column storage, using the original item buttons. */
+#battle-side-panel #inventory-view .equipment-room { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+#battle-side-panel #inventory-view :is(.equipment-profile, .equipment-storage) { grid-column: 1; grid-row: auto; position: static; min-width: 0; max-width: none; }
+#battle-side-panel #inventory-view .equipment-profile { padding: 12px; }
+#battle-side-panel #inventory-view :is(.equipment-profile-title h3, .storage-heading h3) { font-size: 15px; margin: 0 0 8px; }
+#battle-side-panel #inventory-view :is(.equipment-profile-title > small, .storage-heading > div > small) { display: none; }
+#battle-side-panel #inventory-view .companion-select { color: var(--muted); font-size: 11px; }
+#battle-side-panel #inventory-view .companion-select select { margin-top: 5px; }
+#battle-side-panel #inventory-view .equipment-stage { margin: 8px 0 0; padding: 0; max-width: none; background: transparent; }
+#battle-side-panel #inventory-view .equipment-stage :is(canvas, .stage-orbit) { display: none; }
+#battle-side-panel #inventory-view .equipment-stage h3 { margin: 0 0 3px; font-size: 15px; }
+#battle-side-panel #inventory-view .equipment-stage > span:last-child { font-size: 11px; }
+#battle-side-panel #inventory-view .equipment-stats { gap: 8px; margin: 8px 0; }
+#battle-side-panel #inventory-view .equipment-stats span { min-width: 0; padding: 4px; background: transparent; color: var(--muted); }
+#battle-side-panel #inventory-view .equipment-stats b { font-size: 18px; color: var(--ink); }
+#battle-side-panel #inventory-view #slots { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
+#battle-side-panel #inventory-view #slots .slot { padding: 5px 2px; }
+#battle-side-panel #inventory-view .slot button { min-width: 44px; min-height: 44px; }
+#battle-side-panel #inventory-view .equipment-slot-hint { margin: 7px 0; font-size: 10px; }
+#battle-side-panel #inventory-view .worn-set-summary { margin-top: 8px; padding-top: 8px; }
+#battle-side-panel #inventory-view .worn-set-summary > div { margin-top: 4px; padding: 4px 0; background: transparent; border: 0; }
+#battle-side-panel #inventory-view .premium-inventory-toolbar { display: grid; grid-template-columns: minmax(0, 1fr); gap: 7px; margin: 8px 0; }
+#battle-side-panel #inventory-view .inventory-controls { display: block; margin: 0; padding: 0; }
+#battle-side-panel #inventory-view .inventory-controls select { width: 100%; }
+#battle-side-panel #inventory-view .inventory-search { display: flex; gap: 5px; margin: 0; }
+#battle-side-panel #inventory-view .inventory-search input { flex: 1; width: 0; }
+#battle-side-panel #inventory-view .inventory-search button { flex: 0 0 auto; min-width: 44px; }
+#battle-side-panel #inventory-view #inventory { display: grid; grid-template-columns: minmax(0, 1fr) !important; gap: 10px; }
+#battle-side-panel #inventory-view .item-card { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 5px 10px; padding: 10px; }
+#battle-side-panel #inventory-view .item-card > :is(.item-top, .item-primary-stats, .item-quick-actions, .item-card-details) { grid-column: 1 / -1; }
+#battle-side-panel #inventory-view .item-card > .item-icon-wrap { grid-column: 1; grid-row: 2; width: 52px; height: 52px; margin: 0; background: transparent !important; }
+#battle-side-panel #inventory-view .inventory-art { height: 48px; width: 48px; max-width: 100%; object-fit: contain; }
+#battle-side-panel #inventory-view .item-open { grid-column: 2; grid-row: 2; min-width: 0; min-height: 52px; padding: 0; border: 0; background: transparent; }
+#battle-side-panel #inventory-view .item-open h3 { min-height: 0; margin: 0 0 3px; color: var(--ink); font-size: 13px; }
+#battle-side-panel #inventory-view :is(.item-open > span, .item-primary-stats, .item-top small, .slot-caption, .slot small) { color: var(--muted); }
+#battle-side-panel #inventory-view .item-primary-stats { font-size: 11px; }
+#battle-side-panel #inventory-view .item-primary-stats b { color: var(--ink); }
+#battle-side-panel #inventory-view .item-quick-actions { margin: 3px 0; gap: 7px; }
+#battle-side-panel #inventory-view .item-card-details { margin-top: 0; padding-top: 0; border-color: #ffffff20; }
+#battle-side-panel #inventory-view .item-card-details summary { display: flex; align-items: center; min-height: 44px; padding: 6px 0; color: var(--muted) !important; }
+#battle-side-panel #inventory-view .item-card-details .affix-list { color: var(--muted); }
+#battle-side-panel #inventory-view :is(.auto-dismantle, .inventory-cleanup) { padding: 0; background: #10252d80 !important; border-color: #ffffff25 !important; }
+#battle-side-panel #inventory-view :is(.auto-dismantle, .inventory-cleanup) > summary { padding: 10px 12px; color: var(--ink) !important; font-size: 12px !important; }
+#battle-side-panel #inventory-view .inventory-cleanup .cleanup-room { padding: 12px !important; }
+#battle-side-panel #inventory-view :is(.auto-room, .inventory-management, .cleanup-room) { min-width: 0; background: transparent; color: var(--ink); }
+#battle-side-panel #inventory-view :is(.auto-core, .auto-preview, .cleanup-preview) { background: #08192099; border-color: #b4c4ae30; color: var(--positive); }
+#battle-side-panel #inventory-view .cleanup-grades { gap: 5px !important; }
+#battle-side-panel #inventory-view .cleanup-grades label { flex: 1 1 calc(50% - 5px); min-width: 0; padding: 8px; background: transparent; color: var(--muted); border-color: #ffffff30; }
+#battle-side-panel #inventory-view :is(.cleanup-protection, .enhanced-protection, .auto-options p, .cleanup-preview small) { color: var(--muted) !important; }
+#battle-side-panel #inventory-view :is(.cleanup-preview strong, .cleanup-preview b) { color: var(--positive); }
+#battle-side-panel #inventory-view .cleanup-preview > div { flex-wrap: wrap; gap: 3px 8px; }
+#battle-side-panel #inventory-view .catalog-controls { display: flex; flex-wrap: wrap; gap: 7px; margin: 10px; }
+#battle-side-panel #inventory-view :is(.catalog-results, .set-catalog) { grid-template-columns: minmax(0, 1fr); margin: 10px; }
+#battle-side-panel #inventory-view .god-set-card .set-pieces { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+/* The compact menu keeps every existing destination and disclosure available. */
+#battle-side-panel #more-view > h2 { margin: 0 0 7px; font-size: 16px; }
+#battle-side-panel #more-view .game-menu-grid { grid-template-columns: minmax(0, 1fr); gap: 7px; margin: 12px 0; }
+#battle-side-panel #more-view .menu-grid { grid-template-columns: minmax(0, 1fr); gap: 7px; }
+#battle-side-panel #more-view .menu-card { display: flex; align-items: center; gap: 10px; min-height: 66px; padding: 10px 12px; text-align: left; }
+#battle-side-panel #more-view .menu-card > .menu-icon { flex: 0 0 30px; width: 30px; height: 30px; padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--gold); font-size: 23px; }
+#battle-side-panel #more-view .menu-card b { display: block; color: var(--ink); font-size: 14px; }
+#battle-side-panel #more-view .menu-card small { display: block; color: var(--muted); font-size: 11px; }
+#battle-side-panel #more-view .menu-card > span[aria-hidden="true"]:last-child:not(:first-child) { margin-left: auto; }
+#battle-side-panel #more-view .game-extra-menu { padding: 8px 0; border-color: #ffffff25; }
+#battle-side-panel #more-view .game-extra-menu > summary { display: flex; align-items: center; color: var(--gold-light); font-size: 12px; }
+#battle-side-panel #more-view .menu-group { margin-top: 14px; }
+#battle-side-panel #more-view .menu-group h3 { margin: 0 0 8px; font-size: 13px; }
+
+/* A moved visible inventory still matches the legacy body :has inventory rule.
+   Match its ID specificity so opening storage cannot recolor the battle dock. */
+body.illustration-game:has(#battle-side-panel:not([hidden])) .game-window.illustration-shell[data-screen="battle"] > .adventure-navigation button.active {
+  background: linear-gradient(0deg, #d2b77914, transparent 72%) !important;
+  color: var(--adventure-gold, #e5ca91) !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+body.illustration-game:has(#battle-side-panel:not([hidden])) .game-window.illustration-shell[data-screen="battle"] > .adventure-navigation button.active:hover {
+  background: #b4c9b90d !important;
+  color: var(--adventure-ink, #e6ede5) !important;
+}
+
+@media (max-width: 1000px) {
+  #battle-side-panel { width: clamp(260px, 31%, 330px); right: 7px; top: 7px; bottom: calc(10.5% + 7px); max-width: calc(100% - 14px); }
+  #battle-side-panel .battle-side-panel-content { padding: 11px; }
+  #battle-side-panel #companions-view .formation-slots { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #battle-side-panel #companions-view .companion-equipment,
+  #battle-side-panel #inventory-view #slots { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-height: 600px) {
+  #battle-side-panel .battle-side-panel-header { min-height: 50px; padding-block: 3px; }
+  #battle-side-panel .battle-side-panel-content { padding-top: 10px; }
+  #battle-side-panel #skills-view .skill-tree-center { max-height: 190px; }
+}
+@media (max-width: 520px) {
+  #battle-side-panel { width: 86%; min-width: 0; }
+  #battle-side-panel .battle-side-panel-header { padding-left: 12px; }
+  #battle-side-panel #battle-side-panel-title { font-size: 15px; }
+}
+
+/* The borrowed management pages keep their DOM and actions, with the lobby glass surface. */
+#battle-side-panel {
+  border-color: #dbeafa80;
+  border-radius: 17px;
+  background: linear-gradient(145deg, #e9f5ff29, #10243bd9 44%, #071423ef);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+  box-shadow: 0 18px 40px #0107118c, inset 0 1px #ffffff55, inset 0 -1px #9dc9e526;
+}
+#battle-side-panel .battle-side-panel-header {
+  background: linear-gradient(110deg, #eff8ff16, transparent);
+  box-shadow: inset 0 1px #ffffff27;
+}
+#battle-side-panel #battle-side-panel-close {
+  border-radius: 50%;
+  border-color: #dbeafa70;
+  background: linear-gradient(145deg, #eef7ff25, #11253bc2);
+  box-shadow: inset 0 1px #ffffff38;
+}
+#battle-side-panel button {
+  border-radius: 12px;
+  border-color: #dbeafa54;
+  background: linear-gradient(145deg, #eef7ff1e, #10243a99);
+  box-shadow: inset 0 1px #ffffff26;
+  transition: transform .16s ease, border-color .16s ease, background .16s ease;
+}
+#battle-side-panel button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: #e6d4a3b8;
+  background: linear-gradient(145deg, #fff4d031, #16314ac9);
+}
+@media (prefers-reduced-motion: reduce) { #battle-side-panel button { transition: none; } }
+@supports not ((backdrop-filter: blur(1px))) { #battle-side-panel { background: #0b1b2def; } }
+
+/* Character-specific skill branches: only server-defined prerequisites get a connector. */
+#battle-side-panel #skills-view .skill-tree-heading { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; }
+#battle-side-panel #skills-view .skill-tree-controls { display:grid; grid-template-columns:minmax(0,1fr); gap:6px; width:100%; }
+#battle-side-panel #skills-view .skill-hero-picker { min-width:0; width:100%; padding:7px 10px; border:1px solid #d9eaff38; border-radius:14px; background:linear-gradient(145deg,#d9ebff15,#071a2a48); backdrop-filter:blur(16px) saturate(145%); -webkit-backdrop-filter:blur(16px) saturate(145%); box-shadow:inset 0 1px #ffffff24,0 8px 20px #0002; }
+#battle-side-panel #skills-view .skill-hero-picker label { flex:1; }
+#battle-side-panel #skills-view .skill-hero-picker select { width:100%; max-width:none; }
+#battle-side-panel #skills-view .skill-point-total { justify-content:flex-end; border-left:0; border-top:1px solid #dcc39930; padding:6px 2px 2px; }
+#battle-side-panel #skills-view .skill-tree-layout { grid-template-columns:minmax(0,1fr); gap:12px; }
+#battle-side-panel #skills-view .skill-tree-center { max-height:min(44vh,390px); padding:0 5px 2px 0; }
+#battle-side-panel #skills-view .skill-training-summary { gap:5px 10px; margin:0 0 10px; padding:0 0 9px; }
+#battle-side-panel #skills-view .skill-branches { display:grid; grid-template-columns:minmax(0,1fr); gap:10px; }
+#battle-side-panel #skills-view .skill-branch { position:relative; isolation:isolate; min-width:0; padding:11px 10px 12px; overflow:hidden; border:1px solid #d9ebff32; border-radius:15px; background:linear-gradient(155deg,#d9edff12 0%,#16304a38 46%,#07152262 100%); backdrop-filter:blur(15px) saturate(140%); -webkit-backdrop-filter:blur(15px) saturate(140%); box-shadow:inset 0 1px #ffffff20,inset 0 -1px #ffffff06,0 9px 22px #0002; }
+#battle-side-panel #skills-view .skill-branch::before { content:""; position:absolute; z-index:0; inset:0; border-radius:inherit; pointer-events:none; background:linear-gradient(180deg,#ffffff16 0%,#ffffff08 15%,transparent 48%); }
+#battle-side-panel #skills-view .skill-branch-heading, #battle-side-panel #skills-view .skill-node-chain { position:relative; z-index:1; }
+#battle-side-panel #skills-view .skill-branch-heading { display:flex; align-items:center; gap:8px; min-height:31px; margin:0 0 8px; }
+#battle-side-panel #skills-view .skill-branch-heading > div { flex:1; min-width:0; }
+#battle-side-panel #skills-view .skill-branch-heading h3 { margin:0 0 2px; color:#f1f5f4; font-size:12px; }
+#battle-side-panel #skills-view .skill-branch-heading small { color:#b5c4ca; font-size:9px; }
+#battle-side-panel #skills-view .skill-branch-spent { flex:0 0 auto; color:#e5c991; font-size:9px; font-variant-numeric:tabular-nums; }
+#battle-side-panel #skills-view .branch-skills .skill-symbol { color:#c5dcf6; }
+#battle-side-panel #skills-view .branch-power .skill-symbol { color:#f0d39b; }
+#battle-side-panel #skills-view .branch-guard .skill-symbol { color:#a9d1ed; }
+#battle-side-panel #skills-view .skill-node-chain { display:grid; grid-template-columns:minmax(0,1fr); gap:14px; }
+#battle-side-panel #skills-view .skill-node { position:relative; min-height:59px; padding:7px 9px; border:1px solid #dcecff2b; border-radius:12px; background:linear-gradient(145deg,#d9edff10,#0718276b); box-shadow:inset 0 1px #ffffff13,0 4px 12px #0002; transition:background .16s ease,border-color .16s ease,transform .16s ease,box-shadow .16s ease; }
+#battle-side-panel #skills-view .skill-node:hover { border-color:#e8d1a26b; background:linear-gradient(145deg,#e7d1a222,#d9edff0d); transform:translateY(-1px); }
+#battle-side-panel #skills-view .skill-node:active { transform:scale(.985); }
+#battle-side-panel #skills-view .skill-node.selected { border-color:#ead29a; background:linear-gradient(145deg,#e8d09c26,#d9edff0b); box-shadow:inset 0 1px #ffffff26,0 0 18px #e2bd7023; }
+#battle-side-panel #skills-view .skill-node.trained .skill-node-art { border-color:#e4c98a88; box-shadow:inset 0 1px #ffffff24,0 0 14px #e4c98a1d; }
+#battle-side-panel #skills-view .skill-node.has-prerequisite::before { content:""; display:block; position:absolute; left:25px; top:-15px; width:1px; height:14px; background:linear-gradient(180deg,#dcecff30,#dcecff55); }
+#battle-side-panel #skills-view .skill-node.prerequisite-met::before { background:linear-gradient(180deg,#e7d09b72,#e7d09bd9); box-shadow:0 0 6px #e7d09b38; }
+#battle-side-panel #skills-view .skill-node-art { width:34px; height:34px; border-radius:10px; background:radial-gradient(circle,#c6ddf426,transparent 75%); }
+#battle-side-panel #skills-view .active-node .skill-node-art { border-color:#aac8ec52; }
+#battle-side-panel #skills-view .passive-node .skill-node-art { border-color:#e0c89652; }
+#battle-side-panel #skills-view .skill-node-copy b { color:#f1f4f2; font-size:11px; }
+#battle-side-panel #skills-view .skill-node-copy small { color:#becbd0; font-size:9px; }
+#battle-side-panel #skills-view .skill-node-rank { color:#e7cf9e; font-variant-numeric:tabular-nums; }
+#battle-side-panel #skills-view .skill-detail { border:1px solid #d9eaff35; border-radius:15px; background:linear-gradient(155deg,#d9edff12,#0a1a2a90); backdrop-filter:blur(15px) saturate(145%); -webkit-backdrop-filter:blur(15px) saturate(145%); box-shadow:inset 0 1px #ffffff20,0 10px 24px #0002; }
+#battle-side-panel #skills-view .skill-invest { border-radius:12px; box-shadow:inset 0 1px #ffffff21,0 6px 16px #0002; }
+@media(max-height:600px) and (min-width:651px) {
+ #battle-side-panel #skills-view .skill-tree-center { max-height:32vh; }
+ #battle-side-panel #skills-view .skill-tree-heading { gap:5px; }
+ #battle-side-panel #skills-view .skill-hero-picker { padding:4px 7px; }
+ #battle-side-panel #skills-view .skill-hero-portrait { width:40px; height:34px; }
+ #battle-side-panel #skills-view .skill-node { min-height:52px; }
+}
+@media(prefers-reduced-motion:reduce) { #battle-side-panel #skills-view .skill-node { transition:none; } }
+
+/* One transient settings surface; it never changes the size of the scene. */
+.game-window[data-screen="battle"] #battle-side-panel{
+ --ink:#f0f5ff;--muted:#c4d3e8;--gold:#dfc28d;--gold-light:#f0dcb4;
+ top:12%;right:1.2%;bottom:7.5%;width:clamp(340px,31%,520px);max-width:calc(100% - 24px);
+ border:1px solid rgb(230 243 255 / 45%);border-radius:22px;
+ background:radial-gradient(ellipse at 10% 0,rgb(223 240 255 / 13%),transparent 55%),linear-gradient(165deg,rgb(35 57 88 / 62%),rgb(11 26 47 / 69%));
+ backdrop-filter:blur(22px) saturate(145%);-webkit-backdrop-filter:blur(22px) saturate(145%);
+ box-shadow:inset 0 1px rgb(255 255 255 / 48%),inset 0 -1px rgb(189 219 255 / 16%),0 20px 48px rgb(1 7 22 / 33%)
+}
+#battle-side-panel .battle-side-panel-header{min-height:58px;padding:10px 15px 5px 20px;border:0;background:transparent;box-shadow:none}
+#battle-side-panel #battle-side-panel-title{flex:1;color:#eef6ff;font-size:21px;font-weight:750}
+#battle-side-panel .battle-settings-crest{display:grid;flex:none;place-items:center;width:26px;height:26px;color:#d9e9ff}
+#battle-side-panel .battle-settings-crest svg{width:25px;height:25px}
+#battle-side-panel #battle-side-panel-close{flex-basis:36px;width:36px;height:36px;min-height:36px;border-radius:11px;color:#e7f1ff;font-size:26px}
+#battle-side-panel .battle-settings-tabs{display:flex;flex:none;margin:7px 16px 4px;padding:4px;border:1px solid #d8eaff42;border-radius:13px;background:linear-gradient(180deg,#c8e0ff12,#0b1b331f);box-shadow:inset 0 1px #ffffff17}
+#battle-side-panel .battle-settings-tabs button{flex:1;min-width:0;min-height:38px;margin:0;padding:6px;border:1px solid transparent;border-radius:9px;color:#c1d0e7;font-size:13px;font-weight:650;background:transparent;box-shadow:none;transform:none}
+#battle-side-panel .battle-settings-tabs button[aria-selected=true]{border-color:#b6d9ffb3;color:#fff;background:linear-gradient(180deg,#88bdff8c,#2363b8a6);box-shadow:inset 0 1px #e5f3ff80,0 0 14px #579fff38}
+#battle-side-panel .battle-side-panel-content{padding:15px 17px 19px;scrollbar-color:#b4d5ff50 transparent}
+#battle-side-panel #skills-view .skill-view-tabs,#battle-side-panel #skills-view .skill-tree-heading>div:first-child{display:none}
+#battle-side-panel #skills-view .skill-tree-heading{margin-bottom:12px}
+#battle-side-panel #skills-view .skill-tree-controls{gap:9px}
+#battle-side-panel #skills-view .skill-point-total{padding-top:7px}
+#battle-side-panel #skills-view .skill-tree-center{max-height:none;overflow:visible;padding:0}
+#battle-side-panel #skills-view .skill-tree-layout{gap:14px}
+#battle-side-panel :is(p,small,dt,dd,b,strong){overflow-wrap:normal;word-break:keep-all}
+#battle-side-panel .stat-growth-workspace{padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+#battle-side-panel .stat-growth-workspace .stat-growth-heading h2{font-size:17px;line-height:1.5}
+#battle-side-panel .stat-growth-tools{display:flex;gap:7px;margin-bottom:12px}
+#battle-side-panel .stat-growth-tools select{flex:1;min-width:100px;max-width:100%;height:38px;min-height:38px}
+#battle-side-panel .stat-growth-tools>button{flex-basis:100%;min-height:36px}
+#battle-side-panel .stat-growth-grid{grid-template-columns:minmax(0,1fr);gap:9px}
+#battle-side-panel .stat-growth-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:12px}
+#battle-side-panel .stat-growth-row>div:first-child{display:block;min-width:0}
+#battle-side-panel .stat-growth-row>div:first-child>b{display:block;white-space:nowrap;font-size:14px}
+#battle-side-panel .stat-growth-row>div:first-child>small{display:block;text-align:left;margin-top:4px;font-size:10px;line-height:1.45}
+#battle-side-panel .stat-growth-counter{gap:4px}
+#battle-side-panel .stat-growth-counter input{width:48px;min-height:36px;padding:4px;text-align:center;font-variant-numeric:tabular-nums}
+#battle-side-panel .stat-growth-counter button{min-width:30px;min-height:36px;padding:2px;font-size:17px}
+#battle-side-panel .stat-growth-preview{grid-template-columns:minmax(0,1fr);padding:12px;gap:10px}
+#battle-side-panel .stat-growth-preview>div{gap:12px}
+#battle-side-panel .stat-growth-preview b{white-space:nowrap}
+#battle-side-panel .stat-growth-workspace .dialog-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+#battle-side-panel .stat-growth-workspace .dialog-actions button{min-width:0;min-height:40px;font-size:11px}
+#battle-side-panel .stat-growth-workspace #stat-growth-save{border-color:#acd3ff9c;background:linear-gradient(180deg,#7cb5ff7a,#1b60b28c);color:#fff}
+@media(max-width:700px){
+ .game-window[data-screen="battle"] #battle-side-panel{top:10.5%;bottom:4%;right:1%;width:min(390px,65%);max-width:calc(100% - 14px);border-radius:16px}
+ #battle-side-panel .battle-side-panel-header{min-height:44px;padding:6px 10px 2px 14px}
+ #battle-side-panel #battle-side-panel-title{font-size:16px}
+ #battle-side-panel .battle-settings-tabs{margin:5px 10px 2px}
+ #battle-side-panel .battle-settings-tabs button{min-height:32px;font-size:11px}
+ #battle-side-panel .battle-side-panel-content{padding:10px}
+}
+@media(prefers-reduced-transparency:reduce){.game-window[data-screen="battle"] #battle-side-panel{background:#12243e;backdrop-filter:none;-webkit-backdrop-filter:none}}
+
+/* Keep the selected hero compact so the actual growth controls are visible
+   immediately instead of spending the drawer height on repeated headings. */
+#battle-side-panel #skills-view .skill-hero-picker{display:flex;align-items:center;gap:9px;padding:6px 9px}
+#battle-side-panel #skills-view .skill-hero-portrait{flex:none;width:40px;height:40px}
+#battle-side-panel #skills-view .skill-hero-picker label{display:block;min-width:0}
+#battle-side-panel #skills-view .skill-hero-picker label>small{display:none}
+#battle-side-panel #skills-view .skill-hero-picker select{min-height:34px;height:34px;padding:4px 8px;font-size:12px}
+#battle-side-panel #skills-view .skill-tree-heading{margin-bottom:8px}
+#battle-side-panel #skills-view .skill-point-total{padding-top:5px}
+#battle-side-panel .stat-growth-heading h2{font-size:15px;line-height:1.4}
+#battle-side-panel .stat-growth-muted{margin:4px 0;font-size:10px;line-height:1.5}
+#battle-side-panel .stat-growth-total{margin:8px 0;padding:8px 10px;font-size:12px;line-height:1.5}
+#battle-side-panel #stat-growth-workspace .stat-growth-tools{margin:9px 0}
+#battle-side-panel #stat-growth-auto{min-height:50px;padding:8px 10px}
+#battle-side-panel #stat-growth-auto b{font-size:12px}
+#battle-side-panel #stat-growth-auto small{font-size:9px;line-height:1.4}
+#battle-side-panel #stat-growth-workspace .stat-growth-row{padding:9px 10px}

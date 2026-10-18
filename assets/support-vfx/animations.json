@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "package": "IdleSavior_Support_VFX_3Pack_v1",
+  "canvas": {
+    "width": 256,
+    "height": 256
+  },
+  "atlas": {
+    "png": "assets/atlas/support-vfx.png",
+    "json": "assets/atlas/support-vfx.json"
+  },
+  "frameCount": 48,
+  "effectCount": 3,
+  "effects": [
+    {
+      "id": "healing_bloom",
+      "kind": "heal",
+      "frames": [
+        "healing_bloom_00",
+        "healing_bloom_01",
+        "healing_bloom_02",
+        "healing_bloom_03",
+        "healing_bloom_04",
+        "healing_bloom_05",
+        "healing_bloom_06",
+        "healing_bloom_07",
+        "healing_bloom_08",
+        "healing_bloom_09",
+        "healing_bloom_10",
+        "healing_bloom_11",
+        "healing_bloom_12",
+        "healing_bloom_13",
+        "healing_bloom_14",
+        "healing_bloom_15"
+      ],
+      "pngPaths": [
+        "assets/frames/healing_bloom/00.png",
+        "assets/frames/healing_bloom/01.png",
+        "assets/frames/healing_bloom/02.png",
+        "assets/frames/healing_bloom/03.png",
+        "assets/frames/healing_bloom/04.png",
+        "assets/frames/healing_bloom/05.png",
+        "assets/frames/healing_bloom/06.png",
+        "assets/frames/healing_bloom/07.png",
+        "assets/frames/healing_bloom/08.png",
+        "assets/frames/healing_bloom/09.png",
+        "assets/frames/healing_bloom/10.png",
+        "assets/frames/healing_bloom/11.png",
+        "assets/frames/healing_bloom/12.png",
+        "assets/frames/healing_bloom/13.png",
+        "assets/frames/healing_bloom/14.png",
+        "assets/frames/healing_bloom/15.png"
+      ],
+      "frameDurationMs": 45,
+      "totalDurationMs": 720,
+      "loop": false,
+      "anchorRole": "ally_ground",
+      "origin": {
+        "pixel": {
+          "x": 128,
+          "y": 232
+        },
+        "normalized": {
+          "x": 0.5,
+          "y": 0.90625
+        }
+      },
+      "events": {
+        "impact": {
+          "frame": 8,
+          "timeMs": 360
+        },
+        "peak": {
+          "frame": 8,
+          "timeMs": 360
+        },
+        "disperse": {
+          "frame": 11,
+          "timeMs": 495
+        }
+      },
+      "defaultScale": 0.48,
+      "blendMode": "NORMAL",
+      "tint": {
+        "method": "multiply RGB; preserve alpha",
+        "recommended": {
+          "white": "#ffffff",
+          "soft_gold": "#ffe6ad",
+          "green_white": "#c4ffdc",
+          "blue_white": "#c5e9ff",
+          "holy_gold": "#ffdc8a"
+        }
+      },
+      "runtime": {
+        "preImpactLastFrame": 7,
+        "impactStartFrame": 8,
+        "hostImpactRequired": true,
+        "lowStaticFrame": 8,
+        "lowVisualDurationMs": 180,
+        "revivedVariant": {
+          "reuseSameFrames": true,
+          "enabledOnlyIfHostRevivedTrue": true,
+          "scaleMultiplier": 1.06
+        }
+      }
+    },
+    {
+      "id": "guardian_shell",
+      "kind": "shield",
+      "frames": [
+        "guardian_shell_00",
+        "guardian_shell_01",
+        "guardian_shell_02",
+        "guardian_shell_03",
+        "guardian_shell_04",
+        "guardian_shell_05",
+        "guardian_shell_06",
+        "guardian_shell_07",
+        "guardian_shell_08",
+        "guardian_shell_09",
+        "guardian_shell_10",
+        "guardian_shell_11",
+        "guardian_shell_12",
+        "guardian_shell_13",
+        "guardian_shell_14",
+        "guardian_shell_15"
+      ],
+      "pngPaths": [
+        "assets/frames/guardian_shell/00.png",
+        "assets/frames/guardian_shell/01.png",
+        "assets/frames/guardian_shell/02.png",
+        "assets/frames/guardian_shell/03.png",
+        "assets/frames/guardian_shell/04.png",
+        "assets/frames/guardian_shell/05.png",
+        "assets/frames/guardian_shell/06.png",
+        "assets/frames/guardian_shell/07.png",
+        "assets/frames/guardian_shell/08.png",
+        "assets/frames/guardian_shell/09.png",
+        "assets/frames/guardian_shell/10.png",
+        "assets/frames/guardian_shell/11.png",
+        "assets/frames/guardian_shell/12.png",
+        "assets/frames/guardian_shell/13.png",
+        "assets/frames/guardian_shell/14.png",
+        "assets/frames/guardian_shell/15.png"
+      ],
+      "frameDurationMs": 45,
+      "totalDurationMs": 720,
+      "loop": false,
+      "anchorRole": "ally_body",
+      "origin": {
+        "pixel": {
+          "x": 128,
+          "y": 128
+        },
+        "normalized": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "events": {
+        "impact": {
+          "frame": 8,
+          "timeMs": 360
+        },
+        "peak": {
+          "frame": 8,
+          "timeMs": 360
+        },
+        "disperse": {
+          "frame": 11,
+          "timeMs": 495
+        }
+      },
+      "defaultScale": 0.55,
+      "blendMode": "NORMAL",
+      "tint": {
+        "method": "multiply RGB; preserve alpha",
+        "recommended": {
+          "white": "#ffffff",
+          "soft_gold": "#ffe6ad",
+          "green_white": "#c4ffdc",
+          "blue_white": "#c5e9ff",
+          "holy_gold": "#ffdc8a"
+        }
+      },
+      "runtime": {
+        "preImpactLastFrame": 7,
+        "impactStartFrame": 8,
+        "hostImpactRequired": true,
+        "lowStaticFrame": 8,
+        "lowVisualDurationMs": 180,
+        "revivedVariant": null
+      }
+    },
+    {
+      "id": "ritual_bind",
+      "kind": "binding",
+      "frames": [
+        "ritual_bind_00",
+        "ritual_bind_01",
+        "ritual_bind_02",
+        "ritual_bind_03",
+        "ritual_bind_04",
+        "ritual_bind_05",
+        "ritual_bind_06",
+        "ritual_bind_07",
+        "ritual_bind_08",
+        "ritual_bind_09",
+        "ritual_bind_10",
+        "ritual_bind_11",
+        "ritual_bind_12",
+        "ritual_bind_13",
+        "ritual_bind_14",
+        "ritual_bind_15"
+      ],
+      "pngPaths": [
+        "assets/frames/ritual_bind/00.png",
+        "assets/frames/ritual_bind/01.png",
+        "assets/frames/ritual_bind/02.png",
+        "assets/frames/ritual_bind/03.png",
+        "assets/frames/ritual_bind/04.png",
+        "assets/frames/ritual_bind/05.png",
+        "assets/frames/ritual_bind/06.png",
+        "assets/frames/ritual_bind/07.png",
+        "assets/frames/ritual_bind/08.png",
+        "assets/frames/ritual_bind/09.png",
+        "assets/frames/ritual_bind/10.png",
+        "assets/frames/ritual_bind/11.png",
+        "assets/frames/ritual_bind/12.png",
+        "assets/frames/ritual_bind/13.png",
+        "assets/frames/ritual_bind/14.png",
+        "assets/frames/ritual_bind/15.png"
+      ],
+      "frameDurationMs": 45,
+      "totalDurationMs": 720,
+      "loop": false,
+      "anchorRole": "target_ground",
+      "origin": {
+        "pixel": {
+          "x": 128,
+          "y": 232
+        },
+        "normalized": {
+          "x": 0.5,
+          "y": 0.90625
+        }
+      },
+      "events": {
+        "impact": {
+          "frame": 8,
+          "timeMs": 360
+        },
+        "peak": {
+          "frame": 8,
+          "timeMs": 360
+        },
+        "disperse": {
+          "frame": 11,
+          "timeMs": 495
+        }
+      },
+      "defaultScale": 0.48,
+      "blendMode": "NORMAL",
+      "tint": {
+        "method": "multiply RGB; preserve alpha",
+        "recommended": {
+          "white": "#ffffff",
+          "soft_gold": "#ffe6ad",
+          "green_white": "#c4ffdc",
+          "blue_white": "#c5e9ff",
+          "holy_gold": "#ffdc8a"
+        }
+      },
+      "runtime": {
+        "preImpactLastFrame": 7,
+        "impactStartFrame": 8,
+        "hostImpactRequired": true,
+        "lowStaticFrame": 8,
+        "lowVisualDurationMs": 180,
+        "revivedVariant": null
+      }
+    }
+  ],
+  "judgmentContract": {
+    "owner": "host server-packet integration",
+    "existingActionProgress": 0.48,
+    "moduleSchedulesJudgment": false,
+    "impact": "Host calls impact(handle) after its existing actual judgment."
+  },
+  "characterFootPivotsAreNotFxOrigins": true
+}

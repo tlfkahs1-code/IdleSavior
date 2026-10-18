@@ -1,0 +1,29 @@
+{
+  "pack_id": "IdleSavior_Shaman_Target_VFX_2Pack_v1",
+  "job": "shaman",
+  "asset_role": "target_hit_only",
+  "effects": {
+    "hex_burst": {
+      "animation": "assets/hex_burst/hex_burst_animation.json",
+      "atlas": "assets/hex_burst/hex_burst_atlas.json",
+      "sheet": "assets/hex_burst/hex_burst_sheet.png"
+    },
+    "abyss_ritual": {
+      "animation": "assets/abyss_ritual/abyss_ritual_animation.json",
+      "atlas": "assets/abyss_ritual/abyss_ritual_atlas.json",
+      "sheet": "assets/abyss_ritual/abyss_ritual_sheet.png"
+    }
+  },
+  "coordinate_space": "top-left origin; x right; y down",
+  "foot_pivot_px": [
+    128,
+    232
+  ],
+  "body_hit_center_px": [
+    128,
+    170
+  ],
+  "duration_ms": 640,
+  "loop": false,
+  "game_integration_performed": false
+}

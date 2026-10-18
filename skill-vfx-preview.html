@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>스킬 대상 효과 미리보기 · 아홉 번째 새벽</title>
+<style>
+@font-face{font-family:SUIT;src:url('assets/fonts/suit/SUIT-Variable.woff2') format('woff2')}
+*{box-sizing:border-box}body{margin:0;background:#122027;color:#e5ecdf;font-family:SUIT,sans-serif}main{width:min(1100px,100%);margin:auto;padding:20px}h1{font-size:22px;margin:0 0 8px}p{color:#b2c2c6;margin:0 0 14px;line-height:1.6}header{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px}button,select{min-height:44px;border:1px solid #657375;border-radius:8px;background:#21353e;color:#f0e4bd;padding:8px 16px;font:inherit}button{cursor:pointer}#preview{border:1px solid #566362;border-radius:12px;overflow:hidden}canvas{display:block;width:100%!important;height:auto!important}a{color:#efd49b}.note{margin-top:12px;font-size:13px}
+</style>
+</head>
+<body><main>
+<h1>스킬 대상 효과 미리보기</h1>
+<p>새로 보완한 대상 효과와 기존 치유·보호막·속박 원화입니다. 이 화면은 전투와 저장 데이터를 변경하지 않습니다.</p>
+<header><button id="pause" type="button">일시정지</button><select id="quality" aria-label="효과 품질"><option value="high">화려하게</option><option value="low">간소하게</option><option value="off">효과 끄기</option></select><a href="/">게임으로 돌아가기</a></header>
+<div id="preview"></div><p class="note">실제 게임에서는 기존 캐릭터 원화에 이 효과가 추가됩니다. 버프는 실제 아군, 저주는 실제 피해 대상에만 표시됩니다.</p>
+</main>
+<script src="vendor/phaser/phaser.min.js"></script><script src="recipient-skill-vfx.js"></script><script src="support-vfx.js"></script>
+<script>
+'use strict';
+const samples=[
+ ['high_priest','대사제 · 성서의 깃털'],['grandmaster','드래곤나이트 · 홍염 검흔'],['paladin','성기사 · 성광 검격'],['shaman','주술사 · 비취 주술'],
+ ['priest_sd','사제 · 은총의 깃털'],['sword_saint','검성 · 청월 검격'],['raphael','라파엘 · 별빛 은총'],['buff','공격력 상승 · 상승 광휘'],
+ ['curse','공격력 감소 · 저주 인장'],['heal','치유 · 생명의 개화'],['shield','보호막 · 수호의 장막'],['binding','속박 · 의식의 사슬']
+];
+let paused=false,quality='high';
+class Preview extends Phaser.Scene{
+ constructor(){super('SkillRecipientPreview');this.clock=0;this.cards=[];}
+ preload(){SupportVFX.preload(this);}
+ create(){
+  for(const [i,[job,label]]of samples.entries()){
+   const x=(i%4)*240+120,y=Math.floor(i/4)*190+155;
+   this.add.rectangle(x,y-62,222,176,0x1b3036,.8).setStrokeStyle(1,0x5b7270,.35);
+   this.add.text(x,y-135,label,{fontFamily:'SUIT, sans-serif',fontSize:'13px',color:'#e6ddbc'}).setOrigin(.5);
+   this.add.ellipse(x,y+2,66,17,0x071820,.85);
+   const kind=['buff','curse'].includes(job)?job:'strike',entry={kind,id:i,job:kind==='buff'?'high_priest':kind==='curse'?'shaman':job,skillId:'preview-'+job,seed:101+i*137};
+   const def=SupportVFX.definitions[job],graphic=def?this.add.sprite(x,y-(job==='shield'?43:0),SupportVFX.atlas.texture,def.frames[0]).setOrigin(...def.origin).setScale(def.scale):this.add.graphics().setPosition(x,y).setScale(1.15);
+   this.cards.push({entry,def,graphic});
+  }
+ }
+ update(time,delta){
+  if(!paused)this.clock+=Math.min(delta,100);
+  const age=this.clock%1800;
+  for(const card of this.cards){
+   const g=card.graphic;g.setVisible(quality!=='off');if(quality==='off')continue;
+   if(card.def){const duration=720,t=Math.min(15,Math.floor(age/45));g.setTexture(SupportVFX.atlas.texture,card.def.frames[quality==='low'?8:t]);g.setAlpha(age<duration?.9:0);}
+   else{const duration=RecipientSkillVFX.durations[card.entry.kind],p=age/duration;RecipientSkillVFX.paint(g,card.entry,quality==='high'?p:0,quality==='high');g.setAlpha(p<1?quality==='high'?1:Math.max(0,1-p):0);}
+  }
+ }
+}
+new Phaser.Game({type:Phaser.AUTO,parent:'preview',width:960,height:570,backgroundColor:'#15272e',scene:[Preview],audio:{noAudio:true},render:{antialias:true},scale:{mode:Phaser.Scale.FIT,autoCenter:Phaser.Scale.CENTER_BOTH},fps:{target:60}});
+document.getElementById('pause').addEventListener('click',e=>{paused=!paused;e.currentTarget.textContent=paused?'재생':'일시정지';});
+document.getElementById('quality').addEventListener('change',e=>{quality=e.target.value;});
+</script></body></html>

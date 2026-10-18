@@ -1,0 +1,1183 @@
+{
+  "name": "High Priest",
+  "format_version": 1,
+  "frame_size": [
+    512,
+    512
+  ],
+  "pivot_pixels_top_left": [
+    256,
+    432
+  ],
+  "pivot_normalized_top_left": [
+    0.5,
+    0.84375
+  ],
+  "pivot_normalized_bottom_left": [
+    0.5,
+    0.15625
+  ],
+  "direction": "right-facing three-quarter",
+  "unique_drawings": 80,
+  "alpha": "straight / unpremultiplied",
+  "animations": {
+    "idle": {
+      "name_ko": "대기",
+      "loop_in_game": true,
+      "preview_loops": true,
+      "duration_ms": 720,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/idle/idle_01.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 180
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/idle/idle_02.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 512,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 180
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/idle/idle_03.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 180
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/idle/idle_04.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 1536,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 180
+        }
+      ],
+      "webp": "animations/webp/idle.webp",
+      "gif": "animations/gif/idle.gif"
+    },
+    "walk": {
+      "name_ko": "걷기",
+      "loop_in_game": true,
+      "preview_loops": true,
+      "duration_ms": 520,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/walk/walk_01.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 0,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 130
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/walk/walk_02.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 512,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 130
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/walk/walk_03.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 1024,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 130
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/walk/walk_04.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 1536,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 130
+        }
+      ],
+      "webp": "animations/webp/walk.webp",
+      "gif": "animations/gif/walk.gif"
+    },
+    "run": {
+      "name_ko": "달리기",
+      "loop_in_game": true,
+      "preview_loops": true,
+      "duration_ms": 340,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/run/run_01.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 90
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/run/run_02.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 512,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 80
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/run/run_03.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 90
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/run/run_04.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 1536,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 80
+        }
+      ],
+      "webp": "animations/webp/run.webp",
+      "gif": "animations/gif/run.gif"
+    },
+    "hurt": {
+      "name_ko": "피격",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 610,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/hurt/hurt_01.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 0,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 90
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/hurt/hurt_02.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 512,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 130
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/hurt/hurt_03.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 1024,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 170
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/hurt/hurt_04.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 1536,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 220
+        }
+      ],
+      "webp": "animations/webp/hurt.webp",
+      "gif": "animations/gif/hurt.gif"
+    },
+    "death": {
+      "name_ko": "사망",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 1490,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/death/death_01.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 0,
+            "y": 2048,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 150
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/death/death_02.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 512,
+            "y": 2048,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 200
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/death/death_03.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 1024,
+            "y": 2048,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 240
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/death/death_04.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 1536,
+            "y": 2048,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 900
+        }
+      ],
+      "webp": "animations/webp/death.webp",
+      "gif": "animations/gif/death.gif"
+    },
+    "victory": {
+      "name_ko": "승리",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 1280,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/victory/victory_01.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 0,
+            "y": 2560,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 180
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/victory/victory_02.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 512,
+            "y": 2560,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 240
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/victory/victory_03.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 1024,
+            "y": 2560,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 360
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/victory/victory_04.png",
+          "atlas": "spritesheets/A_movement.png",
+          "rect": {
+            "x": 1536,
+            "y": 2560,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 500
+        }
+      ],
+      "webp": "animations/webp/victory.webp",
+      "gif": "animations/gif/victory.gif"
+    },
+    "basic_attack_body": {
+      "name_ko": "기본 공격 · 본체",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 590,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/basic_attack_body/basic_attack_body_01.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 120
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/basic_attack_body/basic_attack_body_02.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 512,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 90
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/basic_attack_body/basic_attack_body_03.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 160
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/basic_attack_body/basic_attack_body_04.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 1536,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 220
+        }
+      ],
+      "webp": "animations/webp/basic_attack_body.webp",
+      "gif": "animations/gif/basic_attack_body.gif"
+    },
+    "basic_attack_fx": {
+      "name_ko": "기본 공격 · 효과 포함",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 590,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/basic_attack_fx/basic_attack_fx_01.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 0,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 120
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/basic_attack_fx/basic_attack_fx_02.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 512,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 90
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/basic_attack_fx/basic_attack_fx_03.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 1024,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 160
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/basic_attack_fx/basic_attack_fx_04.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 1536,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 220
+        }
+      ],
+      "webp": "animations/webp/basic_attack_fx.webp",
+      "gif": "animations/gif/basic_attack_fx.gif"
+    },
+    "combo_attack_body": {
+      "name_ko": "연속 공격 · 본체",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 590,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/combo_attack_body/combo_attack_body_01.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 110
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/combo_attack_body/combo_attack_body_02.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 512,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 100
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/combo_attack_body/combo_attack_body_03.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 160
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/combo_attack_body/combo_attack_body_04.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 1536,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 220
+        }
+      ],
+      "webp": "animations/webp/combo_attack_body.webp",
+      "gif": "animations/gif/combo_attack_body.gif"
+    },
+    "combo_attack_fx": {
+      "name_ko": "연속 공격 · 효과 포함",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 590,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/combo_attack_fx/combo_attack_fx_01.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 0,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 110
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/combo_attack_fx/combo_attack_fx_02.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 512,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 100
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/combo_attack_fx/combo_attack_fx_03.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 1024,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 160
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/combo_attack_fx/combo_attack_fx_04.png",
+          "atlas": "spritesheets/B_attack.png",
+          "rect": {
+            "x": 1536,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 220
+        }
+      ],
+      "webp": "animations/webp/combo_attack_fx.webp",
+      "gif": "animations/gif/combo_attack_fx.gif"
+    },
+    "cast": {
+      "name_ko": "시전 · 본체",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 840,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/cast/cast_01.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 150
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/cast/cast_02.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 512,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 180
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/cast/cast_03.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 250
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/cast/cast_04.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 1536,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 260
+        }
+      ],
+      "webp": "animations/webp/cast.webp",
+      "gif": "animations/gif/cast.gif"
+    },
+    "buff": {
+      "name_ko": "버프",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 1050,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/buff/buff_01.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 0,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 150
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/buff/buff_02.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 512,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 200
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/buff/buff_03.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 1024,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 420
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/buff/buff_04.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 1536,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 280
+        }
+      ],
+      "webp": "animations/webp/buff.webp",
+      "gif": "animations/gif/buff.gif"
+    },
+    "heal": {
+      "name_ko": "치유",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 1120,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/heal/heal_01.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 160
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/heal/heal_02.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 512,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 220
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/heal/heal_03.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 440
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/heal/heal_04.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 1536,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 300
+        }
+      ],
+      "webp": "animations/webp/heal.webp",
+      "gif": "animations/gif/heal.gif"
+    },
+    "shield": {
+      "name_ko": "보호막",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 1190,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/shield/shield_01.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 0,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 150
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/shield/shield_02.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 512,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 220
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/shield/shield_03.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 1024,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 520
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/shield/shield_04.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 1536,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 300
+        }
+      ],
+      "webp": "animations/webp/shield.webp",
+      "gif": "animations/gif/shield.gif"
+    },
+    "bind": {
+      "name_ko": "봉인 · 속박",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 970,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/bind/bind_01.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 0,
+            "y": 2048,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 130
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/bind/bind_02.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 512,
+            "y": 2048,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 180
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/bind/bind_03.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 1024,
+            "y": 2048,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 380
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/bind/bind_04.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 1536,
+            "y": 2048,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 280
+        }
+      ],
+      "webp": "animations/webp/bind.webp",
+      "gif": "animations/gif/bind.gif"
+    },
+    "sanctuary": {
+      "name_ko": "성역 전개",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 1270,
+      "frame_count": 4,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/sanctuary/sanctuary_01.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 0,
+            "y": 2560,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 160
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/sanctuary/sanctuary_02.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 512,
+            "y": 2560,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 230
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/sanctuary/sanctuary_03.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 1024,
+            "y": 2560,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 560
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/sanctuary/sanctuary_04.png",
+          "atlas": "spritesheets/C_support.png",
+          "rect": {
+            "x": 1536,
+            "y": 2560,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 320
+        }
+      ],
+      "webp": "animations/webp/sanctuary.webp",
+      "gif": "animations/gif/sanctuary.gif"
+    },
+    "ultimate_body": {
+      "name_ko": "궁극기 · 본체",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 1910,
+      "frame_count": 8,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/ultimate_body/ultimate_body_01.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 160
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/ultimate_body/ultimate_body_02.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 512,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 180
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/ultimate_body/ultimate_body_03.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 1024,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 220
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/ultimate_body/ultimate_body_04.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 1536,
+            "y": 0,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 280
+        },
+        {
+          "frame_index": 4,
+          "image": "frames/ultimate_body/ultimate_body_05.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 0,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 110
+        },
+        {
+          "frame_index": 5,
+          "image": "frames/ultimate_body/ultimate_body_06.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 512,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 420
+        },
+        {
+          "frame_index": 6,
+          "image": "frames/ultimate_body/ultimate_body_07.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 1024,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 240
+        },
+        {
+          "frame_index": 7,
+          "image": "frames/ultimate_body/ultimate_body_08.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 1536,
+            "y": 512,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 300
+        }
+      ],
+      "webp": "animations/webp/ultimate_body.webp",
+      "gif": "animations/gif/ultimate_body.gif"
+    },
+    "ultimate_fx": {
+      "name_ko": "궁극기 · 효과 포함",
+      "loop_in_game": false,
+      "preview_loops": true,
+      "duration_ms": 1910,
+      "frame_count": 8,
+      "frames": [
+        {
+          "frame_index": 0,
+          "image": "frames/ultimate_fx/ultimate_fx_01.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 160
+        },
+        {
+          "frame_index": 1,
+          "image": "frames/ultimate_fx/ultimate_fx_02.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 512,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 180
+        },
+        {
+          "frame_index": 2,
+          "image": "frames/ultimate_fx/ultimate_fx_03.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 1024,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 220
+        },
+        {
+          "frame_index": 3,
+          "image": "frames/ultimate_fx/ultimate_fx_04.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 1536,
+            "y": 1024,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 280
+        },
+        {
+          "frame_index": 4,
+          "image": "frames/ultimate_fx/ultimate_fx_05.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 0,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 110
+        },
+        {
+          "frame_index": 5,
+          "image": "frames/ultimate_fx/ultimate_fx_06.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 512,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 420
+        },
+        {
+          "frame_index": 6,
+          "image": "frames/ultimate_fx/ultimate_fx_07.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 1024,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 240
+        },
+        {
+          "frame_index": 7,
+          "image": "frames/ultimate_fx/ultimate_fx_08.png",
+          "atlas": "spritesheets/D_ultimate.png",
+          "rect": {
+            "x": 1536,
+            "y": 1536,
+            "w": 512,
+            "h": 512
+          },
+          "duration_ms": 300
+        }
+      ],
+      "webp": "animations/webp/ultimate_fx.webp",
+      "gif": "animations/gif/ultimate_fx.gif"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "png_frames": 120,
+  "animation_clips": 30,
+  "gif_files": 30,
+  "transparent_apng_files": 30,
+  "active_skills": 32,
+  "max_level": 500,
+  "checks": [
+    "All PNG frames readable",
+    "All 60 individual GIF/APNG files decode all 4 frames",
+    "Preview GIF decodes fully",
+    "1024x2560 RGBA atlas per stage",
+    "Four corrected attack/dodge poses incorporated"
+  ],
+  "engine_integration": "not_performed_no_game_project_supplied"
+}

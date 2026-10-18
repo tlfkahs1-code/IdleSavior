@@ -1,0 +1,2220 @@
+{
+  "schema_version": "1.0.0",
+  "character_id": "paladin",
+  "display_name": "성기사",
+  "facing": "left_3quarter",
+  "frame_size": [
+    256,
+    256
+  ],
+  "anchor_px": [
+    128,
+    232
+  ],
+  "event_index_base": 0,
+  "frame_filename_index_base": 1,
+  "project_integration": "standalone_adapter_no_existing_project_source",
+  "animations": {
+    "idle": {
+      "name": "대기",
+      "frame_count": 8,
+      "columns": 4,
+      "rows": 2,
+      "sheet": "Paladin/spritesheets/idle.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "Paladin/frames/idle/01.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 1,
+          "file": "Paladin/frames/idle/02.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 2,
+          "file": "Paladin/frames/idle/03.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 3,
+          "file": "Paladin/frames/idle/04.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 4,
+          "file": "Paladin/frames/idle/05.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 5,
+          "file": "Paladin/frames/idle/06.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 6,
+          "file": "Paladin/frames/idle/07.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 7,
+          "file": "Paladin/frames/idle/08.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        }
+      ],
+      "durations_ms": [
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125,
+        125
+      ],
+      "loop": true,
+      "end_behavior": "loop",
+      "next_animation": "idle",
+      "events": [],
+      "effects": {},
+      "preview": "preview/paladin_previews/idle.gif"
+    },
+    "walk": {
+      "name": "걷기",
+      "frame_count": 12,
+      "columns": 4,
+      "rows": 3,
+      "sheet": "Paladin/spritesheets/walk.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "Paladin/frames/walk/01.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 1,
+          "file": "Paladin/frames/walk/02.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 2,
+          "file": "Paladin/frames/walk/03.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 3,
+          "file": "Paladin/frames/walk/04.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 4,
+          "file": "Paladin/frames/walk/05.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 5,
+          "file": "Paladin/frames/walk/06.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 6,
+          "file": "Paladin/frames/walk/07.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 7,
+          "file": "Paladin/frames/walk/08.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 8,
+          "file": "Paladin/frames/walk/09.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 9,
+          "file": "Paladin/frames/walk/10.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 10,
+          "file": "Paladin/frames/walk/11.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 11,
+          "file": "Paladin/frames/walk/12.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        }
+      ],
+      "durations_ms": [
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83,
+        83,
+        84,
+        83
+      ],
+      "loop": true,
+      "end_behavior": "loop",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 0,
+          "type": "footstep",
+          "name": "left_contact"
+        },
+        {
+          "frame": 6,
+          "type": "footstep",
+          "name": "right_contact"
+        }
+      ],
+      "effects": {},
+      "locomotion": {
+        "cycle_ms": 1000,
+        "stride_px": 56,
+        "nominal_speed_px_s": 56.0,
+        "foot_contacts": {
+          "left": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "right": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "calibration": "initial_profile_tune_to_project_world_scale"
+      },
+      "preview": "preview/paladin_previews/walk.gif"
+    },
+    "run": {
+      "name": "달리기",
+      "frame_count": 12,
+      "columns": 4,
+      "rows": 3,
+      "sheet": "Paladin/spritesheets/run.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "Paladin/frames/run/01.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 1,
+          "file": "Paladin/frames/run/02.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 2,
+          "file": "Paladin/frames/run/03.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 3,
+          "file": "Paladin/frames/run/04.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 4,
+          "file": "Paladin/frames/run/05.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 5,
+          "file": "Paladin/frames/run/06.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 6,
+          "file": "Paladin/frames/run/07.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 7,
+          "file": "Paladin/frames/run/08.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 8,
+          "file": "Paladin/frames/run/09.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 9,
+          "file": "Paladin/frames/run/10.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 10,
+          "file": "Paladin/frames/run/11.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 11,
+          "file": "Paladin/frames/run/12.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        }
+      ],
+      "durations_ms": [
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5
+      ],
+      "loop": true,
+      "end_behavior": "loop",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 0,
+          "type": "footstep",
+          "name": "left_contact"
+        },
+        {
+          "frame": 6,
+          "type": "footstep",
+          "name": "right_contact"
+        }
+      ],
+      "effects": {},
+      "locomotion": {
+        "cycle_ms": 750.0,
+        "stride_px": 100,
+        "nominal_speed_px_s": 133.33333333333334,
+        "foot_contacts": {
+          "left": [
+            0,
+            1,
+            2
+          ],
+          "right": [
+            6,
+            7,
+            8
+          ]
+        },
+        "calibration": "initial_profile_tune_to_project_world_scale"
+      },
+      "preview": "preview/paladin_previews/run.gif"
+    },
+    "attack": {
+      "name": "일반 공격",
+      "frame_count": 12,
+      "columns": 4,
+      "rows": 3,
+      "sheet": "Paladin/spritesheets/attack.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "Paladin/frames/attack/01.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 1,
+          "file": "Paladin/frames/attack/02.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 2,
+          "file": "Paladin/frames/attack/03.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 3,
+          "file": "Paladin/frames/attack/04.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 4,
+          "file": "Paladin/frames/attack/05.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 5,
+          "file": "Paladin/frames/attack/06.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 6,
+          "file": "Paladin/frames/attack/07.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 7,
+          "file": "Paladin/frames/attack/08.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 8,
+          "file": "Paladin/frames/attack/09.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 9,
+          "file": "Paladin/frames/attack/10.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 10,
+          "file": "Paladin/frames/attack/11.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 11,
+          "file": "Paladin/frames/attack/12.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        }
+      ],
+      "durations_ms": [
+        65,
+        65,
+        70,
+        45,
+        45,
+        45,
+        100,
+        90,
+        65,
+        65,
+        80,
+        90
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 6,
+          "type": "hit",
+          "name": "basic_attack_impact"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Paladin/effects/attack/back_sheet.png",
+          "frames": [
+            "Paladin/effects/attack/back/01.png",
+            "Paladin/effects/attack/back/02.png",
+            "Paladin/effects/attack/back/03.png",
+            "Paladin/effects/attack/back/04.png",
+            "Paladin/effects/attack/back/05.png",
+            "Paladin/effects/attack/back/06.png",
+            "Paladin/effects/attack/back/07.png",
+            "Paladin/effects/attack/back/08.png",
+            "Paladin/effects/attack/back/09.png",
+            "Paladin/effects/attack/back/10.png",
+            "Paladin/effects/attack/back/11.png",
+            "Paladin/effects/attack/back/12.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 1,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Paladin/effects/attack/front_sheet.png",
+          "frames": [
+            "Paladin/effects/attack/front/01.png",
+            "Paladin/effects/attack/front/02.png",
+            "Paladin/effects/attack/front/03.png",
+            "Paladin/effects/attack/front/04.png",
+            "Paladin/effects/attack/front/05.png",
+            "Paladin/effects/attack/front/06.png",
+            "Paladin/effects/attack/front/07.png",
+            "Paladin/effects/attack/front/08.png",
+            "Paladin/effects/attack/front/09.png",
+            "Paladin/effects/attack/front/10.png",
+            "Paladin/effects/attack/front/11.png",
+            "Paladin/effects/attack/front/12.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 1,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "preview": "preview/paladin_previews/attack.gif"
+    },
+    "hit": {
+      "name": "피격",
+      "frame_count": 6,
+      "columns": 3,
+      "rows": 2,
+      "sheet": "Paladin/spritesheets/hit.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "Paladin/frames/hit/01.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 1,
+          "file": "Paladin/frames/hit/02.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 2,
+          "file": "Paladin/frames/hit/03.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 3,
+          "file": "Paladin/frames/hit/04.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 4,
+          "file": "Paladin/frames/hit/05.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 5,
+          "file": "Paladin/frames/hit/06.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        }
+      ],
+      "durations_ms": [
+        65,
+        85,
+        80,
+        75,
+        90,
+        105
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [],
+      "effects": {},
+      "preview": "preview/paladin_previews/hit.gif"
+    },
+    "death": {
+      "name": "사망",
+      "frame_count": 12,
+      "columns": 4,
+      "rows": 3,
+      "sheet": "Paladin/spritesheets/death.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "Paladin/frames/death/01.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 1,
+          "file": "Paladin/frames/death/02.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 2,
+          "file": "Paladin/frames/death/03.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 3,
+          "file": "Paladin/frames/death/04.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 4,
+          "file": "Paladin/frames/death/05.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 5,
+          "file": "Paladin/frames/death/06.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 6,
+          "file": "Paladin/frames/death/07.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 7,
+          "file": "Paladin/frames/death/08.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 8,
+          "file": "Paladin/frames/death/09.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 9,
+          "file": "Paladin/frames/death/10.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 10,
+          "file": "Paladin/frames/death/11.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 11,
+          "file": "Paladin/frames/death/12.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        }
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": false,
+      "end_behavior": "hold",
+      "next_animation": null,
+      "events": [
+        {
+          "frame": 11,
+          "type": "state",
+          "name": "death_final"
+        }
+      ],
+      "effects": {},
+      "preview": "preview/paladin_previews/death.gif"
+    },
+    "victory": {
+      "name": "승리",
+      "frame_count": 8,
+      "columns": 4,
+      "rows": 2,
+      "sheet": "Paladin/spritesheets/victory.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "Paladin/frames/victory/01.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 1,
+          "file": "Paladin/frames/victory/02.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 2,
+          "file": "Paladin/frames/victory/03.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 3,
+          "file": "Paladin/frames/victory/04.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 4,
+          "file": "Paladin/frames/victory/05.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 5,
+          "file": "Paladin/frames/victory/06.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 6,
+          "file": "Paladin/frames/victory/07.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 7,
+          "file": "Paladin/frames/victory/08.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        }
+      ],
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "loop": false,
+      "end_behavior": "hold",
+      "next_animation": null,
+      "events": [],
+      "effects": {},
+      "preview": "preview/paladin_previews/victory.gif"
+    },
+    "holy_strike": {
+      "name": "신성한 일격",
+      "frame_count": 12,
+      "columns": 4,
+      "rows": 3,
+      "sheet": "Paladin/spritesheets/holy_strike.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "Paladin/frames/skills/holy_strike/01.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 1,
+          "file": "Paladin/frames/skills/holy_strike/02.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 2,
+          "file": "Paladin/frames/skills/holy_strike/03.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 3,
+          "file": "Paladin/frames/skills/holy_strike/04.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 4,
+          "file": "Paladin/frames/skills/holy_strike/05.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 5,
+          "file": "Paladin/frames/skills/holy_strike/06.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 6,
+          "file": "Paladin/frames/skills/holy_strike/07.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 7,
+          "file": "Paladin/frames/skills/holy_strike/08.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 8,
+          "file": "Paladin/frames/skills/holy_strike/09.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 9,
+          "file": "Paladin/frames/skills/holy_strike/10.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 10,
+          "file": "Paladin/frames/skills/holy_strike/11.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 11,
+          "file": "Paladin/frames/skills/holy_strike/12.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        }
+      ],
+      "durations_ms": [
+        80,
+        80,
+        70,
+        65,
+        60,
+        60,
+        90,
+        90,
+        60,
+        60,
+        70,
+        80
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 0,
+          "type": "cast",
+          "name": "cast_start"
+        },
+        {
+          "frame": 6,
+          "type": "hit",
+          "name": "holy_strike_release"
+        },
+        {
+          "frame": 10,
+          "type": "state",
+          "name": "recovery"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Paladin/effects/holy_strike/back_sheet.png",
+          "frames": [
+            "Paladin/effects/holy_strike/back/01.png",
+            "Paladin/effects/holy_strike/back/02.png",
+            "Paladin/effects/holy_strike/back/03.png",
+            "Paladin/effects/holy_strike/back/04.png",
+            "Paladin/effects/holy_strike/back/05.png",
+            "Paladin/effects/holy_strike/back/06.png",
+            "Paladin/effects/holy_strike/back/07.png",
+            "Paladin/effects/holy_strike/back/08.png",
+            "Paladin/effects/holy_strike/back/09.png",
+            "Paladin/effects/holy_strike/back/10.png",
+            "Paladin/effects/holy_strike/back/11.png",
+            "Paladin/effects/holy_strike/back/12.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 1,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Paladin/effects/holy_strike/front_sheet.png",
+          "frames": [
+            "Paladin/effects/holy_strike/front/01.png",
+            "Paladin/effects/holy_strike/front/02.png",
+            "Paladin/effects/holy_strike/front/03.png",
+            "Paladin/effects/holy_strike/front/04.png",
+            "Paladin/effects/holy_strike/front/05.png",
+            "Paladin/effects/holy_strike/front/06.png",
+            "Paladin/effects/holy_strike/front/07.png",
+            "Paladin/effects/holy_strike/front/08.png",
+            "Paladin/effects/holy_strike/front/09.png",
+            "Paladin/effects/holy_strike/front/10.png",
+            "Paladin/effects/holy_strike/front/11.png",
+            "Paladin/effects/holy_strike/front/12.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 1,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "skill_id": "holy_strike",
+      "preview": "preview/paladin_previews/holy_strike.gif"
+    },
+    "light_judgment": {
+      "name": "빛의 심판",
+      "frame_count": 12,
+      "columns": 4,
+      "rows": 3,
+      "sheet": "Paladin/spritesheets/light_judgment.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "Paladin/frames/skills/light_judgment/01.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 1,
+          "file": "Paladin/frames/skills/light_judgment/02.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 2,
+          "file": "Paladin/frames/skills/light_judgment/03.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 3,
+          "file": "Paladin/frames/skills/light_judgment/04.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 4,
+          "file": "Paladin/frames/skills/light_judgment/05.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 5,
+          "file": "Paladin/frames/skills/light_judgment/06.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 6,
+          "file": "Paladin/frames/skills/light_judgment/07.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 7,
+          "file": "Paladin/frames/skills/light_judgment/08.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 8,
+          "file": "Paladin/frames/skills/light_judgment/09.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 9,
+          "file": "Paladin/frames/skills/light_judgment/10.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 10,
+          "file": "Paladin/frames/skills/light_judgment/11.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 11,
+          "file": "Paladin/frames/skills/light_judgment/12.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        }
+      ],
+      "durations_ms": [
+        80,
+        80,
+        70,
+        65,
+        60,
+        60,
+        90,
+        90,
+        60,
+        60,
+        70,
+        80
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 0,
+          "type": "cast",
+          "name": "cast_start"
+        },
+        {
+          "frame": 6,
+          "type": "aoe",
+          "name": "light_judgment_release"
+        },
+        {
+          "frame": 10,
+          "type": "state",
+          "name": "recovery"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Paladin/effects/light_judgment/back_sheet.png",
+          "frames": [
+            "Paladin/effects/light_judgment/back/01.png",
+            "Paladin/effects/light_judgment/back/02.png",
+            "Paladin/effects/light_judgment/back/03.png",
+            "Paladin/effects/light_judgment/back/04.png",
+            "Paladin/effects/light_judgment/back/05.png",
+            "Paladin/effects/light_judgment/back/06.png",
+            "Paladin/effects/light_judgment/back/07.png",
+            "Paladin/effects/light_judgment/back/08.png",
+            "Paladin/effects/light_judgment/back/09.png",
+            "Paladin/effects/light_judgment/back/10.png",
+            "Paladin/effects/light_judgment/back/11.png",
+            "Paladin/effects/light_judgment/back/12.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 1,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Paladin/effects/light_judgment/front_sheet.png",
+          "frames": [
+            "Paladin/effects/light_judgment/front/01.png",
+            "Paladin/effects/light_judgment/front/02.png",
+            "Paladin/effects/light_judgment/front/03.png",
+            "Paladin/effects/light_judgment/front/04.png",
+            "Paladin/effects/light_judgment/front/05.png",
+            "Paladin/effects/light_judgment/front/06.png",
+            "Paladin/effects/light_judgment/front/07.png",
+            "Paladin/effects/light_judgment/front/08.png",
+            "Paladin/effects/light_judgment/front/09.png",
+            "Paladin/effects/light_judgment/front/10.png",
+            "Paladin/effects/light_judgment/front/11.png",
+            "Paladin/effects/light_judgment/front/12.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 1,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "skill_id": "light_judgment",
+      "preview": "preview/paladin_previews/light_judgment.gif"
+    },
+    "holy_shield": {
+      "name": "신성 보호막",
+      "frame_count": 12,
+      "columns": 4,
+      "rows": 3,
+      "sheet": "Paladin/spritesheets/holy_shield.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "Paladin/frames/skills/holy_shield/01.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 1,
+          "file": "Paladin/frames/skills/holy_shield/02.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 2,
+          "file": "Paladin/frames/skills/holy_shield/03.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 3,
+          "file": "Paladin/frames/skills/holy_shield/04.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 4,
+          "file": "Paladin/frames/skills/holy_shield/05.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 5,
+          "file": "Paladin/frames/skills/holy_shield/06.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 6,
+          "file": "Paladin/frames/skills/holy_shield/07.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 7,
+          "file": "Paladin/frames/skills/holy_shield/08.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 8,
+          "file": "Paladin/frames/skills/holy_shield/09.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 9,
+          "file": "Paladin/frames/skills/holy_shield/10.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 10,
+          "file": "Paladin/frames/skills/holy_shield/11.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 11,
+          "file": "Paladin/frames/skills/holy_shield/12.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        }
+      ],
+      "durations_ms": [
+        80,
+        80,
+        70,
+        65,
+        60,
+        60,
+        90,
+        90,
+        60,
+        60,
+        70,
+        80
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 0,
+          "type": "cast",
+          "name": "cast_start"
+        },
+        {
+          "frame": 6,
+          "type": "shield",
+          "name": "holy_shield_release"
+        },
+        {
+          "frame": 10,
+          "type": "state",
+          "name": "recovery"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Paladin/effects/holy_shield/back_sheet.png",
+          "frames": [
+            "Paladin/effects/holy_shield/back/01.png",
+            "Paladin/effects/holy_shield/back/02.png",
+            "Paladin/effects/holy_shield/back/03.png",
+            "Paladin/effects/holy_shield/back/04.png",
+            "Paladin/effects/holy_shield/back/05.png",
+            "Paladin/effects/holy_shield/back/06.png",
+            "Paladin/effects/holy_shield/back/07.png",
+            "Paladin/effects/holy_shield/back/08.png",
+            "Paladin/effects/holy_shield/back/09.png",
+            "Paladin/effects/holy_shield/back/10.png",
+            "Paladin/effects/holy_shield/back/11.png",
+            "Paladin/effects/holy_shield/back/12.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 1,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Paladin/effects/holy_shield/front_sheet.png",
+          "frames": [
+            "Paladin/effects/holy_shield/front/01.png",
+            "Paladin/effects/holy_shield/front/02.png",
+            "Paladin/effects/holy_shield/front/03.png",
+            "Paladin/effects/holy_shield/front/04.png",
+            "Paladin/effects/holy_shield/front/05.png",
+            "Paladin/effects/holy_shield/front/06.png",
+            "Paladin/effects/holy_shield/front/07.png",
+            "Paladin/effects/holy_shield/front/08.png",
+            "Paladin/effects/holy_shield/front/09.png",
+            "Paladin/effects/holy_shield/front/10.png",
+            "Paladin/effects/holy_shield/front/11.png",
+            "Paladin/effects/holy_shield/front/12.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 1,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "skill_id": "holy_shield",
+      "preview": "preview/paladin_previews/holy_shield.gif"
+    },
+    "sacred_heal": {
+      "name": "성스러운 치유",
+      "frame_count": 12,
+      "columns": 4,
+      "rows": 3,
+      "sheet": "Paladin/spritesheets/sacred_heal.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "Paladin/frames/skills/sacred_heal/01.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 1,
+          "file": "Paladin/frames/skills/sacred_heal/02.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 2,
+          "file": "Paladin/frames/skills/sacred_heal/03.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 3,
+          "file": "Paladin/frames/skills/sacred_heal/04.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 4,
+          "file": "Paladin/frames/skills/sacred_heal/05.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 5,
+          "file": "Paladin/frames/skills/sacred_heal/06.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 6,
+          "file": "Paladin/frames/skills/sacred_heal/07.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 7,
+          "file": "Paladin/frames/skills/sacred_heal/08.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 8,
+          "file": "Paladin/frames/skills/sacred_heal/09.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 9,
+          "file": "Paladin/frames/skills/sacred_heal/10.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 10,
+          "file": "Paladin/frames/skills/sacred_heal/11.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 11,
+          "file": "Paladin/frames/skills/sacred_heal/12.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        }
+      ],
+      "durations_ms": [
+        80,
+        80,
+        70,
+        65,
+        60,
+        60,
+        90,
+        90,
+        60,
+        60,
+        70,
+        80
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 0,
+          "type": "cast",
+          "name": "cast_start"
+        },
+        {
+          "frame": 6,
+          "type": "heal",
+          "name": "sacred_heal_release"
+        },
+        {
+          "frame": 10,
+          "type": "state",
+          "name": "recovery"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Paladin/effects/sacred_heal/back_sheet.png",
+          "frames": [
+            "Paladin/effects/sacred_heal/back/01.png",
+            "Paladin/effects/sacred_heal/back/02.png",
+            "Paladin/effects/sacred_heal/back/03.png",
+            "Paladin/effects/sacred_heal/back/04.png",
+            "Paladin/effects/sacred_heal/back/05.png",
+            "Paladin/effects/sacred_heal/back/06.png",
+            "Paladin/effects/sacred_heal/back/07.png",
+            "Paladin/effects/sacred_heal/back/08.png",
+            "Paladin/effects/sacred_heal/back/09.png",
+            "Paladin/effects/sacred_heal/back/10.png",
+            "Paladin/effects/sacred_heal/back/11.png",
+            "Paladin/effects/sacred_heal/back/12.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 1,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Paladin/effects/sacred_heal/front_sheet.png",
+          "frames": [
+            "Paladin/effects/sacred_heal/front/01.png",
+            "Paladin/effects/sacred_heal/front/02.png",
+            "Paladin/effects/sacred_heal/front/03.png",
+            "Paladin/effects/sacred_heal/front/04.png",
+            "Paladin/effects/sacred_heal/front/05.png",
+            "Paladin/effects/sacred_heal/front/06.png",
+            "Paladin/effects/sacred_heal/front/07.png",
+            "Paladin/effects/sacred_heal/front/08.png",
+            "Paladin/effects/sacred_heal/front/09.png",
+            "Paladin/effects/sacred_heal/front/10.png",
+            "Paladin/effects/sacred_heal/front/11.png",
+            "Paladin/effects/sacred_heal/front/12.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 1,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "skill_id": "sacred_heal",
+      "preview": "preview/paladin_previews/sacred_heal.gif"
+    },
+    "heaven_judgment": {
+      "name": "천상의 심판",
+      "frame_count": 16,
+      "columns": 4,
+      "rows": 4,
+      "sheet": "Paladin/spritesheets/heaven_judgment.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "Paladin/frames/skills/heaven_judgment/01.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 1,
+          "file": "Paladin/frames/skills/heaven_judgment/02.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 2,
+          "file": "Paladin/frames/skills/heaven_judgment/03.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 3,
+          "file": "Paladin/frames/skills/heaven_judgment/04.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 4,
+          "file": "Paladin/frames/skills/heaven_judgment/05.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 5,
+          "file": "Paladin/frames/skills/heaven_judgment/06.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 6,
+          "file": "Paladin/frames/skills/heaven_judgment/07.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 7,
+          "file": "Paladin/frames/skills/heaven_judgment/08.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 8,
+          "file": "Paladin/frames/skills/heaven_judgment/09.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 9,
+          "file": "Paladin/frames/skills/heaven_judgment/10.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 10,
+          "file": "Paladin/frames/skills/heaven_judgment/11.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 11,
+          "file": "Paladin/frames/skills/heaven_judgment/12.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 12,
+          "file": "Paladin/frames/skills/heaven_judgment/13.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 13,
+          "file": "Paladin/frames/skills/heaven_judgment/14.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 14,
+          "file": "Paladin/frames/skills/heaven_judgment/15.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ]
+        },
+        {
+          "index": 15,
+          "file": "Paladin/frames/skills/heaven_judgment/16.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ]
+        }
+      ],
+      "durations_ms": [
+        100,
+        90,
+        80,
+        80,
+        100,
+        120,
+        150,
+        70,
+        55,
+        55,
+        160,
+        100,
+        80,
+        90,
+        110,
+        130
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 0,
+          "type": "cast",
+          "name": "cast_start"
+        },
+        {
+          "frame": 10,
+          "type": "aoe",
+          "name": "heaven_judgment_release"
+        },
+        {
+          "frame": 14,
+          "type": "state",
+          "name": "recovery"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Paladin/effects/heaven_judgment/back_sheet.png",
+          "frames": [
+            "Paladin/effects/heaven_judgment/back/01.png",
+            "Paladin/effects/heaven_judgment/back/02.png",
+            "Paladin/effects/heaven_judgment/back/03.png",
+            "Paladin/effects/heaven_judgment/back/04.png",
+            "Paladin/effects/heaven_judgment/back/05.png",
+            "Paladin/effects/heaven_judgment/back/06.png",
+            "Paladin/effects/heaven_judgment/back/07.png",
+            "Paladin/effects/heaven_judgment/back/08.png",
+            "Paladin/effects/heaven_judgment/back/09.png",
+            "Paladin/effects/heaven_judgment/back/10.png",
+            "Paladin/effects/heaven_judgment/back/11.png",
+            "Paladin/effects/heaven_judgment/back/12.png",
+            "Paladin/effects/heaven_judgment/back/13.png",
+            "Paladin/effects/heaven_judgment/back/14.png",
+            "Paladin/effects/heaven_judgment/back/15.png",
+            "Paladin/effects/heaven_judgment/back/16.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 1,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Paladin/effects/heaven_judgment/front_sheet.png",
+          "frames": [
+            "Paladin/effects/heaven_judgment/front/01.png",
+            "Paladin/effects/heaven_judgment/front/02.png",
+            "Paladin/effects/heaven_judgment/front/03.png",
+            "Paladin/effects/heaven_judgment/front/04.png",
+            "Paladin/effects/heaven_judgment/front/05.png",
+            "Paladin/effects/heaven_judgment/front/06.png",
+            "Paladin/effects/heaven_judgment/front/07.png",
+            "Paladin/effects/heaven_judgment/front/08.png",
+            "Paladin/effects/heaven_judgment/front/09.png",
+            "Paladin/effects/heaven_judgment/front/10.png",
+            "Paladin/effects/heaven_judgment/front/11.png",
+            "Paladin/effects/heaven_judgment/front/12.png",
+            "Paladin/effects/heaven_judgment/front/13.png",
+            "Paladin/effects/heaven_judgment/front/14.png",
+            "Paladin/effects/heaven_judgment/front/15.png",
+            "Paladin/effects/heaven_judgment/front/16.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 1,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "skill_id": "heaven_judgment",
+      "preview": "preview/paladin_previews/heaven_judgment.gif"
+    }
+  }
+}

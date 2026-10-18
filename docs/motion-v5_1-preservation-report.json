@@ -1,0 +1,122 @@
+{
+  "checkedAtUTC": "2026-10-08T09:38:06.812881+00:00",
+  "project": "C:\\Users\\tlfka\\Documents\\Codex\\2026-10-01\\tofh\\outputs\\IdleSavior",
+  "beforeSnapshot": "C:\\Users\\tlfka\\Documents\\Codex\\2026-10-01\\tofh\\outputs\\v5_1-motion-integration-20261008-182859\\before-v5_1.sqlite",
+  "databaseMode": "read-only original connections; consistent in-memory current snapshot",
+  "integrityCheck": [
+    "ok"
+  ],
+  "beforeIntegrityCheck": [
+    "ok"
+  ],
+  "items": {
+    "columnsBefore": [
+      "id",
+      "owner",
+      "definition",
+      "options",
+      "state",
+      "bound",
+      "created",
+      "locked",
+      "enhance",
+      "item_revision"
+    ],
+    "columnsAfter": [
+      "id",
+      "owner",
+      "definition",
+      "options",
+      "state",
+      "bound",
+      "created",
+      "locked",
+      "enhance",
+      "item_revision"
+    ],
+    "columnsPreserved": true,
+    "beforeCount": 11699,
+    "afterCount": 11710,
+    "exactlyPreserved": 11699,
+    "newSinceBackup": 11,
+    "missing": [],
+    "changed": [],
+    "passed": true
+  },
+  "ledger": {
+    "columnsBefore": [
+      "id",
+      "owner",
+      "item",
+      "operation",
+      "type",
+      "payload",
+      "created"
+    ],
+    "columnsAfter": [
+      "id",
+      "owner",
+      "item",
+      "operation",
+      "type",
+      "payload",
+      "created"
+    ],
+    "columnsPreserved": true,
+    "beforeCount": 11853,
+    "afterCount": 11864,
+    "exactlyPreserved": 11853,
+    "newSinceBackup": 11,
+    "missing": [],
+    "changed": [],
+    "passed": true
+  },
+  "accounts": [
+    {
+      "id": "local-player",
+      "issues": [],
+      "heroesBefore": 53,
+      "heroesAfter": 53,
+      "idsJobsAndGearPreserved": true,
+      "partyPreserved": true,
+      "progressBefore": {
+        "stage": 70,
+        "best": 69,
+        "kills": 25632,
+        "gold": 2715555,
+        "essence": 12867,
+        "progress": {
+          "recruits": 0,
+          "evolutions": 0,
+          "bosses": 6,
+          "fusions": 0,
+          "highestTier": 1
+        }
+      },
+      "progressAfter": {
+        "stage": 69,
+        "best": 69,
+        "kills": 25658,
+        "gold": 2720196,
+        "essence": 12880,
+        "progress": {
+          "recruits": 0,
+          "evolutions": 0,
+          "bosses": 6,
+          "fusions": 0,
+          "highestTier": 1
+        }
+      },
+      "passed": true
+    }
+  ],
+  "files": {
+    "oldFilesCheckedForExistence": 1608,
+    "oldFilesAbsentFromPatchCheckedForExistence": 1605,
+    "missingOldFiles": [],
+    "assetsAndIncomingHashed": 1234,
+    "assetMismatches": [],
+    "passed": true
+  },
+  "passed": true
+}

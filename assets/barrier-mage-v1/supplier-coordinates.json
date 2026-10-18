@@ -1,0 +1,79 @@
+{
+  "master": {
+    "canvas": [
+      384,
+      384
+    ],
+    "pivot": [
+      192,
+      360
+    ],
+    "origin": [
+      0.5,
+      0.9375
+    ],
+    "body_hit_center": [
+      192,
+      280
+    ]
+  },
+  "atlas": {
+    "canvas": [
+      256,
+      256
+    ],
+    "pivot": [
+      128,
+      240
+    ],
+    "origin": [
+      0.5,
+      0.9375
+    ]
+  },
+  "fx": {
+    "canvas": [
+      256,
+      256
+    ],
+    "pivot": [
+      128,
+      232
+    ],
+    "origin": [
+      0.5,
+      0.90625
+    ],
+    "body_hit_center": [
+      128,
+      170
+    ]
+  },
+  "composition": "Layer preview uses a256x256 body atlas-equivalent at (64,120), and a256x256 FX at (64,128), aligning both foot pivots at (192,360) on a384x384 sample. A384x384 body master at (0,0) with a256x256 FX at (64,128) also aligns feet but has a different relative art scale. No game wiring supplied.",
+  "screen_scale_proposal": {
+    "body_cell": [
+      128,
+      128
+    ],
+    "screenshot_size": [
+      1114,
+      620
+    ],
+    "actual_game_measurement": false,
+    "overlay_sample_foot_positions": [
+      [
+        299,
+        450
+      ],
+      [
+        449,
+        450
+      ],
+      [
+        599,
+        450
+      ]
+    ],
+    "overlay_may_cover_original_units": true
+  }
+}

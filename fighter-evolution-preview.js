@@ -1,0 +1,16 @@
+/* Native source-frame inspection. No game state, network API, or save writes. */
+(function(root){
+'use strict';
+const D=root.FighterEvolutionData,A=root.FighterEvolutionAssets,M=root.FighterEvolutionMotion,$=id=>document.getElementById(id),canvas=$('fighter-canvas'),ctx=canvas.getContext('2d');
+if(!D||!A||!M){$('status').textContent='파이터 원본 데이터를 확인할 수 없습니다.';return;}
+const variants=Object.entries(D.variants),labels={idle:'대기',walk:'걷기',run:'달리기',basic_attack:'기본 공격',attack_variant:'연속 공격',skill_cast:'스킬 시전',special_skill:'강한 스킬',hit:'피격',heavy_hit:'강한 피격',guard:'방어',buff:'버프',debuff:'디버프',victory:'승리',death:'전투불능',down:'쓰러짐',entry:'등장',select:'선택',special_idle:'특수 대기'};
+let key=variants[0][0],state='idle',elapsed=0,last=0,paused=false,manual=null;
+for(const [name,item]of variants){const option=document.createElement('option');option.value=name;option.textContent=item.tiers.length>1?item.tiers[0]+'~'+item.tiers.at(-1)+'단':item.tiers[0]+'단';$('variant').append(option);}
+function choose(name){state=name;elapsed=0;manual=null;paused=false;$('pause').textContent='일시정지';$('motion').value=name;$('frame').max=M.clips(key)[name].length-1;for(const button of $('motions').children)button.classList.toggle('active',button.dataset.action===name);}
+function populate(){const item=D.variants[key];$('motion').replaceChildren();$('motions').replaceChildren();for(const name of Object.keys(item.actions)){const option=document.createElement('option');option.value=name;option.textContent=labels[name]||name;$('motion').append(option);const button=document.createElement('button');button.textContent=labels[name]||name;button.dataset.action=name;button.onclick=()=>choose(name);$('motions').append(button);}choose(item.actions[state]?state:'idle');}
+$('variant').onchange=()=>{key=$('variant').value;populate();};$('motion').onchange=()=>choose($('motion').value);$('replay').onclick=()=>choose(state);$('pause').onclick=()=>{paused=!paused;$('pause').textContent=paused?'재생':'일시정지';manual=null;};$('frame').oninput=()=>{paused=true;$('pause').textContent='재생';manual=Number($('frame').value);elapsed=M.clips(key)[state].slice(0,manual).reduce((sum,f)=>sum+f.duration,0);};
+populate();
+function paint(now){const delta=last?Math.min(100,now-last):0;last=now;if(!paused&&A.ready(key,state,0))elapsed+=delta*Number($('speed').value);const item=D.variants[key],frames=M.clips(key)[state],index=manual??M.frame(key,state,elapsed),loop=item.clips?.[state]?.loop??['idle','walk','run'].includes(state);if(!loop&&elapsed>=M.duration(key,state)){paused=true;$('pause').textContent='재생';}
+ ctx.clearRect(0,0,960,500);ctx.save();ctx.strokeStyle='#8ba5bf4d';ctx.beginPath();ctx.moveTo(140,448);ctx.lineTo(820,448);ctx.stroke();ctx.restore();const ready=A.draw(ctx,key,480,448,330,state,index);$('frame').value=index;const f=frames[index];$('status').textContent=(ready?'':'이미지 준비 중 · ')+(labels[state]||state)+' · '+(index+1)+' / '+frames.length+'프레임 · '+M.duration(key,state)+'ms · 원본 방향: 오른쪽';canvas.dataset.fighterMotion=JSON.stringify({variant:key,tier:item.tiers[0],action:state,frame:index,texture:f.texture,sourceFrame:f.frame,origin:f.origin,sourceRect:f.sourceRect,rect:f.rect,sourceFacing:'right',ready});requestAnimationFrame(paint);}
+requestAnimationFrame(paint);
+})(globalThis);

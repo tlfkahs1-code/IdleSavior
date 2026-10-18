@@ -1,0 +1,535 @@
+{
+  "frames": {
+    "pose-0": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-1": {
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-2": {
+      "frame": {
+        "x": 1024,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-3": {
+      "frame": {
+        "x": 1536,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-4": {
+      "frame": {
+        "x": 0,
+        "y": 640,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-5": {
+      "frame": {
+        "x": 512,
+        "y": 640,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-6": {
+      "frame": {
+        "x": 1024,
+        "y": 640,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-7": {
+      "frame": {
+        "x": 1536,
+        "y": 640,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-8": {
+      "frame": {
+        "x": 0,
+        "y": 1280,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-9": {
+      "frame": {
+        "x": 512,
+        "y": 1280,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-10": {
+      "frame": {
+        "x": 1024,
+        "y": 1280,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-11": {
+      "frame": {
+        "x": 1536,
+        "y": 1280,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-12": {
+      "frame": {
+        "x": 0,
+        "y": 1920,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-13": {
+      "frame": {
+        "x": 512,
+        "y": 1920,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-14": {
+      "frame": {
+        "x": 1024,
+        "y": 1920,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-15": {
+      "frame": {
+        "x": 1536,
+        "y": 1920,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-16": {
+      "frame": {
+        "x": 0,
+        "y": 2560,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-17": {
+      "frame": {
+        "x": 512,
+        "y": 2560,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-18": {
+      "frame": {
+        "x": 1024,
+        "y": 2560,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-19": {
+      "frame": {
+        "x": 1536,
+        "y": 2560,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-20": {
+      "frame": {
+        "x": 0,
+        "y": 3200,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-21": {
+      "frame": {
+        "x": 512,
+        "y": 3200,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-22": {
+      "frame": {
+        "x": 1024,
+        "y": 3200,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-23": {
+      "frame": {
+        "x": 1536,
+        "y": 3200,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-24": {
+      "frame": {
+        "x": 0,
+        "y": 3840,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    },
+    "pose-25": {
+      "frame": {
+        "x": 512,
+        "y": 3840,
+        "w": 512,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 512,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 512,
+        "h": 640
+      }
+    }
+  },
+  "meta": {
+    "app": "IdleSavior boss-monster atlas builder",
+    "version": "1.0",
+    "image": "magye_gunju.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 4480
+    },
+    "scale": "1"
+  }
+}

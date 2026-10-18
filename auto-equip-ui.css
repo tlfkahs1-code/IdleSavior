@@ -1,0 +1,10 @@
+body:has(#game-content) .auto-equip-button{min-height:44px;padding:10px 12px;border:1px solid #ddc89366;background:#121711a6;color:#f1dfb7;border-radius:9px;font:inherit;font-size:12px;cursor:pointer}
+body:has(#game-content) #equipment-auto-equip{width:100%;margin:10px 0}
+body:has(#game-content) .companion-actions{flex-wrap:wrap}
+body:has(#game-content) .companion-actions button{min-height:44px!important;flex:1 1 120px}
+body:has(#game-content) .auto-equip-button:disabled{opacity:.45;cursor:wait}
+body:has(#game-content) #auto-equip-dialog{width:min(580px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:20px 24px;border:1px solid #d5ba7560;background:#121611f5;color:#f1e9d7;font-family:'SUIT Variable',sans-serif}
+#auto-equip-dialog h2{font-size:22px;margin:4px 0 12px}.auto-equip-status{font-size:13px;line-height:1.6;color:#e1d2b4}.auto-equip-content{min-width:0}
+.auto-equip-power{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px 0;border-block:1px solid #d5ba7533}.auto-equip-power small{display:block;color:#bdb5a3;font-size:12px}.auto-equip-power strong{display:block;font-size:28px;margin-top:6px;color:#eed19b}
+.auto-equip-gain{color:#a9d5b0;font-size:15px}.auto-equip-changes{list-style:none;padding:0}.auto-equip-changes li{display:grid;grid-template-columns:60px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid #d5ba7524;font-size:12px;line-height:1.6}.auto-equip-changes b{color:#d9c38f}.auto-equip-changes span{overflow-wrap:anywhere}.auto-equip-note{font-size:12px;color:#bdb5a3;line-height:1.7}
+#auto-equip-dialog .dialog-actions{display:flex;flex-wrap:wrap;gap:8px}#auto-equip-dialog .dialog-actions button{min-height:44px;padding:10px 14px}

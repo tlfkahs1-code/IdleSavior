@@ -1,0 +1,46 @@
+/* Searchable option rules in the equipment room. */
+.auto-dismantle{color-scheme:dark}
+.auto-dismantle .auto-core p{margin:6px 0;font-size:11px;line-height:1.6}
+.auto-dismantle .auto-option-filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,.7fr);gap:8px;margin-top:14px}
+.auto-dismantle .auto-option-filters input[type=search],.auto-dismantle .auto-option-filters select{width:100%;min-width:0;margin:0;padding:10px 12px;font-size:12px;border:1px solid #ffffff35;border-radius:7px;background:#0b1721cc;color:#f1eee7}
+.auto-dismantle .auto-option-filters>label{grid-column:1/-1;display:flex;align-items:center;gap:7px;font-size:11px}
+.auto-dismantle .auto-option-filters input[type=checkbox]{width:15px;height:15px;margin:0;accent-color:#d7c299}
+.auto-dismantle .auto-option-filters input[type=search]::placeholder{color:#b9c3bd;opacity:1}
+.auto-dismantle .auto-option-toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:12px 0;font-size:11px;color:#efdbb2}
+.auto-dismantle .auto-option-toolbar>div{display:flex;gap:6px}
+.auto-dismantle .auto-option-toolbar button{font-size:11px;min-height:32px;margin:0!important;padding:5px 9px}
+.auto-dismantle #auto-option-thresholds{display:block;max-height:510px;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:1px 6px 1px 1px}
+.auto-dismantle .auto-option-group{border:1px solid #ffffff26;background:#0b1721a6;border-radius:8px;margin:0 0 8px;overflow:hidden}
+.auto-dismantle .auto-option-group>summary{display:flex;justify-content:space-between;align-items:center;gap:8px;cursor:pointer;padding:12px;color:#f1eee7;font-size:12px;font-weight:600}
+.auto-dismantle .auto-option-group>summary>span::before{content:'›';display:inline-block;margin-right:8px;transition:transform .1s}
+.auto-dismantle .auto-option-group[open]>summary>span::before{transform:rotate(90deg)}
+.auto-dismantle .auto-option-group>summary small{font-weight:400;font-size:10px;white-space:nowrap}
+.auto-dismantle .auto-option-group>summary small{color:#c4cec5}
+.auto-dismantle .auto-option-group-actions{display:flex;justify-content:flex-end;gap:6px;padding:0 10px 9px}
+.auto-dismantle .auto-option-group-actions button{font-size:10px;min-height:28px;padding:4px 7px}
+.auto-dismantle .auto-option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:0 10px 10px}
+.auto-dismantle .auto-option{display:flex;flex-direction:column;gap:8px;padding:11px;background:#0b1721b3;border:1px solid #ffffff2b;color:#f1eee7;border-radius:7px;font-size:11px;min-width:0}
+.auto-dismantle .auto-option.selected{border-color:#d7c29988;background:#15212bd9}
+.auto-dismantle .auto-option-name{display:flex;align-items:flex-start;gap:7px;font-size:11px;line-height:1.5;cursor:pointer}
+.auto-dismantle .auto-option-name input{flex-shrink:0;margin-top:1px!important}
+.auto-dismantle .auto-option-name span{overflow-wrap:anywhere}
+.auto-dismantle .auto-option-minimum{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:10px;color:#dfd8c9}
+.auto-dismantle .auto-option input[type=number]{width:66px!important;min-width:0;padding:6px!important;font-size:12px;border-radius:5px;background:#08131ee6;color:#f1eee7;border:1px solid #ffffff40;margin:0}
+.auto-dismantle .auto-option input[type=number][min='1'][max='1']{display:none}
+.auto-dismantle .auto-option-range{font-size:9px!important;line-height:1.5;color:#bdc6c0!important;overflow-wrap:anywhere}
+.auto-dismantle .auto-option-broad{align-self:flex-start;padding:2px 5px;border-radius:4px;background:#d7c29918;color:#ead6af!important;font-size:9px!important}
+.auto-dismantle .auto-broad-options{margin-top:12px;border-top:1px solid #ffffff26;padding-top:12px}
+.auto-dismantle .auto-broad-options>summary{cursor:pointer;font-size:11px;font-weight:600;color:#efdbb2}
+.auto-dismantle .auto-checks label{align-items:flex-start;line-height:1.5}
+.auto-dismantle .auto-checks label>input{flex-shrink:0;margin-top:2px}
+.auto-dismantle .auto-checks small{display:block;font-size:10px;margin-top:3px}
+/* Keep the primary option names and minimum values readable over the scene art,
+   including the existing inventory typography's more specific label selectors. */
+body.illustration-game .game-window.illustration-shell #inventory-view #auto-dismantle .auto-option-name{color:#f1eee7}
+body.illustration-game .game-window.illustration-shell #inventory-view #auto-dismantle .auto-option-minimum{color:#dfd8c9}
+body.illustration-game .game-window.illustration-shell #inventory-view #auto-dismantle :is(.auto-option-name,.auto-option-filters) input[type=checkbox]{accent-color:#d7c299}
+body.illustration-game .game-window.illustration-shell #inventory-view #auto-dismantle .auto-option input[type=number]{background:#08131ee6;color:#f1eee7;border-color:#ffffff40;opacity:1}
+body.illustration-game .game-window.illustration-shell #inventory-view #auto-dismantle .auto-option input[type=number]:disabled{color:#a7b0ab;opacity:.8}
+.auto-dismantle :is(.auto-option-group,.auto-option,.auto-option-broad,#auto-option-empty)[hidden]{display:none!important}
+@media(max-width:650px){.auto-dismantle .auto-option-filters{grid-template-columns:1fr}.auto-dismantle .auto-option-filters>label{grid-column:auto}.auto-dismantle .auto-option-toolbar{align-items:flex-start;flex-direction:column;gap:7px}.auto-dismantle #auto-option-thresholds{max-height:450px}.auto-dismantle .auto-option-grid{grid-template-columns:1fr}.auto-dismantle .auto-option input[type=number]{font-size:16px!important;width:76px!important}.auto-dismantle .auto-option-range{font-size:10px!important}.auto-dismantle .auto-option-name{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.auto-dismantle .auto-option-group>summary>span::before{transition:none}}

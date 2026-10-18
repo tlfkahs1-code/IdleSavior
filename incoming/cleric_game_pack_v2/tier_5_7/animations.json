@@ -1,0 +1,605 @@
+{
+  "title": "Battle Cleric",
+  "atlas": "atlas.png",
+  "atlas_size": [
+    1024,
+    2560
+  ],
+  "actions": {
+    "idle": {
+      "label_ko": "대기",
+      "row": 0,
+      "frame_count": 4,
+      "frame_duration_ms": 200,
+      "fps": 5.0,
+      "loop": true,
+      "next_state": null,
+      "hold_last": false,
+      "events": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/idle_00.png",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 200
+        },
+        {
+          "index": 1,
+          "file": "frames/idle_01.png",
+          "rect": {
+            "x": 256,
+            "y": 0,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 200
+        },
+        {
+          "index": 2,
+          "file": "frames/idle_02.png",
+          "rect": {
+            "x": 512,
+            "y": 0,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 200
+        },
+        {
+          "index": 3,
+          "file": "frames/idle_03.png",
+          "rect": {
+            "x": 768,
+            "y": 0,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 200
+        }
+      ]
+    },
+    "walk": {
+      "label_ko": "걷기",
+      "row": 1,
+      "frame_count": 4,
+      "frame_duration_ms": 110,
+      "fps": 9.0909,
+      "loop": true,
+      "next_state": null,
+      "hold_last": false,
+      "events": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/walk_00.png",
+          "rect": {
+            "x": 0,
+            "y": 256,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 110
+        },
+        {
+          "index": 1,
+          "file": "frames/walk_01.png",
+          "rect": {
+            "x": 256,
+            "y": 256,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 110
+        },
+        {
+          "index": 2,
+          "file": "frames/walk_02.png",
+          "rect": {
+            "x": 512,
+            "y": 256,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 110
+        },
+        {
+          "index": 3,
+          "file": "frames/walk_03.png",
+          "rect": {
+            "x": 768,
+            "y": 256,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 110
+        }
+      ]
+    },
+    "run": {
+      "label_ko": "달리기",
+      "row": 2,
+      "frame_count": 4,
+      "frame_duration_ms": 80,
+      "fps": 12.5,
+      "loop": true,
+      "next_state": null,
+      "hold_last": false,
+      "events": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/run_00.png",
+          "rect": {
+            "x": 0,
+            "y": 512,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 80
+        },
+        {
+          "index": 1,
+          "file": "frames/run_01.png",
+          "rect": {
+            "x": 256,
+            "y": 512,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 80
+        },
+        {
+          "index": 2,
+          "file": "frames/run_02.png",
+          "rect": {
+            "x": 512,
+            "y": 512,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 80
+        },
+        {
+          "index": 3,
+          "file": "frames/run_03.png",
+          "rect": {
+            "x": 768,
+            "y": 512,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 80
+        }
+      ]
+    },
+    "dodge": {
+      "label_ko": "회피",
+      "row": 3,
+      "frame_count": 4,
+      "frame_duration_ms": 80,
+      "fps": 12.5,
+      "loop": false,
+      "next_state": "idle",
+      "hold_last": false,
+      "events": [
+        {
+          "frame": 2,
+          "event": "dodge_start"
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/dodge_00.png",
+          "rect": {
+            "x": 0,
+            "y": 768,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 80
+        },
+        {
+          "index": 1,
+          "file": "frames/dodge_01.png",
+          "rect": {
+            "x": 256,
+            "y": 768,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 80
+        },
+        {
+          "index": 2,
+          "file": "frames/dodge_02.png",
+          "rect": {
+            "x": 512,
+            "y": 768,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 80
+        },
+        {
+          "index": 3,
+          "file": "frames/dodge_03.png",
+          "rect": {
+            "x": 768,
+            "y": 768,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 80
+        }
+      ]
+    },
+    "attack": {
+      "label_ko": "일반공격",
+      "row": 4,
+      "frame_count": 4,
+      "frame_duration_ms": 100,
+      "fps": 10.0,
+      "loop": false,
+      "next_state": "idle",
+      "hold_last": false,
+      "events": [
+        {
+          "frame": 2,
+          "event": "attack_release"
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/attack_00.png",
+          "rect": {
+            "x": 0,
+            "y": 1024,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 100
+        },
+        {
+          "index": 1,
+          "file": "frames/attack_01.png",
+          "rect": {
+            "x": 256,
+            "y": 1024,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 100
+        },
+        {
+          "index": 2,
+          "file": "frames/attack_02.png",
+          "rect": {
+            "x": 512,
+            "y": 1024,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 100
+        },
+        {
+          "index": 3,
+          "file": "frames/attack_03.png",
+          "rect": {
+            "x": 768,
+            "y": 1024,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 100
+        }
+      ]
+    },
+    "heal": {
+      "label_ko": "치유 스킬",
+      "row": 5,
+      "frame_count": 4,
+      "frame_duration_ms": 140,
+      "fps": 7.1429,
+      "loop": false,
+      "next_state": "idle",
+      "hold_last": false,
+      "events": [
+        {
+          "frame": 2,
+          "event": "heal_release"
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/heal_00.png",
+          "rect": {
+            "x": 0,
+            "y": 1280,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 140
+        },
+        {
+          "index": 1,
+          "file": "frames/heal_01.png",
+          "rect": {
+            "x": 256,
+            "y": 1280,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 140
+        },
+        {
+          "index": 2,
+          "file": "frames/heal_02.png",
+          "rect": {
+            "x": 512,
+            "y": 1280,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 140
+        },
+        {
+          "index": 3,
+          "file": "frames/heal_03.png",
+          "rect": {
+            "x": 768,
+            "y": 1280,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 140
+        }
+      ]
+    },
+    "shield": {
+      "label_ko": "보호막 스킬",
+      "row": 6,
+      "frame_count": 4,
+      "frame_duration_ms": 140,
+      "fps": 7.1429,
+      "loop": false,
+      "next_state": "idle",
+      "hold_last": false,
+      "events": [
+        {
+          "frame": 2,
+          "event": "shield_apply"
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/shield_00.png",
+          "rect": {
+            "x": 0,
+            "y": 1536,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 140
+        },
+        {
+          "index": 1,
+          "file": "frames/shield_01.png",
+          "rect": {
+            "x": 256,
+            "y": 1536,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 140
+        },
+        {
+          "index": 2,
+          "file": "frames/shield_02.png",
+          "rect": {
+            "x": 512,
+            "y": 1536,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 140
+        },
+        {
+          "index": 3,
+          "file": "frames/shield_03.png",
+          "rect": {
+            "x": 768,
+            "y": 1536,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 140
+        }
+      ]
+    },
+    "ultimate": {
+      "label_ko": "궁극기 성광 폭발",
+      "row": 7,
+      "frame_count": 4,
+      "frame_duration_ms": 160,
+      "fps": 6.25,
+      "loop": false,
+      "next_state": "idle",
+      "hold_last": false,
+      "events": [
+        {
+          "frame": 2,
+          "event": "ultimate_release"
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/ultimate_00.png",
+          "rect": {
+            "x": 0,
+            "y": 1792,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 160
+        },
+        {
+          "index": 1,
+          "file": "frames/ultimate_01.png",
+          "rect": {
+            "x": 256,
+            "y": 1792,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 160
+        },
+        {
+          "index": 2,
+          "file": "frames/ultimate_02.png",
+          "rect": {
+            "x": 512,
+            "y": 1792,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 160
+        },
+        {
+          "index": 3,
+          "file": "frames/ultimate_03.png",
+          "rect": {
+            "x": 768,
+            "y": 1792,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 160
+        }
+      ]
+    },
+    "hurt": {
+      "label_ko": "피격",
+      "row": 8,
+      "frame_count": 4,
+      "frame_duration_ms": 90,
+      "fps": 11.1111,
+      "loop": false,
+      "next_state": "idle",
+      "hold_last": false,
+      "events": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/hurt_00.png",
+          "rect": {
+            "x": 0,
+            "y": 2048,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 90
+        },
+        {
+          "index": 1,
+          "file": "frames/hurt_01.png",
+          "rect": {
+            "x": 256,
+            "y": 2048,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 90
+        },
+        {
+          "index": 2,
+          "file": "frames/hurt_02.png",
+          "rect": {
+            "x": 512,
+            "y": 2048,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 90
+        },
+        {
+          "index": 3,
+          "file": "frames/hurt_03.png",
+          "rect": {
+            "x": 768,
+            "y": 2048,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 90
+        }
+      ]
+    },
+    "death": {
+      "label_ko": "쓰러짐",
+      "row": 9,
+      "frame_count": 4,
+      "frame_duration_ms": 180,
+      "fps": 5.5556,
+      "loop": false,
+      "next_state": null,
+      "hold_last": true,
+      "events": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/death_00.png",
+          "rect": {
+            "x": 0,
+            "y": 2304,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 180
+        },
+        {
+          "index": 1,
+          "file": "frames/death_01.png",
+          "rect": {
+            "x": 256,
+            "y": 2304,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 180
+        },
+        {
+          "index": 2,
+          "file": "frames/death_02.png",
+          "rect": {
+            "x": 512,
+            "y": 2304,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 180
+        },
+        {
+          "index": 3,
+          "file": "frames/death_03.png",
+          "rect": {
+            "x": 768,
+            "y": 2304,
+            "w": 256,
+            "h": 256
+          },
+          "duration_ms": 180
+        }
+      ]
+    }
+  }
+}

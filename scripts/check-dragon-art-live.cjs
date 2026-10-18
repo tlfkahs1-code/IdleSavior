@@ -1,0 +1,7 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const data=JSON.parse(fs.readFileSync(path.join(root,'assets/dragon-knight-reborn-v1/runtime-data.json'),'utf8'));
+const paths=[...new Set(['game-v2.html','dragonknight-reborn-data.js','dragonknight-reborn-assets.js','dragonknight-reborn-art.js','battle-hud.js','skill-tree-ui.js',data.portrait,...Object.values(data.icons),...data.atlases.flatMap(a=>[a.png,a.atlas]),'knight-basic-assets.js','assets/knight-basic-v1/basic_atlas.png'])];
+async function main(){const result={checkedAt:new Date().toISOString(),ports:[]};for(const port of [4177,4186]){let n=0;for(let start=0;start<paths.length;start+=8)await Promise.all(paths.slice(start,start+8).map(async url=>{const response=await fetch('http://127.0.0.1:'+port+'/'+url);assert.equal(response.status,200,url);assert.equal(hash(Buffer.from(await response.arrayBuffer())),hash(fs.readFileSync(path.join(root,url))),url);n++;}));result.ports.push({port,checkedAssets:n,http200:true,sourceHashesMatch:true});}fs.writeFileSync(path.join(root,'outputs/dragon-knight-reborn-20261018/live-routes.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));}
+main().catch(e=>{console.error(e);process.exitCode=1;});

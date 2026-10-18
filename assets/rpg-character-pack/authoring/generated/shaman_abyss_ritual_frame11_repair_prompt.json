@@ -1,0 +1,5 @@
+{
+  "character": "shaman",
+  "id": "abyss_ritual",
+  "prompt": "Edit ONLY frame11, the THIRD ROW THIRD COLUMN, in this 4x4 sixteen-frame shaman atlas. In this one cell the small original blue floating soul is missing. Add her original little blue flame soul with tiny round face ABOVE her extended free screen-right hand, slightly INWARD so its entire small shape fits safely inside this cell. Put it above the fingertips and away from her face, not past the right cell boundary. Match the size and appearance of the little blue soul already present in the other15 cells. Keep everything else absolutely unchanged: all16 poses, faces, antlers, complete staffs, robe motifs, scale and layout. Transparent background, no text, grids or large new effects. Only repair the missing small blue soul in cell11."
+}

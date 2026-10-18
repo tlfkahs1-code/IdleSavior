@@ -1,0 +1,4123 @@
+{
+  "columns": 21,
+  "rows": 14,
+  "entries": [
+    {
+      "id": "normal-1-0",
+      "grade": "normal",
+      "name": "한손검",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-01-00.png",
+      "sourceCell": [
+        0,
+        0,
+        87,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-1",
+      "grade": "normal",
+      "name": "대검",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-01-01.png",
+      "sourceCell": [
+        63,
+        0,
+        151,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-2",
+      "grade": "normal",
+      "name": "도끼",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-01-02.png",
+      "sourceCell": [
+        127,
+        0,
+        217,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-3",
+      "grade": "normal",
+      "name": "망치",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-01-03.png",
+      "sourceCell": [
+        193,
+        0,
+        284,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-4",
+      "grade": "normal",
+      "name": "메이스",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-01-04.png",
+      "sourceCell": [
+        260,
+        0,
+        349,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-5",
+      "grade": "normal",
+      "name": "창",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-01-05.png",
+      "sourceCell": [
+        325,
+        0,
+        413,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-6",
+      "grade": "normal",
+      "name": "활",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-01-06.png",
+      "sourceCell": [
+        389,
+        0,
+        477,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-7",
+      "grade": "normal",
+      "name": "석궁",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-01-07.png",
+      "sourceCell": [
+        453,
+        0,
+        543,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-8",
+      "grade": "normal",
+      "name": "지팡이",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-01-08.png",
+      "sourceCell": [
+        519,
+        0,
+        604,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-9",
+      "grade": "normal",
+      "name": "마도서",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-01-09.png",
+      "sourceCell": [
+        580,
+        0,
+        665,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-10",
+      "grade": "normal",
+      "name": "방패",
+      "variant": 1,
+      "slot": "shield",
+      "file": "assets/item-list/normal-01-10.png",
+      "sourceCell": [
+        641,
+        0,
+        729,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-11",
+      "grade": "normal",
+      "name": "투구",
+      "variant": 1,
+      "slot": "helmet",
+      "file": "assets/item-list/normal-01-11.png",
+      "sourceCell": [
+        705,
+        0,
+        792,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-12",
+      "grade": "normal",
+      "name": "갑옷",
+      "variant": 1,
+      "slot": "armor",
+      "file": "assets/item-list/normal-01-12.png",
+      "sourceCell": [
+        768,
+        0,
+        854,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-13",
+      "grade": "normal",
+      "name": "장갑",
+      "variant": 1,
+      "slot": "gloves",
+      "file": "assets/item-list/normal-01-13.png",
+      "sourceCell": [
+        830,
+        0,
+        916,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-14",
+      "grade": "normal",
+      "name": "장화",
+      "variant": 1,
+      "slot": "boots",
+      "file": "assets/item-list/normal-01-14.png",
+      "sourceCell": [
+        892,
+        0,
+        979,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-15",
+      "grade": "normal",
+      "name": "허리띠",
+      "variant": 1,
+      "slot": "belt",
+      "file": "assets/item-list/normal-01-15.png",
+      "sourceCell": [
+        955,
+        0,
+        1042,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-16",
+      "grade": "normal",
+      "name": "로브",
+      "variant": 1,
+      "slot": "robe",
+      "file": "assets/item-list/normal-01-16.png",
+      "sourceCell": [
+        1018,
+        0,
+        1104,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-17",
+      "grade": "normal",
+      "name": "목걸이",
+      "variant": 1,
+      "slot": "charm",
+      "file": "assets/item-list/normal-01-17.png",
+      "sourceCell": [
+        1080,
+        0,
+        1171,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-18",
+      "grade": "normal",
+      "name": "망토",
+      "variant": 1,
+      "slot": "cape",
+      "file": "assets/item-list/normal-01-18.png",
+      "sourceCell": [
+        1147,
+        0,
+        1234,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-19",
+      "grade": "normal",
+      "name": "반지",
+      "variant": 1,
+      "slot": "ring",
+      "file": "assets/item-list/normal-01-19.png",
+      "sourceCell": [
+        1210,
+        0,
+        1299,
+        86
+      ]
+    },
+    {
+      "id": "normal-1-20",
+      "grade": "normal",
+      "name": "등불",
+      "variant": 1,
+      "slot": "lantern",
+      "file": "assets/item-list/normal-01-20.png",
+      "sourceCell": [
+        1275,
+        0,
+        1360,
+        86
+      ]
+    },
+    {
+      "id": "normal-2-0",
+      "grade": "normal",
+      "name": "한손검",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-02-00.png",
+      "sourceCell": [
+        0,
+        62,
+        87,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-1",
+      "grade": "normal",
+      "name": "대검",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-02-01.png",
+      "sourceCell": [
+        63,
+        62,
+        151,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-2",
+      "grade": "normal",
+      "name": "도끼",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-02-02.png",
+      "sourceCell": [
+        127,
+        62,
+        217,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-3",
+      "grade": "normal",
+      "name": "망치",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-02-03.png",
+      "sourceCell": [
+        193,
+        62,
+        284,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-4",
+      "grade": "normal",
+      "name": "메이스",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-02-04.png",
+      "sourceCell": [
+        260,
+        62,
+        349,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-5",
+      "grade": "normal",
+      "name": "창",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-02-05.png",
+      "sourceCell": [
+        325,
+        62,
+        413,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-6",
+      "grade": "normal",
+      "name": "활",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-02-06.png",
+      "sourceCell": [
+        389,
+        62,
+        477,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-7",
+      "grade": "normal",
+      "name": "석궁",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-02-07.png",
+      "sourceCell": [
+        453,
+        62,
+        543,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-8",
+      "grade": "normal",
+      "name": "지팡이",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-02-08.png",
+      "sourceCell": [
+        519,
+        62,
+        604,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-9",
+      "grade": "normal",
+      "name": "마도서",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-02-09.png",
+      "sourceCell": [
+        580,
+        62,
+        665,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-10",
+      "grade": "normal",
+      "name": "방패",
+      "variant": 2,
+      "slot": "shield",
+      "file": "assets/item-list/normal-02-10.png",
+      "sourceCell": [
+        641,
+        62,
+        729,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-11",
+      "grade": "normal",
+      "name": "투구",
+      "variant": 2,
+      "slot": "helmet",
+      "file": "assets/item-list/normal-02-11.png",
+      "sourceCell": [
+        705,
+        62,
+        792,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-12",
+      "grade": "normal",
+      "name": "갑옷",
+      "variant": 2,
+      "slot": "armor",
+      "file": "assets/item-list/normal-02-12.png",
+      "sourceCell": [
+        768,
+        62,
+        854,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-13",
+      "grade": "normal",
+      "name": "장갑",
+      "variant": 2,
+      "slot": "gloves",
+      "file": "assets/item-list/normal-02-13.png",
+      "sourceCell": [
+        830,
+        62,
+        916,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-14",
+      "grade": "normal",
+      "name": "장화",
+      "variant": 2,
+      "slot": "boots",
+      "file": "assets/item-list/normal-02-14.png",
+      "sourceCell": [
+        892,
+        62,
+        979,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-15",
+      "grade": "normal",
+      "name": "허리띠",
+      "variant": 2,
+      "slot": "belt",
+      "file": "assets/item-list/normal-02-15.png",
+      "sourceCell": [
+        955,
+        62,
+        1042,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-16",
+      "grade": "normal",
+      "name": "로브",
+      "variant": 2,
+      "slot": "robe",
+      "file": "assets/item-list/normal-02-16.png",
+      "sourceCell": [
+        1018,
+        62,
+        1104,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-17",
+      "grade": "normal",
+      "name": "목걸이",
+      "variant": 2,
+      "slot": "charm",
+      "file": "assets/item-list/normal-02-17.png",
+      "sourceCell": [
+        1080,
+        62,
+        1171,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-18",
+      "grade": "normal",
+      "name": "망토",
+      "variant": 2,
+      "slot": "cape",
+      "file": "assets/item-list/normal-02-18.png",
+      "sourceCell": [
+        1147,
+        62,
+        1234,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-19",
+      "grade": "normal",
+      "name": "반지",
+      "variant": 2,
+      "slot": "ring",
+      "file": "assets/item-list/normal-02-19.png",
+      "sourceCell": [
+        1210,
+        62,
+        1299,
+        160
+      ]
+    },
+    {
+      "id": "normal-2-20",
+      "grade": "normal",
+      "name": "등불",
+      "variant": 2,
+      "slot": "lantern",
+      "file": "assets/item-list/normal-02-20.png",
+      "sourceCell": [
+        1275,
+        62,
+        1360,
+        160
+      ]
+    },
+    {
+      "id": "normal-3-0",
+      "grade": "normal",
+      "name": "한손검",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-03-00.png",
+      "sourceCell": [
+        0,
+        136,
+        87,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-1",
+      "grade": "normal",
+      "name": "대검",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-03-01.png",
+      "sourceCell": [
+        63,
+        136,
+        151,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-2",
+      "grade": "normal",
+      "name": "도끼",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-03-02.png",
+      "sourceCell": [
+        127,
+        136,
+        217,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-3",
+      "grade": "normal",
+      "name": "망치",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-03-03.png",
+      "sourceCell": [
+        193,
+        136,
+        284,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-4",
+      "grade": "normal",
+      "name": "메이스",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-03-04.png",
+      "sourceCell": [
+        260,
+        136,
+        349,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-5",
+      "grade": "normal",
+      "name": "창",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-03-05.png",
+      "sourceCell": [
+        325,
+        136,
+        413,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-6",
+      "grade": "normal",
+      "name": "활",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-03-06.png",
+      "sourceCell": [
+        389,
+        136,
+        477,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-7",
+      "grade": "normal",
+      "name": "석궁",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-03-07.png",
+      "sourceCell": [
+        453,
+        136,
+        543,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-8",
+      "grade": "normal",
+      "name": "지팡이",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-03-08.png",
+      "sourceCell": [
+        519,
+        136,
+        604,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-9",
+      "grade": "normal",
+      "name": "마도서",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-03-09.png",
+      "sourceCell": [
+        580,
+        136,
+        665,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-10",
+      "grade": "normal",
+      "name": "방패",
+      "variant": 3,
+      "slot": "shield",
+      "file": "assets/item-list/normal-03-10.png",
+      "sourceCell": [
+        641,
+        136,
+        729,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-11",
+      "grade": "normal",
+      "name": "투구",
+      "variant": 3,
+      "slot": "helmet",
+      "file": "assets/item-list/normal-03-11.png",
+      "sourceCell": [
+        705,
+        136,
+        792,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-12",
+      "grade": "normal",
+      "name": "갑옷",
+      "variant": 3,
+      "slot": "armor",
+      "file": "assets/item-list/normal-03-12.png",
+      "sourceCell": [
+        768,
+        136,
+        854,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-13",
+      "grade": "normal",
+      "name": "장갑",
+      "variant": 3,
+      "slot": "gloves",
+      "file": "assets/item-list/normal-03-13.png",
+      "sourceCell": [
+        830,
+        136,
+        916,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-14",
+      "grade": "normal",
+      "name": "장화",
+      "variant": 3,
+      "slot": "boots",
+      "file": "assets/item-list/normal-03-14.png",
+      "sourceCell": [
+        892,
+        136,
+        979,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-15",
+      "grade": "normal",
+      "name": "허리띠",
+      "variant": 3,
+      "slot": "belt",
+      "file": "assets/item-list/normal-03-15.png",
+      "sourceCell": [
+        955,
+        136,
+        1042,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-16",
+      "grade": "normal",
+      "name": "로브",
+      "variant": 3,
+      "slot": "robe",
+      "file": "assets/item-list/normal-03-16.png",
+      "sourceCell": [
+        1018,
+        136,
+        1104,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-17",
+      "grade": "normal",
+      "name": "목걸이",
+      "variant": 3,
+      "slot": "charm",
+      "file": "assets/item-list/normal-03-17.png",
+      "sourceCell": [
+        1080,
+        136,
+        1171,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-18",
+      "grade": "normal",
+      "name": "망토",
+      "variant": 3,
+      "slot": "cape",
+      "file": "assets/item-list/normal-03-18.png",
+      "sourceCell": [
+        1147,
+        136,
+        1234,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-19",
+      "grade": "normal",
+      "name": "반지",
+      "variant": 3,
+      "slot": "ring",
+      "file": "assets/item-list/normal-03-19.png",
+      "sourceCell": [
+        1210,
+        136,
+        1299,
+        235
+      ]
+    },
+    {
+      "id": "normal-3-20",
+      "grade": "normal",
+      "name": "등불",
+      "variant": 3,
+      "slot": "lantern",
+      "file": "assets/item-list/normal-03-20.png",
+      "sourceCell": [
+        1275,
+        136,
+        1360,
+        235
+      ]
+    },
+    {
+      "id": "normal-4-0",
+      "grade": "normal",
+      "name": "한손검",
+      "variant": 4,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-04-00.png",
+      "sourceCell": [
+        0,
+        211,
+        87,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-1",
+      "grade": "normal",
+      "name": "대검",
+      "variant": 4,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-04-01.png",
+      "sourceCell": [
+        63,
+        211,
+        151,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-2",
+      "grade": "normal",
+      "name": "도끼",
+      "variant": 4,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-04-02.png",
+      "sourceCell": [
+        127,
+        211,
+        217,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-3",
+      "grade": "normal",
+      "name": "망치",
+      "variant": 4,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-04-03.png",
+      "sourceCell": [
+        193,
+        211,
+        284,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-4",
+      "grade": "normal",
+      "name": "메이스",
+      "variant": 4,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-04-04.png",
+      "sourceCell": [
+        260,
+        211,
+        349,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-5",
+      "grade": "normal",
+      "name": "창",
+      "variant": 4,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-04-05.png",
+      "sourceCell": [
+        325,
+        211,
+        413,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-6",
+      "grade": "normal",
+      "name": "활",
+      "variant": 4,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-04-06.png",
+      "sourceCell": [
+        389,
+        211,
+        477,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-7",
+      "grade": "normal",
+      "name": "석궁",
+      "variant": 4,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-04-07.png",
+      "sourceCell": [
+        453,
+        211,
+        543,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-8",
+      "grade": "normal",
+      "name": "지팡이",
+      "variant": 4,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-04-08.png",
+      "sourceCell": [
+        519,
+        211,
+        604,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-9",
+      "grade": "normal",
+      "name": "마도서",
+      "variant": 4,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-04-09.png",
+      "sourceCell": [
+        580,
+        211,
+        665,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-10",
+      "grade": "normal",
+      "name": "방패",
+      "variant": 4,
+      "slot": "shield",
+      "file": "assets/item-list/normal-04-10.png",
+      "sourceCell": [
+        641,
+        211,
+        729,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-11",
+      "grade": "normal",
+      "name": "투구",
+      "variant": 4,
+      "slot": "helmet",
+      "file": "assets/item-list/normal-04-11.png",
+      "sourceCell": [
+        705,
+        211,
+        792,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-12",
+      "grade": "normal",
+      "name": "갑옷",
+      "variant": 4,
+      "slot": "armor",
+      "file": "assets/item-list/normal-04-12.png",
+      "sourceCell": [
+        768,
+        211,
+        854,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-13",
+      "grade": "normal",
+      "name": "장갑",
+      "variant": 4,
+      "slot": "gloves",
+      "file": "assets/item-list/normal-04-13.png",
+      "sourceCell": [
+        830,
+        211,
+        916,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-14",
+      "grade": "normal",
+      "name": "장화",
+      "variant": 4,
+      "slot": "boots",
+      "file": "assets/item-list/normal-04-14.png",
+      "sourceCell": [
+        892,
+        211,
+        979,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-15",
+      "grade": "normal",
+      "name": "허리띠",
+      "variant": 4,
+      "slot": "belt",
+      "file": "assets/item-list/normal-04-15.png",
+      "sourceCell": [
+        955,
+        211,
+        1042,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-16",
+      "grade": "normal",
+      "name": "로브",
+      "variant": 4,
+      "slot": "robe",
+      "file": "assets/item-list/normal-04-16.png",
+      "sourceCell": [
+        1018,
+        211,
+        1104,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-17",
+      "grade": "normal",
+      "name": "목걸이",
+      "variant": 4,
+      "slot": "charm",
+      "file": "assets/item-list/normal-04-17.png",
+      "sourceCell": [
+        1080,
+        211,
+        1171,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-18",
+      "grade": "normal",
+      "name": "망토",
+      "variant": 4,
+      "slot": "cape",
+      "file": "assets/item-list/normal-04-18.png",
+      "sourceCell": [
+        1147,
+        211,
+        1234,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-19",
+      "grade": "normal",
+      "name": "반지",
+      "variant": 4,
+      "slot": "ring",
+      "file": "assets/item-list/normal-04-19.png",
+      "sourceCell": [
+        1210,
+        211,
+        1299,
+        309
+      ]
+    },
+    {
+      "id": "normal-4-20",
+      "grade": "normal",
+      "name": "등불",
+      "variant": 4,
+      "slot": "lantern",
+      "file": "assets/item-list/normal-04-20.png",
+      "sourceCell": [
+        1275,
+        211,
+        1360,
+        309
+      ]
+    },
+    {
+      "id": "normal-5-0",
+      "grade": "normal",
+      "name": "한손검",
+      "variant": 5,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-05-00.png",
+      "sourceCell": [
+        0,
+        285,
+        87,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-1",
+      "grade": "normal",
+      "name": "대검",
+      "variant": 5,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-05-01.png",
+      "sourceCell": [
+        63,
+        285,
+        151,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-2",
+      "grade": "normal",
+      "name": "도끼",
+      "variant": 5,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-05-02.png",
+      "sourceCell": [
+        127,
+        285,
+        217,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-3",
+      "grade": "normal",
+      "name": "망치",
+      "variant": 5,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-05-03.png",
+      "sourceCell": [
+        193,
+        285,
+        284,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-4",
+      "grade": "normal",
+      "name": "메이스",
+      "variant": 5,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-05-04.png",
+      "sourceCell": [
+        260,
+        285,
+        349,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-5",
+      "grade": "normal",
+      "name": "창",
+      "variant": 5,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-05-05.png",
+      "sourceCell": [
+        325,
+        285,
+        413,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-6",
+      "grade": "normal",
+      "name": "활",
+      "variant": 5,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-05-06.png",
+      "sourceCell": [
+        389,
+        285,
+        477,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-7",
+      "grade": "normal",
+      "name": "석궁",
+      "variant": 5,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-05-07.png",
+      "sourceCell": [
+        453,
+        285,
+        543,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-8",
+      "grade": "normal",
+      "name": "지팡이",
+      "variant": 5,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-05-08.png",
+      "sourceCell": [
+        519,
+        285,
+        604,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-9",
+      "grade": "normal",
+      "name": "마도서",
+      "variant": 5,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-05-09.png",
+      "sourceCell": [
+        580,
+        285,
+        665,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-10",
+      "grade": "normal",
+      "name": "방패",
+      "variant": 5,
+      "slot": "shield",
+      "file": "assets/item-list/normal-05-10.png",
+      "sourceCell": [
+        641,
+        285,
+        729,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-11",
+      "grade": "normal",
+      "name": "투구",
+      "variant": 5,
+      "slot": "helmet",
+      "file": "assets/item-list/normal-05-11.png",
+      "sourceCell": [
+        705,
+        285,
+        792,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-12",
+      "grade": "normal",
+      "name": "갑옷",
+      "variant": 5,
+      "slot": "armor",
+      "file": "assets/item-list/normal-05-12.png",
+      "sourceCell": [
+        768,
+        285,
+        854,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-13",
+      "grade": "normal",
+      "name": "장갑",
+      "variant": 5,
+      "slot": "gloves",
+      "file": "assets/item-list/normal-05-13.png",
+      "sourceCell": [
+        830,
+        285,
+        916,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-14",
+      "grade": "normal",
+      "name": "장화",
+      "variant": 5,
+      "slot": "boots",
+      "file": "assets/item-list/normal-05-14.png",
+      "sourceCell": [
+        892,
+        285,
+        979,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-15",
+      "grade": "normal",
+      "name": "허리띠",
+      "variant": 5,
+      "slot": "belt",
+      "file": "assets/item-list/normal-05-15.png",
+      "sourceCell": [
+        955,
+        285,
+        1042,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-16",
+      "grade": "normal",
+      "name": "로브",
+      "variant": 5,
+      "slot": "robe",
+      "file": "assets/item-list/normal-05-16.png",
+      "sourceCell": [
+        1018,
+        285,
+        1104,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-17",
+      "grade": "normal",
+      "name": "목걸이",
+      "variant": 5,
+      "slot": "charm",
+      "file": "assets/item-list/normal-05-17.png",
+      "sourceCell": [
+        1080,
+        285,
+        1171,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-18",
+      "grade": "normal",
+      "name": "망토",
+      "variant": 5,
+      "slot": "cape",
+      "file": "assets/item-list/normal-05-18.png",
+      "sourceCell": [
+        1147,
+        285,
+        1234,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-19",
+      "grade": "normal",
+      "name": "반지",
+      "variant": 5,
+      "slot": "ring",
+      "file": "assets/item-list/normal-05-19.png",
+      "sourceCell": [
+        1210,
+        285,
+        1299,
+        384
+      ]
+    },
+    {
+      "id": "normal-5-20",
+      "grade": "normal",
+      "name": "등불",
+      "variant": 5,
+      "slot": "lantern",
+      "file": "assets/item-list/normal-05-20.png",
+      "sourceCell": [
+        1275,
+        285,
+        1360,
+        384
+      ]
+    },
+    {
+      "id": "normal-6-0",
+      "grade": "normal",
+      "name": "한손검",
+      "variant": 6,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-06-00.png",
+      "sourceCell": [
+        0,
+        360,
+        87,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-1",
+      "grade": "normal",
+      "name": "대검",
+      "variant": 6,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-06-01.png",
+      "sourceCell": [
+        63,
+        360,
+        151,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-2",
+      "grade": "normal",
+      "name": "도끼",
+      "variant": 6,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-06-02.png",
+      "sourceCell": [
+        127,
+        360,
+        217,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-3",
+      "grade": "normal",
+      "name": "망치",
+      "variant": 6,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-06-03.png",
+      "sourceCell": [
+        193,
+        360,
+        284,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-4",
+      "grade": "normal",
+      "name": "메이스",
+      "variant": 6,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-06-04.png",
+      "sourceCell": [
+        260,
+        360,
+        349,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-5",
+      "grade": "normal",
+      "name": "창",
+      "variant": 6,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-06-05.png",
+      "sourceCell": [
+        325,
+        360,
+        413,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-6",
+      "grade": "normal",
+      "name": "활",
+      "variant": 6,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-06-06.png",
+      "sourceCell": [
+        389,
+        360,
+        477,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-7",
+      "grade": "normal",
+      "name": "석궁",
+      "variant": 6,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-06-07.png",
+      "sourceCell": [
+        453,
+        360,
+        543,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-8",
+      "grade": "normal",
+      "name": "지팡이",
+      "variant": 6,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-06-08.png",
+      "sourceCell": [
+        519,
+        360,
+        604,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-9",
+      "grade": "normal",
+      "name": "마도서",
+      "variant": 6,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-06-09.png",
+      "sourceCell": [
+        580,
+        360,
+        665,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-10",
+      "grade": "normal",
+      "name": "방패",
+      "variant": 6,
+      "slot": "shield",
+      "file": "assets/item-list/normal-06-10.png",
+      "sourceCell": [
+        641,
+        360,
+        729,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-11",
+      "grade": "normal",
+      "name": "투구",
+      "variant": 6,
+      "slot": "helmet",
+      "file": "assets/item-list/normal-06-11.png",
+      "sourceCell": [
+        705,
+        360,
+        792,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-12",
+      "grade": "normal",
+      "name": "갑옷",
+      "variant": 6,
+      "slot": "armor",
+      "file": "assets/item-list/normal-06-12.png",
+      "sourceCell": [
+        768,
+        360,
+        854,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-13",
+      "grade": "normal",
+      "name": "장갑",
+      "variant": 6,
+      "slot": "gloves",
+      "file": "assets/item-list/normal-06-13.png",
+      "sourceCell": [
+        830,
+        360,
+        916,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-14",
+      "grade": "normal",
+      "name": "장화",
+      "variant": 6,
+      "slot": "boots",
+      "file": "assets/item-list/normal-06-14.png",
+      "sourceCell": [
+        892,
+        360,
+        979,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-15",
+      "grade": "normal",
+      "name": "허리띠",
+      "variant": 6,
+      "slot": "belt",
+      "file": "assets/item-list/normal-06-15.png",
+      "sourceCell": [
+        955,
+        360,
+        1042,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-16",
+      "grade": "normal",
+      "name": "로브",
+      "variant": 6,
+      "slot": "robe",
+      "file": "assets/item-list/normal-06-16.png",
+      "sourceCell": [
+        1018,
+        360,
+        1104,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-17",
+      "grade": "normal",
+      "name": "목걸이",
+      "variant": 6,
+      "slot": "charm",
+      "file": "assets/item-list/normal-06-17.png",
+      "sourceCell": [
+        1080,
+        360,
+        1171,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-18",
+      "grade": "normal",
+      "name": "망토",
+      "variant": 6,
+      "slot": "cape",
+      "file": "assets/item-list/normal-06-18.png",
+      "sourceCell": [
+        1147,
+        360,
+        1234,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-19",
+      "grade": "normal",
+      "name": "반지",
+      "variant": 6,
+      "slot": "ring",
+      "file": "assets/item-list/normal-06-19.png",
+      "sourceCell": [
+        1210,
+        360,
+        1299,
+        459
+      ]
+    },
+    {
+      "id": "normal-6-20",
+      "grade": "normal",
+      "name": "등불",
+      "variant": 6,
+      "slot": "lantern",
+      "file": "assets/item-list/normal-06-20.png",
+      "sourceCell": [
+        1275,
+        360,
+        1360,
+        459
+      ]
+    },
+    {
+      "id": "normal-7-0",
+      "grade": "normal",
+      "name": "한손검",
+      "variant": 7,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-07-00.png",
+      "sourceCell": [
+        0,
+        435,
+        87,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-1",
+      "grade": "normal",
+      "name": "대검",
+      "variant": 7,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-07-01.png",
+      "sourceCell": [
+        63,
+        435,
+        151,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-2",
+      "grade": "normal",
+      "name": "도끼",
+      "variant": 7,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-07-02.png",
+      "sourceCell": [
+        127,
+        435,
+        217,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-3",
+      "grade": "normal",
+      "name": "망치",
+      "variant": 7,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-07-03.png",
+      "sourceCell": [
+        193,
+        435,
+        284,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-4",
+      "grade": "normal",
+      "name": "메이스",
+      "variant": 7,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-07-04.png",
+      "sourceCell": [
+        260,
+        435,
+        349,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-5",
+      "grade": "normal",
+      "name": "창",
+      "variant": 7,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-07-05.png",
+      "sourceCell": [
+        325,
+        435,
+        413,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-6",
+      "grade": "normal",
+      "name": "활",
+      "variant": 7,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-07-06.png",
+      "sourceCell": [
+        389,
+        435,
+        477,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-7",
+      "grade": "normal",
+      "name": "석궁",
+      "variant": 7,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-07-07.png",
+      "sourceCell": [
+        453,
+        435,
+        543,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-8",
+      "grade": "normal",
+      "name": "지팡이",
+      "variant": 7,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-07-08.png",
+      "sourceCell": [
+        519,
+        435,
+        604,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-9",
+      "grade": "normal",
+      "name": "마도서",
+      "variant": 7,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-07-09.png",
+      "sourceCell": [
+        580,
+        435,
+        665,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-10",
+      "grade": "normal",
+      "name": "방패",
+      "variant": 7,
+      "slot": "shield",
+      "file": "assets/item-list/normal-07-10.png",
+      "sourceCell": [
+        641,
+        435,
+        729,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-11",
+      "grade": "normal",
+      "name": "투구",
+      "variant": 7,
+      "slot": "helmet",
+      "file": "assets/item-list/normal-07-11.png",
+      "sourceCell": [
+        705,
+        435,
+        792,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-12",
+      "grade": "normal",
+      "name": "갑옷",
+      "variant": 7,
+      "slot": "armor",
+      "file": "assets/item-list/normal-07-12.png",
+      "sourceCell": [
+        768,
+        435,
+        854,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-13",
+      "grade": "normal",
+      "name": "장갑",
+      "variant": 7,
+      "slot": "gloves",
+      "file": "assets/item-list/normal-07-13.png",
+      "sourceCell": [
+        830,
+        435,
+        916,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-14",
+      "grade": "normal",
+      "name": "장화",
+      "variant": 7,
+      "slot": "boots",
+      "file": "assets/item-list/normal-07-14.png",
+      "sourceCell": [
+        892,
+        435,
+        979,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-15",
+      "grade": "normal",
+      "name": "허리띠",
+      "variant": 7,
+      "slot": "belt",
+      "file": "assets/item-list/normal-07-15.png",
+      "sourceCell": [
+        955,
+        435,
+        1042,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-16",
+      "grade": "normal",
+      "name": "로브",
+      "variant": 7,
+      "slot": "robe",
+      "file": "assets/item-list/normal-07-16.png",
+      "sourceCell": [
+        1018,
+        435,
+        1104,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-17",
+      "grade": "normal",
+      "name": "목걸이",
+      "variant": 7,
+      "slot": "charm",
+      "file": "assets/item-list/normal-07-17.png",
+      "sourceCell": [
+        1080,
+        435,
+        1171,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-18",
+      "grade": "normal",
+      "name": "망토",
+      "variant": 7,
+      "slot": "cape",
+      "file": "assets/item-list/normal-07-18.png",
+      "sourceCell": [
+        1147,
+        435,
+        1234,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-19",
+      "grade": "normal",
+      "name": "반지",
+      "variant": 7,
+      "slot": "ring",
+      "file": "assets/item-list/normal-07-19.png",
+      "sourceCell": [
+        1210,
+        435,
+        1299,
+        534
+      ]
+    },
+    {
+      "id": "normal-7-20",
+      "grade": "normal",
+      "name": "등불",
+      "variant": 7,
+      "slot": "lantern",
+      "file": "assets/item-list/normal-07-20.png",
+      "sourceCell": [
+        1275,
+        435,
+        1360,
+        534
+      ]
+    },
+    {
+      "id": "normal-8-0",
+      "grade": "normal",
+      "name": "한손검",
+      "variant": 8,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-08-00.png",
+      "sourceCell": [
+        0,
+        510,
+        87,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-1",
+      "grade": "normal",
+      "name": "대검",
+      "variant": 8,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-08-01.png",
+      "sourceCell": [
+        63,
+        510,
+        151,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-2",
+      "grade": "normal",
+      "name": "도끼",
+      "variant": 8,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-08-02.png",
+      "sourceCell": [
+        127,
+        510,
+        217,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-3",
+      "grade": "normal",
+      "name": "망치",
+      "variant": 8,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-08-03.png",
+      "sourceCell": [
+        193,
+        510,
+        284,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-4",
+      "grade": "normal",
+      "name": "메이스",
+      "variant": 8,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-08-04.png",
+      "sourceCell": [
+        260,
+        510,
+        349,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-5",
+      "grade": "normal",
+      "name": "창",
+      "variant": 8,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-08-05.png",
+      "sourceCell": [
+        325,
+        510,
+        413,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-6",
+      "grade": "normal",
+      "name": "활",
+      "variant": 8,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-08-06.png",
+      "sourceCell": [
+        389,
+        510,
+        477,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-7",
+      "grade": "normal",
+      "name": "석궁",
+      "variant": 8,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-08-07.png",
+      "sourceCell": [
+        453,
+        510,
+        543,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-8",
+      "grade": "normal",
+      "name": "지팡이",
+      "variant": 8,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-08-08.png",
+      "sourceCell": [
+        519,
+        510,
+        604,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-9",
+      "grade": "normal",
+      "name": "마도서",
+      "variant": 8,
+      "slot": "weapon",
+      "file": "assets/item-list/normal-08-09.png",
+      "sourceCell": [
+        580,
+        510,
+        665,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-10",
+      "grade": "normal",
+      "name": "방패",
+      "variant": 8,
+      "slot": "shield",
+      "file": "assets/item-list/normal-08-10.png",
+      "sourceCell": [
+        641,
+        510,
+        729,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-11",
+      "grade": "normal",
+      "name": "투구",
+      "variant": 8,
+      "slot": "helmet",
+      "file": "assets/item-list/normal-08-11.png",
+      "sourceCell": [
+        705,
+        510,
+        792,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-12",
+      "grade": "normal",
+      "name": "갑옷",
+      "variant": 8,
+      "slot": "armor",
+      "file": "assets/item-list/normal-08-12.png",
+      "sourceCell": [
+        768,
+        510,
+        854,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-13",
+      "grade": "normal",
+      "name": "장갑",
+      "variant": 8,
+      "slot": "gloves",
+      "file": "assets/item-list/normal-08-13.png",
+      "sourceCell": [
+        830,
+        510,
+        916,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-14",
+      "grade": "normal",
+      "name": "장화",
+      "variant": 8,
+      "slot": "boots",
+      "file": "assets/item-list/normal-08-14.png",
+      "sourceCell": [
+        892,
+        510,
+        979,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-15",
+      "grade": "normal",
+      "name": "허리띠",
+      "variant": 8,
+      "slot": "belt",
+      "file": "assets/item-list/normal-08-15.png",
+      "sourceCell": [
+        955,
+        510,
+        1042,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-16",
+      "grade": "normal",
+      "name": "로브",
+      "variant": 8,
+      "slot": "robe",
+      "file": "assets/item-list/normal-08-16.png",
+      "sourceCell": [
+        1018,
+        510,
+        1104,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-17",
+      "grade": "normal",
+      "name": "목걸이",
+      "variant": 8,
+      "slot": "charm",
+      "file": "assets/item-list/normal-08-17.png",
+      "sourceCell": [
+        1080,
+        510,
+        1171,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-18",
+      "grade": "normal",
+      "name": "망토",
+      "variant": 8,
+      "slot": "cape",
+      "file": "assets/item-list/normal-08-18.png",
+      "sourceCell": [
+        1147,
+        510,
+        1234,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-19",
+      "grade": "normal",
+      "name": "반지",
+      "variant": 8,
+      "slot": "ring",
+      "file": "assets/item-list/normal-08-19.png",
+      "sourceCell": [
+        1210,
+        510,
+        1299,
+        609
+      ]
+    },
+    {
+      "id": "normal-8-20",
+      "grade": "normal",
+      "name": "등불",
+      "variant": 8,
+      "slot": "lantern",
+      "file": "assets/item-list/normal-08-20.png",
+      "sourceCell": [
+        1275,
+        510,
+        1360,
+        609
+      ]
+    },
+    {
+      "id": "magic-1-0",
+      "grade": "magic",
+      "name": "한손검",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-01-00.png",
+      "sourceCell": [
+        0,
+        585,
+        87,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-1",
+      "grade": "magic",
+      "name": "대검",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-01-01.png",
+      "sourceCell": [
+        63,
+        585,
+        151,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-2",
+      "grade": "magic",
+      "name": "도끼",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-01-02.png",
+      "sourceCell": [
+        127,
+        585,
+        217,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-3",
+      "grade": "magic",
+      "name": "망치",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-01-03.png",
+      "sourceCell": [
+        193,
+        585,
+        284,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-4",
+      "grade": "magic",
+      "name": "메이스",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-01-04.png",
+      "sourceCell": [
+        260,
+        585,
+        349,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-5",
+      "grade": "magic",
+      "name": "창",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-01-05.png",
+      "sourceCell": [
+        325,
+        585,
+        413,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-6",
+      "grade": "magic",
+      "name": "활",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-01-06.png",
+      "sourceCell": [
+        389,
+        585,
+        477,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-7",
+      "grade": "magic",
+      "name": "석궁",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-01-07.png",
+      "sourceCell": [
+        453,
+        585,
+        543,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-8",
+      "grade": "magic",
+      "name": "지팡이",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-01-08.png",
+      "sourceCell": [
+        519,
+        585,
+        604,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-9",
+      "grade": "magic",
+      "name": "마도서",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-01-09.png",
+      "sourceCell": [
+        580,
+        585,
+        665,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-10",
+      "grade": "magic",
+      "name": "방패",
+      "variant": 1,
+      "slot": "shield",
+      "file": "assets/item-list/magic-01-10.png",
+      "sourceCell": [
+        641,
+        585,
+        729,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-11",
+      "grade": "magic",
+      "name": "투구",
+      "variant": 1,
+      "slot": "helmet",
+      "file": "assets/item-list/magic-01-11.png",
+      "sourceCell": [
+        705,
+        585,
+        792,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-12",
+      "grade": "magic",
+      "name": "갑옷",
+      "variant": 1,
+      "slot": "armor",
+      "file": "assets/item-list/magic-01-12.png",
+      "sourceCell": [
+        768,
+        585,
+        854,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-13",
+      "grade": "magic",
+      "name": "장갑",
+      "variant": 1,
+      "slot": "gloves",
+      "file": "assets/item-list/magic-01-13.png",
+      "sourceCell": [
+        830,
+        585,
+        916,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-14",
+      "grade": "magic",
+      "name": "장화",
+      "variant": 1,
+      "slot": "boots",
+      "file": "assets/item-list/magic-01-14.png",
+      "sourceCell": [
+        892,
+        585,
+        979,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-15",
+      "grade": "magic",
+      "name": "허리띠",
+      "variant": 1,
+      "slot": "belt",
+      "file": "assets/item-list/magic-01-15.png",
+      "sourceCell": [
+        955,
+        585,
+        1042,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-16",
+      "grade": "magic",
+      "name": "로브",
+      "variant": 1,
+      "slot": "robe",
+      "file": "assets/item-list/magic-01-16.png",
+      "sourceCell": [
+        1018,
+        585,
+        1104,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-17",
+      "grade": "magic",
+      "name": "목걸이",
+      "variant": 1,
+      "slot": "charm",
+      "file": "assets/item-list/magic-01-17.png",
+      "sourceCell": [
+        1080,
+        585,
+        1171,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-18",
+      "grade": "magic",
+      "name": "망토",
+      "variant": 1,
+      "slot": "cape",
+      "file": "assets/item-list/magic-01-18.png",
+      "sourceCell": [
+        1147,
+        585,
+        1234,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-19",
+      "grade": "magic",
+      "name": "반지",
+      "variant": 1,
+      "slot": "ring",
+      "file": "assets/item-list/magic-01-19.png",
+      "sourceCell": [
+        1210,
+        585,
+        1299,
+        687
+      ]
+    },
+    {
+      "id": "magic-1-20",
+      "grade": "magic",
+      "name": "등불",
+      "variant": 1,
+      "slot": "lantern",
+      "file": "assets/item-list/magic-01-20.png",
+      "sourceCell": [
+        1275,
+        585,
+        1360,
+        687
+      ]
+    },
+    {
+      "id": "magic-2-0",
+      "grade": "magic",
+      "name": "한손검",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-02-00.png",
+      "sourceCell": [
+        0,
+        663,
+        87,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-1",
+      "grade": "magic",
+      "name": "대검",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-02-01.png",
+      "sourceCell": [
+        63,
+        663,
+        151,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-2",
+      "grade": "magic",
+      "name": "도끼",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-02-02.png",
+      "sourceCell": [
+        127,
+        663,
+        217,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-3",
+      "grade": "magic",
+      "name": "망치",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-02-03.png",
+      "sourceCell": [
+        193,
+        663,
+        284,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-4",
+      "grade": "magic",
+      "name": "메이스",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-02-04.png",
+      "sourceCell": [
+        260,
+        663,
+        349,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-5",
+      "grade": "magic",
+      "name": "창",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-02-05.png",
+      "sourceCell": [
+        325,
+        663,
+        413,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-6",
+      "grade": "magic",
+      "name": "활",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-02-06.png",
+      "sourceCell": [
+        389,
+        663,
+        477,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-7",
+      "grade": "magic",
+      "name": "석궁",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-02-07.png",
+      "sourceCell": [
+        453,
+        663,
+        543,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-8",
+      "grade": "magic",
+      "name": "지팡이",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-02-08.png",
+      "sourceCell": [
+        519,
+        663,
+        604,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-9",
+      "grade": "magic",
+      "name": "마도서",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-02-09.png",
+      "sourceCell": [
+        580,
+        663,
+        665,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-10",
+      "grade": "magic",
+      "name": "방패",
+      "variant": 2,
+      "slot": "shield",
+      "file": "assets/item-list/magic-02-10.png",
+      "sourceCell": [
+        641,
+        663,
+        729,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-11",
+      "grade": "magic",
+      "name": "투구",
+      "variant": 2,
+      "slot": "helmet",
+      "file": "assets/item-list/magic-02-11.png",
+      "sourceCell": [
+        705,
+        663,
+        792,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-12",
+      "grade": "magic",
+      "name": "갑옷",
+      "variant": 2,
+      "slot": "armor",
+      "file": "assets/item-list/magic-02-12.png",
+      "sourceCell": [
+        768,
+        663,
+        854,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-13",
+      "grade": "magic",
+      "name": "장갑",
+      "variant": 2,
+      "slot": "gloves",
+      "file": "assets/item-list/magic-02-13.png",
+      "sourceCell": [
+        830,
+        663,
+        916,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-14",
+      "grade": "magic",
+      "name": "장화",
+      "variant": 2,
+      "slot": "boots",
+      "file": "assets/item-list/magic-02-14.png",
+      "sourceCell": [
+        892,
+        663,
+        979,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-15",
+      "grade": "magic",
+      "name": "허리띠",
+      "variant": 2,
+      "slot": "belt",
+      "file": "assets/item-list/magic-02-15.png",
+      "sourceCell": [
+        955,
+        663,
+        1042,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-16",
+      "grade": "magic",
+      "name": "로브",
+      "variant": 2,
+      "slot": "robe",
+      "file": "assets/item-list/magic-02-16.png",
+      "sourceCell": [
+        1018,
+        663,
+        1104,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-17",
+      "grade": "magic",
+      "name": "목걸이",
+      "variant": 2,
+      "slot": "charm",
+      "file": "assets/item-list/magic-02-17.png",
+      "sourceCell": [
+        1080,
+        663,
+        1171,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-18",
+      "grade": "magic",
+      "name": "망토",
+      "variant": 2,
+      "slot": "cape",
+      "file": "assets/item-list/magic-02-18.png",
+      "sourceCell": [
+        1147,
+        663,
+        1234,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-19",
+      "grade": "magic",
+      "name": "반지",
+      "variant": 2,
+      "slot": "ring",
+      "file": "assets/item-list/magic-02-19.png",
+      "sourceCell": [
+        1210,
+        663,
+        1299,
+        764
+      ]
+    },
+    {
+      "id": "magic-2-20",
+      "grade": "magic",
+      "name": "등불",
+      "variant": 2,
+      "slot": "lantern",
+      "file": "assets/item-list/magic-02-20.png",
+      "sourceCell": [
+        1275,
+        663,
+        1360,
+        764
+      ]
+    },
+    {
+      "id": "magic-3-0",
+      "grade": "magic",
+      "name": "한손검",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-03-00.png",
+      "sourceCell": [
+        0,
+        740,
+        87,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-1",
+      "grade": "magic",
+      "name": "대검",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-03-01.png",
+      "sourceCell": [
+        63,
+        740,
+        151,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-2",
+      "grade": "magic",
+      "name": "도끼",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-03-02.png",
+      "sourceCell": [
+        127,
+        740,
+        217,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-3",
+      "grade": "magic",
+      "name": "망치",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-03-03.png",
+      "sourceCell": [
+        193,
+        740,
+        284,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-4",
+      "grade": "magic",
+      "name": "메이스",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-03-04.png",
+      "sourceCell": [
+        260,
+        740,
+        349,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-5",
+      "grade": "magic",
+      "name": "창",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-03-05.png",
+      "sourceCell": [
+        325,
+        740,
+        413,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-6",
+      "grade": "magic",
+      "name": "활",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-03-06.png",
+      "sourceCell": [
+        389,
+        740,
+        477,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-7",
+      "grade": "magic",
+      "name": "석궁",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-03-07.png",
+      "sourceCell": [
+        453,
+        740,
+        543,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-8",
+      "grade": "magic",
+      "name": "지팡이",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-03-08.png",
+      "sourceCell": [
+        519,
+        740,
+        604,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-9",
+      "grade": "magic",
+      "name": "마도서",
+      "variant": 3,
+      "slot": "weapon",
+      "file": "assets/item-list/magic-03-09.png",
+      "sourceCell": [
+        580,
+        740,
+        665,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-10",
+      "grade": "magic",
+      "name": "방패",
+      "variant": 3,
+      "slot": "shield",
+      "file": "assets/item-list/magic-03-10.png",
+      "sourceCell": [
+        641,
+        740,
+        729,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-11",
+      "grade": "magic",
+      "name": "투구",
+      "variant": 3,
+      "slot": "helmet",
+      "file": "assets/item-list/magic-03-11.png",
+      "sourceCell": [
+        705,
+        740,
+        792,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-12",
+      "grade": "magic",
+      "name": "갑옷",
+      "variant": 3,
+      "slot": "armor",
+      "file": "assets/item-list/magic-03-12.png",
+      "sourceCell": [
+        768,
+        740,
+        854,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-13",
+      "grade": "magic",
+      "name": "장갑",
+      "variant": 3,
+      "slot": "gloves",
+      "file": "assets/item-list/magic-03-13.png",
+      "sourceCell": [
+        830,
+        740,
+        916,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-14",
+      "grade": "magic",
+      "name": "장화",
+      "variant": 3,
+      "slot": "boots",
+      "file": "assets/item-list/magic-03-14.png",
+      "sourceCell": [
+        892,
+        740,
+        979,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-15",
+      "grade": "magic",
+      "name": "허리띠",
+      "variant": 3,
+      "slot": "belt",
+      "file": "assets/item-list/magic-03-15.png",
+      "sourceCell": [
+        955,
+        740,
+        1042,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-16",
+      "grade": "magic",
+      "name": "로브",
+      "variant": 3,
+      "slot": "robe",
+      "file": "assets/item-list/magic-03-16.png",
+      "sourceCell": [
+        1018,
+        740,
+        1104,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-17",
+      "grade": "magic",
+      "name": "목걸이",
+      "variant": 3,
+      "slot": "charm",
+      "file": "assets/item-list/magic-03-17.png",
+      "sourceCell": [
+        1080,
+        740,
+        1171,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-18",
+      "grade": "magic",
+      "name": "망토",
+      "variant": 3,
+      "slot": "cape",
+      "file": "assets/item-list/magic-03-18.png",
+      "sourceCell": [
+        1147,
+        740,
+        1234,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-19",
+      "grade": "magic",
+      "name": "반지",
+      "variant": 3,
+      "slot": "ring",
+      "file": "assets/item-list/magic-03-19.png",
+      "sourceCell": [
+        1210,
+        740,
+        1299,
+        844
+      ]
+    },
+    {
+      "id": "magic-3-20",
+      "grade": "magic",
+      "name": "등불",
+      "variant": 3,
+      "slot": "lantern",
+      "file": "assets/item-list/magic-03-20.png",
+      "sourceCell": [
+        1275,
+        740,
+        1360,
+        844
+      ]
+    },
+    {
+      "id": "rare-1-0",
+      "grade": "rare",
+      "name": "한손검",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-01-00.png",
+      "sourceCell": [
+        0,
+        820,
+        87,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-1",
+      "grade": "rare",
+      "name": "대검",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-01-01.png",
+      "sourceCell": [
+        63,
+        820,
+        151,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-2",
+      "grade": "rare",
+      "name": "도끼",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-01-02.png",
+      "sourceCell": [
+        127,
+        820,
+        217,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-3",
+      "grade": "rare",
+      "name": "망치",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-01-03.png",
+      "sourceCell": [
+        193,
+        820,
+        284,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-4",
+      "grade": "rare",
+      "name": "메이스",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-01-04.png",
+      "sourceCell": [
+        260,
+        820,
+        349,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-5",
+      "grade": "rare",
+      "name": "창",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-01-05.png",
+      "sourceCell": [
+        325,
+        820,
+        413,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-6",
+      "grade": "rare",
+      "name": "활",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-01-06.png",
+      "sourceCell": [
+        389,
+        820,
+        477,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-7",
+      "grade": "rare",
+      "name": "석궁",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-01-07.png",
+      "sourceCell": [
+        453,
+        820,
+        543,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-8",
+      "grade": "rare",
+      "name": "지팡이",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-01-08.png",
+      "sourceCell": [
+        519,
+        820,
+        604,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-9",
+      "grade": "rare",
+      "name": "마도서",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-01-09.png",
+      "sourceCell": [
+        580,
+        820,
+        665,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-10",
+      "grade": "rare",
+      "name": "방패",
+      "variant": 1,
+      "slot": "shield",
+      "file": "assets/item-list/rare-01-10.png",
+      "sourceCell": [
+        641,
+        820,
+        729,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-11",
+      "grade": "rare",
+      "name": "투구",
+      "variant": 1,
+      "slot": "helmet",
+      "file": "assets/item-list/rare-01-11.png",
+      "sourceCell": [
+        705,
+        820,
+        792,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-12",
+      "grade": "rare",
+      "name": "갑옷",
+      "variant": 1,
+      "slot": "armor",
+      "file": "assets/item-list/rare-01-12.png",
+      "sourceCell": [
+        768,
+        820,
+        854,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-13",
+      "grade": "rare",
+      "name": "장갑",
+      "variant": 1,
+      "slot": "gloves",
+      "file": "assets/item-list/rare-01-13.png",
+      "sourceCell": [
+        830,
+        820,
+        916,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-14",
+      "grade": "rare",
+      "name": "장화",
+      "variant": 1,
+      "slot": "boots",
+      "file": "assets/item-list/rare-01-14.png",
+      "sourceCell": [
+        892,
+        820,
+        979,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-15",
+      "grade": "rare",
+      "name": "허리띠",
+      "variant": 1,
+      "slot": "belt",
+      "file": "assets/item-list/rare-01-15.png",
+      "sourceCell": [
+        955,
+        820,
+        1042,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-16",
+      "grade": "rare",
+      "name": "로브",
+      "variant": 1,
+      "slot": "robe",
+      "file": "assets/item-list/rare-01-16.png",
+      "sourceCell": [
+        1018,
+        820,
+        1104,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-17",
+      "grade": "rare",
+      "name": "목걸이",
+      "variant": 1,
+      "slot": "charm",
+      "file": "assets/item-list/rare-01-17.png",
+      "sourceCell": [
+        1080,
+        820,
+        1171,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-18",
+      "grade": "rare",
+      "name": "망토",
+      "variant": 1,
+      "slot": "cape",
+      "file": "assets/item-list/rare-01-18.png",
+      "sourceCell": [
+        1147,
+        820,
+        1234,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-19",
+      "grade": "rare",
+      "name": "반지",
+      "variant": 1,
+      "slot": "ring",
+      "file": "assets/item-list/rare-01-19.png",
+      "sourceCell": [
+        1210,
+        820,
+        1299,
+        934
+      ]
+    },
+    {
+      "id": "rare-1-20",
+      "grade": "rare",
+      "name": "등불",
+      "variant": 1,
+      "slot": "lantern",
+      "file": "assets/item-list/rare-01-20.png",
+      "sourceCell": [
+        1275,
+        820,
+        1360,
+        934
+      ]
+    },
+    {
+      "id": "rare-2-0",
+      "grade": "rare",
+      "name": "한손검",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-02-00.png",
+      "sourceCell": [
+        0,
+        910,
+        87,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-1",
+      "grade": "rare",
+      "name": "대검",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-02-01.png",
+      "sourceCell": [
+        63,
+        910,
+        151,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-2",
+      "grade": "rare",
+      "name": "도끼",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-02-02.png",
+      "sourceCell": [
+        127,
+        910,
+        217,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-3",
+      "grade": "rare",
+      "name": "망치",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-02-03.png",
+      "sourceCell": [
+        193,
+        910,
+        284,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-4",
+      "grade": "rare",
+      "name": "메이스",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-02-04.png",
+      "sourceCell": [
+        260,
+        910,
+        349,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-5",
+      "grade": "rare",
+      "name": "창",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-02-05.png",
+      "sourceCell": [
+        325,
+        910,
+        413,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-6",
+      "grade": "rare",
+      "name": "활",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-02-06.png",
+      "sourceCell": [
+        389,
+        910,
+        477,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-7",
+      "grade": "rare",
+      "name": "석궁",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-02-07.png",
+      "sourceCell": [
+        453,
+        910,
+        543,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-8",
+      "grade": "rare",
+      "name": "지팡이",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-02-08.png",
+      "sourceCell": [
+        519,
+        910,
+        604,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-9",
+      "grade": "rare",
+      "name": "마도서",
+      "variant": 2,
+      "slot": "weapon",
+      "file": "assets/item-list/rare-02-09.png",
+      "sourceCell": [
+        580,
+        910,
+        665,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-10",
+      "grade": "rare",
+      "name": "방패",
+      "variant": 2,
+      "slot": "shield",
+      "file": "assets/item-list/rare-02-10.png",
+      "sourceCell": [
+        641,
+        910,
+        729,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-11",
+      "grade": "rare",
+      "name": "투구",
+      "variant": 2,
+      "slot": "helmet",
+      "file": "assets/item-list/rare-02-11.png",
+      "sourceCell": [
+        705,
+        910,
+        792,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-12",
+      "grade": "rare",
+      "name": "갑옷",
+      "variant": 2,
+      "slot": "armor",
+      "file": "assets/item-list/rare-02-12.png",
+      "sourceCell": [
+        768,
+        910,
+        854,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-13",
+      "grade": "rare",
+      "name": "장갑",
+      "variant": 2,
+      "slot": "gloves",
+      "file": "assets/item-list/rare-02-13.png",
+      "sourceCell": [
+        830,
+        910,
+        916,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-14",
+      "grade": "rare",
+      "name": "장화",
+      "variant": 2,
+      "slot": "boots",
+      "file": "assets/item-list/rare-02-14.png",
+      "sourceCell": [
+        892,
+        910,
+        979,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-15",
+      "grade": "rare",
+      "name": "허리띠",
+      "variant": 2,
+      "slot": "belt",
+      "file": "assets/item-list/rare-02-15.png",
+      "sourceCell": [
+        955,
+        910,
+        1042,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-16",
+      "grade": "rare",
+      "name": "로브",
+      "variant": 2,
+      "slot": "robe",
+      "file": "assets/item-list/rare-02-16.png",
+      "sourceCell": [
+        1018,
+        910,
+        1104,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-17",
+      "grade": "rare",
+      "name": "목걸이",
+      "variant": 2,
+      "slot": "charm",
+      "file": "assets/item-list/rare-02-17.png",
+      "sourceCell": [
+        1080,
+        910,
+        1171,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-18",
+      "grade": "rare",
+      "name": "망토",
+      "variant": 2,
+      "slot": "cape",
+      "file": "assets/item-list/rare-02-18.png",
+      "sourceCell": [
+        1147,
+        910,
+        1234,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-19",
+      "grade": "rare",
+      "name": "반지",
+      "variant": 2,
+      "slot": "ring",
+      "file": "assets/item-list/rare-02-19.png",
+      "sourceCell": [
+        1210,
+        910,
+        1299,
+        1024
+      ]
+    },
+    {
+      "id": "rare-2-20",
+      "grade": "rare",
+      "name": "등불",
+      "variant": 2,
+      "slot": "lantern",
+      "file": "assets/item-list/rare-02-20.png",
+      "sourceCell": [
+        1275,
+        910,
+        1360,
+        1024
+      ]
+    },
+    {
+      "id": "unique-1-0",
+      "grade": "unique",
+      "name": "한손검",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/unique-01-00.png",
+      "sourceCell": [
+        0,
+        1000,
+        87,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-1",
+      "grade": "unique",
+      "name": "대검",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/unique-01-01.png",
+      "sourceCell": [
+        63,
+        1000,
+        151,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-2",
+      "grade": "unique",
+      "name": "도끼",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/unique-01-02.png",
+      "sourceCell": [
+        127,
+        1000,
+        217,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-3",
+      "grade": "unique",
+      "name": "망치",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/unique-01-03.png",
+      "sourceCell": [
+        193,
+        1000,
+        284,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-4",
+      "grade": "unique",
+      "name": "메이스",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/unique-01-04.png",
+      "sourceCell": [
+        260,
+        1000,
+        349,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-5",
+      "grade": "unique",
+      "name": "창",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/unique-01-05.png",
+      "sourceCell": [
+        325,
+        1000,
+        413,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-6",
+      "grade": "unique",
+      "name": "활",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/unique-01-06.png",
+      "sourceCell": [
+        389,
+        1000,
+        477,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-7",
+      "grade": "unique",
+      "name": "석궁",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/unique-01-07.png",
+      "sourceCell": [
+        453,
+        1000,
+        543,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-8",
+      "grade": "unique",
+      "name": "지팡이",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/unique-01-08.png",
+      "sourceCell": [
+        519,
+        1000,
+        604,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-9",
+      "grade": "unique",
+      "name": "마도서",
+      "variant": 1,
+      "slot": "weapon",
+      "file": "assets/item-list/unique-01-09.png",
+      "sourceCell": [
+        580,
+        1000,
+        665,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-10",
+      "grade": "unique",
+      "name": "방패",
+      "variant": 1,
+      "slot": "shield",
+      "file": "assets/item-list/unique-01-10.png",
+      "sourceCell": [
+        641,
+        1000,
+        729,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-11",
+      "grade": "unique",
+      "name": "투구",
+      "variant": 1,
+      "slot": "helmet",
+      "file": "assets/item-list/unique-01-11.png",
+      "sourceCell": [
+        705,
+        1000,
+        792,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-12",
+      "grade": "unique",
+      "name": "갑옷",
+      "variant": 1,
+      "slot": "armor",
+      "file": "assets/item-list/unique-01-12.png",
+      "sourceCell": [
+        768,
+        1000,
+        854,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-13",
+      "grade": "unique",
+      "name": "장갑",
+      "variant": 1,
+      "slot": "gloves",
+      "file": "assets/item-list/unique-01-13.png",
+      "sourceCell": [
+        830,
+        1000,
+        916,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-14",
+      "grade": "unique",
+      "name": "장화",
+      "variant": 1,
+      "slot": "boots",
+      "file": "assets/item-list/unique-01-14.png",
+      "sourceCell": [
+        892,
+        1000,
+        979,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-15",
+      "grade": "unique",
+      "name": "허리띠",
+      "variant": 1,
+      "slot": "belt",
+      "file": "assets/item-list/unique-01-15.png",
+      "sourceCell": [
+        955,
+        1000,
+        1042,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-16",
+      "grade": "unique",
+      "name": "로브",
+      "variant": 1,
+      "slot": "robe",
+      "file": "assets/item-list/unique-01-16.png",
+      "sourceCell": [
+        1018,
+        1000,
+        1104,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-17",
+      "grade": "unique",
+      "name": "목걸이",
+      "variant": 1,
+      "slot": "charm",
+      "file": "assets/item-list/unique-01-17.png",
+      "sourceCell": [
+        1080,
+        1000,
+        1171,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-18",
+      "grade": "unique",
+      "name": "망토",
+      "variant": 1,
+      "slot": "cape",
+      "file": "assets/item-list/unique-01-18.png",
+      "sourceCell": [
+        1147,
+        1000,
+        1234,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-19",
+      "grade": "unique",
+      "name": "반지",
+      "variant": 1,
+      "slot": "ring",
+      "file": "assets/item-list/unique-01-19.png",
+      "sourceCell": [
+        1210,
+        1000,
+        1299,
+        1157
+      ]
+    },
+    {
+      "id": "unique-1-20",
+      "grade": "unique",
+      "name": "등불",
+      "variant": 1,
+      "slot": "lantern",
+      "file": "assets/item-list/unique-01-20.png",
+      "sourceCell": [
+        1275,
+        1000,
+        1360,
+        1157
+      ]
+    }
+  ],
+  "note": "Original transparent pixels retained. Closely packed sheet has some touching cell edges; native cuts do not invent missing detail."
+}

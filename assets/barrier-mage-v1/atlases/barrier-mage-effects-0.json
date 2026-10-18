@@ -1,0 +1,3085 @@
+{
+  "frames": {
+    "effects/orbital_focus/02": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 162,
+        "h": 157
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 89,
+        "w": 162,
+        "h": 157
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/04": {
+      "frame": {
+        "x": 168,
+        "y": 2,
+        "w": 145,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 96,
+        "w": 145,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/02": {
+      "frame": {
+        "x": 317,
+        "y": 2,
+        "w": 150,
+        "h": 152
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 52,
+        "y": 100,
+        "w": 150,
+        "h": 152
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/01": {
+      "frame": {
+        "x": 471,
+        "y": 2,
+        "w": 138,
+        "h": 149
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 61,
+        "y": 101,
+        "w": 138,
+        "h": 149
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/08": {
+      "frame": {
+        "x": 613,
+        "y": 2,
+        "w": 134,
+        "h": 148
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 69,
+        "y": 104,
+        "w": 134,
+        "h": 148
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/10": {
+      "frame": {
+        "x": 751,
+        "y": 2,
+        "w": 130,
+        "h": 148
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64,
+        "y": 101,
+        "w": 130,
+        "h": 148
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/02": {
+      "frame": {
+        "x": 885,
+        "y": 2,
+        "w": 154,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 48,
+        "y": 105,
+        "w": 154,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/03": {
+      "frame": {
+        "x": 1043,
+        "y": 2,
+        "w": 145,
+        "h": 145
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 106,
+        "w": 145,
+        "h": 145
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/09": {
+      "frame": {
+        "x": 1192,
+        "y": 2,
+        "w": 138,
+        "h": 145
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 103,
+        "w": 138,
+        "h": 145
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/04": {
+      "frame": {
+        "x": 1334,
+        "y": 2,
+        "w": 151,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 59,
+        "y": 101,
+        "w": 151,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/02": {
+      "frame": {
+        "x": 1489,
+        "y": 2,
+        "w": 143,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55,
+        "y": 108,
+        "w": 143,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/05": {
+      "frame": {
+        "x": 1636,
+        "y": 2,
+        "w": 143,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 101,
+        "w": 143,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/03": {
+      "frame": {
+        "x": 1783,
+        "y": 2,
+        "w": 149,
+        "h": 141
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 104,
+        "w": 149,
+        "h": 141
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/00": {
+      "frame": {
+        "x": 2,
+        "y": 163,
+        "w": 140,
+        "h": 140
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62,
+        "y": 109,
+        "w": 140,
+        "h": 140
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/04": {
+      "frame": {
+        "x": 146,
+        "y": 163,
+        "w": 152,
+        "h": 139
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 112,
+        "w": 152,
+        "h": 139
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/02": {
+      "frame": {
+        "x": 302,
+        "y": 163,
+        "w": 138,
+        "h": 139
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 60,
+        "y": 113,
+        "w": 138,
+        "h": 139
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/06": {
+      "frame": {
+        "x": 444,
+        "y": 163,
+        "w": 139,
+        "h": 138
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 111,
+        "w": 139,
+        "h": 138
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/01": {
+      "frame": {
+        "x": 587,
+        "y": 163,
+        "w": 136,
+        "h": 138
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 112,
+        "w": 136,
+        "h": 138
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/06": {
+      "frame": {
+        "x": 727,
+        "y": 163,
+        "w": 144,
+        "h": 137
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 61,
+        "y": 108,
+        "w": 144,
+        "h": 137
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/02": {
+      "frame": {
+        "x": 875,
+        "y": 163,
+        "w": 144,
+        "h": 137
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 59,
+        "y": 115,
+        "w": 144,
+        "h": 137
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/01": {
+      "frame": {
+        "x": 1023,
+        "y": 163,
+        "w": 141,
+        "h": 137
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 60,
+        "y": 111,
+        "w": 141,
+        "h": 137
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/07": {
+      "frame": {
+        "x": 1168,
+        "y": 163,
+        "w": 134,
+        "h": 137
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 61,
+        "y": 108,
+        "w": 134,
+        "h": 137
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/05": {
+      "frame": {
+        "x": 1306,
+        "y": 163,
+        "w": 143,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 113,
+        "w": 143,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/02": {
+      "frame": {
+        "x": 1453,
+        "y": 163,
+        "w": 123,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 116,
+        "w": 123,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/06": {
+      "frame": {
+        "x": 1580,
+        "y": 163,
+        "w": 151,
+        "h": 135
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 49,
+        "y": 117,
+        "w": 151,
+        "h": 135
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/01": {
+      "frame": {
+        "x": 1735,
+        "y": 163,
+        "w": 143,
+        "h": 135
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 115,
+        "w": 143,
+        "h": 135
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/03": {
+      "frame": {
+        "x": 1882,
+        "y": 163,
+        "w": 146,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 115,
+        "w": 146,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/03": {
+      "frame": {
+        "x": 2,
+        "y": 307,
+        "w": 137,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 112,
+        "w": 137,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/00": {
+      "frame": {
+        "x": 143,
+        "y": 307,
+        "w": 136,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64,
+        "y": 117,
+        "w": 136,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/02": {
+      "frame": {
+        "x": 283,
+        "y": 307,
+        "w": 136,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 118,
+        "w": 136,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/01": {
+      "frame": {
+        "x": 423,
+        "y": 307,
+        "w": 131,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 113,
+        "w": 131,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/06": {
+      "frame": {
+        "x": 558,
+        "y": 307,
+        "w": 129,
+        "h": 133
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62,
+        "y": 110,
+        "w": 129,
+        "h": 133
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/04": {
+      "frame": {
+        "x": 691,
+        "y": 307,
+        "w": 130,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 110,
+        "w": 130,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/09": {
+      "frame": {
+        "x": 825,
+        "y": 307,
+        "w": 129,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 69,
+        "y": 116,
+        "w": 129,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/11": {
+      "frame": {
+        "x": 958,
+        "y": 307,
+        "w": 124,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 69,
+        "y": 117,
+        "w": 124,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/00": {
+      "frame": {
+        "x": 1086,
+        "y": 307,
+        "w": 114,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 79,
+        "y": 114,
+        "w": 114,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/07": {
+      "frame": {
+        "x": 1204,
+        "y": 307,
+        "w": 143,
+        "h": 129
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 119,
+        "w": 143,
+        "h": 129
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/08": {
+      "frame": {
+        "x": 1351,
+        "y": 307,
+        "w": 137,
+        "h": 129
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 120,
+        "w": 137,
+        "h": 129
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/04": {
+      "frame": {
+        "x": 1492,
+        "y": 307,
+        "w": 130,
+        "h": 129
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 68,
+        "y": 110,
+        "w": 130,
+        "h": 129
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/10": {
+      "frame": {
+        "x": 1626,
+        "y": 307,
+        "w": 122,
+        "h": 129
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 73,
+        "y": 117,
+        "w": 122,
+        "h": 129
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/03": {
+      "frame": {
+        "x": 1752,
+        "y": 307,
+        "w": 145,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 52,
+        "y": 115,
+        "w": 145,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/05": {
+      "frame": {
+        "x": 1901,
+        "y": 307,
+        "w": 137,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 69,
+        "y": 111,
+        "w": 137,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/05": {
+      "frame": {
+        "x": 2,
+        "y": 445,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 114,
+        "w": 128,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/05": {
+      "frame": {
+        "x": 134,
+        "y": 445,
+        "w": 146,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 60,
+        "y": 121,
+        "w": 146,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/07": {
+      "frame": {
+        "x": 284,
+        "y": 445,
+        "w": 144,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 122,
+        "w": 144,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/03": {
+      "frame": {
+        "x": 432,
+        "y": 445,
+        "w": 138,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55,
+        "y": 123,
+        "w": 138,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/05": {
+      "frame": {
+        "x": 574,
+        "y": 445,
+        "w": 130,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 113,
+        "w": 130,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/06": {
+      "frame": {
+        "x": 708,
+        "y": 445,
+        "w": 127,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 68,
+        "y": 110,
+        "w": 127,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/08": {
+      "frame": {
+        "x": 839,
+        "y": 445,
+        "w": 118,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 75,
+        "y": 109,
+        "w": 118,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/04": {
+      "frame": {
+        "x": 961,
+        "y": 445,
+        "w": 133,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 117,
+        "w": 133,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/11": {
+      "frame": {
+        "x": 1098,
+        "y": 445,
+        "w": 122,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 69,
+        "y": 122,
+        "w": 122,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/05": {
+      "frame": {
+        "x": 1224,
+        "y": 445,
+        "w": 115,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 79,
+        "y": 118,
+        "w": 115,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/08": {
+      "frame": {
+        "x": 1343,
+        "y": 445,
+        "w": 144,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 121,
+        "w": 144,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/00": {
+      "frame": {
+        "x": 1491,
+        "y": 445,
+        "w": 139,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62,
+        "y": 130,
+        "w": 139,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/01": {
+      "frame": {
+        "x": 1634,
+        "y": 445,
+        "w": 124,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 76,
+        "y": 123,
+        "w": 124,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/07": {
+      "frame": {
+        "x": 1762,
+        "y": 445,
+        "w": 125,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 63,
+        "y": 116,
+        "w": 125,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/04": {
+      "frame": {
+        "x": 1891,
+        "y": 445,
+        "w": 124,
+        "h": 119
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 73,
+        "y": 120,
+        "w": 124,
+        "h": 119
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/07": {
+      "frame": {
+        "x": 2,
+        "y": 577,
+        "w": 114,
+        "h": 117
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 70,
+        "y": 121,
+        "w": 114,
+        "h": 117
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/09": {
+      "frame": {
+        "x": 120,
+        "y": 577,
+        "w": 113,
+        "h": 117
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 74,
+        "y": 113,
+        "w": 113,
+        "h": 117
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/10": {
+      "frame": {
+        "x": 1936,
+        "y": 2,
+        "w": 110,
+        "h": 117
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 113,
+        "w": 110,
+        "h": 117
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/12": {
+      "frame": {
+        "x": 237,
+        "y": 577,
+        "w": 92,
+        "h": 117
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 91,
+        "y": 111,
+        "w": 92,
+        "h": 117
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/01": {
+      "frame": {
+        "x": 333,
+        "y": 577,
+        "w": 121,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 74,
+        "y": 127,
+        "w": 121,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/00": {
+      "frame": {
+        "x": 458,
+        "y": 577,
+        "w": 99,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 91,
+        "y": 130,
+        "w": 99,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/00": {
+      "frame": {
+        "x": 561,
+        "y": 577,
+        "w": 129,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 67,
+        "y": 123,
+        "w": 129,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/07": {
+      "frame": {
+        "x": 694,
+        "y": 577,
+        "w": 116,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 123,
+        "w": 116,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/06": {
+      "frame": {
+        "x": 814,
+        "y": 577,
+        "w": 115,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 119,
+        "w": 115,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/08": {
+      "frame": {
+        "x": 933,
+        "y": 577,
+        "w": 108,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 85,
+        "y": 113,
+        "w": 108,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/12": {
+      "frame": {
+        "x": 1045,
+        "y": 577,
+        "w": 103,
+        "h": 115
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 82,
+        "y": 116,
+        "w": 103,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/10": {
+      "frame": {
+        "x": 1152,
+        "y": 577,
+        "w": 123,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 70,
+        "y": 127,
+        "w": 123,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/00": {
+      "frame": {
+        "x": 1279,
+        "y": 577,
+        "w": 116,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 76,
+        "y": 130,
+        "w": 116,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/01": {
+      "frame": {
+        "x": 1399,
+        "y": 577,
+        "w": 110,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 75,
+        "y": 130,
+        "w": 110,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/00": {
+      "frame": {
+        "x": 1513,
+        "y": 577,
+        "w": 114,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 80,
+        "y": 126,
+        "w": 114,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/04": {
+      "frame": {
+        "x": 1631,
+        "y": 577,
+        "w": 121,
+        "h": 111
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 74,
+        "y": 121,
+        "w": 121,
+        "h": 111
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/03": {
+      "frame": {
+        "x": 1756,
+        "y": 577,
+        "w": 110,
+        "h": 111
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 130,
+        "w": 110,
+        "h": 111
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/09": {
+      "frame": {
+        "x": 1870,
+        "y": 577,
+        "w": 130,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71,
+        "y": 127,
+        "w": 130,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/08": {
+      "frame": {
+        "x": 2,
+        "y": 698,
+        "w": 116,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 79,
+        "y": 122,
+        "w": 116,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/03": {
+      "frame": {
+        "x": 122,
+        "y": 698,
+        "w": 125,
+        "h": 107
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62,
+        "y": 129,
+        "w": 125,
+        "h": 107
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/08": {
+      "frame": {
+        "x": 251,
+        "y": 698,
+        "w": 109,
+        "h": 107
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 82,
+        "y": 121,
+        "w": 109,
+        "h": 107
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/05": {
+      "frame": {
+        "x": 364,
+        "y": 698,
+        "w": 115,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 76,
+        "y": 126,
+        "w": 115,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/07": {
+      "frame": {
+        "x": 483,
+        "y": 698,
+        "w": 103,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 73,
+        "y": 126,
+        "w": 103,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/12": {
+      "frame": {
+        "x": 590,
+        "y": 698,
+        "w": 100,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 83,
+        "y": 109,
+        "w": 100,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/06": {
+      "frame": {
+        "x": 694,
+        "y": 698,
+        "w": 114,
+        "h": 105
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 68,
+        "y": 129,
+        "w": 114,
+        "h": 105
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/08": {
+      "frame": {
+        "x": 812,
+        "y": 698,
+        "w": 108,
+        "h": 105
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81,
+        "y": 120,
+        "w": 108,
+        "h": 105
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/09": {
+      "frame": {
+        "x": 924,
+        "y": 698,
+        "w": 106,
+        "h": 104
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81,
+        "y": 123,
+        "w": 106,
+        "h": 104
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/11": {
+      "frame": {
+        "x": 1034,
+        "y": 698,
+        "w": 105,
+        "h": 104
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 122,
+        "w": 105,
+        "h": 104
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/13": {
+      "frame": {
+        "x": 1143,
+        "y": 698,
+        "w": 98,
+        "h": 102
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 82,
+        "y": 115,
+        "w": 98,
+        "h": 102
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/06": {
+      "frame": {
+        "x": 1245,
+        "y": 698,
+        "w": 124,
+        "h": 101
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 131,
+        "w": 124,
+        "h": 101
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/09": {
+      "frame": {
+        "x": 1373,
+        "y": 698,
+        "w": 102,
+        "h": 101
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 90,
+        "y": 127,
+        "w": 102,
+        "h": 101
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/07": {
+      "frame": {
+        "x": 1479,
+        "y": 698,
+        "w": 114,
+        "h": 99
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 70,
+        "y": 129,
+        "w": 114,
+        "h": 99
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/09": {
+      "frame": {
+        "x": 1597,
+        "y": 698,
+        "w": 109,
+        "h": 99
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 84,
+        "y": 124,
+        "w": 109,
+        "h": 99
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/10": {
+      "frame": {
+        "x": 1710,
+        "y": 698,
+        "w": 95,
+        "h": 94
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81,
+        "y": 127,
+        "w": 95,
+        "h": 94
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/11": {
+      "frame": {
+        "x": 1809,
+        "y": 698,
+        "w": 94,
+        "h": 93
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 82,
+        "y": 140,
+        "w": 94,
+        "h": 93
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/10": {
+      "frame": {
+        "x": 1907,
+        "y": 698,
+        "w": 87,
+        "h": 93
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 92,
+        "y": 140,
+        "w": 87,
+        "h": 93
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/11": {
+      "frame": {
+        "x": 2,
+        "y": 811,
+        "w": 109,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 67,
+        "y": 131,
+        "w": 109,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/14": {
+      "frame": {
+        "x": 115,
+        "y": 811,
+        "w": 88,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 80,
+        "y": 121,
+        "w": 88,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/10": {
+      "frame": {
+        "x": 207,
+        "y": 811,
+        "w": 108,
+        "h": 89
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71,
+        "y": 135,
+        "w": 108,
+        "h": 89
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/11": {
+      "frame": {
+        "x": 319,
+        "y": 811,
+        "w": 99,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 76,
+        "y": 133,
+        "w": 99,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/09": {
+      "frame": {
+        "x": 422,
+        "y": 811,
+        "w": 94,
+        "h": 85
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 84,
+        "y": 128,
+        "w": 94,
+        "h": 85
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/10": {
+      "frame": {
+        "x": 520,
+        "y": 811,
+        "w": 93,
+        "h": 85
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 83,
+        "y": 127,
+        "w": 93,
+        "h": 85
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/12": {
+      "frame": {
+        "x": 617,
+        "y": 811,
+        "w": 101,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 82,
+        "y": 131,
+        "w": 101,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/11": {
+      "frame": {
+        "x": 722,
+        "y": 811,
+        "w": 64,
+        "h": 81
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 100,
+        "y": 130,
+        "w": 64,
+        "h": 81
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/13": {
+      "frame": {
+        "x": 790,
+        "y": 811,
+        "w": 61,
+        "h": 77
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 98,
+        "y": 122,
+        "w": 61,
+        "h": 77
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/12": {
+      "frame": {
+        "x": 855,
+        "y": 811,
+        "w": 69,
+        "h": 76
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 100,
+        "y": 129,
+        "w": 69,
+        "h": 76
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/12": {
+      "frame": {
+        "x": 928,
+        "y": 811,
+        "w": 77,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 96,
+        "y": 125,
+        "w": 77,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/11": {
+      "frame": {
+        "x": 1009,
+        "y": 811,
+        "w": 74,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 93,
+        "y": 138,
+        "w": 74,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/12": {
+      "frame": {
+        "x": 1087,
+        "y": 811,
+        "w": 67,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 101,
+        "y": 127,
+        "w": 67,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/12": {
+      "frame": {
+        "x": 1158,
+        "y": 811,
+        "w": 83,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 95,
+        "y": 133,
+        "w": 83,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/14": {
+      "frame": {
+        "x": 1245,
+        "y": 811,
+        "w": 49,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 96,
+        "y": 122,
+        "w": 49,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/13": {
+      "frame": {
+        "x": 1298,
+        "y": 811,
+        "w": 62,
+        "h": 67
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 100,
+        "y": 136,
+        "w": 62,
+        "h": 67
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/13": {
+      "frame": {
+        "x": 1364,
+        "y": 811,
+        "w": 76,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 96,
+        "y": 132,
+        "w": 76,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/13": {
+      "frame": {
+        "x": 1444,
+        "y": 811,
+        "w": 57,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 111,
+        "y": 130,
+        "w": 57,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/14": {
+      "frame": {
+        "x": 1998,
+        "y": 698,
+        "w": 46,
+        "h": 61
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 114,
+        "y": 133,
+        "w": 46,
+        "h": 61
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/13": {
+      "frame": {
+        "x": 1505,
+        "y": 811,
+        "w": 80,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 92,
+        "y": 137,
+        "w": 80,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/13": {
+      "frame": {
+        "x": 1589,
+        "y": 811,
+        "w": 69,
+        "h": 59
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 136,
+        "w": 69,
+        "h": 59
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/13": {
+      "frame": {
+        "x": 1662,
+        "y": 811,
+        "w": 45,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 114,
+        "y": 139,
+        "w": 45,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/14": {
+      "frame": {
+        "x": 2004,
+        "y": 577,
+        "w": 38,
+        "h": 49
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 109,
+        "y": 144,
+        "w": 38,
+        "h": 49
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/14": {
+      "frame": {
+        "x": 1711,
+        "y": 811,
+        "w": 65,
+        "h": 37
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 159,
+        "w": 65,
+        "h": 37
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/seal_crystals/15": {
+      "frame": {
+        "x": 1780,
+        "y": 811,
+        "w": 64,
+        "h": 35
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 156,
+        "w": 64,
+        "h": 35
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/14": {
+      "frame": {
+        "x": 1848,
+        "y": 811,
+        "w": 49,
+        "h": 35
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 105,
+        "y": 149,
+        "w": 49,
+        "h": 35
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/orbital_focus/15": {
+      "frame": {
+        "x": 1901,
+        "y": 811,
+        "w": 35,
+        "h": 34
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 113,
+        "y": 154,
+        "w": 35,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/guardian_dome/15": {
+      "frame": {
+        "x": 1940,
+        "y": 811,
+        "w": 39,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 110,
+        "y": 159,
+        "w": 39,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/rune_bolt_hit/15": {
+      "frame": {
+        "x": 1983,
+        "y": 811,
+        "w": 46,
+        "h": 31
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 102,
+        "y": 155,
+        "w": 46,
+        "h": 31
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/barrier_circle/15": {
+      "frame": {
+        "x": 2,
+        "y": 905,
+        "w": 42,
+        "h": 27
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 106,
+        "y": 152,
+        "w": 42,
+        "h": 27
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/15": {
+      "frame": {
+        "x": 48,
+        "y": 905,
+        "w": 35,
+        "h": 27
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 110,
+        "y": 160,
+        "w": 35,
+        "h": 27
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/layered_rings/14": {
+      "frame": {
+        "x": 87,
+        "y": 905,
+        "w": 48,
+        "h": 26
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 104,
+        "y": 156,
+        "w": 48,
+        "h": 26
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_resonance/15": {
+      "frame": {
+        "x": 139,
+        "y": 905,
+        "w": 39,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 107,
+        "y": 152,
+        "w": 39,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/14": {
+      "frame": {
+        "x": 182,
+        "y": 905,
+        "w": 63,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 100,
+        "y": 164,
+        "w": 63,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    },
+    "effects/shield_panels/15": {
+      "frame": {
+        "x": 249,
+        "y": 905,
+        "w": 40,
+        "h": 13
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 109,
+        "y": 163,
+        "w": 40,
+        "h": 13
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      }
+    }
+  },
+  "meta": {
+    "app": "IdleSavior lossless alpha trim; source pivots retained",
+    "image": "barrier-mage-effects-0.png",
+    "size": {
+      "w": 2048,
+      "h": 1024
+    },
+    "scale": "1"
+  }
+}

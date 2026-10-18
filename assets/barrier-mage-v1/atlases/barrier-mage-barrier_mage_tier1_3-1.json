@@ -1,0 +1,325 @@
+{
+  "frames": {
+    "barrier_mage_tier1_3/special_skill/08": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 246,
+        "h": 155
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 99,
+        "y": 207,
+        "w": 246,
+        "h": 155
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier1_3/death/00": {
+      "frame": {
+        "x": 252,
+        "y": 2,
+        "w": 169,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 103,
+        "y": 211,
+        "w": 169,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier1_3/heavy_hit/03": {
+      "frame": {
+        "x": 425,
+        "y": 2,
+        "w": 178,
+        "h": 145
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 90,
+        "y": 217,
+        "w": 178,
+        "h": 145
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier1_3/heavy_hit/02": {
+      "frame": {
+        "x": 607,
+        "y": 2,
+        "w": 166,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 98,
+        "y": 218,
+        "w": 166,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier1_3/heavy_hit/01": {
+      "frame": {
+        "x": 777,
+        "y": 2,
+        "w": 165,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 106,
+        "y": 218,
+        "w": 165,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier1_3/death/02": {
+      "frame": {
+        "x": 946,
+        "y": 2,
+        "w": 182,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 96,
+        "y": 226,
+        "w": 182,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier1_3/death/01": {
+      "frame": {
+        "x": 1132,
+        "y": 2,
+        "w": 175,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 97,
+        "y": 230,
+        "w": 175,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier1_3/down/03": {
+      "frame": {
+        "x": 1311,
+        "y": 2,
+        "w": 170,
+        "h": 135
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 101,
+        "y": 228,
+        "w": 170,
+        "h": 135
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier1_3/down/05": {
+      "frame": {
+        "x": 1485,
+        "y": 2,
+        "w": 164,
+        "h": 135
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 107,
+        "y": 228,
+        "w": 164,
+        "h": 135
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier1_3/down/04": {
+      "frame": {
+        "x": 1653,
+        "y": 2,
+        "w": 175,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 102,
+        "y": 237,
+        "w": 175,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier1_3/death/03": {
+      "frame": {
+        "x": 1832,
+        "y": 2,
+        "w": 185,
+        "h": 99
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 96,
+        "y": 264,
+        "w": 185,
+        "h": 99
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier1_3/death/05": {
+      "frame": {
+        "x": 2,
+        "y": 161,
+        "w": 184,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 95,
+        "y": 276,
+        "w": 184,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier1_3/death/04": {
+      "frame": {
+        "x": 190,
+        "y": 161,
+        "w": 189,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 280,
+        "w": 189,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    }
+  },
+  "meta": {
+    "app": "IdleSavior lossless alpha trim; source pivots retained",
+    "image": "barrier-mage-barrier_mage_tier1_3-1.png",
+    "size": {
+      "w": 2048,
+      "h": 256
+    },
+    "scale": "1"
+  }
+}

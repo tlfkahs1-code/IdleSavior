@@ -1,0 +1,8111 @@
+{
+  "assumptions": {
+    "party": [
+      "knight",
+      "warrior",
+      "mage",
+      "priest",
+      "high_priest"
+    ],
+    "partySize": 5,
+    "gear": "none",
+    "schoolBonuses": "none",
+    "secondsPerEncounter": 180,
+    "seeds": [
+      23,
+      51,
+      97
+    ],
+    "progression": "120-second advance runs using engine XP and the same server automatic tier rule, fixed seed 51",
+    "lateBonuses": "a separate comparison adds 25% attack/HP only; no gear, procs or skill investment",
+    "scope": "isolated in-memory engine encounters; not a complete progression or production economy simulation"
+  },
+  "difficulties": [
+    {
+      "id": "easy",
+      "name": "쉬움",
+      "unlockBest": 1,
+      "hp": 0.65,
+      "damage": 0.65,
+      "reward": 0.9,
+      "gold": 0.85,
+      "xp": 0.9,
+      "essence": 0.9
+    },
+    {
+      "id": "normal",
+      "name": "보통",
+      "unlockBest": 1,
+      "hp": 0.85,
+      "damage": 0.85,
+      "reward": 1,
+      "gold": 1,
+      "xp": 1,
+      "essence": 1
+    },
+    {
+      "id": "nightmare",
+      "name": "악몽",
+      "unlockBest": 30,
+      "hp": 1.2,
+      "damage": 1.1,
+      "reward": 1.12,
+      "gold": 1.2,
+      "xp": 1.18,
+      "essence": 1.1
+    },
+    {
+      "id": "hell",
+      "name": "지옥",
+      "unlockBest": 60,
+      "hp": 1.65,
+      "damage": 1.4,
+      "reward": 1.25,
+      "gold": 1.5,
+      "xp": 1.4,
+      "essence": 1.2
+    },
+    {
+      "id": "corruption",
+      "name": "타락",
+      "unlockBest": 100,
+      "hp": 2.25,
+      "damage": 1.8,
+      "reward": 1.4,
+      "gold": 1.9,
+      "xp": 1.65,
+      "essence": 1.35
+    }
+  ],
+  "encounters": [
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "easy",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 34,
+      "firstEnemyHp": 17,
+      "damageScale": 0.5850000000000001,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 14,
+      "xp": 36,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 34,
+      "firstEnemyHp": 17,
+      "damageScale": 0.5850000000000001,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 14,
+      "xp": 36,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "easy",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 34,
+      "firstEnemyHp": 17,
+      "damageScale": 0.5850000000000001,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 14,
+      "xp": 36,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "normal",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 44,
+      "firstEnemyHp": 22,
+      "damageScale": 0.765,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 17,
+      "xp": 40,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 44,
+      "firstEnemyHp": 22,
+      "damageScale": 0.765,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 17,
+      "xp": 40,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "normal",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 44,
+      "firstEnemyHp": 22,
+      "damageScale": 0.765,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 17,
+      "xp": 40,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "nightmare",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 62,
+      "firstEnemyHp": 31,
+      "damageScale": 0.9900000000000001,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 20,
+      "xp": 47.199999999999996,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 62,
+      "firstEnemyHp": 31,
+      "damageScale": 0.9900000000000001,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 20,
+      "xp": 47.199999999999996,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "nightmare",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 62,
+      "firstEnemyHp": 31,
+      "damageScale": 0.9900000000000001,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 20,
+      "xp": 47.199999999999996,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "hell",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 86,
+      "firstEnemyHp": 43,
+      "damageScale": 1.26,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 26,
+      "xp": 56,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 86,
+      "firstEnemyHp": 43,
+      "damageScale": 1.26,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 26,
+      "xp": 56,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "hell",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 86,
+      "firstEnemyHp": 43,
+      "damageScale": 1.26,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 26,
+      "xp": 56,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "corruption",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 118,
+      "firstEnemyHp": 59,
+      "damageScale": 1.62,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 32,
+      "xp": 66,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 118,
+      "firstEnemyHp": 59,
+      "damageScale": 1.62,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 32,
+      "xp": 66,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "corruption",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 118,
+      "firstEnemyHp": 59,
+      "damageScale": 1.62,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 32,
+      "xp": 66,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "easy",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 58,
+      "firstEnemyHp": 34,
+      "damageScale": 0.5850000000000001,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 47,
+      "xp": 72,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 58,
+      "firstEnemyHp": 34,
+      "damageScale": 0.5850000000000001,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 47,
+      "xp": 72,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "easy",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 58,
+      "firstEnemyHp": 34,
+      "damageScale": 0.5850000000000001,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 47,
+      "xp": 72,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "normal",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 76,
+      "firstEnemyHp": 44,
+      "damageScale": 0.765,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 56,
+      "xp": 80,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 76,
+      "firstEnemyHp": 44,
+      "damageScale": 0.765,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 56,
+      "xp": 80,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "normal",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 76,
+      "firstEnemyHp": 44,
+      "damageScale": 0.765,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 56,
+      "xp": 80,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "nightmare",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 108,
+      "firstEnemyHp": 63,
+      "damageScale": 0.9900000000000001,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 67,
+      "xp": 94.39999999999999,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 108,
+      "firstEnemyHp": 63,
+      "damageScale": 0.9900000000000001,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 67,
+      "xp": 94.39999999999999,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "nightmare",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 108,
+      "firstEnemyHp": 63,
+      "damageScale": 0.9900000000000001,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 67,
+      "xp": 94.39999999999999,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "hell",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 147,
+      "firstEnemyHp": 86,
+      "damageScale": 1.26,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 83,
+      "xp": 112,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 147,
+      "firstEnemyHp": 86,
+      "damageScale": 1.26,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 83,
+      "xp": 112,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "hell",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 147,
+      "firstEnemyHp": 86,
+      "damageScale": 1.26,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 83,
+      "xp": 112,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "corruption",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 201,
+      "firstEnemyHp": 117,
+      "damageScale": 1.62,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 10,
+      "alive": 5,
+      "gold": 105,
+      "xp": 132,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 201,
+      "firstEnemyHp": 117,
+      "damageScale": 1.62,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 10,
+      "alive": 5,
+      "gold": 105,
+      "xp": 132,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "corruption",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 201,
+      "firstEnemyHp": 117,
+      "damageScale": 1.62,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 10,
+      "alive": 5,
+      "gold": 105,
+      "xp": 132,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "easy",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 210,
+      "firstEnemyHp": 154,
+      "damageScale": 0.5850000000000001,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 6,
+      "alive": 5,
+      "gold": 158,
+      "xp": 117.00000000000001,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 210,
+      "firstEnemyHp": 154,
+      "damageScale": 0.5850000000000001,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 6,
+      "alive": 5,
+      "gold": 158,
+      "xp": 117.00000000000001,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "easy",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 210,
+      "firstEnemyHp": 154,
+      "damageScale": 0.5850000000000001,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 6,
+      "alive": 5,
+      "gold": 158,
+      "xp": 117.00000000000001,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "normal",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 273,
+      "firstEnemyHp": 201,
+      "damageScale": 0.765,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 8,
+      "alive": 5,
+      "gold": 186,
+      "xp": 130,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 273,
+      "firstEnemyHp": 201,
+      "damageScale": 0.765,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 8,
+      "alive": 5,
+      "gold": 186,
+      "xp": 130,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "normal",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 273,
+      "firstEnemyHp": 201,
+      "damageScale": 0.765,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 8,
+      "alive": 5,
+      "gold": 186,
+      "xp": 130,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "nightmare",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 386,
+      "firstEnemyHp": 284,
+      "damageScale": 0.9900000000000001,
+      "clearSeconds": 5,
+      "wipes": 0,
+      "incoming": 18,
+      "alive": 5,
+      "gold": 223,
+      "xp": 153.4,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 386,
+      "firstEnemyHp": 284,
+      "damageScale": 0.9900000000000001,
+      "clearSeconds": 5,
+      "wipes": 0,
+      "incoming": 18,
+      "alive": 5,
+      "gold": 223,
+      "xp": 153.4,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "nightmare",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 386,
+      "firstEnemyHp": 284,
+      "damageScale": 0.9900000000000001,
+      "clearSeconds": 5,
+      "wipes": 0,
+      "incoming": 18,
+      "alive": 5,
+      "gold": 223,
+      "xp": 153.4,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "hell",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 531,
+      "firstEnemyHp": 391,
+      "damageScale": 1.26,
+      "clearSeconds": 7,
+      "wipes": 0,
+      "incoming": 48,
+      "alive": 5,
+      "gold": 279,
+      "xp": 182,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 531,
+      "firstEnemyHp": 391,
+      "damageScale": 1.26,
+      "clearSeconds": 7,
+      "wipes": 0,
+      "incoming": 48,
+      "alive": 5,
+      "gold": 279,
+      "xp": 182,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "hell",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 531,
+      "firstEnemyHp": 391,
+      "damageScale": 1.26,
+      "clearSeconds": 7,
+      "wipes": 0,
+      "incoming": 48,
+      "alive": 5,
+      "gold": 279,
+      "xp": 182,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "corruption",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 725,
+      "firstEnemyHp": 533,
+      "damageScale": 1.62,
+      "clearSeconds": 10,
+      "wipes": 0,
+      "incoming": 80,
+      "alive": 5,
+      "gold": 353,
+      "xp": 214.5,
+      "casts": 9,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 725,
+      "firstEnemyHp": 533,
+      "damageScale": 1.62,
+      "clearSeconds": 10,
+      "wipes": 0,
+      "incoming": 80,
+      "alive": 5,
+      "gold": 353,
+      "xp": 214.5,
+      "casts": 9,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "level": 1,
+      "tier": 1,
+      "difficulty": "corruption",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 725,
+      "firstEnemyHp": 533,
+      "damageScale": 1.62,
+      "clearSeconds": 10,
+      "wipes": 0,
+      "incoming": 80,
+      "alive": 5,
+      "gold": 353,
+      "xp": 214.5,
+      "casts": 9,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 12,
+          "hp": 152
+        },
+        {
+          "job": "warrior",
+          "attack": 13,
+          "hp": 116
+        },
+        {
+          "job": "mage",
+          "attack": 19,
+          "hp": 68
+        },
+        {
+          "job": "priest",
+          "attack": 11,
+          "hp": 95
+        },
+        {
+          "job": "high_priest",
+          "attack": 13,
+          "hp": 110
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "easy",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 352,
+      "firstEnemyHp": 205,
+      "damageScale": 0.65,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 175,
+      "xp": 252,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 352,
+      "firstEnemyHp": 205,
+      "damageScale": 0.65,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 175,
+      "xp": 252,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "easy",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 352,
+      "firstEnemyHp": 205,
+      "damageScale": 0.65,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 175,
+      "xp": 252,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "normal",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 461,
+      "firstEnemyHp": 269,
+      "damageScale": 0.85,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 206,
+      "xp": 280,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 461,
+      "firstEnemyHp": 269,
+      "damageScale": 0.85,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 206,
+      "xp": 280,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "normal",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 461,
+      "firstEnemyHp": 269,
+      "damageScale": 0.85,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 206,
+      "xp": 280,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "nightmare",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 650,
+      "firstEnemyHp": 379,
+      "damageScale": 1.1,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 21,
+      "alive": 5,
+      "gold": 247,
+      "xp": 330.4,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 650,
+      "firstEnemyHp": 379,
+      "damageScale": 1.1,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 21,
+      "alive": 5,
+      "gold": 247,
+      "xp": 330.4,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "nightmare",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 650,
+      "firstEnemyHp": 379,
+      "damageScale": 1.1,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 21,
+      "alive": 5,
+      "gold": 247,
+      "xp": 330.4,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "hell",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 893,
+      "firstEnemyHp": 521,
+      "damageScale": 1.4,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 27,
+      "alive": 5,
+      "gold": 308,
+      "xp": 391.99999999999994,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 893,
+      "firstEnemyHp": 521,
+      "damageScale": 1.4,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 27,
+      "alive": 5,
+      "gold": 308,
+      "xp": 391.99999999999994,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "hell",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 893,
+      "firstEnemyHp": 521,
+      "damageScale": 1.4,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 27,
+      "alive": 5,
+      "gold": 308,
+      "xp": 391.99999999999994,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "corruption",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 1219,
+      "firstEnemyHp": 711,
+      "damageScale": 1.8,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 35,
+      "alive": 5,
+      "gold": 390,
+      "xp": 461.99999999999994,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 1219,
+      "firstEnemyHp": 711,
+      "damageScale": 1.8,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 35,
+      "alive": 5,
+      "gold": 390,
+      "xp": 461.99999999999994,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 25,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "corruption",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 1219,
+      "firstEnemyHp": 711,
+      "damageScale": 1.8,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 35,
+      "alive": 5,
+      "gold": 390,
+      "xp": 461.99999999999994,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "easy",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 1277,
+      "firstEnemyHp": 939,
+      "damageScale": 0.65,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 21,
+      "alive": 5,
+      "gold": 413,
+      "xp": 297,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 1277,
+      "firstEnemyHp": 939,
+      "damageScale": 0.65,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 21,
+      "alive": 5,
+      "gold": 413,
+      "xp": 297,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "easy",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 1277,
+      "firstEnemyHp": 939,
+      "damageScale": 0.65,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 21,
+      "alive": 5,
+      "gold": 413,
+      "xp": 297,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "normal",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 1670,
+      "firstEnemyHp": 1228,
+      "damageScale": 0.85,
+      "clearSeconds": 6,
+      "wipes": 0,
+      "incoming": 56,
+      "alive": 5,
+      "gold": 486,
+      "xp": 330,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 1670,
+      "firstEnemyHp": 1228,
+      "damageScale": 0.85,
+      "clearSeconds": 6,
+      "wipes": 0,
+      "incoming": 56,
+      "alive": 5,
+      "gold": 486,
+      "xp": 330,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "normal",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 1670,
+      "firstEnemyHp": 1228,
+      "damageScale": 0.85,
+      "clearSeconds": 6,
+      "wipes": 0,
+      "incoming": 56,
+      "alive": 5,
+      "gold": 486,
+      "xp": 330,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "nightmare",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 2358,
+      "firstEnemyHp": 1734,
+      "damageScale": 1.1,
+      "clearSeconds": 8,
+      "wipes": 0,
+      "incoming": 141,
+      "alive": 5,
+      "gold": 583,
+      "xp": 389.4,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 2358,
+      "firstEnemyHp": 1734,
+      "damageScale": 1.1,
+      "clearSeconds": 8,
+      "wipes": 0,
+      "incoming": 141,
+      "alive": 5,
+      "gold": 583,
+      "xp": 389.4,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "nightmare",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 2358,
+      "firstEnemyHp": 1734,
+      "damageScale": 1.1,
+      "clearSeconds": 8,
+      "wipes": 0,
+      "incoming": 141,
+      "alive": 5,
+      "gold": 583,
+      "xp": 389.4,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "hell",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 3242,
+      "firstEnemyHp": 2384,
+      "damageScale": 1.4,
+      "clearSeconds": 11,
+      "wipes": 0,
+      "incoming": 261,
+      "alive": 5,
+      "gold": 729,
+      "xp": 461.99999999999994,
+      "casts": 9,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 3242,
+      "firstEnemyHp": 2384,
+      "damageScale": 1.4,
+      "clearSeconds": 11,
+      "wipes": 0,
+      "incoming": 261,
+      "alive": 5,
+      "gold": 729,
+      "xp": 461.99999999999994,
+      "casts": 9,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "hell",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 3242,
+      "firstEnemyHp": 2384,
+      "damageScale": 1.4,
+      "clearSeconds": 11,
+      "wipes": 0,
+      "incoming": 261,
+      "alive": 5,
+      "gold": 729,
+      "xp": 461.99999999999994,
+      "casts": 9,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "corruption",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 4421,
+      "firstEnemyHp": 3251,
+      "damageScale": 1.8,
+      "clearSeconds": 15,
+      "wipes": 0,
+      "incoming": 507,
+      "alive": 5,
+      "gold": 923,
+      "xp": 544.5,
+      "casts": 11,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 4421,
+      "firstEnemyHp": 3251,
+      "damageScale": 1.8,
+      "clearSeconds": 15,
+      "wipes": 0,
+      "incoming": 507,
+      "alive": 5,
+      "gold": 923,
+      "xp": 544.5,
+      "casts": 11,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 30,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "corruption",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 4421,
+      "firstEnemyHp": 3251,
+      "damageScale": 1.8,
+      "clearSeconds": 15,
+      "wipes": 0,
+      "incoming": 507,
+      "alive": 5,
+      "gold": 923,
+      "xp": 544.5,
+      "casts": 11,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 45,
+          "hp": 376
+        },
+        {
+          "job": "warrior",
+          "attack": 49,
+          "hp": 285
+        },
+        {
+          "job": "mage",
+          "attack": 70,
+          "hp": 168
+        },
+        {
+          "job": "priest",
+          "attack": 41,
+          "hp": 233
+        },
+        {
+          "job": "high_priest",
+          "attack": 49,
+          "hp": 272
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "easy",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 3919,
+      "firstEnemyHp": 2286,
+      "damageScale": 0.6825000000000001,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 63,
+      "alive": 5,
+      "gold": 366,
+      "xp": 522,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 3919,
+      "firstEnemyHp": 2286,
+      "damageScale": 0.6825000000000001,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 63,
+      "alive": 5,
+      "gold": 366,
+      "xp": 522,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "easy",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 3919,
+      "firstEnemyHp": 2286,
+      "damageScale": 0.6825000000000001,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 63,
+      "alive": 5,
+      "gold": 366,
+      "xp": 522,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "normal",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 5126,
+      "firstEnemyHp": 2990,
+      "damageScale": 0.8925,
+      "clearSeconds": 5,
+      "wipes": 0,
+      "incoming": 164,
+      "alive": 5,
+      "gold": 431,
+      "xp": 580,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 5126,
+      "firstEnemyHp": 2990,
+      "damageScale": 0.8925,
+      "clearSeconds": 5,
+      "wipes": 0,
+      "incoming": 164,
+      "alive": 5,
+      "gold": 431,
+      "xp": 580,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "normal",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 5126,
+      "firstEnemyHp": 2990,
+      "damageScale": 0.8925,
+      "clearSeconds": 5,
+      "wipes": 0,
+      "incoming": 164,
+      "alive": 5,
+      "gold": 431,
+      "xp": 580,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "nightmare",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 7236,
+      "firstEnemyHp": 4221,
+      "damageScale": 1.1550000000000002,
+      "clearSeconds": 9,
+      "wipes": 0,
+      "incoming": 424,
+      "alive": 5,
+      "gold": 517,
+      "xp": 684.4,
+      "casts": 7,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 7236,
+      "firstEnemyHp": 4221,
+      "damageScale": 1.1550000000000002,
+      "clearSeconds": 9,
+      "wipes": 0,
+      "incoming": 424,
+      "alive": 5,
+      "gold": 517,
+      "xp": 684.4,
+      "casts": 7,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "nightmare",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 7236,
+      "firstEnemyHp": 4221,
+      "damageScale": 1.1550000000000002,
+      "clearSeconds": 9,
+      "wipes": 0,
+      "incoming": 424,
+      "alive": 5,
+      "gold": 517,
+      "xp": 684.4,
+      "casts": 7,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "hell",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 9949,
+      "firstEnemyHp": 5804,
+      "damageScale": 1.47,
+      "clearSeconds": 12,
+      "wipes": 0,
+      "incoming": 809,
+      "alive": 5,
+      "gold": 646,
+      "xp": 811.9999999999999,
+      "casts": 10,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 9949,
+      "firstEnemyHp": 5804,
+      "damageScale": 1.47,
+      "clearSeconds": 12,
+      "wipes": 0,
+      "incoming": 809,
+      "alive": 5,
+      "gold": 646,
+      "xp": 811.9999999999999,
+      "casts": 10,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "hell",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 9949,
+      "firstEnemyHp": 5804,
+      "damageScale": 1.47,
+      "clearSeconds": 12,
+      "wipes": 0,
+      "incoming": 809,
+      "alive": 5,
+      "gold": 646,
+      "xp": 811.9999999999999,
+      "casts": 10,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "corruption",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 13567,
+      "firstEnemyHp": 7914,
+      "damageScale": 1.8900000000000001,
+      "clearSeconds": 17,
+      "wipes": 0,
+      "incoming": 1730,
+      "alive": 4,
+      "gold": 818,
+      "xp": 956.9999999999999,
+      "casts": 12,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 13567,
+      "firstEnemyHp": 7914,
+      "damageScale": 1.8900000000000001,
+      "clearSeconds": 17,
+      "wipes": 0,
+      "incoming": 1730,
+      "alive": 4,
+      "gold": 818,
+      "xp": 956.9999999999999,
+      "casts": 12,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 55,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "corruption",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 13567,
+      "firstEnemyHp": 7914,
+      "damageScale": 1.8900000000000001,
+      "clearSeconds": 17,
+      "wipes": 0,
+      "incoming": 1730,
+      "alive": 4,
+      "gold": 818,
+      "xp": 956.9999999999999,
+      "casts": 12,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "easy",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 10675,
+      "firstEnemyHp": 7849,
+      "damageScale": 0.6825000000000001,
+      "clearSeconds": 12,
+      "wipes": 0,
+      "incoming": 543,
+      "alive": 5,
+      "gold": 796,
+      "xp": 567,
+      "casts": 10,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 10675,
+      "firstEnemyHp": 7849,
+      "damageScale": 0.6825000000000001,
+      "clearSeconds": 12,
+      "wipes": 0,
+      "incoming": 543,
+      "alive": 5,
+      "gold": 796,
+      "xp": 567,
+      "casts": 10,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "easy",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 10675,
+      "firstEnemyHp": 7849,
+      "damageScale": 0.6825000000000001,
+      "clearSeconds": 12,
+      "wipes": 0,
+      "incoming": 543,
+      "alive": 5,
+      "gold": 796,
+      "xp": 567,
+      "casts": 10,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "normal",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 13960,
+      "firstEnemyHp": 10264,
+      "damageScale": 0.8925,
+      "clearSeconds": 15,
+      "wipes": 0,
+      "incoming": 923,
+      "alive": 5,
+      "gold": 936,
+      "xp": 630,
+      "casts": 11,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 13960,
+      "firstEnemyHp": 10264,
+      "damageScale": 0.8925,
+      "clearSeconds": 15,
+      "wipes": 0,
+      "incoming": 923,
+      "alive": 5,
+      "gold": 936,
+      "xp": 630,
+      "casts": 11,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "normal",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 13960,
+      "firstEnemyHp": 10264,
+      "damageScale": 0.8925,
+      "clearSeconds": 15,
+      "wipes": 0,
+      "incoming": 923,
+      "alive": 5,
+      "gold": 936,
+      "xp": 630,
+      "casts": 11,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "nightmare",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 19707,
+      "firstEnemyHp": 14491,
+      "damageScale": 1.1550000000000002,
+      "clearSeconds": 20,
+      "wipes": 0,
+      "incoming": 1595,
+      "alive": 5,
+      "gold": 1123,
+      "xp": 743.3999999999999,
+      "casts": 15,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 19707,
+      "firstEnemyHp": 14491,
+      "damageScale": 1.1550000000000002,
+      "clearSeconds": 20,
+      "wipes": 0,
+      "incoming": 1595,
+      "alive": 5,
+      "gold": 1123,
+      "xp": 743.3999999999999,
+      "casts": 15,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "nightmare",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 19707,
+      "firstEnemyHp": 14491,
+      "damageScale": 1.1550000000000002,
+      "clearSeconds": 20,
+      "wipes": 0,
+      "incoming": 1595,
+      "alive": 5,
+      "gold": 1123,
+      "xp": 743.3999999999999,
+      "casts": 15,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "hell",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 27097,
+      "firstEnemyHp": 19925,
+      "damageScale": 1.47,
+      "clearSeconds": 165,
+      "wipes": 3,
+      "incoming": 17921,
+      "alive": 3,
+      "gold": 1404,
+      "xp": 881.9999999999999,
+      "casts": 73,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 27097,
+      "firstEnemyHp": 19925,
+      "damageScale": 1.47,
+      "clearSeconds": 165,
+      "wipes": 3,
+      "incoming": 17921,
+      "alive": 3,
+      "gold": 1404,
+      "xp": 881.9999999999999,
+      "casts": 73,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "hell",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 27097,
+      "firstEnemyHp": 19925,
+      "damageScale": 1.47,
+      "clearSeconds": 165,
+      "wipes": 3,
+      "incoming": 17921,
+      "alive": 3,
+      "gold": 1404,
+      "xp": 881.9999999999999,
+      "casts": 73,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "corruption",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 36952,
+      "firstEnemyHp": 27170,
+      "damageScale": 1.8900000000000001,
+      "clearSeconds": null,
+      "wipes": 6,
+      "incoming": 29869,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 82,
+      "lastEnemyHp": 36952,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 36952,
+      "firstEnemyHp": 27170,
+      "damageScale": 1.8900000000000001,
+      "clearSeconds": null,
+      "wipes": 6,
+      "incoming": 29869,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 82,
+      "lastEnemyHp": 36952,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 60,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "corruption",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 36952,
+      "firstEnemyHp": 27170,
+      "damageScale": 1.8900000000000001,
+      "clearSeconds": null,
+      "wipes": 6,
+      "incoming": 29869,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 82,
+      "lastEnemyHp": 36952,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 135,
+          "hp": 873
+        },
+        {
+          "job": "warrior",
+          "attack": 147,
+          "hp": 663
+        },
+        {
+          "job": "mage",
+          "attack": 208,
+          "hp": 392
+        },
+        {
+          "job": "priest",
+          "attack": 123,
+          "hp": 542
+        },
+        {
+          "job": "high_priest",
+          "attack": 147,
+          "hp": 632
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "easy",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 6046,
+      "firstEnemyHp": 3527,
+      "damageScale": 0.8775000000000001,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 216,
+      "alive": 5,
+      "gold": 621,
+      "xp": 882,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 6046,
+      "firstEnemyHp": 3527,
+      "damageScale": 0.8775000000000001,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 216,
+      "alive": 5,
+      "gold": 621,
+      "xp": 882,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "easy",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 6046,
+      "firstEnemyHp": 3527,
+      "damageScale": 0.8775000000000001,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 216,
+      "alive": 5,
+      "gold": 621,
+      "xp": 882,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "normal",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 7906,
+      "firstEnemyHp": 4612,
+      "damageScale": 1.1475,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 284,
+      "alive": 5,
+      "gold": 731,
+      "xp": 980,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 7906,
+      "firstEnemyHp": 4612,
+      "damageScale": 1.1475,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 284,
+      "alive": 5,
+      "gold": 731,
+      "xp": 980,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "normal",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 7906,
+      "firstEnemyHp": 4612,
+      "damageScale": 1.1475,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 284,
+      "alive": 5,
+      "gold": 731,
+      "xp": 980,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "nightmare",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 11162,
+      "firstEnemyHp": 6511,
+      "damageScale": 1.4850000000000003,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 549,
+      "alive": 5,
+      "gold": 877,
+      "xp": 1156.4,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 11162,
+      "firstEnemyHp": 6511,
+      "damageScale": 1.4850000000000003,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 549,
+      "alive": 5,
+      "gold": 877,
+      "xp": 1156.4,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "nightmare",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 11162,
+      "firstEnemyHp": 6511,
+      "damageScale": 1.4850000000000003,
+      "clearSeconds": 4,
+      "wipes": 0,
+      "incoming": 549,
+      "alive": 5,
+      "gold": 877,
+      "xp": 1156.4,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "hell",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 15348,
+      "firstEnemyHp": 8953,
+      "damageScale": 1.89,
+      "clearSeconds": 6,
+      "wipes": 0,
+      "incoming": 1399,
+      "alive": 5,
+      "gold": 1096,
+      "xp": 1372,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 15348,
+      "firstEnemyHp": 8953,
+      "damageScale": 1.89,
+      "clearSeconds": 6,
+      "wipes": 0,
+      "incoming": 1399,
+      "alive": 5,
+      "gold": 1096,
+      "xp": 1372,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "hell",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 15348,
+      "firstEnemyHp": 8953,
+      "damageScale": 1.89,
+      "clearSeconds": 6,
+      "wipes": 0,
+      "incoming": 1399,
+      "alive": 5,
+      "gold": 1096,
+      "xp": 1372,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "corruption",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 20928,
+      "firstEnemyHp": 12208,
+      "damageScale": 2.43,
+      "clearSeconds": 9,
+      "wipes": 0,
+      "incoming": 2700,
+      "alive": 4,
+      "gold": 1388,
+      "xp": 1617,
+      "casts": 7,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 20928,
+      "firstEnemyHp": 12208,
+      "damageScale": 2.43,
+      "clearSeconds": 9,
+      "wipes": 0,
+      "incoming": 2700,
+      "alive": 4,
+      "gold": 1388,
+      "xp": 1617,
+      "casts": 7,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 95,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "corruption",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 20928,
+      "firstEnemyHp": 12208,
+      "damageScale": 2.43,
+      "clearSeconds": 9,
+      "wipes": 0,
+      "incoming": 2700,
+      "alive": 4,
+      "gold": 1388,
+      "xp": 1617,
+      "casts": 7,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "easy",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 15260,
+      "firstEnemyHp": 11220,
+      "damageScale": 0.8775000000000001,
+      "clearSeconds": 6,
+      "wipes": 0,
+      "incoming": 800,
+      "alive": 5,
+      "gold": 1306,
+      "xp": 927,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 15260,
+      "firstEnemyHp": 11220,
+      "damageScale": 0.8775000000000001,
+      "clearSeconds": 6,
+      "wipes": 0,
+      "incoming": 800,
+      "alive": 5,
+      "gold": 1306,
+      "xp": 927,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "easy",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 15260,
+      "firstEnemyHp": 11220,
+      "damageScale": 0.8775000000000001,
+      "clearSeconds": 6,
+      "wipes": 0,
+      "incoming": 800,
+      "alive": 5,
+      "gold": 1306,
+      "xp": 927,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "normal",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 19954,
+      "firstEnemyHp": 14672,
+      "damageScale": 1.1475,
+      "clearSeconds": 8,
+      "wipes": 0,
+      "incoming": 1412,
+      "alive": 5,
+      "gold": 1536,
+      "xp": 1030,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 19954,
+      "firstEnemyHp": 14672,
+      "damageScale": 1.1475,
+      "clearSeconds": 8,
+      "wipes": 0,
+      "incoming": 1412,
+      "alive": 5,
+      "gold": 1536,
+      "xp": 1030,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "normal",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 19954,
+      "firstEnemyHp": 14672,
+      "damageScale": 1.1475,
+      "clearSeconds": 8,
+      "wipes": 0,
+      "incoming": 1412,
+      "alive": 5,
+      "gold": 1536,
+      "xp": 1030,
+      "casts": 5,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "nightmare",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 28169,
+      "firstEnemyHp": 20713,
+      "damageScale": 1.4850000000000003,
+      "clearSeconds": 11,
+      "wipes": 0,
+      "incoming": 2756,
+      "alive": 5,
+      "gold": 1843,
+      "xp": 1215.3999999999999,
+      "casts": 9,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 28169,
+      "firstEnemyHp": 20713,
+      "damageScale": 1.4850000000000003,
+      "clearSeconds": 11,
+      "wipes": 0,
+      "incoming": 2756,
+      "alive": 5,
+      "gold": 1843,
+      "xp": 1215.3999999999999,
+      "casts": 9,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "nightmare",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 28169,
+      "firstEnemyHp": 20713,
+      "damageScale": 1.4850000000000003,
+      "clearSeconds": 11,
+      "wipes": 0,
+      "incoming": 2756,
+      "alive": 5,
+      "gold": 1843,
+      "xp": 1215.3999999999999,
+      "casts": 9,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "hell",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 38735,
+      "firstEnemyHp": 28481,
+      "damageScale": 1.89,
+      "clearSeconds": 19,
+      "wipes": 0,
+      "incoming": 6009,
+      "alive": 3,
+      "gold": 2304,
+      "xp": 1442,
+      "casts": 11,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 38735,
+      "firstEnemyHp": 28481,
+      "damageScale": 1.89,
+      "clearSeconds": 19,
+      "wipes": 0,
+      "incoming": 6009,
+      "alive": 3,
+      "gold": 2304,
+      "xp": 1442,
+      "casts": 11,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "hell",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 38735,
+      "firstEnemyHp": 28481,
+      "damageScale": 1.89,
+      "clearSeconds": 19,
+      "wipes": 0,
+      "incoming": 6009,
+      "alive": 3,
+      "gold": 2304,
+      "xp": 1442,
+      "casts": 11,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "corruption",
+      "seed": 23,
+      "party": 5,
+      "enemyHp": 52819,
+      "firstEnemyHp": 38837,
+      "damageScale": 2.43,
+      "clearSeconds": null,
+      "wipes": 6,
+      "incoming": 82148,
+      "alive": 3,
+      "gold": 0,
+      "xp": 0,
+      "casts": 82,
+      "lastEnemyHp": 18467,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 52819,
+      "firstEnemyHp": 38837,
+      "damageScale": 2.43,
+      "clearSeconds": null,
+      "wipes": 6,
+      "incoming": 82148,
+      "alive": 3,
+      "gold": 0,
+      "xp": 0,
+      "casts": 82,
+      "lastEnemyHp": 18467,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    },
+    {
+      "stage": 100,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "corruption",
+      "seed": 97,
+      "party": 5,
+      "enemyHp": 52819,
+      "firstEnemyHp": 38837,
+      "damageScale": 2.43,
+      "clearSeconds": null,
+      "wipes": 6,
+      "incoming": 82148,
+      "alive": 3,
+      "gold": 0,
+      "xp": 0,
+      "casts": 82,
+      "lastEnemyHp": 18467,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 346,
+          "hp": 1880
+        },
+        {
+          "job": "warrior",
+          "attack": 377,
+          "hp": 1426
+        },
+        {
+          "job": "mage",
+          "attack": 535,
+          "hp": 843
+        },
+        {
+          "job": "priest",
+          "attack": 314,
+          "hp": 1167
+        },
+        {
+          "job": "high_priest",
+          "attack": 377,
+          "hp": 1362
+        }
+      ]
+    }
+  ],
+  "progression": [
+    {
+      "stage": 21,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "easy",
+      "seconds": 120,
+      "fromStage": 21,
+      "toStage": 50,
+      "kills": 60,
+      "wipes": 1,
+      "gold": 5482,
+      "levels": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "tiers": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "travelSerial": 3
+    },
+    {
+      "stage": 21,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "normal",
+      "seconds": 120,
+      "fromStage": 21,
+      "toStage": 50,
+      "kills": 60,
+      "wipes": 0,
+      "gold": 6453,
+      "levels": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "tiers": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "travelSerial": 3
+    },
+    {
+      "stage": 21,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "nightmare",
+      "seconds": 120,
+      "fromStage": 21,
+      "toStage": 46,
+      "kills": 52,
+      "wipes": 0,
+      "gold": 6537,
+      "levels": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "tiers": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "travelSerial": 3
+    },
+    {
+      "stage": 21,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "hell",
+      "seconds": 120,
+      "fromStage": 21,
+      "toStage": 40,
+      "kills": 39,
+      "wipes": 2,
+      "gold": 5350,
+      "levels": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "tiers": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "travelSerial": 2
+    },
+    {
+      "stage": 21,
+      "level": 15,
+      "tier": 2,
+      "difficulty": "corruption",
+      "seconds": 120,
+      "fromStage": 21,
+      "toStage": 40,
+      "kills": 39,
+      "wipes": 0,
+      "gold": 6770,
+      "levels": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "tiers": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "travelSerial": 2
+    },
+    {
+      "stage": 51,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "easy",
+      "seconds": 120,
+      "fromStage": 51,
+      "toStage": 74,
+      "kills": 48,
+      "wipes": 0,
+      "gold": 7705,
+      "levels": [
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "tiers": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "travelSerial": 3
+    },
+    {
+      "stage": 51,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "normal",
+      "seconds": 120,
+      "fromStage": 51,
+      "toStage": 70,
+      "kills": 39,
+      "wipes": 0,
+      "gold": 6865,
+      "levels": [
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "tiers": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "travelSerial": 2
+    },
+    {
+      "stage": 51,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "nightmare",
+      "seconds": 120,
+      "fromStage": 51,
+      "toStage": 65,
+      "kills": 29,
+      "wipes": 0,
+      "gold": 5948,
+      "levels": [
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "tiers": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "travelSerial": 2
+    },
+    {
+      "stage": 51,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "hell",
+      "seconds": 120,
+      "fromStage": 51,
+      "toStage": 61,
+      "kills": 21,
+      "wipes": 0,
+      "gold": 5496,
+      "levels": [
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "tiers": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "travelSerial": 2
+    },
+    {
+      "stage": 51,
+      "level": 35,
+      "tier": 3,
+      "difficulty": "corruption",
+      "seconds": 120,
+      "fromStage": 51,
+      "toStage": 60,
+      "kills": 18,
+      "wipes": 0,
+      "gold": 5180,
+      "levels": [
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "tiers": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "travelSerial": 1
+    },
+    {
+      "stage": 91,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "easy",
+      "seconds": 120,
+      "fromStage": 91,
+      "toStage": 118,
+      "kills": 72,
+      "wipes": 0,
+      "gold": 14718,
+      "levels": [
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "tiers": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "travelSerial": 3
+    },
+    {
+      "stage": 91,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "normal",
+      "seconds": 120,
+      "fromStage": 91,
+      "toStage": 114,
+      "kills": 60,
+      "wipes": 0,
+      "gold": 14667,
+      "levels": [
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "tiers": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "travelSerial": 3
+    },
+    {
+      "stage": 91,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "nightmare",
+      "seconds": 120,
+      "fromStage": 91,
+      "toStage": 110,
+      "kills": 48,
+      "wipes": 0,
+      "gold": 13511,
+      "levels": [
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "tiers": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "travelSerial": 2
+    },
+    {
+      "stage": 91,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "hell",
+      "seconds": 120,
+      "fromStage": 91,
+      "toStage": 104,
+      "kills": 30,
+      "wipes": 1,
+      "gold": 11596,
+      "levels": [
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "tiers": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "travelSerial": 2
+    },
+    {
+      "stage": 91,
+      "level": 60,
+      "tier": 4,
+      "difficulty": "corruption",
+      "seconds": 120,
+      "fromStage": 91,
+      "toStage": 101,
+      "kills": 21,
+      "wipes": 1,
+      "gold": 11708,
+      "levels": [
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "tiers": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "travelSerial": 2
+    }
+  ],
+  "lateEncounters": [
+    {
+      "stage": 500,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 104378,
+      "firstEnemyHp": 76748,
+      "damageScale": 0.767,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 6406,
+      "xp": 0,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 500,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 136493,
+      "firstEnemyHp": 100363,
+      "damageScale": 1.003,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 7536,
+      "xp": 0,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 500,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 192697,
+      "firstEnemyHp": 141689,
+      "damageScale": 1.298,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 9043,
+      "xp": 0,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 500,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 264958,
+      "firstEnemyHp": 194822,
+      "damageScale": 1.652,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 736,
+      "alive": 5,
+      "gold": 11304,
+      "xp": 0,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 500,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 361307,
+      "firstEnemyHp": 265667,
+      "damageScale": 2.124,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 1183,
+      "alive": 5,
+      "gold": 14318,
+      "xp": 0,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 500,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 104378,
+      "firstEnemyHp": 76748,
+      "damageScale": 0.767,
+      "clearSeconds": 1,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 6406,
+      "xp": 0,
+      "casts": 0,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 500,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 136493,
+      "firstEnemyHp": 100363,
+      "damageScale": 1.003,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 7536,
+      "xp": 0,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 500,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 192697,
+      "firstEnemyHp": 141689,
+      "damageScale": 1.298,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 9043,
+      "xp": 0,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 500,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 264958,
+      "firstEnemyHp": 194822,
+      "damageScale": 1.652,
+      "clearSeconds": 2,
+      "wipes": 0,
+      "incoming": 0,
+      "alive": 5,
+      "gold": 11304,
+      "xp": 0,
+      "casts": 2,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 500,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 361307,
+      "firstEnemyHp": 265667,
+      "damageScale": 2.124,
+      "clearSeconds": 3,
+      "wipes": 0,
+      "incoming": 1183,
+      "alive": 5,
+      "gold": 14318,
+      "xp": 0,
+      "casts": 4,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 5000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 3096827,
+      "firstEnemyHp": 2277079,
+      "damageScale": 2.1833625999954616,
+      "clearSeconds": 24,
+      "wipes": 0,
+      "incoming": 159125,
+      "alive": 5,
+      "gold": 63781,
+      "xp": 0,
+      "casts": 18,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 5000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 4049696,
+      "firstEnemyHp": 2977718,
+      "damageScale": 2.855166476917142,
+      "clearSeconds": 59,
+      "wipes": 1,
+      "incoming": 587868,
+      "alive": 5,
+      "gold": 75036,
+      "xp": 0,
+      "casts": 36,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 5000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 5717220,
+      "firstEnemyHp": 4203838,
+      "damageScale": 3.694921323069243,
+      "clearSeconds": null,
+      "wipes": 6,
+      "incoming": 2422355,
+      "alive": 2,
+      "gold": 0,
+      "xp": 0,
+      "casts": 87,
+      "lastEnemyHp": 3814934,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 5000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 7861177,
+      "firstEnemyHp": 5780277,
+      "damageScale": 4.7026271384517635,
+      "clearSeconds": null,
+      "wipes": 7,
+      "incoming": 3038809,
+      "alive": 3,
+      "gold": 0,
+      "xp": 0,
+      "casts": 86,
+      "lastEnemyHp": 6396548,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 5000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 10719786,
+      "firstEnemyHp": 7882196,
+      "damageScale": 6.046234892295124,
+      "clearSeconds": null,
+      "wipes": 9,
+      "incoming": 3874220,
+      "alive": 1,
+      "gold": 0,
+      "xp": 0,
+      "casts": 82,
+      "lastEnemyHp": 9489667,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 5000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 3096827,
+      "firstEnemyHp": 2277079,
+      "damageScale": 2.1833625999954616,
+      "clearSeconds": 20,
+      "wipes": 0,
+      "incoming": 127036,
+      "alive": 5,
+      "gold": 63781,
+      "xp": 0,
+      "casts": 15,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 5000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 4049696,
+      "firstEnemyHp": 2977718,
+      "damageScale": 2.855166476917142,
+      "clearSeconds": 35,
+      "wipes": 0,
+      "incoming": 287419,
+      "alive": 2,
+      "gold": 75036,
+      "xp": 0,
+      "casts": 18,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 5000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 5717220,
+      "firstEnemyHp": 4203838,
+      "damageScale": 3.694921323069243,
+      "clearSeconds": 64,
+      "wipes": 1,
+      "incoming": 825470,
+      "alive": 4,
+      "gold": 90043,
+      "xp": 0,
+      "casts": 38,
+      "lastEnemyHp": 0,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 5000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 7861177,
+      "firstEnemyHp": 5780277,
+      "damageScale": 4.7026271384517635,
+      "clearSeconds": null,
+      "wipes": 7,
+      "incoming": 3171359,
+      "alive": 4,
+      "gold": 0,
+      "xp": 0,
+      "casts": 81,
+      "lastEnemyHp": 6528001,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 5000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 10719786,
+      "firstEnemyHp": 7882196,
+      "damageScale": 6.046234892295124,
+      "clearSeconds": null,
+      "wipes": 8,
+      "incoming": 3906274,
+      "alive": 3,
+      "gold": 0,
+      "xp": 0,
+      "casts": 81,
+      "lastEnemyHp": 9258134,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 50000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 138891120,
+      "firstEnemyHp": 102125824,
+      "damageScale": 9.752722491340393,
+      "clearSeconds": null,
+      "wipes": 18,
+      "incoming": 59615828,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 78,
+      "lastEnemyHp": 138891120,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 50000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 181626850,
+      "firstEnemyHp": 133549154,
+      "damageScale": 12.75356018098359,
+      "clearSeconds": null,
+      "wipes": 18,
+      "incoming": 77959151,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 78,
+      "lastEnemyHp": 181626850,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 50000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 256414376,
+      "firstEnemyHp": 188539982,
+      "damageScale": 16.504607293037587,
+      "clearSeconds": null,
+      "wipes": 18,
+      "incoming": 100888330,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 78,
+      "lastEnemyHp": 256414376,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 50000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 352569767,
+      "firstEnemyHp": 259242475,
+      "damageScale": 21.00586382750238,
+      "clearSeconds": null,
+      "wipes": 18,
+      "incoming": 128403301,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 78,
+      "lastEnemyHp": 352569767,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 50000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": false,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 480776955,
+      "firstEnemyHp": 353512467,
+      "damageScale": 27.007539206788778,
+      "clearSeconds": null,
+      "wipes": 18,
+      "incoming": 165089998,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 78,
+      "lastEnemyHp": 480776955,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 18734,
+          "hp": 53405
+        },
+        {
+          "job": "warrior",
+          "attack": 20437,
+          "hp": 40514
+        },
+        {
+          "job": "mage",
+          "attack": 28952,
+          "hp": 23940
+        },
+        {
+          "job": "priest",
+          "attack": 17031,
+          "hp": 33148
+        },
+        {
+          "job": "high_priest",
+          "attack": 20437,
+          "hp": 38673
+        }
+      ]
+    },
+    {
+      "stage": 50000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "easy",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 138891120,
+      "firstEnemyHp": 102125824,
+      "damageScale": 9.752722491340393,
+      "clearSeconds": null,
+      "wipes": 18,
+      "incoming": 59615828,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 78,
+      "lastEnemyHp": 138891120,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 50000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "normal",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 181626850,
+      "firstEnemyHp": 133549154,
+      "damageScale": 12.75356018098359,
+      "clearSeconds": null,
+      "wipes": 18,
+      "incoming": 77959151,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 78,
+      "lastEnemyHp": 181626850,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 50000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "nightmare",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 256414376,
+      "firstEnemyHp": 188539982,
+      "damageScale": 16.504607293037587,
+      "clearSeconds": null,
+      "wipes": 18,
+      "incoming": 100888330,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 78,
+      "lastEnemyHp": 256414376,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 50000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "hell",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 352569767,
+      "firstEnemyHp": 259242475,
+      "damageScale": 21.00586382750238,
+      "clearSeconds": null,
+      "wipes": 18,
+      "incoming": 128403301,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 78,
+      "lastEnemyHp": 352569767,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    },
+    {
+      "stage": 50000,
+      "level": 300,
+      "tier": 9,
+      "basicBonuses": true,
+      "difficulty": "corruption",
+      "seed": 51,
+      "party": 5,
+      "enemyHp": 480776955,
+      "firstEnemyHp": 353512467,
+      "damageScale": 27.007539206788778,
+      "clearSeconds": null,
+      "wipes": 18,
+      "incoming": 165089998,
+      "alive": 0,
+      "gold": 0,
+      "xp": 0,
+      "casts": 78,
+      "lastEnemyHp": 480776955,
+      "stats": [
+        {
+          "job": "knight",
+          "attack": 23417,
+          "hp": 66756
+        },
+        {
+          "job": "warrior",
+          "attack": 25546,
+          "hp": 50643
+        },
+        {
+          "job": "mage",
+          "attack": 36190,
+          "hp": 29925
+        },
+        {
+          "job": "priest",
+          "attack": 21288,
+          "hp": 41435
+        },
+        {
+          "job": "high_priest",
+          "attack": 25546,
+          "hp": 48341
+        }
+      ]
+    }
+  ]
+}

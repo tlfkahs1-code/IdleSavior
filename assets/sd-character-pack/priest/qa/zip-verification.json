@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "archive": "Priest_SD_Animation_Pack.zip",
+  "members": 768,
+  "characterFrames": 268,
+  "characterSheets": 24,
+  "crc": "all archive members read and tested",
+  "hashes": "all inventory file hashes matched",
+  "note": "The final whole-archive SHA-256 is in the separately generated verification file."
+}

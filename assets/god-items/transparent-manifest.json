@@ -1,0 +1,302 @@
+{
+  "apollo_weapon": {
+    "file": "apollo-weapon-v2.png",
+    "transparent": true,
+    "box": [
+      0,
+      0,
+      157,
+      432
+    ]
+  },
+  "apollo_armor": {
+    "file": "apollo-armor-v2.png",
+    "transparent": true,
+    "box": [
+      0,
+      432,
+      157,
+      773
+    ]
+  },
+  "apollo_charm": {
+    "file": "apollo-charm-v2.png",
+    "transparent": true,
+    "box": [
+      0,
+      773,
+      157,
+      1008
+    ]
+  },
+  "ares_weapon": {
+    "file": "ares-weapon-v2.png",
+    "transparent": true,
+    "box": [
+      160,
+      0,
+      313,
+      432
+    ]
+  },
+  "ares_armor": {
+    "file": "ares-armor-v2.png",
+    "transparent": true,
+    "box": [
+      160,
+      432,
+      313,
+      773
+    ]
+  },
+  "ares_charm": {
+    "file": "ares-charm-v2.png",
+    "transparent": true,
+    "box": [
+      160,
+      773,
+      313,
+      1008
+    ]
+  },
+  "hermes_weapon": {
+    "file": "hermes-weapon-v2.png",
+    "transparent": true,
+    "box": [
+      316,
+      0,
+      466,
+      432
+    ]
+  },
+  "hermes_armor": {
+    "file": "hermes-armor-v2.png",
+    "transparent": true,
+    "box": [
+      316,
+      432,
+      466,
+      773
+    ]
+  },
+  "hermes_charm": {
+    "file": "hermes-charm-v2.png",
+    "transparent": true,
+    "box": [
+      316,
+      773,
+      466,
+      1008
+    ]
+  },
+  "athena_weapon": {
+    "file": "athena-weapon-v2.png",
+    "transparent": true,
+    "box": [
+      469,
+      0,
+      620,
+      432
+    ]
+  },
+  "athena_armor": {
+    "file": "athena-armor-v2.png",
+    "transparent": true,
+    "box": [
+      469,
+      432,
+      620,
+      773
+    ]
+  },
+  "athena_charm": {
+    "file": "athena-charm-v2.png",
+    "transparent": true,
+    "box": [
+      469,
+      773,
+      620,
+      1008
+    ]
+  },
+  "poseidon_weapon": {
+    "file": "poseidon-weapon-v2.png",
+    "transparent": true,
+    "box": [
+      624,
+      0,
+      775,
+      432
+    ]
+  },
+  "poseidon_armor": {
+    "file": "poseidon-armor-v2.png",
+    "transparent": true,
+    "box": [
+      624,
+      432,
+      775,
+      773
+    ]
+  },
+  "poseidon_charm": {
+    "file": "poseidon-charm-v2.png",
+    "transparent": true,
+    "box": [
+      624,
+      773,
+      775,
+      1008
+    ]
+  },
+  "hades_weapon": {
+    "file": "hades-weapon-v2.png",
+    "transparent": true,
+    "box": [
+      779,
+      0,
+      929,
+      432
+    ]
+  },
+  "hades_armor": {
+    "file": "hades-armor-v2.png",
+    "transparent": true,
+    "box": [
+      779,
+      432,
+      929,
+      773
+    ]
+  },
+  "hades_charm": {
+    "file": "hades-charm-v2.png",
+    "transparent": true,
+    "box": [
+      779,
+      773,
+      929,
+      1008
+    ]
+  },
+  "thor_weapon": {
+    "file": "thor-weapon-v2.png",
+    "transparent": true,
+    "box": [
+      932,
+      0,
+      1086,
+      432
+    ]
+  },
+  "thor_armor": {
+    "file": "thor-armor-v2.png",
+    "transparent": true,
+    "box": [
+      932,
+      432,
+      1086,
+      773
+    ]
+  },
+  "thor_charm": {
+    "file": "thor-charm-v2.png",
+    "transparent": true,
+    "box": [
+      932,
+      773,
+      1086,
+      1008
+    ]
+  },
+  "odin_weapon": {
+    "file": "odin-weapon-v2.png",
+    "transparent": true,
+    "box": [
+      1089,
+      0,
+      1230,
+      432
+    ]
+  },
+  "odin_armor": {
+    "file": "odin-armor-v2.png",
+    "transparent": true,
+    "box": [
+      1089,
+      432,
+      1230,
+      773
+    ]
+  },
+  "odin_charm": {
+    "file": "odin-charm-v2.png",
+    "transparent": true,
+    "box": [
+      1089,
+      773,
+      1230,
+      1008
+    ]
+  },
+  "ra_weapon": {
+    "file": "ra-weapon-v2.png",
+    "transparent": true,
+    "box": [
+      1233,
+      0,
+      1384,
+      432
+    ]
+  },
+  "ra_armor": {
+    "file": "ra-armor-v2.png",
+    "transparent": true,
+    "box": [
+      1233,
+      432,
+      1384,
+      773
+    ]
+  },
+  "ra_charm": {
+    "file": "ra-charm-v2.png",
+    "transparent": true,
+    "box": [
+      1233,
+      773,
+      1384,
+      1008
+    ]
+  },
+  "zeus_weapon": {
+    "file": "zeus-weapon-v2.png",
+    "transparent": true,
+    "box": [
+      1387,
+      0,
+      1536,
+      432
+    ]
+  },
+  "zeus_armor": {
+    "file": "zeus-armor-v2.png",
+    "transparent": true,
+    "box": [
+      1387,
+      432,
+      1536,
+      773
+    ]
+  },
+  "zeus_charm": {
+    "file": "zeus-charm-v2.png",
+    "transparent": true,
+    "box": [
+      1387,
+      773,
+      1536,
+      1008
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "checkedAtUTC": "2026-10-08T14:33:18.063954+00:00",
+  "project": "C:\\Users\\tlfka\\Documents\\Codex\\2026-10-01\\tofh\\outputs\\IdleSavior",
+  "beforeSnapshot": "C:\\Users\\tlfka\\Documents\\Codex\\2026-10-01\\tofh\\outputs\\phaser-integration-20261008-224901\\before-phaser.sqlite",
+  "databaseMode": "read-only original connections; consistent in-memory current snapshot",
+  "integrityCheck": [
+    "ok"
+  ],
+  "beforeIntegrityCheck": [
+    "ok"
+  ],
+  "items": {
+    "columnsBefore": [
+      "id",
+      "owner",
+      "definition",
+      "options",
+      "state",
+      "bound",
+      "created",
+      "locked",
+      "enhance",
+      "item_revision"
+    ],
+    "columnsAfter": [
+      "id",
+      "owner",
+      "definition",
+      "options",
+      "state",
+      "bound",
+      "created",
+      "locked",
+      "enhance",
+      "item_revision"
+    ],
+    "missingColumns": [],
+    "comparedFields": [
+      "id",
+      "owner",
+      "definition",
+      "options",
+      "state",
+      "bound",
+      "created",
+      "locked",
+      "enhance",
+      "item_revision"
+    ],
+    "beforeCount": 12083,
+    "afterCount": 12152,
+    "exactlyPreserved": 12083,
+    "newSinceBackup": 69,
+    "missing": [],
+    "changed": [],
+    "passed": true
+  },
+  "ledger": {
+    "columnsBefore": [
+      "id",
+      "owner",
+      "item",
+      "operation",
+      "type",
+      "payload",
+      "created"
+    ],
+    "columnsAfter": [
+      "id",
+      "owner",
+      "item",
+      "operation",
+      "type",
+      "payload",
+      "created"
+    ],
+    "missingColumns": [],
+    "comparedFields": [
+      "id",
+      "owner",
+      "item",
+      "operation",
+      "type",
+      "payload",
+      "created"
+    ],
+    "beforeCount": 20318,
+    "afterCount": 20387,
+    "exactlyPreserved": 20318,
+    "newSinceBackup": 69,
+    "missing": [],
+    "changed": [],
+    "passed": true
+  },
+  "accounts": [
+    {
+      "id": "local-player",
+      "issues": [],
+      "heroesBefore": 53,
+      "heroesAfter": 53,
+      "idsJobsAndGearPreserved": true,
+      "partyPreserved": true,
+      "progressBefore": {
+        "stage": 120,
+        "best": 119,
+        "kills": 26613,
+        "gold": 2949173,
+        "essence": 13279,
+        "progress": {
+          "recruits": 0,
+          "evolutions": 0,
+          "bosses": 11,
+          "fusions": 0,
+          "highestTier": 1
+        }
+      },
+      "progressAfter": {
+        "stage": 119,
+        "best": 119,
+        "kills": 26775,
+        "gold": 2981946,
+        "essence": 13333,
+        "progress": {
+          "recruits": 0,
+          "evolutions": 0,
+          "bosses": 11,
+          "fusions": 0,
+          "highestTier": 1
+        }
+      },
+      "passed": true
+    }
+  ],
+  "files": {
+    "oldFilesCheckedForExistence": 1625,
+    "oldFilesAbsentFromPatchCheckedForExistence": 1625,
+    "missingOldFiles": [],
+    "assetsAndIncomingHashed": 1234,
+    "assetMismatches": [],
+    "passed": true
+  },
+  "passed": true
+}

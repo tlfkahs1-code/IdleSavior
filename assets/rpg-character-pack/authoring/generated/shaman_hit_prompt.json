@@ -1,0 +1,5 @@
+{
+  "character": "shaman",
+  "id": "hit",
+  "prompt": "Produce a finished transparent sprite atlas for this exact original illustrated chibi RPG heroine. Retain exact face, same outfit ornamentation, equipment and proportions; camera is the original three-quarter game view, never change or mirror it. Full figure with every weapon tip, cape, hair, head ornament and limb safely inside equal square cells with broad margins. Same anatomy and scale in all cells. No text, cell numbers, lines, labels, ground shadows, scenery or separate skill effects. Actual articulated pose changes, not static image translations.\nEXACT6 frames,3columns x2rows. Silver-lavender haired purple-eyed shaman keeps branching antler crown, gold-indigo-white robe, original crescentblue orb staff on screen-left hand, smallblue spirit atscreen-right, facing RIGHT.1 neutral,2 impact torso rocks backwards LEFT eyes squeeze,3 strongest backward lean with knees flexed and stafffollowing hand,4 absorb recoil,5 recover balance,6 originalneutral openeyes. Feet planted, hair/robe followtorso with tiny delay; no torn gear or different staff."
+}

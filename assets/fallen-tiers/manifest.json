@@ -1,0 +1,632 @@
+{
+  "1": {
+    "poses": [
+      {
+        "file": "assets/fallen-tiers/tier-1-idle.png",
+        "width": 187,
+        "height": 144,
+        "anchor": [
+          90,
+          141
+        ],
+        "bodyHeight": 145,
+        "headHeight": 70
+      },
+      {
+        "file": "assets/fallen-tiers/tier-1-walk.png",
+        "width": 220,
+        "height": 136,
+        "anchor": [
+          88,
+          133
+        ],
+        "bodyHeight": 145,
+        "headHeight": 70
+      },
+      {
+        "file": "assets/fallen-tiers/tier-1-attack.png",
+        "width": 275,
+        "height": 127,
+        "anchor": [
+          122,
+          124
+        ],
+        "bodyHeight": 145,
+        "headHeight": 68.06
+      },
+      {
+        "file": "assets/fallen-tiers/tier-1-cast.png",
+        "width": 217,
+        "height": 130,
+        "anchor": [
+          102,
+          127
+        ],
+        "bodyHeight": 145,
+        "headHeight": 60.28
+      },
+      {
+        "file": "assets/fallen-tiers/tier-1-ultimate.png",
+        "width": 311,
+        "height": 145,
+        "anchor": [
+          148,
+          142
+        ],
+        "bodyHeight": 145,
+        "headHeight": 60.28
+      },
+      {
+        "file": "assets/fallen-tiers/tier-1-hurt.png",
+        "width": 213,
+        "height": 113,
+        "anchor": [
+          102,
+          110
+        ],
+        "bodyHeight": 110,
+        "headHeight": 66.11
+      }
+    ]
+  },
+  "2": {
+    "poses": [
+      {
+        "file": "assets/fallen-tiers/tier-2-idle.png",
+        "width": 214,
+        "height": 144,
+        "anchor": [
+          99,
+          141
+        ],
+        "bodyHeight": 145,
+        "headHeight": 68
+      },
+      {
+        "file": "assets/fallen-tiers/tier-2-walk.png",
+        "width": 232,
+        "height": 135,
+        "anchor": [
+          100,
+          132
+        ],
+        "bodyHeight": 145,
+        "headHeight": 68
+      },
+      {
+        "file": "assets/fallen-tiers/tier-2-attack.png",
+        "width": 307,
+        "height": 126,
+        "anchor": [
+          144,
+          123
+        ],
+        "bodyHeight": 145,
+        "headHeight": 66.11
+      },
+      {
+        "file": "assets/fallen-tiers/tier-2-cast.png",
+        "width": 277,
+        "height": 141,
+        "anchor": [
+          150,
+          138
+        ],
+        "bodyHeight": 145,
+        "headHeight": 58.56
+      },
+      {
+        "file": "assets/fallen-tiers/tier-2-ultimate.png",
+        "width": 395,
+        "height": 159,
+        "anchor": [
+          170,
+          156
+        ],
+        "bodyHeight": 145,
+        "headHeight": 58.56
+      },
+      {
+        "file": "assets/fallen-tiers/tier-2-hurt.png",
+        "width": 218,
+        "height": 120,
+        "anchor": [
+          100,
+          117
+        ],
+        "bodyHeight": 110,
+        "headHeight": 64.22
+      }
+    ]
+  },
+  "3": {
+    "poses": [
+      {
+        "file": "assets/fallen-tiers/tier-3-idle.png",
+        "width": 223,
+        "height": 144,
+        "anchor": [
+          114,
+          141
+        ],
+        "bodyHeight": 145,
+        "headHeight": 70
+      },
+      {
+        "file": "assets/fallen-tiers/tier-3-walk.png",
+        "width": 236,
+        "height": 138,
+        "anchor": [
+          116,
+          135
+        ],
+        "bodyHeight": 145,
+        "headHeight": 70
+      },
+      {
+        "file": "assets/fallen-tiers/tier-3-attack.png",
+        "width": 317,
+        "height": 138,
+        "anchor": [
+          154,
+          135
+        ],
+        "bodyHeight": 145,
+        "headHeight": 68.06
+      },
+      {
+        "file": "assets/fallen-tiers/tier-3-cast.png",
+        "width": 310,
+        "height": 149,
+        "anchor": [
+          165,
+          146
+        ],
+        "bodyHeight": 145,
+        "headHeight": 60.28
+      },
+      {
+        "file": "assets/fallen-tiers/tier-3-ultimate.png",
+        "width": 395,
+        "height": 156,
+        "anchor": [
+          185,
+          153
+        ],
+        "bodyHeight": 145,
+        "headHeight": 60.28
+      },
+      {
+        "file": "assets/fallen-tiers/tier-3-hurt.png",
+        "width": 234,
+        "height": 113,
+        "anchor": [
+          110,
+          110
+        ],
+        "bodyHeight": 110,
+        "headHeight": 66.11
+      }
+    ]
+  },
+  "4": {
+    "poses": [
+      {
+        "file": "assets/fallen-tiers/tier-4-idle.png",
+        "width": 247,
+        "height": 149,
+        "anchor": [
+          124,
+          146
+        ],
+        "bodyHeight": 145,
+        "headHeight": 72
+      },
+      {
+        "file": "assets/fallen-tiers/tier-4-walk.png",
+        "width": 263,
+        "height": 137,
+        "anchor": [
+          121,
+          134
+        ],
+        "bodyHeight": 145,
+        "headHeight": 72
+      },
+      {
+        "file": "assets/fallen-tiers/tier-4-attack.png",
+        "width": 350,
+        "height": 145,
+        "anchor": [
+          167,
+          142
+        ],
+        "bodyHeight": 145,
+        "headHeight": 70.0
+      },
+      {
+        "file": "assets/fallen-tiers/tier-4-cast.png",
+        "width": 334,
+        "height": 149,
+        "anchor": [
+          175,
+          146
+        ],
+        "bodyHeight": 145,
+        "headHeight": 62.0
+      },
+      {
+        "file": "assets/fallen-tiers/tier-4-ultimate.png",
+        "width": 374,
+        "height": 154,
+        "anchor": [
+          190,
+          151
+        ],
+        "bodyHeight": 145,
+        "headHeight": 62.0
+      },
+      {
+        "file": "assets/fallen-tiers/tier-4-hurt.png",
+        "width": 246,
+        "height": 115,
+        "anchor": [
+          123,
+          112
+        ],
+        "bodyHeight": 110,
+        "headHeight": 68.0
+      }
+    ]
+  },
+  "5": {
+    "poses": [
+      {
+        "file": "assets/fallen-tiers/tier-5-idle.png",
+        "width": 223,
+        "height": 162,
+        "anchor": [
+          108,
+          159
+        ],
+        "bodyHeight": 145,
+        "headHeight": 66
+      },
+      {
+        "file": "assets/fallen-tiers/tier-5-walk.png",
+        "width": 281,
+        "height": 160,
+        "anchor": [
+          117,
+          157
+        ],
+        "bodyHeight": 145,
+        "headHeight": 66
+      },
+      {
+        "file": "assets/fallen-tiers/tier-5-attack.png",
+        "width": 389,
+        "height": 151,
+        "anchor": [
+          185,
+          148
+        ],
+        "bodyHeight": 145,
+        "headHeight": 64.17
+      },
+      {
+        "file": "assets/fallen-tiers/tier-5-cast.png",
+        "width": 315,
+        "height": 156,
+        "anchor": [
+          162,
+          153
+        ],
+        "bodyHeight": 145,
+        "headHeight": 56.83
+      },
+      {
+        "file": "assets/fallen-tiers/tier-5-ultimate.png",
+        "width": 499,
+        "height": 166,
+        "anchor": [
+          219,
+          163
+        ],
+        "bodyHeight": 145,
+        "headHeight": 56.83
+      },
+      {
+        "file": "assets/fallen-tiers/tier-5-hurt.png",
+        "width": 303,
+        "height": 121,
+        "anchor": [
+          150,
+          118
+        ],
+        "bodyHeight": 110,
+        "headHeight": 62.33
+      }
+    ]
+  },
+  "6": {
+    "poses": [
+      {
+        "file": "assets/fallen-tiers/tier-6-idle.png",
+        "width": 260,
+        "height": 171,
+        "anchor": [
+          113,
+          168
+        ],
+        "bodyHeight": 145,
+        "headHeight": 66
+      },
+      {
+        "file": "assets/fallen-tiers/tier-6-walk.png",
+        "width": 309,
+        "height": 160,
+        "anchor": [
+          127,
+          157
+        ],
+        "bodyHeight": 145,
+        "headHeight": 66
+      },
+      {
+        "file": "assets/fallen-tiers/tier-6-attack.png",
+        "width": 415,
+        "height": 151,
+        "anchor": [
+          169,
+          148
+        ],
+        "bodyHeight": 145,
+        "headHeight": 64.17
+      },
+      {
+        "file": "assets/fallen-tiers/tier-6-cast.png",
+        "width": 379,
+        "height": 156,
+        "anchor": [
+          155,
+          153
+        ],
+        "bodyHeight": 145,
+        "headHeight": 56.83
+      },
+      {
+        "file": "assets/fallen-tiers/tier-6-ultimate.png",
+        "width": 440,
+        "height": 166,
+        "anchor": [
+          187,
+          163
+        ],
+        "bodyHeight": 145,
+        "headHeight": 56.83
+      },
+      {
+        "file": "assets/fallen-tiers/tier-6-hurt.png",
+        "width": 312,
+        "height": 122,
+        "anchor": [
+          125,
+          119
+        ],
+        "bodyHeight": 110,
+        "headHeight": 62.33
+      }
+    ]
+  },
+  "7": {
+    "poses": [
+      {
+        "file": "assets/fallen-tiers/tier-7-idle.png",
+        "width": 277,
+        "height": 172,
+        "anchor": [
+          142,
+          169
+        ],
+        "bodyHeight": 145,
+        "headHeight": 66
+      },
+      {
+        "file": "assets/fallen-tiers/tier-7-walk.png",
+        "width": 328,
+        "height": 160,
+        "anchor": [
+          134,
+          157
+        ],
+        "bodyHeight": 145,
+        "headHeight": 66
+      },
+      {
+        "file": "assets/fallen-tiers/tier-7-attack.png",
+        "width": 445,
+        "height": 151,
+        "anchor": [
+          180,
+          148
+        ],
+        "bodyHeight": 145,
+        "headHeight": 64.17
+      },
+      {
+        "file": "assets/fallen-tiers/tier-7-cast.png",
+        "width": 447,
+        "height": 156,
+        "anchor": [
+          185,
+          153
+        ],
+        "bodyHeight": 145,
+        "headHeight": 56.83
+      },
+      {
+        "file": "assets/fallen-tiers/tier-7-ultimate.png",
+        "width": 550,
+        "height": 166,
+        "anchor": [
+          250,
+          163
+        ],
+        "bodyHeight": 145,
+        "headHeight": 56.83
+      },
+      {
+        "file": "assets/fallen-tiers/tier-7-hurt.png",
+        "width": 308,
+        "height": 121,
+        "anchor": [
+          108,
+          118
+        ],
+        "bodyHeight": 110,
+        "headHeight": 62.33
+      }
+    ]
+  },
+  "8": {
+    "poses": [
+      {
+        "file": "assets/fallen-tiers/tier-8-idle.png",
+        "width": 269,
+        "height": 169,
+        "anchor": [
+          111,
+          166
+        ],
+        "bodyHeight": 145,
+        "headHeight": 68
+      },
+      {
+        "file": "assets/fallen-tiers/tier-8-walk.png",
+        "width": 366,
+        "height": 161,
+        "anchor": [
+          168,
+          158
+        ],
+        "bodyHeight": 145,
+        "headHeight": 68
+      },
+      {
+        "file": "assets/fallen-tiers/tier-8-attack.png",
+        "width": 522,
+        "height": 155,
+        "anchor": [
+          211,
+          152
+        ],
+        "bodyHeight": 145,
+        "headHeight": 66.11
+      },
+      {
+        "file": "assets/fallen-tiers/tier-8-cast.png",
+        "width": 472,
+        "height": 160,
+        "anchor": [
+          225,
+          157
+        ],
+        "bodyHeight": 145,
+        "headHeight": 58.56
+      },
+      {
+        "file": "assets/fallen-tiers/tier-8-ultimate.png",
+        "width": 679,
+        "height": 162,
+        "anchor": [
+          330,
+          159
+        ],
+        "bodyHeight": 145,
+        "headHeight": 58.56
+      },
+      {
+        "file": "assets/fallen-tiers/tier-8-hurt.png",
+        "width": 297,
+        "height": 110,
+        "anchor": [
+          131,
+          107
+        ],
+        "bodyHeight": 110,
+        "headHeight": 64.22
+      }
+    ]
+  },
+  "9": {
+    "poses": [
+      {
+        "file": "assets/fallen-tiers/tier-9-idle.png",
+        "width": 337,
+        "height": 182,
+        "anchor": [
+          155,
+          179
+        ],
+        "bodyHeight": 145,
+        "headHeight": 68
+      },
+      {
+        "file": "assets/fallen-tiers/tier-9-walk.png",
+        "width": 478,
+        "height": 164,
+        "anchor": [
+          244,
+          161
+        ],
+        "bodyHeight": 145,
+        "headHeight": 68
+      },
+      {
+        "file": "assets/fallen-tiers/tier-9-attack.png",
+        "width": 573,
+        "height": 155,
+        "anchor": [
+          242,
+          152
+        ],
+        "bodyHeight": 145,
+        "headHeight": 66.11
+      },
+      {
+        "file": "assets/fallen-tiers/tier-9-cast.png",
+        "width": 653,
+        "height": 160,
+        "anchor": [
+          296,
+          157
+        ],
+        "bodyHeight": 145,
+        "headHeight": 58.56
+      },
+      {
+        "file": "assets/fallen-tiers/tier-9-ultimate.png",
+        "width": 753,
+        "height": 162,
+        "anchor": [
+          338,
+          159
+        ],
+        "bodyHeight": 145,
+        "headHeight": 58.56
+      },
+      {
+        "file": "assets/fallen-tiers/tier-9-hurt.png",
+        "width": 376,
+        "height": 110,
+        "anchor": [
+          136,
+          107
+        ],
+        "bodyHeight": 110,
+        "headHeight": 64.22
+      }
+    ]
+  }
+}

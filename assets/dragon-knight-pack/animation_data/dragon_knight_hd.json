@@ -1,0 +1,1621 @@
+{
+  "schema_version": "1.0.0",
+  "character_id": "dragon_knight",
+  "display_name": "홍염의 용기사",
+  "facing": "right",
+  "frame_size": [
+    512,
+    512
+  ],
+  "anchor_px": [
+    256,
+    464
+  ],
+  "event_index_base": 0,
+  "frame_filename_index_base": 1,
+  "project_integration": "standalone_adapter_no_existing_project_source",
+  "animations": {
+    "idle": {
+      "name": "대기",
+      "frame_count": 4,
+      "columns": 2,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/idle.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/idle/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/idle/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/idle/03.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/idle/04.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        250,
+        250,
+        250,
+        250
+      ],
+      "loop": true,
+      "end_behavior": "loop",
+      "next_animation": "idle",
+      "events": [],
+      "effects": {},
+      "preview": "preview/gifs/idle.gif"
+    },
+    "walk": {
+      "name": "걷기",
+      "frame_count": 6,
+      "columns": 3,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/walk.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/walk/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/walk/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/walk/03.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/walk/04.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 4,
+          "file": "DragonKnight/hd/frames/walk/05.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 5,
+          "file": "DragonKnight/hd/frames/walk/06.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        125,
+        125,
+        125,
+        125,
+        125,
+        125
+      ],
+      "loop": true,
+      "end_behavior": "loop",
+      "next_animation": "idle",
+      "events": [],
+      "effects": {},
+      "locomotion": {
+        "cycle_ms": 750,
+        "stride_px": 180,
+        "nominal_speed_px_s": 240.0,
+        "calibration": "initial_profile_tune_to_project_world_scale"
+      },
+      "preview": "preview/gifs/walk.gif"
+    },
+    "run": {
+      "name": "달리기",
+      "frame_count": 6,
+      "columns": 3,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/run.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/run/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/run/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/run/03.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/run/04.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 4,
+          "file": "DragonKnight/hd/frames/run/05.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 5,
+          "file": "DragonKnight/hd/frames/run/06.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        80,
+        85,
+        85,
+        80,
+        85,
+        85
+      ],
+      "loop": true,
+      "end_behavior": "loop",
+      "next_animation": "idle",
+      "events": [],
+      "effects": {},
+      "locomotion": {
+        "cycle_ms": 500,
+        "stride_px": 288,
+        "nominal_speed_px_s": 576.0,
+        "calibration": "initial_profile_tune_to_project_world_scale"
+      },
+      "preview": "preview/gifs/run.gif"
+    },
+    "attack": {
+      "name": "일반 공격",
+      "frame_count": 6,
+      "columns": 3,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/attack.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/attack/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/attack/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/attack/03.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/attack/04.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 4,
+          "file": "DragonKnight/hd/frames/attack/05.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 5,
+          "file": "DragonKnight/hd/frames/attack/06.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        100,
+        90,
+        65,
+        110,
+        90,
+        115
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 2,
+          "type": "melee_impact",
+          "name": "attack_impact"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "DragonKnight/effects/attack/back_sheet.png",
+          "frames": [
+            "DragonKnight/effects/attack/back/01.png",
+            "DragonKnight/effects/attack/back/02.png",
+            "DragonKnight/effects/attack/back/03.png",
+            "DragonKnight/effects/attack/back/04.png",
+            "DragonKnight/effects/attack/back/05.png",
+            "DragonKnight/effects/attack/back/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "DragonKnight/effects/attack/front_sheet.png",
+          "frames": [
+            "DragonKnight/effects/attack/front/01.png",
+            "DragonKnight/effects/attack/front/02.png",
+            "DragonKnight/effects/attack/front/03.png",
+            "DragonKnight/effects/attack/front/04.png",
+            "DragonKnight/effects/attack/front/05.png",
+            "DragonKnight/effects/attack/front/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "preview": "preview/gifs/attack.gif"
+    },
+    "hit": {
+      "name": "피격",
+      "frame_count": 4,
+      "columns": 2,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/hit.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/hit/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/hit/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/hit/03.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/hit/04.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        70,
+        100,
+        85,
+        110
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [],
+      "effects": {},
+      "preview": "preview/gifs/hit.gif"
+    },
+    "death": {
+      "name": "사망",
+      "frame_count": 6,
+      "columns": 3,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/death.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/death/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/death/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/death/03.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/death/04.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 4,
+          "file": "DragonKnight/hd/frames/death/05.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 5,
+          "file": "DragonKnight/hd/frames/death/06.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        100,
+        130,
+        150,
+        150,
+        180,
+        300
+      ],
+      "loop": false,
+      "end_behavior": "hold",
+      "next_animation": null,
+      "events": [
+        {
+          "frame": 5,
+          "type": "state",
+          "name": "incapacitated"
+        }
+      ],
+      "effects": {},
+      "preview": "preview/gifs/death.gif"
+    },
+    "victory": {
+      "name": "승리",
+      "frame_count": 4,
+      "columns": 2,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/victory.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/victory/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/victory/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/victory/03.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/victory/04.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        130,
+        150,
+        180,
+        450
+      ],
+      "loop": false,
+      "end_behavior": "hold",
+      "next_animation": null,
+      "events": [],
+      "effects": {},
+      "preview": "preview/gifs/victory.gif"
+    },
+    "dragon_lance_combo": {
+      "name": "용창 연격",
+      "frame_count": 6,
+      "columns": 3,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/dragon_lance_combo.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/skills/dragon_lance_combo/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/skills/dragon_lance_combo/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/skills/dragon_lance_combo/03.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/skills/dragon_lance_combo/04.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 4,
+          "file": "DragonKnight/hd/frames/skills/dragon_lance_combo/05.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 5,
+          "file": "DragonKnight/hd/frames/skills/dragon_lance_combo/06.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        110,
+        65,
+        65,
+        130,
+        100,
+        130
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 1,
+          "type": "melee_impact",
+          "name": "combo_hit_1"
+        },
+        {
+          "frame": 2,
+          "type": "melee_impact",
+          "name": "combo_hit_2"
+        },
+        {
+          "frame": 3,
+          "type": "melee_impact",
+          "name": "combo_finisher"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "DragonKnight/effects/dragon_lance_combo/back_sheet.png",
+          "frames": [
+            "DragonKnight/effects/dragon_lance_combo/back/01.png",
+            "DragonKnight/effects/dragon_lance_combo/back/02.png",
+            "DragonKnight/effects/dragon_lance_combo/back/03.png",
+            "DragonKnight/effects/dragon_lance_combo/back/04.png",
+            "DragonKnight/effects/dragon_lance_combo/back/05.png",
+            "DragonKnight/effects/dragon_lance_combo/back/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "DragonKnight/effects/dragon_lance_combo/front_sheet.png",
+          "frames": [
+            "DragonKnight/effects/dragon_lance_combo/front/01.png",
+            "DragonKnight/effects/dragon_lance_combo/front/02.png",
+            "DragonKnight/effects/dragon_lance_combo/front/03.png",
+            "DragonKnight/effects/dragon_lance_combo/front/04.png",
+            "DragonKnight/effects/dragon_lance_combo/front/05.png",
+            "DragonKnight/effects/dragon_lance_combo/front/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "preview": "preview/gifs/dragon_lance_combo.gif"
+    },
+    "crimson_breath": {
+      "name": "홍염의 숨결",
+      "frame_count": 6,
+      "columns": 3,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/crimson_breath.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/skills/crimson_breath/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/skills/crimson_breath/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/skills/crimson_breath/03.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/skills/crimson_breath/04.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 4,
+          "file": "DragonKnight/hd/frames/skills/crimson_breath/05.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 5,
+          "file": "DragonKnight/hd/frames/skills/crimson_breath/06.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        120,
+        160,
+        90,
+        180,
+        130,
+        130
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 2,
+          "type": "breath_start",
+          "name": "breath_start"
+        },
+        {
+          "frame": 4,
+          "type": "breath_stop",
+          "name": "breath_stop"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "DragonKnight/effects/crimson_breath/back_sheet.png",
+          "frames": [
+            "DragonKnight/effects/crimson_breath/back/01.png",
+            "DragonKnight/effects/crimson_breath/back/02.png",
+            "DragonKnight/effects/crimson_breath/back/03.png",
+            "DragonKnight/effects/crimson_breath/back/04.png",
+            "DragonKnight/effects/crimson_breath/back/05.png",
+            "DragonKnight/effects/crimson_breath/back/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "DragonKnight/effects/crimson_breath/front_sheet.png",
+          "frames": [
+            "DragonKnight/effects/crimson_breath/front/01.png",
+            "DragonKnight/effects/crimson_breath/front/02.png",
+            "DragonKnight/effects/crimson_breath/front/03.png",
+            "DragonKnight/effects/crimson_breath/front/04.png",
+            "DragonKnight/effects/crimson_breath/front/05.png",
+            "DragonKnight/effects/crimson_breath/front/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "preview": "preview/gifs/crimson_breath.gif"
+    },
+    "wyvern_charge": {
+      "name": "비룡 돌진",
+      "frame_count": 6,
+      "columns": 3,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/wyvern_charge.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/skills/wyvern_charge/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/skills/wyvern_charge/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/skills/wyvern_charge/03.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/skills/wyvern_charge/04.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 4,
+          "file": "DragonKnight/hd/frames/skills/wyvern_charge/05.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 5,
+          "file": "DragonKnight/hd/frames/skills/wyvern_charge/06.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        130,
+        100,
+        65,
+        100,
+        140,
+        150
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 2,
+          "type": "dash_start",
+          "name": "charge_start"
+        },
+        {
+          "frame": 3,
+          "type": "melee_impact",
+          "name": "charge_impact"
+        },
+        {
+          "frame": 4,
+          "type": "dash_stop",
+          "name": "charge_stop"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "DragonKnight/effects/wyvern_charge/back_sheet.png",
+          "frames": [
+            "DragonKnight/effects/wyvern_charge/back/01.png",
+            "DragonKnight/effects/wyvern_charge/back/02.png",
+            "DragonKnight/effects/wyvern_charge/back/03.png",
+            "DragonKnight/effects/wyvern_charge/back/04.png",
+            "DragonKnight/effects/wyvern_charge/back/05.png",
+            "DragonKnight/effects/wyvern_charge/back/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "DragonKnight/effects/wyvern_charge/front_sheet.png",
+          "frames": [
+            "DragonKnight/effects/wyvern_charge/front/01.png",
+            "DragonKnight/effects/wyvern_charge/front/02.png",
+            "DragonKnight/effects/wyvern_charge/front/03.png",
+            "DragonKnight/effects/wyvern_charge/front/04.png",
+            "DragonKnight/effects/wyvern_charge/front/05.png",
+            "DragonKnight/effects/wyvern_charge/front/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "root_motion_px": [
+        0,
+        0,
+        60,
+        88,
+        32,
+        0
+      ],
+      "preview": "preview/gifs/wyvern_charge.gif"
+    },
+    "life_dragon_vein": {
+      "name": "생명의 용맥",
+      "frame_count": 6,
+      "columns": 3,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/life_dragon_vein.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/skills/life_dragon_vein/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/skills/life_dragon_vein/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/skills/life_dragon_vein/03.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/skills/life_dragon_vein/04.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 4,
+          "file": "DragonKnight/hd/frames/skills/life_dragon_vein/05.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 5,
+          "file": "DragonKnight/hd/frames/skills/life_dragon_vein/06.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        140,
+        150,
+        170,
+        200,
+        150,
+        150
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 3,
+          "type": "heal",
+          "name": "healing_pulse"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "DragonKnight/effects/life_dragon_vein/back_sheet.png",
+          "frames": [
+            "DragonKnight/effects/life_dragon_vein/back/01.png",
+            "DragonKnight/effects/life_dragon_vein/back/02.png",
+            "DragonKnight/effects/life_dragon_vein/back/03.png",
+            "DragonKnight/effects/life_dragon_vein/back/04.png",
+            "DragonKnight/effects/life_dragon_vein/back/05.png",
+            "DragonKnight/effects/life_dragon_vein/back/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "DragonKnight/effects/life_dragon_vein/front_sheet.png",
+          "frames": [
+            "DragonKnight/effects/life_dragon_vein/front/01.png",
+            "DragonKnight/effects/life_dragon_vein/front/02.png",
+            "DragonKnight/effects/life_dragon_vein/front/03.png",
+            "DragonKnight/effects/life_dragon_vein/front/04.png",
+            "DragonKnight/effects/life_dragon_vein/front/05.png",
+            "DragonKnight/effects/life_dragon_vein/front/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "preview": "preview/gifs/life_dragon_vein.gif"
+    },
+    "dragon_scale_barrier": {
+      "name": "용린 결계",
+      "frame_count": 6,
+      "columns": 3,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/dragon_scale_barrier.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/skills/dragon_scale_barrier/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/skills/dragon_scale_barrier/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/skills/dragon_scale_barrier/03.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/skills/dragon_scale_barrier/04.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 4,
+          "file": "DragonKnight/hd/frames/skills/dragon_scale_barrier/05.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 5,
+          "file": "DragonKnight/hd/frames/skills/dragon_scale_barrier/06.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        120,
+        140,
+        180,
+        260,
+        150,
+        150
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 2,
+          "type": "barrier_start",
+          "name": "barrier_start"
+        },
+        {
+          "frame": 4,
+          "type": "barrier_visual_release",
+          "name": "barrier_visual_release"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "DragonKnight/effects/dragon_scale_barrier/back_sheet.png",
+          "frames": [
+            "DragonKnight/effects/dragon_scale_barrier/back/01.png",
+            "DragonKnight/effects/dragon_scale_barrier/back/02.png",
+            "DragonKnight/effects/dragon_scale_barrier/back/03.png",
+            "DragonKnight/effects/dragon_scale_barrier/back/04.png",
+            "DragonKnight/effects/dragon_scale_barrier/back/05.png",
+            "DragonKnight/effects/dragon_scale_barrier/back/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "DragonKnight/effects/dragon_scale_barrier/front_sheet.png",
+          "frames": [
+            "DragonKnight/effects/dragon_scale_barrier/front/01.png",
+            "DragonKnight/effects/dragon_scale_barrier/front/02.png",
+            "DragonKnight/effects/dragon_scale_barrier/front/03.png",
+            "DragonKnight/effects/dragon_scale_barrier/front/04.png",
+            "DragonKnight/effects/dragon_scale_barrier/front/05.png",
+            "DragonKnight/effects/dragon_scale_barrier/front/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "preview": "preview/gifs/dragon_scale_barrier.gif"
+    },
+    "heaven_dragon_judgment": {
+      "name": "천룡의 심판",
+      "frame_count": 6,
+      "columns": 3,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/heaven_dragon_judgment.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/skills/heaven_dragon_judgment/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/skills/heaven_dragon_judgment/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/skills/heaven_dragon_judgment/03.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/skills/heaven_dragon_judgment/04.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 4,
+          "file": "DragonKnight/hd/frames/skills/heaven_dragon_judgment/05.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 5,
+          "file": "DragonKnight/hd/frames/skills/heaven_dragon_judgment/06.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        120,
+        150,
+        180,
+        140,
+        130,
+        150
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 3,
+          "type": "magic_impact",
+          "name": "judgment_impact"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "DragonKnight/effects/heaven_dragon_judgment/back_sheet.png",
+          "frames": [
+            "DragonKnight/effects/heaven_dragon_judgment/back/01.png",
+            "DragonKnight/effects/heaven_dragon_judgment/back/02.png",
+            "DragonKnight/effects/heaven_dragon_judgment/back/03.png",
+            "DragonKnight/effects/heaven_dragon_judgment/back/04.png",
+            "DragonKnight/effects/heaven_dragon_judgment/back/05.png",
+            "DragonKnight/effects/heaven_dragon_judgment/back/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "DragonKnight/effects/heaven_dragon_judgment/front_sheet.png",
+          "frames": [
+            "DragonKnight/effects/heaven_dragon_judgment/front/01.png",
+            "DragonKnight/effects/heaven_dragon_judgment/front/02.png",
+            "DragonKnight/effects/heaven_dragon_judgment/front/03.png",
+            "DragonKnight/effects/heaven_dragon_judgment/front/04.png",
+            "DragonKnight/effects/heaven_dragon_judgment/front/05.png",
+            "DragonKnight/effects/heaven_dragon_judgment/front/06.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 3,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "preview": "preview/gifs/heaven_dragon_judgment.gif"
+    },
+    "crimson_celestial_slash": {
+      "name": "홍염천룡참",
+      "frame_count": 8,
+      "columns": 4,
+      "rows": 2,
+      "sheet": "DragonKnight/hd/spritesheets/crimson_celestial_slash.png",
+      "frames": [
+        {
+          "index": 0,
+          "file": "DragonKnight/hd/frames/skills/crimson_celestial_slash/01.png",
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 1,
+          "file": "DragonKnight/hd/frames/skills/crimson_celestial_slash/02.png",
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 2,
+          "file": "DragonKnight/hd/frames/skills/crimson_celestial_slash/03.png",
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 3,
+          "file": "DragonKnight/hd/frames/skills/crimson_celestial_slash/04.png",
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 4,
+          "file": "DragonKnight/hd/frames/skills/crimson_celestial_slash/05.png",
+          "rect": [
+            0,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 5,
+          "file": "DragonKnight/hd/frames/skills/crimson_celestial_slash/06.png",
+          "rect": [
+            512,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 6,
+          "file": "DragonKnight/hd/frames/skills/crimson_celestial_slash/07.png",
+          "rect": [
+            1024,
+            512,
+            512,
+            512
+          ]
+        },
+        {
+          "index": 7,
+          "file": "DragonKnight/hd/frames/skills/crimson_celestial_slash/08.png",
+          "rect": [
+            1536,
+            512,
+            512,
+            512
+          ]
+        }
+      ],
+      "durations_ms": [
+        130,
+        160,
+        140,
+        70,
+        160,
+        110,
+        120,
+        160
+      ],
+      "loop": false,
+      "end_behavior": "idle",
+      "next_animation": "idle",
+      "events": [
+        {
+          "frame": 4,
+          "type": "ultimate_impact",
+          "name": "ultimate_impact"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "DragonKnight/effects/crimson_celestial_slash/back_sheet.png",
+          "frames": [
+            "DragonKnight/effects/crimson_celestial_slash/back/01.png",
+            "DragonKnight/effects/crimson_celestial_slash/back/02.png",
+            "DragonKnight/effects/crimson_celestial_slash/back/03.png",
+            "DragonKnight/effects/crimson_celestial_slash/back/04.png",
+            "DragonKnight/effects/crimson_celestial_slash/back/05.png",
+            "DragonKnight/effects/crimson_celestial_slash/back/06.png",
+            "DragonKnight/effects/crimson_celestial_slash/back/07.png",
+            "DragonKnight/effects/crimson_celestial_slash/back/08.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "DragonKnight/effects/crimson_celestial_slash/front_sheet.png",
+          "frames": [
+            "DragonKnight/effects/crimson_celestial_slash/front/01.png",
+            "DragonKnight/effects/crimson_celestial_slash/front/02.png",
+            "DragonKnight/effects/crimson_celestial_slash/front/03.png",
+            "DragonKnight/effects/crimson_celestial_slash/front/04.png",
+            "DragonKnight/effects/crimson_celestial_slash/front/05.png",
+            "DragonKnight/effects/crimson_celestial_slash/front/06.png",
+            "DragonKnight/effects/crimson_celestial_slash/front/07.png",
+            "DragonKnight/effects/crimson_celestial_slash/front/08.png"
+          ],
+          "frame_size": [
+            256,
+            256
+          ],
+          "columns": 4,
+          "anchor_px": [
+            128,
+            232
+          ],
+          "scale": 2,
+          "synchronized_to": "character_frame",
+          "blend": "source-over"
+        }
+      },
+      "preview": "preview/gifs/crimson_celestial_slash.gif"
+    }
+  }
+}

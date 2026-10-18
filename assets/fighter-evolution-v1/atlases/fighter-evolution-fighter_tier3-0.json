@@ -1,0 +1,2797 @@
+{
+  "frames": {
+    "fighter_tier3/idle/01": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 126,
+        "h": 200
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 135,
+        "y": 161,
+        "w": 126,
+        "h": 200
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/victory/05": {
+      "frame": {
+        "x": 132,
+        "y": 2,
+        "w": 117,
+        "h": 200
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 131,
+        "y": 163,
+        "w": 117,
+        "h": 200
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_idle/05": {
+      "frame": {
+        "x": 253,
+        "y": 2,
+        "w": 128,
+        "h": 199
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 128,
+        "y": 166,
+        "w": 128,
+        "h": 199
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_idle/02": {
+      "frame": {
+        "x": 385,
+        "y": 2,
+        "w": 133,
+        "h": 198
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 139,
+        "y": 166,
+        "w": 133,
+        "h": 198
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/entry/04": {
+      "frame": {
+        "x": 522,
+        "y": 2,
+        "w": 129,
+        "h": 198
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 111,
+        "y": 164,
+        "w": 129,
+        "h": 198
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_idle/04": {
+      "frame": {
+        "x": 655,
+        "y": 2,
+        "w": 156,
+        "h": 197
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 130,
+        "y": 167,
+        "w": 156,
+        "h": 197
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/basic_attack/00": {
+      "frame": {
+        "x": 815,
+        "y": 2,
+        "w": 133,
+        "h": 197
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 130,
+        "y": 165,
+        "w": 133,
+        "h": 197
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_idle/00": {
+      "frame": {
+        "x": 952,
+        "y": 2,
+        "w": 130,
+        "h": 197
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 134,
+        "y": 167,
+        "w": 130,
+        "h": 197
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/walk/03": {
+      "frame": {
+        "x": 1086,
+        "y": 2,
+        "w": 133,
+        "h": 196
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 101,
+        "y": 167,
+        "w": 133,
+        "h": 196
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/walk/05": {
+      "frame": {
+        "x": 1223,
+        "y": 2,
+        "w": 133,
+        "h": 196
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 115,
+        "y": 166,
+        "w": 133,
+        "h": 196
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_idle/03": {
+      "frame": {
+        "x": 1360,
+        "y": 2,
+        "w": 132,
+        "h": 196
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 136,
+        "y": 166,
+        "w": 132,
+        "h": 196
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/victory/04": {
+      "frame": {
+        "x": 1496,
+        "y": 2,
+        "w": 111,
+        "h": 196
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 141,
+        "y": 166,
+        "w": 111,
+        "h": 196
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/victory/01": {
+      "frame": {
+        "x": 1611,
+        "y": 2,
+        "w": 105,
+        "h": 196
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 137,
+        "y": 166,
+        "w": 105,
+        "h": 196
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/walk/06": {
+      "frame": {
+        "x": 1720,
+        "y": 2,
+        "w": 142,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 115,
+        "y": 169,
+        "w": 142,
+        "h": 195
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/idle/05": {
+      "frame": {
+        "x": 1866,
+        "y": 2,
+        "w": 135,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 166,
+        "w": 135,
+        "h": 195
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/walk/07": {
+      "frame": {
+        "x": 2,
+        "y": 206,
+        "w": 134,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 109,
+        "y": 169,
+        "w": 134,
+        "h": 195
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/idle/04": {
+      "frame": {
+        "x": 140,
+        "y": 206,
+        "w": 130,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 135,
+        "y": 167,
+        "w": 130,
+        "h": 195
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/victory/03": {
+      "frame": {
+        "x": 274,
+        "y": 206,
+        "w": 111,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 105,
+        "y": 167,
+        "w": 111,
+        "h": 195
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/victory/02": {
+      "frame": {
+        "x": 389,
+        "y": 206,
+        "w": 102,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 123,
+        "y": 167,
+        "w": 102,
+        "h": 195
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/walk/01": {
+      "frame": {
+        "x": 495,
+        "y": 206,
+        "w": 135,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 114,
+        "y": 167,
+        "w": 135,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_skill/00": {
+      "frame": {
+        "x": 634,
+        "y": 206,
+        "w": 131,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 135,
+        "y": 168,
+        "w": 131,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/guard/00": {
+      "frame": {
+        "x": 769,
+        "y": 206,
+        "w": 130,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 127,
+        "y": 168,
+        "w": 130,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/idle/03": {
+      "frame": {
+        "x": 903,
+        "y": 206,
+        "w": 130,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 125,
+        "y": 168,
+        "w": 130,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/walk/00": {
+      "frame": {
+        "x": 1037,
+        "y": 206,
+        "w": 129,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 128,
+        "y": 167,
+        "w": 129,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/walk/04": {
+      "frame": {
+        "x": 1170,
+        "y": 206,
+        "w": 128,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 129,
+        "y": 168,
+        "w": 128,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/idle/00": {
+      "frame": {
+        "x": 1302,
+        "y": 206,
+        "w": 127,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 134,
+        "y": 168,
+        "w": 127,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/select/02": {
+      "frame": {
+        "x": 1433,
+        "y": 206,
+        "w": 126,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 145,
+        "y": 166,
+        "w": 126,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/debuff/06": {
+      "frame": {
+        "x": 1563,
+        "y": 206,
+        "w": 124,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 131,
+        "y": 167,
+        "w": 124,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/debuff/00": {
+      "frame": {
+        "x": 1691,
+        "y": 206,
+        "w": 122,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 136,
+        "y": 167,
+        "w": 122,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/victory/00": {
+      "frame": {
+        "x": 1817,
+        "y": 206,
+        "w": 118,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 138,
+        "y": 168,
+        "w": 118,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/entry/01": {
+      "frame": {
+        "x": 2,
+        "y": 405,
+        "w": 147,
+        "h": 193
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 86,
+        "y": 170,
+        "w": 147,
+        "h": 193
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/walk/02": {
+      "frame": {
+        "x": 153,
+        "y": 405,
+        "w": 139,
+        "h": 193
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 107,
+        "y": 167,
+        "w": 139,
+        "h": 193
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/select/00": {
+      "frame": {
+        "x": 296,
+        "y": 405,
+        "w": 137,
+        "h": 193
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 137,
+        "y": 168,
+        "w": 137,
+        "h": 193
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/entry/05": {
+      "frame": {
+        "x": 437,
+        "y": 405,
+        "w": 135,
+        "h": 193
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 98,
+        "y": 169,
+        "w": 135,
+        "h": 193
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/skill_cast/00": {
+      "frame": {
+        "x": 576,
+        "y": 405,
+        "w": 133,
+        "h": 193
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 133,
+        "y": 168,
+        "w": 133,
+        "h": 193
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/idle/02": {
+      "frame": {
+        "x": 713,
+        "y": 405,
+        "w": 130,
+        "h": 193
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 169,
+        "w": 130,
+        "h": 193
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_idle/01": {
+      "frame": {
+        "x": 847,
+        "y": 405,
+        "w": 127,
+        "h": 193
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 127,
+        "y": 168,
+        "w": 127,
+        "h": 193
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/debuff/01": {
+      "frame": {
+        "x": 978,
+        "y": 405,
+        "w": 125,
+        "h": 193
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 135,
+        "y": 169,
+        "w": 125,
+        "h": 193
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/skill_cast/03": {
+      "frame": {
+        "x": 1107,
+        "y": 405,
+        "w": 146,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 118,
+        "y": 169,
+        "w": 146,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/skill_cast/02": {
+      "frame": {
+        "x": 1257,
+        "y": 405,
+        "w": 139,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 118,
+        "y": 169,
+        "w": 139,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/select/03": {
+      "frame": {
+        "x": 1400,
+        "y": 405,
+        "w": 132,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 87,
+        "y": 168,
+        "w": 132,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/entry/03": {
+      "frame": {
+        "x": 1536,
+        "y": 405,
+        "w": 131,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 127,
+        "y": 170,
+        "w": 131,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/select/01": {
+      "frame": {
+        "x": 1671,
+        "y": 405,
+        "w": 129,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 86,
+        "y": 169,
+        "w": 129,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/debuff/02": {
+      "frame": {
+        "x": 1804,
+        "y": 405,
+        "w": 124,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 169,
+        "w": 124,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/guard/01": {
+      "frame": {
+        "x": 2,
+        "y": 602,
+        "w": 131,
+        "h": 191
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 135,
+        "y": 171,
+        "w": 131,
+        "h": 191
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/debuff/07": {
+      "frame": {
+        "x": 1932,
+        "y": 405,
+        "w": 114,
+        "h": 191
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 122,
+        "y": 171,
+        "w": 114,
+        "h": 191
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/entry/02": {
+      "frame": {
+        "x": 1939,
+        "y": 206,
+        "w": 107,
+        "h": 191
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 147,
+        "y": 171,
+        "w": 107,
+        "h": 191
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/hit/00": {
+      "frame": {
+        "x": 137,
+        "y": 602,
+        "w": 165,
+        "h": 189
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 117,
+        "y": 173,
+        "w": 165,
+        "h": 189
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/run/05": {
+      "frame": {
+        "x": 306,
+        "y": 602,
+        "w": 149,
+        "h": 189
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 109,
+        "y": 173,
+        "w": 149,
+        "h": 189
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/entry/00": {
+      "frame": {
+        "x": 459,
+        "y": 602,
+        "w": 127,
+        "h": 189
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 106,
+        "y": 175,
+        "w": 127,
+        "h": 189
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/hit/03": {
+      "frame": {
+        "x": 590,
+        "y": 602,
+        "w": 121,
+        "h": 189
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 119,
+        "y": 173,
+        "w": 121,
+        "h": 189
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/basic_attack/01": {
+      "frame": {
+        "x": 715,
+        "y": 602,
+        "w": 151,
+        "h": 188
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 123,
+        "y": 174,
+        "w": 151,
+        "h": 188
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_skill/10": {
+      "frame": {
+        "x": 870,
+        "y": 602,
+        "w": 131,
+        "h": 188
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 139,
+        "y": 174,
+        "w": 131,
+        "h": 188
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_skill/11": {
+      "frame": {
+        "x": 1005,
+        "y": 602,
+        "w": 128,
+        "h": 188
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 137,
+        "y": 174,
+        "w": 128,
+        "h": 188
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/run/03": {
+      "frame": {
+        "x": 1137,
+        "y": 602,
+        "w": 173,
+        "h": 187
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 88,
+        "y": 179,
+        "w": 173,
+        "h": 187
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/run/07": {
+      "frame": {
+        "x": 1314,
+        "y": 602,
+        "w": 145,
+        "h": 187
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 107,
+        "y": 175,
+        "w": 145,
+        "h": 187
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_skill/03": {
+      "frame": {
+        "x": 1463,
+        "y": 602,
+        "w": 142,
+        "h": 187
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 137,
+        "y": 174,
+        "w": 142,
+        "h": 187
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/run/04": {
+      "frame": {
+        "x": 1609,
+        "y": 602,
+        "w": 155,
+        "h": 186
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 113,
+        "y": 176,
+        "w": 155,
+        "h": 186
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/buff/00": {
+      "frame": {
+        "x": 1768,
+        "y": 602,
+        "w": 138,
+        "h": 186
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 135,
+        "y": 176,
+        "w": 138,
+        "h": 186
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/skill_cast/04": {
+      "frame": {
+        "x": 2,
+        "y": 797,
+        "w": 173,
+        "h": 185
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 126,
+        "y": 177,
+        "w": 173,
+        "h": 185
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/attack_variant/05": {
+      "frame": {
+        "x": 179,
+        "y": 797,
+        "w": 141,
+        "h": 185
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 129,
+        "y": 176,
+        "w": 141,
+        "h": 185
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/guard/03": {
+      "frame": {
+        "x": 1910,
+        "y": 602,
+        "w": 133,
+        "h": 185
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 118,
+        "y": 177,
+        "w": 133,
+        "h": 185
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/skill_cast/06": {
+      "frame": {
+        "x": 324,
+        "y": 797,
+        "w": 128,
+        "h": 185
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 177,
+        "w": 128,
+        "h": 185
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/run/01": {
+      "frame": {
+        "x": 456,
+        "y": 797,
+        "w": 169,
+        "h": 184
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 98,
+        "y": 180,
+        "w": 169,
+        "h": 184
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/buff/04": {
+      "frame": {
+        "x": 629,
+        "y": 797,
+        "w": 148,
+        "h": 184
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 134,
+        "y": 177,
+        "w": 148,
+        "h": 184
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/run/06": {
+      "frame": {
+        "x": 781,
+        "y": 797,
+        "w": 145,
+        "h": 184
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 110,
+        "y": 178,
+        "w": 145,
+        "h": 184
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/skill_cast/05": {
+      "frame": {
+        "x": 930,
+        "y": 797,
+        "w": 140,
+        "h": 184
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 138,
+        "y": 177,
+        "w": 140,
+        "h": 184
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/attack_variant/00": {
+      "frame": {
+        "x": 1074,
+        "y": 797,
+        "w": 133,
+        "h": 184
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 178,
+        "w": 133,
+        "h": 184
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/skill_cast/07": {
+      "frame": {
+        "x": 1211,
+        "y": 797,
+        "w": 133,
+        "h": 184
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 127,
+        "y": 178,
+        "w": 133,
+        "h": 184
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/basic_attack/03": {
+      "frame": {
+        "x": 1348,
+        "y": 797,
+        "w": 168,
+        "h": 181
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 120,
+        "y": 181,
+        "w": 168,
+        "h": 181
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/guard/02": {
+      "frame": {
+        "x": 1520,
+        "y": 797,
+        "w": 141,
+        "h": 181
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 116,
+        "y": 181,
+        "w": 141,
+        "h": 181
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/attack_variant/04": {
+      "frame": {
+        "x": 1665,
+        "y": 797,
+        "w": 139,
+        "h": 181
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 145,
+        "y": 180,
+        "w": 139,
+        "h": 181
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/basic_attack/05": {
+      "frame": {
+        "x": 1808,
+        "y": 797,
+        "w": 137,
+        "h": 181
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 179,
+        "w": 137,
+        "h": 181
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/buff/05": {
+      "frame": {
+        "x": 2,
+        "y": 986,
+        "w": 155,
+        "h": 180
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 130,
+        "y": 182,
+        "w": 155,
+        "h": 180
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/basic_attack/04": {
+      "frame": {
+        "x": 161,
+        "y": 986,
+        "w": 152,
+        "h": 180
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 182,
+        "w": 152,
+        "h": 180
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/attack_variant/03": {
+      "frame": {
+        "x": 317,
+        "y": 986,
+        "w": 145,
+        "h": 180
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 142,
+        "y": 181,
+        "w": 145,
+        "h": 180
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_skill/09": {
+      "frame": {
+        "x": 466,
+        "y": 986,
+        "w": 154,
+        "h": 179
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 127,
+        "y": 182,
+        "w": 154,
+        "h": 179
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_skill/05": {
+      "frame": {
+        "x": 624,
+        "y": 986,
+        "w": 167,
+        "h": 178
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 128,
+        "y": 184,
+        "w": 167,
+        "h": 178
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/debuff/04": {
+      "frame": {
+        "x": 795,
+        "y": 986,
+        "w": 145,
+        "h": 178
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 119,
+        "y": 184,
+        "w": 145,
+        "h": 178
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/run/00": {
+      "frame": {
+        "x": 944,
+        "y": 986,
+        "w": 173,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 102,
+        "y": 185,
+        "w": 173,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/debuff/03": {
+      "frame": {
+        "x": 1121,
+        "y": 986,
+        "w": 172,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 96,
+        "y": 185,
+        "w": 172,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_skill/02": {
+      "frame": {
+        "x": 1297,
+        "y": 986,
+        "w": 151,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 131,
+        "y": 184,
+        "w": 151,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/heavy_hit/03": {
+      "frame": {
+        "x": 1452,
+        "y": 986,
+        "w": 137,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 115,
+        "y": 185,
+        "w": 137,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/hit/02": {
+      "frame": {
+        "x": 1593,
+        "y": 986,
+        "w": 130,
+        "h": 177
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 129,
+        "y": 186,
+        "w": 130,
+        "h": 177
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_skill/06": {
+      "frame": {
+        "x": 1727,
+        "y": 986,
+        "w": 171,
+        "h": 176
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 120,
+        "y": 186,
+        "w": 171,
+        "h": 176
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/heavy_hit/00": {
+      "frame": {
+        "x": 2,
+        "y": 1170,
+        "w": 193,
+        "h": 175
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 187,
+        "w": 193,
+        "h": 175
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/buff/06": {
+      "frame": {
+        "x": 1902,
+        "y": 986,
+        "w": 131,
+        "h": 175
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 131,
+        "y": 187,
+        "w": 131,
+        "h": 175
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/buff/07": {
+      "frame": {
+        "x": 199,
+        "y": 1170,
+        "w": 124,
+        "h": 175
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 133,
+        "y": 187,
+        "w": 124,
+        "h": 175
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_skill/07": {
+      "frame": {
+        "x": 327,
+        "y": 1170,
+        "w": 188,
+        "h": 173
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 105,
+        "y": 188,
+        "w": 188,
+        "h": 173
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/buff/01": {
+      "frame": {
+        "x": 519,
+        "y": 1170,
+        "w": 142,
+        "h": 173
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 130,
+        "y": 188,
+        "w": 142,
+        "h": 173
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/hit/01": {
+      "frame": {
+        "x": 665,
+        "y": 1170,
+        "w": 135,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 132,
+        "y": 189,
+        "w": 135,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/skill_cast/01": {
+      "frame": {
+        "x": 804,
+        "y": 1170,
+        "w": 131,
+        "h": 172
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 130,
+        "y": 190,
+        "w": 131,
+        "h": 172
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_skill/08": {
+      "frame": {
+        "x": 939,
+        "y": 1170,
+        "w": 201,
+        "h": 170
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 112,
+        "y": 192,
+        "w": 201,
+        "h": 170
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/down/00": {
+      "frame": {
+        "x": 1144,
+        "y": 1170,
+        "w": 159,
+        "h": 170
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 113,
+        "y": 193,
+        "w": 159,
+        "h": 170
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_skill/01": {
+      "frame": {
+        "x": 1307,
+        "y": 1170,
+        "w": 139,
+        "h": 170
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 131,
+        "y": 192,
+        "w": 139,
+        "h": 170
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/buff/02": {
+      "frame": {
+        "x": 1450,
+        "y": 1170,
+        "w": 136,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 128,
+        "y": 192,
+        "w": 136,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/buff/03": {
+      "frame": {
+        "x": 1590,
+        "y": 1170,
+        "w": 127,
+        "h": 167
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 130,
+        "y": 195,
+        "w": 127,
+        "h": 167
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/attack_variant/01": {
+      "frame": {
+        "x": 1721,
+        "y": 1170,
+        "w": 161,
+        "h": 166
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 114,
+        "y": 195,
+        "w": 161,
+        "h": 166
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/attack_variant/02": {
+      "frame": {
+        "x": 1886,
+        "y": 1170,
+        "w": 148,
+        "h": 166
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 135,
+        "y": 196,
+        "w": 148,
+        "h": 166
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/debuff/05": {
+      "frame": {
+        "x": 2,
+        "y": 1349,
+        "w": 156,
+        "h": 165
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 109,
+        "y": 197,
+        "w": 156,
+        "h": 165
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/down/01": {
+      "frame": {
+        "x": 162,
+        "y": 1349,
+        "w": 154,
+        "h": 165
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 113,
+        "y": 197,
+        "w": 154,
+        "h": 165
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/basic_attack/02": {
+      "frame": {
+        "x": 320,
+        "y": 1349,
+        "w": 154,
+        "h": 163
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 117,
+        "y": 200,
+        "w": 154,
+        "h": 163
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/special_skill/04": {
+      "frame": {
+        "x": 478,
+        "y": 1349,
+        "w": 154,
+        "h": 159
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 123,
+        "y": 202,
+        "w": 154,
+        "h": 159
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/run/02": {
+      "frame": {
+        "x": 636,
+        "y": 1349,
+        "w": 177,
+        "h": 157
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 93,
+        "y": 210,
+        "w": 177,
+        "h": 157
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/heavy_hit/01": {
+      "frame": {
+        "x": 817,
+        "y": 1349,
+        "w": 133,
+        "h": 155
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 131,
+        "y": 207,
+        "w": 133,
+        "h": 155
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/down/02": {
+      "frame": {
+        "x": 954,
+        "y": 1349,
+        "w": 156,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 108,
+        "y": 211,
+        "w": 156,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/down/05": {
+      "frame": {
+        "x": 1114,
+        "y": 1349,
+        "w": 139,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 122,
+        "y": 213,
+        "w": 139,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/heavy_hit/02": {
+      "frame": {
+        "x": 1257,
+        "y": 1349,
+        "w": 135,
+        "h": 149
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 120,
+        "y": 213,
+        "w": 135,
+        "h": 149
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/death/00": {
+      "frame": {
+        "x": 1396,
+        "y": 1349,
+        "w": 170,
+        "h": 140
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 107,
+        "y": 220,
+        "w": 170,
+        "h": 140
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/down/03": {
+      "frame": {
+        "x": 1570,
+        "y": 1349,
+        "w": 163,
+        "h": 137
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 105,
+        "y": 225,
+        "w": 163,
+        "h": 137
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/down/04": {
+      "frame": {
+        "x": 1737,
+        "y": 1349,
+        "w": 180,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 98,
+        "y": 232,
+        "w": 180,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/death/01": {
+      "frame": {
+        "x": 2,
+        "y": 1518,
+        "w": 189,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 97,
+        "y": 239,
+        "w": 189,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/death/02": {
+      "frame": {
+        "x": 195,
+        "y": 1518,
+        "w": 165,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 109,
+        "y": 239,
+        "w": 165,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/death/03": {
+      "frame": {
+        "x": 364,
+        "y": 1518,
+        "w": 200,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 88,
+        "y": 272,
+        "w": 200,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/death/04": {
+      "frame": {
+        "x": 568,
+        "y": 1518,
+        "w": 205,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 89,
+        "y": 281,
+        "w": 205,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "fighter_tier3/death/05": {
+      "frame": {
+        "x": 777,
+        "y": 1518,
+        "w": 212,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 85,
+        "y": 287,
+        "w": 212,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    }
+  },
+  "meta": {
+    "app": "IdleSavior lossless alpha trim",
+    "image": "fighter-evolution-fighter_tier3-0.png",
+    "size": {
+      "w": 2048,
+      "h": 2048
+    },
+    "scale": "1"
+  }
+}

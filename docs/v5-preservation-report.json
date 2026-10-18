@@ -1,0 +1,81 @@
+{
+  "checkedAtUTC": "2026-10-08T08:59:35.790557+00:00",
+  "project": "C:\\Users\\tlfka\\Documents\\Codex\\2026-10-01\\tofh\\outputs\\IdleSavior",
+  "databaseMode": "read-only live connection copied to a consistent in-memory snapshot",
+  "integrityCheck": [
+    "ok"
+  ],
+  "beforeCounts": {
+    "accounts": 1,
+    "items": 11634,
+    "ledger": 11786
+  },
+  "afterCounts": {
+    "accounts": 1,
+    "items": 11665,
+    "ledger": 11817
+  },
+  "items": {
+    "checked": 11634,
+    "exactlyPreserved": 11634,
+    "missing": [],
+    "changed": [],
+    "newSinceBackup": 31,
+    "comparedFields": [
+      "id",
+      "owner",
+      "definition",
+      "options",
+      "state",
+      "bound",
+      "created"
+    ]
+  },
+  "accounts": [
+    {
+      "id": "local-player",
+      "preserved": true,
+      "issues": [],
+      "heroesBefore": 53,
+      "heroesAfter": 53,
+      "idsJobsAndGearPreserved": true,
+      "partyPreserved": true,
+      "progressBefore": {
+        "stage": 60,
+        "best": 59,
+        "kills": 25463,
+        "gold": 2694468,
+        "essence": 12776,
+        "progress": {
+          "recruits": 0,
+          "evolutions": 0,
+          "bosses": 5,
+          "fusions": 0,
+          "highestTier": 1
+        }
+      },
+      "progressAfter": {
+        "stage": 69,
+        "best": 69,
+        "kills": 25542,
+        "gold": 2708690,
+        "essence": 12822,
+        "progress": {
+          "recruits": 0,
+          "evolutions": 0,
+          "bosses": 6,
+          "fusions": 0,
+          "highestTier": 1
+        }
+      }
+    }
+  ],
+  "files": {
+    "oldBackupFilesCheckedForExistence": 1457,
+    "oldFilesAbsentFromPatchCheckedForExistence": 1343,
+    "missingOldFiles": [],
+    "assetsAndIncomingHashed": 1234,
+    "assetMismatches": []
+  },
+  "passed": true
+}

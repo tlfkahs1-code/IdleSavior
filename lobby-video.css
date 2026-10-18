@@ -1,0 +1,26 @@
+.game-window.illustration-shell > .lobby-video-layer {
+ position:absolute; inset:0; z-index:0; pointer-events:none;
+ overflow:hidden; border-radius:inherit; display:none;
+}
+.game-window.illustration-shell[data-screen=lobby]::before {
+ z-index:0;
+ background-image:url('assets/lobby/media-v2/poster_1280.webp');
+}
+.game-window.illustration-shell[data-screen=lobby]::after { z-index:1; }
+.game-window.illustration-shell[data-screen=lobby] #game-content { position:relative; z-index:2; }
+.game-window.illustration-shell[data-screen=lobby].lobby-video-ready > .lobby-video-layer { display:block; }
+/* Keep the still underneath the compositor's video surface. A decoded video
+   can temporarily have no painted frame even after play() resolves. */
+.lobby-video-layer > .lobby-video { position:absolute; max-width:none; object-fit:fill; }
+@media(prefers-reduced-motion:reduce) {
+ .game-window.illustration-shell[data-screen=lobby].lobby-video-ready > .lobby-video-layer { display:none; }
+ .game-window.illustration-shell[data-screen=lobby].lobby-video-ready::before { background-image:url('assets/lobby/media-v2/poster_1280.webp'); }
+}
+/* Keep Baek Harin's matching still under her video, including static fallback. */
+.game-window.illustration-shell[data-screen=lobby][data-lobby-theme="baek-harin-v1"]::before {
+ background-image:var(--lobby-art-image);
+ background-position:35% 44%;
+ background-size:cover;
+ background-repeat:no-repeat;
+}
+.game-window.illustration-shell[data-screen=lobby][data-lobby-media=static] > .lobby-video-layer { display:none!important; }

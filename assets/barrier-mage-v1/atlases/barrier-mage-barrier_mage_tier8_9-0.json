@@ -1,0 +1,1717 @@
+{
+  "frames": {
+    "barrier_mage_tier8_9/victory/01": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 217,
+        "h": 255
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 88,
+        "y": 111,
+        "w": 217,
+        "h": 255
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/victory/00": {
+      "frame": {
+        "x": 223,
+        "y": 2,
+        "w": 220,
+        "h": 254
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 79,
+        "y": 111,
+        "w": 220,
+        "h": 254
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/victory/05": {
+      "frame": {
+        "x": 447,
+        "y": 2,
+        "w": 218,
+        "h": 254
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 87,
+        "y": 107,
+        "w": 218,
+        "h": 254
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/entry/04": {
+      "frame": {
+        "x": 669,
+        "y": 2,
+        "w": 226,
+        "h": 253
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 79,
+        "y": 110,
+        "w": 226,
+        "h": 253
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/victory/02": {
+      "frame": {
+        "x": 899,
+        "y": 2,
+        "w": 205,
+        "h": 253
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 91,
+        "y": 111,
+        "w": 205,
+        "h": 253
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/debuff/04": {
+      "frame": {
+        "x": 1108,
+        "y": 2,
+        "w": 229,
+        "h": 251
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 112,
+        "w": 229,
+        "h": 251
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/victory/04": {
+      "frame": {
+        "x": 1341,
+        "y": 2,
+        "w": 229,
+        "h": 251
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 110,
+        "w": 229,
+        "h": 251
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/entry/02": {
+      "frame": {
+        "x": 1574,
+        "y": 2,
+        "w": 223,
+        "h": 251
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 83,
+        "y": 112,
+        "w": 223,
+        "h": 251
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/debuff/02": {
+      "frame": {
+        "x": 1801,
+        "y": 2,
+        "w": 218,
+        "h": 251
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64,
+        "y": 112,
+        "w": 218,
+        "h": 251
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/debuff/06": {
+      "frame": {
+        "x": 2,
+        "y": 261,
+        "w": 226,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 63,
+        "y": 114,
+        "w": 226,
+        "h": 250
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/hit/03": {
+      "frame": {
+        "x": 232,
+        "y": 261,
+        "w": 219,
+        "h": 249
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 115,
+        "w": 219,
+        "h": 249
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/debuff/00": {
+      "frame": {
+        "x": 455,
+        "y": 261,
+        "w": 206,
+        "h": 249
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 78,
+        "y": 114,
+        "w": 206,
+        "h": 249
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/debuff/01": {
+      "frame": {
+        "x": 665,
+        "y": 261,
+        "w": 215,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 70,
+        "y": 115,
+        "w": 215,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/entry/00": {
+      "frame": {
+        "x": 884,
+        "y": 261,
+        "w": 205,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81,
+        "y": 113,
+        "w": 205,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/special_skill/03": {
+      "frame": {
+        "x": 1093,
+        "y": 261,
+        "w": 242,
+        "h": 247
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64,
+        "y": 116,
+        "w": 242,
+        "h": 247
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/select/00": {
+      "frame": {
+        "x": 1339,
+        "y": 261,
+        "w": 230,
+        "h": 247
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 83,
+        "y": 116,
+        "w": 230,
+        "h": 247
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/select/01": {
+      "frame": {
+        "x": 1573,
+        "y": 261,
+        "w": 220,
+        "h": 247
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 84,
+        "y": 115,
+        "w": 220,
+        "h": 247
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/special_skill/00": {
+      "frame": {
+        "x": 1797,
+        "y": 261,
+        "w": 233,
+        "h": 246
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 73,
+        "y": 116,
+        "w": 233,
+        "h": 246
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/entry/03": {
+      "frame": {
+        "x": 2,
+        "y": 515,
+        "w": 223,
+        "h": 246
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 80,
+        "y": 117,
+        "w": 223,
+        "h": 246
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/select/03": {
+      "frame": {
+        "x": 229,
+        "y": 515,
+        "w": 217,
+        "h": 246
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 91,
+        "y": 121,
+        "w": 217,
+        "h": 246
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/guard/00": {
+      "frame": {
+        "x": 450,
+        "y": 515,
+        "w": 216,
+        "h": 246
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 77,
+        "y": 116,
+        "w": 216,
+        "h": 246
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/debuff/07": {
+      "frame": {
+        "x": 670,
+        "y": 515,
+        "w": 219,
+        "h": 245
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 117,
+        "w": 219,
+        "h": 245
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/skill_cast/00": {
+      "frame": {
+        "x": 893,
+        "y": 515,
+        "w": 212,
+        "h": 245
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 83,
+        "y": 117,
+        "w": 212,
+        "h": 245
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/skill_cast/03": {
+      "frame": {
+        "x": 1109,
+        "y": 515,
+        "w": 212,
+        "h": 245
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 117,
+        "w": 212,
+        "h": 245
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/entry/05": {
+      "frame": {
+        "x": 1325,
+        "y": 515,
+        "w": 225,
+        "h": 244
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 80,
+        "y": 119,
+        "w": 225,
+        "h": 244
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/hit/02": {
+      "frame": {
+        "x": 1554,
+        "y": 515,
+        "w": 225,
+        "h": 244
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 63,
+        "y": 119,
+        "w": 225,
+        "h": 244
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/select/02": {
+      "frame": {
+        "x": 1783,
+        "y": 515,
+        "w": 230,
+        "h": 243
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 83,
+        "y": 119,
+        "w": 230,
+        "h": 243
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/special_idle/00": {
+      "frame": {
+        "x": 2,
+        "y": 765,
+        "w": 221,
+        "h": 243
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 85,
+        "y": 120,
+        "w": 221,
+        "h": 243
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/special_idle/01": {
+      "frame": {
+        "x": 227,
+        "y": 765,
+        "w": 218,
+        "h": 243
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 77,
+        "y": 121,
+        "w": 218,
+        "h": 243
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/walk/01": {
+      "frame": {
+        "x": 449,
+        "y": 765,
+        "w": 211,
+        "h": 243
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64,
+        "y": 119,
+        "w": 211,
+        "h": 243
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/special_skill/06": {
+      "frame": {
+        "x": 664,
+        "y": 765,
+        "w": 257,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64,
+        "y": 120,
+        "w": 257,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/idle/05": {
+      "frame": {
+        "x": 925,
+        "y": 765,
+        "w": 245,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 69,
+        "y": 121,
+        "w": 245,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/idle/04": {
+      "frame": {
+        "x": 1174,
+        "y": 765,
+        "w": 229,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 74,
+        "y": 121,
+        "w": 229,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/basic_attack/02": {
+      "frame": {
+        "x": 1407,
+        "y": 765,
+        "w": 223,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 121,
+        "w": 223,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/guard/01": {
+      "frame": {
+        "x": 1634,
+        "y": 765,
+        "w": 204,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 86,
+        "y": 120,
+        "w": 204,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/walk/00": {
+      "frame": {
+        "x": 1842,
+        "y": 765,
+        "w": 204,
+        "h": 242
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 76,
+        "y": 122,
+        "w": 204,
+        "h": 242
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/special_idle/05": {
+      "frame": {
+        "x": 2,
+        "y": 1012,
+        "w": 239,
+        "h": 241
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 69,
+        "y": 121,
+        "w": 239,
+        "h": 241
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/entry/01": {
+      "frame": {
+        "x": 245,
+        "y": 1012,
+        "w": 232,
+        "h": 241
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 80,
+        "y": 121,
+        "w": 232,
+        "h": 241
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/special_idle/02": {
+      "frame": {
+        "x": 481,
+        "y": 1012,
+        "w": 230,
+        "h": 241
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71,
+        "y": 121,
+        "w": 230,
+        "h": 241
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/walk/04": {
+      "frame": {
+        "x": 715,
+        "y": 1012,
+        "w": 222,
+        "h": 241
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 120,
+        "w": 222,
+        "h": 241
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/buff/00": {
+      "frame": {
+        "x": 941,
+        "y": 1012,
+        "w": 207,
+        "h": 241
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 80,
+        "y": 122,
+        "w": 207,
+        "h": 241
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/special_idle/03": {
+      "frame": {
+        "x": 1152,
+        "y": 1012,
+        "w": 241,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 67,
+        "y": 123,
+        "w": 241,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/special_idle/04": {
+      "frame": {
+        "x": 1397,
+        "y": 1012,
+        "w": 238,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 63,
+        "y": 124,
+        "w": 238,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/hit/00": {
+      "frame": {
+        "x": 1639,
+        "y": 1012,
+        "w": 234,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 68,
+        "y": 126,
+        "w": 234,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/basic_attack/00": {
+      "frame": {
+        "x": 2,
+        "y": 1257,
+        "w": 222,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 75,
+        "y": 123,
+        "w": 222,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/walk/06": {
+      "frame": {
+        "x": 228,
+        "y": 1257,
+        "w": 209,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 59,
+        "y": 121,
+        "w": 209,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/walk/02": {
+      "frame": {
+        "x": 441,
+        "y": 1257,
+        "w": 207,
+        "h": 240
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 59,
+        "y": 123,
+        "w": 207,
+        "h": 240
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/special_skill/10": {
+      "frame": {
+        "x": 652,
+        "y": 1257,
+        "w": 240,
+        "h": 239
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64,
+        "y": 124,
+        "w": 240,
+        "h": 239
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/idle/00": {
+      "frame": {
+        "x": 896,
+        "y": 1257,
+        "w": 236,
+        "h": 239
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 67,
+        "y": 123,
+        "w": 236,
+        "h": 239
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/idle/01": {
+      "frame": {
+        "x": 1136,
+        "y": 1257,
+        "w": 235,
+        "h": 239
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71,
+        "y": 124,
+        "w": 235,
+        "h": 239
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/heavy_hit/00": {
+      "frame": {
+        "x": 1375,
+        "y": 1257,
+        "w": 233,
+        "h": 239
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71,
+        "y": 123,
+        "w": 233,
+        "h": 239
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/skill_cast/04": {
+      "frame": {
+        "x": 1612,
+        "y": 1257,
+        "w": 232,
+        "h": 239
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 81,
+        "y": 123,
+        "w": 232,
+        "h": 239
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/attack_variant/04": {
+      "frame": {
+        "x": 2,
+        "y": 1501,
+        "w": 230,
+        "h": 239
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 69,
+        "y": 124,
+        "w": 230,
+        "h": 239
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/buff/01": {
+      "frame": {
+        "x": 236,
+        "y": 1501,
+        "w": 199,
+        "h": 239
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 80,
+        "y": 124,
+        "w": 199,
+        "h": 239
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/idle/02": {
+      "frame": {
+        "x": 439,
+        "y": 1501,
+        "w": 238,
+        "h": 238
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 124,
+        "w": 238,
+        "h": 238
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/basic_attack/03": {
+      "frame": {
+        "x": 681,
+        "y": 1501,
+        "w": 235,
+        "h": 238
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 124,
+        "w": 235,
+        "h": 238
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/special_skill/09": {
+      "frame": {
+        "x": 920,
+        "y": 1501,
+        "w": 232,
+        "h": 238
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 77,
+        "y": 124,
+        "w": 232,
+        "h": 238
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/run/00": {
+      "frame": {
+        "x": 1156,
+        "y": 1501,
+        "w": 225,
+        "h": 238
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 70,
+        "y": 125,
+        "w": 225,
+        "h": 238
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/walk/05": {
+      "frame": {
+        "x": 1385,
+        "y": 1501,
+        "w": 225,
+        "h": 238
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 68,
+        "y": 124,
+        "w": 225,
+        "h": 238
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/idle/03": {
+      "frame": {
+        "x": 1614,
+        "y": 1501,
+        "w": 222,
+        "h": 238
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 74,
+        "y": 124,
+        "w": 222,
+        "h": 238
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/basic_attack/01": {
+      "frame": {
+        "x": 2,
+        "y": 1744,
+        "w": 221,
+        "h": 238
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 73,
+        "y": 124,
+        "w": 221,
+        "h": 238
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/walk/03": {
+      "frame": {
+        "x": 227,
+        "y": 1744,
+        "w": 216,
+        "h": 238
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 125,
+        "w": 216,
+        "h": 238
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/special_skill/11": {
+      "frame": {
+        "x": 447,
+        "y": 1744,
+        "w": 229,
+        "h": 237
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 126,
+        "w": 229,
+        "h": 237
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/attack_variant/03": {
+      "frame": {
+        "x": 680,
+        "y": 1744,
+        "w": 227,
+        "h": 237
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 75,
+        "y": 125,
+        "w": 227,
+        "h": 237
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/skill_cast/02": {
+      "frame": {
+        "x": 911,
+        "y": 1744,
+        "w": 209,
+        "h": 237
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 126,
+        "w": 209,
+        "h": 237
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/skill_cast/01": {
+      "frame": {
+        "x": 1848,
+        "y": 1257,
+        "w": 197,
+        "h": 237
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 82,
+        "y": 125,
+        "w": 197,
+        "h": 237
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/attack_variant/02": {
+      "frame": {
+        "x": 1124,
+        "y": 1744,
+        "w": 237,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 126,
+        "w": 237,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/attack_variant/05": {
+      "frame": {
+        "x": 1365,
+        "y": 1744,
+        "w": 230,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 64,
+        "y": 126,
+        "w": 230,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/run/03": {
+      "frame": {
+        "x": 1599,
+        "y": 1744,
+        "w": 224,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 128,
+        "w": 224,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/buff/05": {
+      "frame": {
+        "x": 1827,
+        "y": 1744,
+        "w": 219,
+        "h": 235
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 82,
+        "y": 127,
+        "w": 219,
+        "h": 235
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    },
+    "barrier_mage_tier8_9/guard/03": {
+      "frame": {
+        "x": 1840,
+        "y": 1501,
+        "w": 199,
+        "h": 235
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 89,
+        "y": 128,
+        "w": 199,
+        "h": 235
+      },
+      "sourceSize": {
+        "w": 384,
+        "h": 384
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9375
+      }
+    }
+  },
+  "meta": {
+    "app": "IdleSavior lossless alpha trim; source pivots retained",
+    "image": "barrier-mage-barrier_mage_tier8_9-0.png",
+    "size": {
+      "w": 2048,
+      "h": 2048
+    },
+    "scale": "1"
+  }
+}

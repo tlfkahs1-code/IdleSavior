@@ -1,0 +1,542 @@
+{
+  "ok": true,
+  "scope": "Actual animation-player.js, real decoded PNG sheets, Canvas renderer, 60 Hz stepping, separate FX composited.",
+  "excluded": [
+    "interactive browser playback",
+    "real game integration"
+  ],
+  "coverage": [
+    {
+      "id": "idle",
+      "expectedFrames": 8,
+      "renderedFrames": 8,
+      "ticks": 144
+    },
+    {
+      "id": "walk",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 144
+    },
+    {
+      "id": "run",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 114
+    },
+    {
+      "id": "attack",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 71
+    },
+    {
+      "id": "hit",
+      "expectedFrames": 6,
+      "renderedFrames": 6,
+      "ticks": 54
+    },
+    {
+      "id": "death",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 103
+    },
+    {
+      "id": "victory",
+      "expectedFrames": 8,
+      "renderedFrames": 8,
+      "ticks": 78
+    },
+    {
+      "id": "skill_holy_bolt",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 69
+    },
+    {
+      "id": "skill_radiant_judgment",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 71
+    },
+    {
+      "id": "skill_sanctuary",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 84
+    },
+    {
+      "id": "skill_grace_heal",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 84
+    },
+    {
+      "id": "ultimate_divine_dawn",
+      "expectedFrames": 16,
+      "renderedFrames": 16,
+      "ticks": 111
+    },
+    {
+      "id": "battle_idle",
+      "expectedFrames": 8,
+      "renderedFrames": 8,
+      "ticks": 144
+    },
+    {
+      "id": "back_walk",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 144
+    },
+    {
+      "id": "sprint",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 105
+    },
+    {
+      "id": "combo_attack",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 69
+    },
+    {
+      "id": "heavy_hit",
+      "expectedFrames": 6,
+      "renderedFrames": 6,
+      "ticks": 54
+    },
+    {
+      "id": "knockdown",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 103
+    },
+    {
+      "id": "victory_celebration",
+      "expectedFrames": 8,
+      "renderedFrames": 8,
+      "ticks": 78
+    },
+    {
+      "id": "skill_purifying_wave",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 65
+    },
+    {
+      "id": "skill_life_blessing",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 69
+    },
+    {
+      "id": "skill_oath_aegis",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 76
+    },
+    {
+      "id": "skill_resurrection_prayer",
+      "expectedFrames": 12,
+      "renderedFrames": 12,
+      "ticks": 84
+    },
+    {
+      "id": "ultimate_eternal_sanctuary",
+      "expectedFrames": 16,
+      "renderedFrames": 16,
+      "ticks": 99
+    }
+  ],
+  "events": [
+    {
+      "type": "animation-start",
+      "animationId": "idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "walk",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "walk",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "walk",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "run",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "run",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "run",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "attack",
+      "frame": 0
+    },
+    {
+      "type": "damage",
+      "animationId": "attack",
+      "frame": 6
+    },
+    {
+      "type": "hitstop",
+      "animationId": "attack",
+      "frame": 7
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "attack",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "hit",
+      "frame": 0
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "hit",
+      "frame": 5
+    },
+    {
+      "type": "animation-start",
+      "animationId": "death",
+      "frame": 0
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "death",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "victory",
+      "frame": 0
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "victory",
+      "frame": 7
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_holy_bolt",
+      "frame": 0
+    },
+    {
+      "type": "projectile",
+      "animationId": "skill_holy_bolt",
+      "frame": 6
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_holy_bolt",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_radiant_judgment",
+      "frame": 0
+    },
+    {
+      "type": "damage",
+      "animationId": "skill_radiant_judgment",
+      "frame": 7
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_radiant_judgment",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_sanctuary",
+      "frame": 0
+    },
+    {
+      "type": "shield",
+      "animationId": "skill_sanctuary",
+      "frame": 6
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_sanctuary",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_grace_heal",
+      "frame": 0
+    },
+    {
+      "type": "heal",
+      "animationId": "skill_grace_heal",
+      "frame": 6
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_grace_heal",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "ultimate_divine_dawn",
+      "frame": 0
+    },
+    {
+      "type": "charge",
+      "animationId": "ultimate_divine_dawn",
+      "frame": 7
+    },
+    {
+      "type": "heal",
+      "animationId": "ultimate_divine_dawn",
+      "frame": 10
+    },
+    {
+      "type": "damage",
+      "animationId": "ultimate_divine_dawn",
+      "frame": 11
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "ultimate_divine_dawn",
+      "frame": 15
+    },
+    {
+      "type": "animation-start",
+      "animationId": "battle_idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "battle_idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "battle_idle",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "back_walk",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "back_walk",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "back_walk",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "sprint",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "sprint",
+      "frame": 0
+    },
+    {
+      "type": "animation-loop",
+      "animationId": "sprint",
+      "frame": 0
+    },
+    {
+      "type": "animation-start",
+      "animationId": "combo_attack",
+      "frame": 0
+    },
+    {
+      "type": "damage",
+      "animationId": "combo_attack",
+      "frame": 4
+    },
+    {
+      "type": "damage",
+      "animationId": "combo_attack",
+      "frame": 8
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "combo_attack",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "heavy_hit",
+      "frame": 0
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "heavy_hit",
+      "frame": 5
+    },
+    {
+      "type": "animation-start",
+      "animationId": "knockdown",
+      "frame": 0
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "knockdown",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "victory_celebration",
+      "frame": 0
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "victory_celebration",
+      "frame": 7
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_purifying_wave",
+      "frame": 0
+    },
+    {
+      "type": "projectile",
+      "animationId": "skill_purifying_wave",
+      "frame": 7
+    },
+    {
+      "type": "buff",
+      "animationId": "skill_purifying_wave",
+      "frame": 7
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_purifying_wave",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_life_blessing",
+      "frame": 0
+    },
+    {
+      "type": "heal",
+      "animationId": "skill_life_blessing",
+      "frame": 6
+    },
+    {
+      "type": "buff",
+      "animationId": "skill_life_blessing",
+      "frame": 6
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_life_blessing",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_oath_aegis",
+      "frame": 0
+    },
+    {
+      "type": "shield",
+      "animationId": "skill_oath_aegis",
+      "frame": 6
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_oath_aegis",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "skill_resurrection_prayer",
+      "frame": 0
+    },
+    {
+      "type": "heal",
+      "animationId": "skill_resurrection_prayer",
+      "frame": 7
+    },
+    {
+      "type": "buff",
+      "animationId": "skill_resurrection_prayer",
+      "frame": 7
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "skill_resurrection_prayer",
+      "frame": 11
+    },
+    {
+      "type": "animation-start",
+      "animationId": "ultimate_eternal_sanctuary",
+      "frame": 0
+    },
+    {
+      "type": "charge",
+      "animationId": "ultimate_eternal_sanctuary",
+      "frame": 7
+    },
+    {
+      "type": "shield",
+      "animationId": "ultimate_eternal_sanctuary",
+      "frame": 9
+    },
+    {
+      "type": "heal",
+      "animationId": "ultimate_eternal_sanctuary",
+      "frame": 11
+    },
+    {
+      "type": "buff",
+      "animationId": "ultimate_eternal_sanctuary",
+      "frame": 13
+    },
+    {
+      "type": "animation-complete",
+      "animationId": "ultimate_eternal_sanctuary",
+      "frame": 15
+    }
+  ],
+  "video": "qa/runtime-playback.mp4"
+}

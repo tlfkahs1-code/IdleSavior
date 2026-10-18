@@ -1,0 +1,2163 @@
+{
+  "formatVersion": 1,
+  "characterId": "swordsaint",
+  "name": "월백의 검성 SD",
+  "direction": "right_three_quarter",
+  "frameSize": {
+    "width": 256,
+    "height": 256
+  },
+  "origin": {
+    "x": 110,
+    "y": 232
+  },
+  "frameIndexBase": 0,
+  "imageMethod": "articulated image_gen poses, deterministic slicing and VFX",
+  "animations": [
+    {
+      "id": "idle",
+      "name": "대기",
+      "group": "basic",
+      "frameCount": 8,
+      "fps": 8,
+      "durationsMs": [
+        125.0,
+        125.0,
+        125.0,
+        125.0,
+        125.0,
+        125.0,
+        125.0,
+        125.0
+      ],
+      "frames": [
+        "Character/frames/idle/001.png",
+        "Character/frames/idle/002.png",
+        "Character/frames/idle/003.png",
+        "Character/frames/idle/004.png",
+        "Character/frames/idle/005.png",
+        "Character/frames/idle/006.png",
+        "Character/frames/idle/007.png",
+        "Character/frames/idle/008.png"
+      ],
+      "sheet": "Character/spritesheets/idle.png",
+      "grid": {
+        "columns": 4,
+        "rows": 2
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": true,
+      "end": {
+        "type": "loop",
+        "next": null
+      },
+      "events": [],
+      "effects": {}
+    },
+    {
+      "id": "walk",
+      "name": "걷기",
+      "group": "basic",
+      "frameCount": 12,
+      "fps": 12,
+      "durationsMs": [
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333
+      ],
+      "frames": [
+        "Character/frames/walk/001.png",
+        "Character/frames/walk/002.png",
+        "Character/frames/walk/003.png",
+        "Character/frames/walk/004.png",
+        "Character/frames/walk/005.png",
+        "Character/frames/walk/006.png",
+        "Character/frames/walk/007.png",
+        "Character/frames/walk/008.png",
+        "Character/frames/walk/009.png",
+        "Character/frames/walk/010.png",
+        "Character/frames/walk/011.png",
+        "Character/frames/walk/012.png"
+      ],
+      "sheet": "Character/spritesheets/walk.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": true,
+      "end": {
+        "type": "loop",
+        "next": null
+      },
+      "events": [],
+      "effects": {},
+      "movement": {
+        "mode": "in_place",
+        "direction": 1,
+        "pixelsPerCycle": 46,
+        "suggestedSpeedPxPerSecond": 46.0,
+        "rootDeltaPerFrame": [
+          3.8333,
+          3.8333,
+          3.8333,
+          3.8333,
+          3.8333,
+          3.8333,
+          3.8333,
+          3.8333,
+          3.8333,
+          3.8333,
+          3.8333,
+          3.8333
+        ],
+        "footContactPhases": {
+          "near": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "far": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "calibration": "initial stride estimate; tune against the target game world scale"
+      }
+    },
+    {
+      "id": "run",
+      "name": "달리기",
+      "group": "basic",
+      "frameCount": 12,
+      "fps": 16,
+      "durationsMs": [
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5
+      ],
+      "frames": [
+        "Character/frames/run/001.png",
+        "Character/frames/run/002.png",
+        "Character/frames/run/003.png",
+        "Character/frames/run/004.png",
+        "Character/frames/run/005.png",
+        "Character/frames/run/006.png",
+        "Character/frames/run/007.png",
+        "Character/frames/run/008.png",
+        "Character/frames/run/009.png",
+        "Character/frames/run/010.png",
+        "Character/frames/run/011.png",
+        "Character/frames/run/012.png"
+      ],
+      "sheet": "Character/spritesheets/run.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": true,
+      "end": {
+        "type": "loop",
+        "next": null
+      },
+      "events": [],
+      "effects": {},
+      "movement": {
+        "mode": "in_place",
+        "direction": 1,
+        "pixelsPerCycle": 89,
+        "suggestedSpeedPxPerSecond": 118.667,
+        "rootDeltaPerFrame": [
+          7.4167,
+          7.4167,
+          7.4167,
+          7.4167,
+          7.4167,
+          7.4167,
+          7.4167,
+          7.4167,
+          7.4167,
+          7.4167,
+          7.4167,
+          7.4167
+        ],
+        "footContactPhases": {
+          "near": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "far": [
+            5,
+            6,
+            7
+          ],
+          "airborne": [
+            3,
+            4,
+            8,
+            9,
+            10
+          ]
+        },
+        "calibration": "initial stride estimate; tune against the target game world scale"
+      }
+    },
+    {
+      "id": "attack",
+      "name": "일반 공격",
+      "group": "basic",
+      "frameCount": 12,
+      "fps": 16,
+      "durationsMs": [
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        90,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5
+      ],
+      "frames": [
+        "Character/frames/attack/001.png",
+        "Character/frames/attack/002.png",
+        "Character/frames/attack/003.png",
+        "Character/frames/attack/004.png",
+        "Character/frames/attack/005.png",
+        "Character/frames/attack/006.png",
+        "Character/frames/attack/007.png",
+        "Character/frames/attack/008.png",
+        "Character/frames/attack/009.png",
+        "Character/frames/attack/010.png",
+        "Character/frames/attack/011.png",
+        "Character/frames/attack/012.png"
+      ],
+      "sheet": "Character/spritesheets/attack.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "idle"
+      },
+      "events": [
+        {
+          "frame": 6,
+          "type": "damage",
+          "name": "sword_impact"
+        },
+        {
+          "frame": 7,
+          "type": "hitstop",
+          "durationMs": 45
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Character/effects/attack/back_sheet.png",
+          "frames": [
+            "Character/effects/attack/back/001.png",
+            "Character/effects/attack/back/002.png",
+            "Character/effects/attack/back/003.png",
+            "Character/effects/attack/back/004.png",
+            "Character/effects/attack/back/005.png",
+            "Character/effects/attack/back/006.png",
+            "Character/effects/attack/back/007.png",
+            "Character/effects/attack/back/008.png",
+            "Character/effects/attack/back/009.png",
+            "Character/effects/attack/back/010.png",
+            "Character/effects/attack/back/011.png",
+            "Character/effects/attack/back/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Character/effects/attack/front_sheet.png",
+          "frames": [
+            "Character/effects/attack/front/001.png",
+            "Character/effects/attack/front/002.png",
+            "Character/effects/attack/front/003.png",
+            "Character/effects/attack/front/004.png",
+            "Character/effects/attack/front/005.png",
+            "Character/effects/attack/front/006.png",
+            "Character/effects/attack/front/007.png",
+            "Character/effects/attack/front/008.png",
+            "Character/effects/attack/front/009.png",
+            "Character/effects/attack/front/010.png",
+            "Character/effects/attack/front/011.png",
+            "Character/effects/attack/front/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        }
+      }
+    },
+    {
+      "id": "hit",
+      "name": "피격",
+      "group": "basic",
+      "frameCount": 6,
+      "fps": 12,
+      "durationsMs": [
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333
+      ],
+      "frames": [
+        "Character/frames/hit/001.png",
+        "Character/frames/hit/002.png",
+        "Character/frames/hit/003.png",
+        "Character/frames/hit/004.png",
+        "Character/frames/hit/005.png",
+        "Character/frames/hit/006.png"
+      ],
+      "sheet": "Character/spritesheets/hit.png",
+      "grid": {
+        "columns": 3,
+        "rows": 2
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "idle"
+      },
+      "events": [],
+      "effects": {}
+    },
+    {
+      "id": "death",
+      "name": "사망",
+      "group": "basic",
+      "frameCount": 12,
+      "fps": 10,
+      "durationsMs": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        200
+      ],
+      "frames": [
+        "Character/frames/death/001.png",
+        "Character/frames/death/002.png",
+        "Character/frames/death/003.png",
+        "Character/frames/death/004.png",
+        "Character/frames/death/005.png",
+        "Character/frames/death/006.png",
+        "Character/frames/death/007.png",
+        "Character/frames/death/008.png",
+        "Character/frames/death/009.png",
+        "Character/frames/death/010.png",
+        "Character/frames/death/011.png",
+        "Character/frames/death/012.png"
+      ],
+      "sheet": "Character/spritesheets/death.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "hold",
+        "next": null
+      },
+      "events": [],
+      "effects": {}
+    },
+    {
+      "id": "victory",
+      "name": "승리",
+      "group": "basic",
+      "frameCount": 8,
+      "fps": 10,
+      "durationsMs": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        200
+      ],
+      "frames": [
+        "Character/frames/victory/001.png",
+        "Character/frames/victory/002.png",
+        "Character/frames/victory/003.png",
+        "Character/frames/victory/004.png",
+        "Character/frames/victory/005.png",
+        "Character/frames/victory/006.png",
+        "Character/frames/victory/007.png",
+        "Character/frames/victory/008.png"
+      ],
+      "sheet": "Character/spritesheets/victory.png",
+      "grid": {
+        "columns": 4,
+        "rows": 2
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "hold",
+        "next": null
+      },
+      "events": [],
+      "effects": {}
+    },
+    {
+      "id": "skill_moon_cut",
+      "name": "월영참",
+      "group": "basic_skill",
+      "frameCount": 12,
+      "fps": 16,
+      "durationsMs": [
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        90,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5
+      ],
+      "frames": [
+        "Character/frames/skill_moon_cut/001.png",
+        "Character/frames/skill_moon_cut/002.png",
+        "Character/frames/skill_moon_cut/003.png",
+        "Character/frames/skill_moon_cut/004.png",
+        "Character/frames/skill_moon_cut/005.png",
+        "Character/frames/skill_moon_cut/006.png",
+        "Character/frames/skill_moon_cut/007.png",
+        "Character/frames/skill_moon_cut/008.png",
+        "Character/frames/skill_moon_cut/009.png",
+        "Character/frames/skill_moon_cut/010.png",
+        "Character/frames/skill_moon_cut/011.png",
+        "Character/frames/skill_moon_cut/012.png"
+      ],
+      "sheet": "Character/spritesheets/skill_moon_cut.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "idle"
+      },
+      "events": [
+        {
+          "type": "damage",
+          "frame": 6
+        },
+        {
+          "type": "projectile",
+          "frame": 6,
+          "speedPxPerSecond": 300
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Character/effects/skill_moon_cut/back_sheet.png",
+          "frames": [
+            "Character/effects/skill_moon_cut/back/001.png",
+            "Character/effects/skill_moon_cut/back/002.png",
+            "Character/effects/skill_moon_cut/back/003.png",
+            "Character/effects/skill_moon_cut/back/004.png",
+            "Character/effects/skill_moon_cut/back/005.png",
+            "Character/effects/skill_moon_cut/back/006.png",
+            "Character/effects/skill_moon_cut/back/007.png",
+            "Character/effects/skill_moon_cut/back/008.png",
+            "Character/effects/skill_moon_cut/back/009.png",
+            "Character/effects/skill_moon_cut/back/010.png",
+            "Character/effects/skill_moon_cut/back/011.png",
+            "Character/effects/skill_moon_cut/back/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Character/effects/skill_moon_cut/front_sheet.png",
+          "frames": [
+            "Character/effects/skill_moon_cut/front/001.png",
+            "Character/effects/skill_moon_cut/front/002.png",
+            "Character/effects/skill_moon_cut/front/003.png",
+            "Character/effects/skill_moon_cut/front/004.png",
+            "Character/effects/skill_moon_cut/front/005.png",
+            "Character/effects/skill_moon_cut/front/006.png",
+            "Character/effects/skill_moon_cut/front/007.png",
+            "Character/effects/skill_moon_cut/front/008.png",
+            "Character/effects/skill_moon_cut/front/009.png",
+            "Character/effects/skill_moon_cut/front/010.png",
+            "Character/effects/skill_moon_cut/front/011.png",
+            "Character/effects/skill_moon_cut/front/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        }
+      }
+    },
+    {
+      "id": "skill_flash_step",
+      "name": "섬광 돌파",
+      "group": "basic_skill",
+      "frameCount": 12,
+      "fps": 16,
+      "durationsMs": [
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        90,
+        62.5,
+        62.5,
+        62.5,
+        62.5
+      ],
+      "frames": [
+        "Character/frames/skill_flash_step/001.png",
+        "Character/frames/skill_flash_step/002.png",
+        "Character/frames/skill_flash_step/003.png",
+        "Character/frames/skill_flash_step/004.png",
+        "Character/frames/skill_flash_step/005.png",
+        "Character/frames/skill_flash_step/006.png",
+        "Character/frames/skill_flash_step/007.png",
+        "Character/frames/skill_flash_step/008.png",
+        "Character/frames/skill_flash_step/009.png",
+        "Character/frames/skill_flash_step/010.png",
+        "Character/frames/skill_flash_step/011.png",
+        "Character/frames/skill_flash_step/012.png"
+      ],
+      "sheet": "Character/spritesheets/skill_flash_step.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "idle"
+      },
+      "events": [
+        {
+          "type": "damage",
+          "frame": 7
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Character/effects/skill_flash_step/back_sheet.png",
+          "frames": [
+            "Character/effects/skill_flash_step/back/001.png",
+            "Character/effects/skill_flash_step/back/002.png",
+            "Character/effects/skill_flash_step/back/003.png",
+            "Character/effects/skill_flash_step/back/004.png",
+            "Character/effects/skill_flash_step/back/005.png",
+            "Character/effects/skill_flash_step/back/006.png",
+            "Character/effects/skill_flash_step/back/007.png",
+            "Character/effects/skill_flash_step/back/008.png",
+            "Character/effects/skill_flash_step/back/009.png",
+            "Character/effects/skill_flash_step/back/010.png",
+            "Character/effects/skill_flash_step/back/011.png",
+            "Character/effects/skill_flash_step/back/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Character/effects/skill_flash_step/front_sheet.png",
+          "frames": [
+            "Character/effects/skill_flash_step/front/001.png",
+            "Character/effects/skill_flash_step/front/002.png",
+            "Character/effects/skill_flash_step/front/003.png",
+            "Character/effects/skill_flash_step/front/004.png",
+            "Character/effects/skill_flash_step/front/005.png",
+            "Character/effects/skill_flash_step/front/006.png",
+            "Character/effects/skill_flash_step/front/007.png",
+            "Character/effects/skill_flash_step/front/008.png",
+            "Character/effects/skill_flash_step/front/009.png",
+            "Character/effects/skill_flash_step/front/010.png",
+            "Character/effects/skill_flash_step/front/011.png",
+            "Character/effects/skill_flash_step/front/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        }
+      }
+    },
+    {
+      "id": "skill_formless_guard",
+      "name": "무형의 수호",
+      "group": "basic_skill",
+      "frameCount": 12,
+      "fps": 12,
+      "durationsMs": [
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333
+      ],
+      "frames": [
+        "Character/frames/skill_formless_guard/001.png",
+        "Character/frames/skill_formless_guard/002.png",
+        "Character/frames/skill_formless_guard/003.png",
+        "Character/frames/skill_formless_guard/004.png",
+        "Character/frames/skill_formless_guard/005.png",
+        "Character/frames/skill_formless_guard/006.png",
+        "Character/frames/skill_formless_guard/007.png",
+        "Character/frames/skill_formless_guard/008.png",
+        "Character/frames/skill_formless_guard/009.png",
+        "Character/frames/skill_formless_guard/010.png",
+        "Character/frames/skill_formless_guard/011.png",
+        "Character/frames/skill_formless_guard/012.png"
+      ],
+      "sheet": "Character/spritesheets/skill_formless_guard.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "idle"
+      },
+      "events": [
+        {
+          "type": "shield",
+          "frame": 6,
+          "durationMs": 5000
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Character/effects/skill_formless_guard/back_sheet.png",
+          "frames": [
+            "Character/effects/skill_formless_guard/back/001.png",
+            "Character/effects/skill_formless_guard/back/002.png",
+            "Character/effects/skill_formless_guard/back/003.png",
+            "Character/effects/skill_formless_guard/back/004.png",
+            "Character/effects/skill_formless_guard/back/005.png",
+            "Character/effects/skill_formless_guard/back/006.png",
+            "Character/effects/skill_formless_guard/back/007.png",
+            "Character/effects/skill_formless_guard/back/008.png",
+            "Character/effects/skill_formless_guard/back/009.png",
+            "Character/effects/skill_formless_guard/back/010.png",
+            "Character/effects/skill_formless_guard/back/011.png",
+            "Character/effects/skill_formless_guard/back/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Character/effects/skill_formless_guard/front_sheet.png",
+          "frames": [
+            "Character/effects/skill_formless_guard/front/001.png",
+            "Character/effects/skill_formless_guard/front/002.png",
+            "Character/effects/skill_formless_guard/front/003.png",
+            "Character/effects/skill_formless_guard/front/004.png",
+            "Character/effects/skill_formless_guard/front/005.png",
+            "Character/effects/skill_formless_guard/front/006.png",
+            "Character/effects/skill_formless_guard/front/007.png",
+            "Character/effects/skill_formless_guard/front/008.png",
+            "Character/effects/skill_formless_guard/front/009.png",
+            "Character/effects/skill_formless_guard/front/010.png",
+            "Character/effects/skill_formless_guard/front/011.png",
+            "Character/effects/skill_formless_guard/front/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        }
+      }
+    },
+    {
+      "id": "skill_clear_mind",
+      "name": "명경지수",
+      "group": "basic_skill",
+      "frameCount": 12,
+      "fps": 12,
+      "durationsMs": [
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333
+      ],
+      "frames": [
+        "Character/frames/skill_clear_mind/001.png",
+        "Character/frames/skill_clear_mind/002.png",
+        "Character/frames/skill_clear_mind/003.png",
+        "Character/frames/skill_clear_mind/004.png",
+        "Character/frames/skill_clear_mind/005.png",
+        "Character/frames/skill_clear_mind/006.png",
+        "Character/frames/skill_clear_mind/007.png",
+        "Character/frames/skill_clear_mind/008.png",
+        "Character/frames/skill_clear_mind/009.png",
+        "Character/frames/skill_clear_mind/010.png",
+        "Character/frames/skill_clear_mind/011.png",
+        "Character/frames/skill_clear_mind/012.png"
+      ],
+      "sheet": "Character/spritesheets/skill_clear_mind.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "idle"
+      },
+      "events": [
+        {
+          "type": "heal",
+          "frame": 6,
+          "ratio": 0.2
+        },
+        {
+          "type": "buff",
+          "frame": 6,
+          "durationMs": 5000
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Character/effects/skill_clear_mind/back_sheet.png",
+          "frames": [
+            "Character/effects/skill_clear_mind/back/001.png",
+            "Character/effects/skill_clear_mind/back/002.png",
+            "Character/effects/skill_clear_mind/back/003.png",
+            "Character/effects/skill_clear_mind/back/004.png",
+            "Character/effects/skill_clear_mind/back/005.png",
+            "Character/effects/skill_clear_mind/back/006.png",
+            "Character/effects/skill_clear_mind/back/007.png",
+            "Character/effects/skill_clear_mind/back/008.png",
+            "Character/effects/skill_clear_mind/back/009.png",
+            "Character/effects/skill_clear_mind/back/010.png",
+            "Character/effects/skill_clear_mind/back/011.png",
+            "Character/effects/skill_clear_mind/back/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Character/effects/skill_clear_mind/front_sheet.png",
+          "frames": [
+            "Character/effects/skill_clear_mind/front/001.png",
+            "Character/effects/skill_clear_mind/front/002.png",
+            "Character/effects/skill_clear_mind/front/003.png",
+            "Character/effects/skill_clear_mind/front/004.png",
+            "Character/effects/skill_clear_mind/front/005.png",
+            "Character/effects/skill_clear_mind/front/006.png",
+            "Character/effects/skill_clear_mind/front/007.png",
+            "Character/effects/skill_clear_mind/front/008.png",
+            "Character/effects/skill_clear_mind/front/009.png",
+            "Character/effects/skill_clear_mind/front/010.png",
+            "Character/effects/skill_clear_mind/front/011.png",
+            "Character/effects/skill_clear_mind/front/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        }
+      }
+    },
+    {
+      "id": "ultimate_sky_sunder",
+      "name": "궁천일섬",
+      "group": "basic_ultimate",
+      "frameCount": 16,
+      "fps": 14,
+      "durationsMs": [
+        71.429,
+        71.429,
+        71.429,
+        71.429,
+        71.429,
+        125,
+        125,
+        125,
+        71.429,
+        71.429,
+        175,
+        71.429,
+        71.429,
+        71.429,
+        71.429,
+        110
+      ],
+      "frames": [
+        "Character/frames/ultimate_sky_sunder/001.png",
+        "Character/frames/ultimate_sky_sunder/002.png",
+        "Character/frames/ultimate_sky_sunder/003.png",
+        "Character/frames/ultimate_sky_sunder/004.png",
+        "Character/frames/ultimate_sky_sunder/005.png",
+        "Character/frames/ultimate_sky_sunder/006.png",
+        "Character/frames/ultimate_sky_sunder/007.png",
+        "Character/frames/ultimate_sky_sunder/008.png",
+        "Character/frames/ultimate_sky_sunder/009.png",
+        "Character/frames/ultimate_sky_sunder/010.png",
+        "Character/frames/ultimate_sky_sunder/011.png",
+        "Character/frames/ultimate_sky_sunder/012.png",
+        "Character/frames/ultimate_sky_sunder/013.png",
+        "Character/frames/ultimate_sky_sunder/014.png",
+        "Character/frames/ultimate_sky_sunder/015.png",
+        "Character/frames/ultimate_sky_sunder/016.png"
+      ],
+      "sheet": "Character/spritesheets/ultimate_sky_sunder.png",
+      "grid": {
+        "columns": 4,
+        "rows": 4
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "idle"
+      },
+      "events": [
+        {
+          "type": "charge",
+          "frame": 7
+        },
+        {
+          "type": "damage",
+          "frame": 10
+        },
+        {
+          "type": "hitstop",
+          "frame": 10,
+          "durationMs": 90
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Character/effects/ultimate_sky_sunder/back_sheet.png",
+          "frames": [
+            "Character/effects/ultimate_sky_sunder/back/001.png",
+            "Character/effects/ultimate_sky_sunder/back/002.png",
+            "Character/effects/ultimate_sky_sunder/back/003.png",
+            "Character/effects/ultimate_sky_sunder/back/004.png",
+            "Character/effects/ultimate_sky_sunder/back/005.png",
+            "Character/effects/ultimate_sky_sunder/back/006.png",
+            "Character/effects/ultimate_sky_sunder/back/007.png",
+            "Character/effects/ultimate_sky_sunder/back/008.png",
+            "Character/effects/ultimate_sky_sunder/back/009.png",
+            "Character/effects/ultimate_sky_sunder/back/010.png",
+            "Character/effects/ultimate_sky_sunder/back/011.png",
+            "Character/effects/ultimate_sky_sunder/back/012.png",
+            "Character/effects/ultimate_sky_sunder/back/013.png",
+            "Character/effects/ultimate_sky_sunder/back/014.png",
+            "Character/effects/ultimate_sky_sunder/back/015.png",
+            "Character/effects/ultimate_sky_sunder/back/016.png"
+          ],
+          "frameCount": 16,
+          "grid": {
+            "columns": 4,
+            "rows": 4
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Character/effects/ultimate_sky_sunder/front_sheet.png",
+          "frames": [
+            "Character/effects/ultimate_sky_sunder/front/001.png",
+            "Character/effects/ultimate_sky_sunder/front/002.png",
+            "Character/effects/ultimate_sky_sunder/front/003.png",
+            "Character/effects/ultimate_sky_sunder/front/004.png",
+            "Character/effects/ultimate_sky_sunder/front/005.png",
+            "Character/effects/ultimate_sky_sunder/front/006.png",
+            "Character/effects/ultimate_sky_sunder/front/007.png",
+            "Character/effects/ultimate_sky_sunder/front/008.png",
+            "Character/effects/ultimate_sky_sunder/front/009.png",
+            "Character/effects/ultimate_sky_sunder/front/010.png",
+            "Character/effects/ultimate_sky_sunder/front/011.png",
+            "Character/effects/ultimate_sky_sunder/front/012.png",
+            "Character/effects/ultimate_sky_sunder/front/013.png",
+            "Character/effects/ultimate_sky_sunder/front/014.png",
+            "Character/effects/ultimate_sky_sunder/front/015.png",
+            "Character/effects/ultimate_sky_sunder/front/016.png"
+          ],
+          "frameCount": 16,
+          "grid": {
+            "columns": 4,
+            "rows": 4
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        }
+      }
+    },
+    {
+      "id": "battle_idle",
+      "name": "전투 대기",
+      "group": "extended",
+      "frameCount": 8,
+      "fps": 8,
+      "durationsMs": [
+        125.0,
+        125.0,
+        125.0,
+        125.0,
+        125.0,
+        125.0,
+        125.0,
+        125.0
+      ],
+      "frames": [
+        "Character/frames/battle_idle/001.png",
+        "Character/frames/battle_idle/002.png",
+        "Character/frames/battle_idle/003.png",
+        "Character/frames/battle_idle/004.png",
+        "Character/frames/battle_idle/005.png",
+        "Character/frames/battle_idle/006.png",
+        "Character/frames/battle_idle/007.png",
+        "Character/frames/battle_idle/008.png"
+      ],
+      "sheet": "Character/spritesheets/battle_idle.png",
+      "grid": {
+        "columns": 4,
+        "rows": 2
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": true,
+      "end": {
+        "type": "loop",
+        "next": null
+      },
+      "events": [],
+      "effects": {}
+    },
+    {
+      "id": "back_walk",
+      "name": "뒤로 걷기",
+      "group": "extended",
+      "frameCount": 12,
+      "fps": 12,
+      "durationsMs": [
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333
+      ],
+      "frames": [
+        "Character/frames/back_walk/001.png",
+        "Character/frames/back_walk/002.png",
+        "Character/frames/back_walk/003.png",
+        "Character/frames/back_walk/004.png",
+        "Character/frames/back_walk/005.png",
+        "Character/frames/back_walk/006.png",
+        "Character/frames/back_walk/007.png",
+        "Character/frames/back_walk/008.png",
+        "Character/frames/back_walk/009.png",
+        "Character/frames/back_walk/010.png",
+        "Character/frames/back_walk/011.png",
+        "Character/frames/back_walk/012.png"
+      ],
+      "sheet": "Character/spritesheets/back_walk.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": true,
+      "end": {
+        "type": "loop",
+        "next": null
+      },
+      "events": [],
+      "effects": {},
+      "movement": {
+        "mode": "in_place",
+        "direction": -1,
+        "pixelsPerCycle": 39,
+        "suggestedSpeedPxPerSecond": -39.0,
+        "rootDeltaPerFrame": [
+          -3.25,
+          -3.25,
+          -3.25,
+          -3.25,
+          -3.25,
+          -3.25,
+          -3.25,
+          -3.25,
+          -3.25,
+          -3.25,
+          -3.25,
+          -3.25
+        ],
+        "footContactPhases": {
+          "near": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "far": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "calibration": "initial stride estimate; tune against the target game world scale"
+      }
+    },
+    {
+      "id": "sprint",
+      "name": "전력 질주",
+      "group": "extended",
+      "frameCount": 12,
+      "fps": 18,
+      "durationsMs": [
+        55.556,
+        55.556,
+        55.556,
+        55.556,
+        55.556,
+        55.556,
+        55.556,
+        55.556,
+        55.556,
+        55.556,
+        55.556,
+        55.556
+      ],
+      "frames": [
+        "Character/frames/sprint/001.png",
+        "Character/frames/sprint/002.png",
+        "Character/frames/sprint/003.png",
+        "Character/frames/sprint/004.png",
+        "Character/frames/sprint/005.png",
+        "Character/frames/sprint/006.png",
+        "Character/frames/sprint/007.png",
+        "Character/frames/sprint/008.png",
+        "Character/frames/sprint/009.png",
+        "Character/frames/sprint/010.png",
+        "Character/frames/sprint/011.png",
+        "Character/frames/sprint/012.png"
+      ],
+      "sheet": "Character/spritesheets/sprint.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": true,
+      "end": {
+        "type": "loop",
+        "next": null
+      },
+      "events": [],
+      "effects": {},
+      "movement": {
+        "mode": "in_place",
+        "direction": 1,
+        "pixelsPerCycle": 108,
+        "suggestedSpeedPxPerSecond": 161.999,
+        "rootDeltaPerFrame": [
+          9.0,
+          9.0,
+          9.0,
+          9.0,
+          9.0,
+          9.0,
+          9.0,
+          9.0,
+          9.0,
+          9.0,
+          9.0,
+          9.0
+        ],
+        "footContactPhases": {
+          "near": [
+            0,
+            1,
+            2,
+            11
+          ],
+          "far": [
+            5,
+            6,
+            7
+          ],
+          "airborne": [
+            3,
+            4,
+            8,
+            9,
+            10
+          ]
+        },
+        "calibration": "initial stride estimate; tune against the target game world scale"
+      }
+    },
+    {
+      "id": "combo_attack",
+      "name": "연속 공격",
+      "group": "extended",
+      "frameCount": 12,
+      "fps": 18,
+      "durationsMs": [
+        55.556,
+        55.556,
+        55.556,
+        55.556,
+        90,
+        55.556,
+        55.556,
+        55.556,
+        90,
+        55.556,
+        55.556,
+        55.556
+      ],
+      "frames": [
+        "Character/frames/combo_attack/001.png",
+        "Character/frames/combo_attack/002.png",
+        "Character/frames/combo_attack/003.png",
+        "Character/frames/combo_attack/004.png",
+        "Character/frames/combo_attack/005.png",
+        "Character/frames/combo_attack/006.png",
+        "Character/frames/combo_attack/007.png",
+        "Character/frames/combo_attack/008.png",
+        "Character/frames/combo_attack/009.png",
+        "Character/frames/combo_attack/010.png",
+        "Character/frames/combo_attack/011.png",
+        "Character/frames/combo_attack/012.png"
+      ],
+      "sheet": "Character/spritesheets/combo_attack.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "battle_idle"
+      },
+      "events": [
+        {
+          "frame": 4,
+          "type": "damage",
+          "name": "combo_first"
+        },
+        {
+          "frame": 8,
+          "type": "damage",
+          "name": "combo_second"
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Character/effects/combo_attack/back_sheet.png",
+          "frames": [
+            "Character/effects/combo_attack/back/001.png",
+            "Character/effects/combo_attack/back/002.png",
+            "Character/effects/combo_attack/back/003.png",
+            "Character/effects/combo_attack/back/004.png",
+            "Character/effects/combo_attack/back/005.png",
+            "Character/effects/combo_attack/back/006.png",
+            "Character/effects/combo_attack/back/007.png",
+            "Character/effects/combo_attack/back/008.png",
+            "Character/effects/combo_attack/back/009.png",
+            "Character/effects/combo_attack/back/010.png",
+            "Character/effects/combo_attack/back/011.png",
+            "Character/effects/combo_attack/back/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Character/effects/combo_attack/front_sheet.png",
+          "frames": [
+            "Character/effects/combo_attack/front/001.png",
+            "Character/effects/combo_attack/front/002.png",
+            "Character/effects/combo_attack/front/003.png",
+            "Character/effects/combo_attack/front/004.png",
+            "Character/effects/combo_attack/front/005.png",
+            "Character/effects/combo_attack/front/006.png",
+            "Character/effects/combo_attack/front/007.png",
+            "Character/effects/combo_attack/front/008.png",
+            "Character/effects/combo_attack/front/009.png",
+            "Character/effects/combo_attack/front/010.png",
+            "Character/effects/combo_attack/front/011.png",
+            "Character/effects/combo_attack/front/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        }
+      }
+    },
+    {
+      "id": "heavy_hit",
+      "name": "강한 피격",
+      "group": "extended",
+      "frameCount": 6,
+      "fps": 12,
+      "durationsMs": [
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333
+      ],
+      "frames": [
+        "Character/frames/heavy_hit/001.png",
+        "Character/frames/heavy_hit/002.png",
+        "Character/frames/heavy_hit/003.png",
+        "Character/frames/heavy_hit/004.png",
+        "Character/frames/heavy_hit/005.png",
+        "Character/frames/heavy_hit/006.png"
+      ],
+      "sheet": "Character/spritesheets/heavy_hit.png",
+      "grid": {
+        "columns": 3,
+        "rows": 2
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "battle_idle"
+      },
+      "events": [],
+      "effects": {}
+    },
+    {
+      "id": "knockdown",
+      "name": "기절",
+      "group": "extended",
+      "frameCount": 12,
+      "fps": 10,
+      "durationsMs": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        200
+      ],
+      "frames": [
+        "Character/frames/knockdown/001.png",
+        "Character/frames/knockdown/002.png",
+        "Character/frames/knockdown/003.png",
+        "Character/frames/knockdown/004.png",
+        "Character/frames/knockdown/005.png",
+        "Character/frames/knockdown/006.png",
+        "Character/frames/knockdown/007.png",
+        "Character/frames/knockdown/008.png",
+        "Character/frames/knockdown/009.png",
+        "Character/frames/knockdown/010.png",
+        "Character/frames/knockdown/011.png",
+        "Character/frames/knockdown/012.png"
+      ],
+      "sheet": "Character/spritesheets/knockdown.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "hold",
+        "next": null
+      },
+      "events": [],
+      "effects": {}
+    },
+    {
+      "id": "victory_celebration",
+      "name": "승리 세리머니",
+      "group": "extended",
+      "frameCount": 8,
+      "fps": 10,
+      "durationsMs": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        200
+      ],
+      "frames": [
+        "Character/frames/victory_celebration/001.png",
+        "Character/frames/victory_celebration/002.png",
+        "Character/frames/victory_celebration/003.png",
+        "Character/frames/victory_celebration/004.png",
+        "Character/frames/victory_celebration/005.png",
+        "Character/frames/victory_celebration/006.png",
+        "Character/frames/victory_celebration/007.png",
+        "Character/frames/victory_celebration/008.png"
+      ],
+      "sheet": "Character/spritesheets/victory_celebration.png",
+      "grid": {
+        "columns": 4,
+        "rows": 2
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "hold",
+        "next": null
+      },
+      "events": [],
+      "effects": {}
+    },
+    {
+      "id": "skill_chasing_cuts",
+      "name": "추격 연참",
+      "group": "extended_skill",
+      "frameCount": 12,
+      "fps": 18,
+      "durationsMs": [
+        55.556,
+        55.556,
+        55.556,
+        90,
+        55.556,
+        55.556,
+        55.556,
+        90,
+        55.556,
+        55.556,
+        55.556,
+        55.556
+      ],
+      "frames": [
+        "Character/frames/skill_chasing_cuts/001.png",
+        "Character/frames/skill_chasing_cuts/002.png",
+        "Character/frames/skill_chasing_cuts/003.png",
+        "Character/frames/skill_chasing_cuts/004.png",
+        "Character/frames/skill_chasing_cuts/005.png",
+        "Character/frames/skill_chasing_cuts/006.png",
+        "Character/frames/skill_chasing_cuts/007.png",
+        "Character/frames/skill_chasing_cuts/008.png",
+        "Character/frames/skill_chasing_cuts/009.png",
+        "Character/frames/skill_chasing_cuts/010.png",
+        "Character/frames/skill_chasing_cuts/011.png",
+        "Character/frames/skill_chasing_cuts/012.png"
+      ],
+      "sheet": "Character/spritesheets/skill_chasing_cuts.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "battle_idle"
+      },
+      "events": [
+        {
+          "type": "damage",
+          "frame": 3
+        },
+        {
+          "type": "damage",
+          "frame": 7
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Character/effects/skill_chasing_cuts/back_sheet.png",
+          "frames": [
+            "Character/effects/skill_chasing_cuts/back/001.png",
+            "Character/effects/skill_chasing_cuts/back/002.png",
+            "Character/effects/skill_chasing_cuts/back/003.png",
+            "Character/effects/skill_chasing_cuts/back/004.png",
+            "Character/effects/skill_chasing_cuts/back/005.png",
+            "Character/effects/skill_chasing_cuts/back/006.png",
+            "Character/effects/skill_chasing_cuts/back/007.png",
+            "Character/effects/skill_chasing_cuts/back/008.png",
+            "Character/effects/skill_chasing_cuts/back/009.png",
+            "Character/effects/skill_chasing_cuts/back/010.png",
+            "Character/effects/skill_chasing_cuts/back/011.png",
+            "Character/effects/skill_chasing_cuts/back/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Character/effects/skill_chasing_cuts/front_sheet.png",
+          "frames": [
+            "Character/effects/skill_chasing_cuts/front/001.png",
+            "Character/effects/skill_chasing_cuts/front/002.png",
+            "Character/effects/skill_chasing_cuts/front/003.png",
+            "Character/effects/skill_chasing_cuts/front/004.png",
+            "Character/effects/skill_chasing_cuts/front/005.png",
+            "Character/effects/skill_chasing_cuts/front/006.png",
+            "Character/effects/skill_chasing_cuts/front/007.png",
+            "Character/effects/skill_chasing_cuts/front/008.png",
+            "Character/effects/skill_chasing_cuts/front/009.png",
+            "Character/effects/skill_chasing_cuts/front/010.png",
+            "Character/effects/skill_chasing_cuts/front/011.png",
+            "Character/effects/skill_chasing_cuts/front/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        }
+      }
+    },
+    {
+      "id": "skill_halfmoon_wave",
+      "name": "반월검파",
+      "group": "extended_skill",
+      "frameCount": 12,
+      "fps": 16,
+      "durationsMs": [
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        90,
+        62.5,
+        62.5,
+        62.5,
+        62.5
+      ],
+      "frames": [
+        "Character/frames/skill_halfmoon_wave/001.png",
+        "Character/frames/skill_halfmoon_wave/002.png",
+        "Character/frames/skill_halfmoon_wave/003.png",
+        "Character/frames/skill_halfmoon_wave/004.png",
+        "Character/frames/skill_halfmoon_wave/005.png",
+        "Character/frames/skill_halfmoon_wave/006.png",
+        "Character/frames/skill_halfmoon_wave/007.png",
+        "Character/frames/skill_halfmoon_wave/008.png",
+        "Character/frames/skill_halfmoon_wave/009.png",
+        "Character/frames/skill_halfmoon_wave/010.png",
+        "Character/frames/skill_halfmoon_wave/011.png",
+        "Character/frames/skill_halfmoon_wave/012.png"
+      ],
+      "sheet": "Character/spritesheets/skill_halfmoon_wave.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "battle_idle"
+      },
+      "events": [
+        {
+          "type": "projectile",
+          "frame": 7,
+          "speedPxPerSecond": 300
+        },
+        {
+          "type": "damage",
+          "frame": 7
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Character/effects/skill_halfmoon_wave/back_sheet.png",
+          "frames": [
+            "Character/effects/skill_halfmoon_wave/back/001.png",
+            "Character/effects/skill_halfmoon_wave/back/002.png",
+            "Character/effects/skill_halfmoon_wave/back/003.png",
+            "Character/effects/skill_halfmoon_wave/back/004.png",
+            "Character/effects/skill_halfmoon_wave/back/005.png",
+            "Character/effects/skill_halfmoon_wave/back/006.png",
+            "Character/effects/skill_halfmoon_wave/back/007.png",
+            "Character/effects/skill_halfmoon_wave/back/008.png",
+            "Character/effects/skill_halfmoon_wave/back/009.png",
+            "Character/effects/skill_halfmoon_wave/back/010.png",
+            "Character/effects/skill_halfmoon_wave/back/011.png",
+            "Character/effects/skill_halfmoon_wave/back/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Character/effects/skill_halfmoon_wave/front_sheet.png",
+          "frames": [
+            "Character/effects/skill_halfmoon_wave/front/001.png",
+            "Character/effects/skill_halfmoon_wave/front/002.png",
+            "Character/effects/skill_halfmoon_wave/front/003.png",
+            "Character/effects/skill_halfmoon_wave/front/004.png",
+            "Character/effects/skill_halfmoon_wave/front/005.png",
+            "Character/effects/skill_halfmoon_wave/front/006.png",
+            "Character/effects/skill_halfmoon_wave/front/007.png",
+            "Character/effects/skill_halfmoon_wave/front/008.png",
+            "Character/effects/skill_halfmoon_wave/front/009.png",
+            "Character/effects/skill_halfmoon_wave/front/010.png",
+            "Character/effects/skill_halfmoon_wave/front/011.png",
+            "Character/effects/skill_halfmoon_wave/front/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        }
+      }
+    },
+    {
+      "id": "skill_absolute_counter",
+      "name": "절대 반격",
+      "group": "extended_skill",
+      "frameCount": 12,
+      "fps": 14,
+      "durationsMs": [
+        71.429,
+        71.429,
+        71.429,
+        71.429,
+        71.429,
+        71.429,
+        71.429,
+        71.429,
+        90,
+        71.429,
+        71.429,
+        71.429
+      ],
+      "frames": [
+        "Character/frames/skill_absolute_counter/001.png",
+        "Character/frames/skill_absolute_counter/002.png",
+        "Character/frames/skill_absolute_counter/003.png",
+        "Character/frames/skill_absolute_counter/004.png",
+        "Character/frames/skill_absolute_counter/005.png",
+        "Character/frames/skill_absolute_counter/006.png",
+        "Character/frames/skill_absolute_counter/007.png",
+        "Character/frames/skill_absolute_counter/008.png",
+        "Character/frames/skill_absolute_counter/009.png",
+        "Character/frames/skill_absolute_counter/010.png",
+        "Character/frames/skill_absolute_counter/011.png",
+        "Character/frames/skill_absolute_counter/012.png"
+      ],
+      "sheet": "Character/spritesheets/skill_absolute_counter.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "battle_idle"
+      },
+      "events": [
+        {
+          "type": "shield",
+          "frame": 4,
+          "durationMs": 5000
+        },
+        {
+          "type": "damage",
+          "frame": 8
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Character/effects/skill_absolute_counter/back_sheet.png",
+          "frames": [
+            "Character/effects/skill_absolute_counter/back/001.png",
+            "Character/effects/skill_absolute_counter/back/002.png",
+            "Character/effects/skill_absolute_counter/back/003.png",
+            "Character/effects/skill_absolute_counter/back/004.png",
+            "Character/effects/skill_absolute_counter/back/005.png",
+            "Character/effects/skill_absolute_counter/back/006.png",
+            "Character/effects/skill_absolute_counter/back/007.png",
+            "Character/effects/skill_absolute_counter/back/008.png",
+            "Character/effects/skill_absolute_counter/back/009.png",
+            "Character/effects/skill_absolute_counter/back/010.png",
+            "Character/effects/skill_absolute_counter/back/011.png",
+            "Character/effects/skill_absolute_counter/back/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Character/effects/skill_absolute_counter/front_sheet.png",
+          "frames": [
+            "Character/effects/skill_absolute_counter/front/001.png",
+            "Character/effects/skill_absolute_counter/front/002.png",
+            "Character/effects/skill_absolute_counter/front/003.png",
+            "Character/effects/skill_absolute_counter/front/004.png",
+            "Character/effects/skill_absolute_counter/front/005.png",
+            "Character/effects/skill_absolute_counter/front/006.png",
+            "Character/effects/skill_absolute_counter/front/007.png",
+            "Character/effects/skill_absolute_counter/front/008.png",
+            "Character/effects/skill_absolute_counter/front/009.png",
+            "Character/effects/skill_absolute_counter/front/010.png",
+            "Character/effects/skill_absolute_counter/front/011.png",
+            "Character/effects/skill_absolute_counter/front/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        }
+      }
+    },
+    {
+      "id": "skill_saints_oath",
+      "name": "검성의 서약",
+      "group": "extended_skill",
+      "frameCount": 12,
+      "fps": 12,
+      "durationsMs": [
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333,
+        83.333
+      ],
+      "frames": [
+        "Character/frames/skill_saints_oath/001.png",
+        "Character/frames/skill_saints_oath/002.png",
+        "Character/frames/skill_saints_oath/003.png",
+        "Character/frames/skill_saints_oath/004.png",
+        "Character/frames/skill_saints_oath/005.png",
+        "Character/frames/skill_saints_oath/006.png",
+        "Character/frames/skill_saints_oath/007.png",
+        "Character/frames/skill_saints_oath/008.png",
+        "Character/frames/skill_saints_oath/009.png",
+        "Character/frames/skill_saints_oath/010.png",
+        "Character/frames/skill_saints_oath/011.png",
+        "Character/frames/skill_saints_oath/012.png"
+      ],
+      "sheet": "Character/spritesheets/skill_saints_oath.png",
+      "grid": {
+        "columns": 4,
+        "rows": 3
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "battle_idle"
+      },
+      "events": [
+        {
+          "type": "buff",
+          "frame": 6,
+          "durationMs": 5000
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Character/effects/skill_saints_oath/back_sheet.png",
+          "frames": [
+            "Character/effects/skill_saints_oath/back/001.png",
+            "Character/effects/skill_saints_oath/back/002.png",
+            "Character/effects/skill_saints_oath/back/003.png",
+            "Character/effects/skill_saints_oath/back/004.png",
+            "Character/effects/skill_saints_oath/back/005.png",
+            "Character/effects/skill_saints_oath/back/006.png",
+            "Character/effects/skill_saints_oath/back/007.png",
+            "Character/effects/skill_saints_oath/back/008.png",
+            "Character/effects/skill_saints_oath/back/009.png",
+            "Character/effects/skill_saints_oath/back/010.png",
+            "Character/effects/skill_saints_oath/back/011.png",
+            "Character/effects/skill_saints_oath/back/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Character/effects/skill_saints_oath/front_sheet.png",
+          "frames": [
+            "Character/effects/skill_saints_oath/front/001.png",
+            "Character/effects/skill_saints_oath/front/002.png",
+            "Character/effects/skill_saints_oath/front/003.png",
+            "Character/effects/skill_saints_oath/front/004.png",
+            "Character/effects/skill_saints_oath/front/005.png",
+            "Character/effects/skill_saints_oath/front/006.png",
+            "Character/effects/skill_saints_oath/front/007.png",
+            "Character/effects/skill_saints_oath/front/008.png",
+            "Character/effects/skill_saints_oath/front/009.png",
+            "Character/effects/skill_saints_oath/front/010.png",
+            "Character/effects/skill_saints_oath/front/011.png",
+            "Character/effects/skill_saints_oath/front/012.png"
+          ],
+          "frameCount": 12,
+          "grid": {
+            "columns": 4,
+            "rows": 3
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        }
+      }
+    },
+    {
+      "id": "ultimate_thousand_shadows",
+      "name": "천영만검",
+      "group": "extended_ultimate",
+      "frameCount": 16,
+      "fps": 16,
+      "durationsMs": [
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        125,
+        125,
+        125,
+        62.5,
+        175,
+        62.5,
+        62.5,
+        175,
+        175,
+        62.5,
+        110
+      ],
+      "frames": [
+        "Character/frames/ultimate_thousand_shadows/001.png",
+        "Character/frames/ultimate_thousand_shadows/002.png",
+        "Character/frames/ultimate_thousand_shadows/003.png",
+        "Character/frames/ultimate_thousand_shadows/004.png",
+        "Character/frames/ultimate_thousand_shadows/005.png",
+        "Character/frames/ultimate_thousand_shadows/006.png",
+        "Character/frames/ultimate_thousand_shadows/007.png",
+        "Character/frames/ultimate_thousand_shadows/008.png",
+        "Character/frames/ultimate_thousand_shadows/009.png",
+        "Character/frames/ultimate_thousand_shadows/010.png",
+        "Character/frames/ultimate_thousand_shadows/011.png",
+        "Character/frames/ultimate_thousand_shadows/012.png",
+        "Character/frames/ultimate_thousand_shadows/013.png",
+        "Character/frames/ultimate_thousand_shadows/014.png",
+        "Character/frames/ultimate_thousand_shadows/015.png",
+        "Character/frames/ultimate_thousand_shadows/016.png"
+      ],
+      "sheet": "Character/spritesheets/ultimate_thousand_shadows.png",
+      "grid": {
+        "columns": 4,
+        "rows": 4
+      },
+      "origin": {
+        "x": 110,
+        "y": 232
+      },
+      "loop": false,
+      "end": {
+        "type": "transition",
+        "next": "battle_idle"
+      },
+      "events": [
+        {
+          "type": "charge",
+          "frame": 7
+        },
+        {
+          "type": "damage",
+          "frame": 9
+        },
+        {
+          "type": "damage",
+          "frame": 12
+        },
+        {
+          "type": "damage",
+          "frame": 13
+        },
+        {
+          "type": "hitstop",
+          "frame": 13,
+          "durationMs": 90
+        }
+      ],
+      "effects": {
+        "back": {
+          "sheet": "Character/effects/ultimate_thousand_shadows/back_sheet.png",
+          "frames": [
+            "Character/effects/ultimate_thousand_shadows/back/001.png",
+            "Character/effects/ultimate_thousand_shadows/back/002.png",
+            "Character/effects/ultimate_thousand_shadows/back/003.png",
+            "Character/effects/ultimate_thousand_shadows/back/004.png",
+            "Character/effects/ultimate_thousand_shadows/back/005.png",
+            "Character/effects/ultimate_thousand_shadows/back/006.png",
+            "Character/effects/ultimate_thousand_shadows/back/007.png",
+            "Character/effects/ultimate_thousand_shadows/back/008.png",
+            "Character/effects/ultimate_thousand_shadows/back/009.png",
+            "Character/effects/ultimate_thousand_shadows/back/010.png",
+            "Character/effects/ultimate_thousand_shadows/back/011.png",
+            "Character/effects/ultimate_thousand_shadows/back/012.png",
+            "Character/effects/ultimate_thousand_shadows/back/013.png",
+            "Character/effects/ultimate_thousand_shadows/back/014.png",
+            "Character/effects/ultimate_thousand_shadows/back/015.png",
+            "Character/effects/ultimate_thousand_shadows/back/016.png"
+          ],
+          "frameCount": 16,
+          "grid": {
+            "columns": 4,
+            "rows": 4
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        },
+        "front": {
+          "sheet": "Character/effects/ultimate_thousand_shadows/front_sheet.png",
+          "frames": [
+            "Character/effects/ultimate_thousand_shadows/front/001.png",
+            "Character/effects/ultimate_thousand_shadows/front/002.png",
+            "Character/effects/ultimate_thousand_shadows/front/003.png",
+            "Character/effects/ultimate_thousand_shadows/front/004.png",
+            "Character/effects/ultimate_thousand_shadows/front/005.png",
+            "Character/effects/ultimate_thousand_shadows/front/006.png",
+            "Character/effects/ultimate_thousand_shadows/front/007.png",
+            "Character/effects/ultimate_thousand_shadows/front/008.png",
+            "Character/effects/ultimate_thousand_shadows/front/009.png",
+            "Character/effects/ultimate_thousand_shadows/front/010.png",
+            "Character/effects/ultimate_thousand_shadows/front/011.png",
+            "Character/effects/ultimate_thousand_shadows/front/012.png",
+            "Character/effects/ultimate_thousand_shadows/front/013.png",
+            "Character/effects/ultimate_thousand_shadows/front/014.png",
+            "Character/effects/ultimate_thousand_shadows/front/015.png",
+            "Character/effects/ultimate_thousand_shadows/front/016.png"
+          ],
+          "frameCount": 16,
+          "grid": {
+            "columns": 4,
+            "rows": 4
+          },
+          "origin": {
+            "x": 110,
+            "y": 232
+          },
+          "blend": "source-over"
+        }
+      }
+    }
+  ]
+}

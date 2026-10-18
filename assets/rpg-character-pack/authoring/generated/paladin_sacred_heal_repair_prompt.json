@@ -1,0 +1,5 @@
+{
+  "character": "paladin",
+  "id": "sacred_heal",
+  "prompt": "Repair ONLY frames3,5,6 of this 12-frame paladin healing atlas (first row third column; second row first and second columns). These three poses are missing the original sword. Restore the SAME silver sword with ornate gold hilt held in her screen-left hand near her chest, blade angled upwards LEFT beside her face, safely inside the cell. Do not create an extra arm or a second sword. Keep calm closed eyes and concentrating torso pose in those frames. Blue gold kite shield remains on screen-right arm. Keep ALL other frames, face, hair, halo, armor, cape, exact proportions and pose sequence unchanged. Exactly4 columns x3 rows, full objects inside squarecells with padding, transparent background, no labels, numbers, grid lines or large effects."
+}

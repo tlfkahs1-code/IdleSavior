@@ -1,0 +1,176 @@
+{
+  "schema": "idlesavior.passive_vfx.asset.v1",
+  "asset_id": "spirit_guard",
+  "passive_name_ko": "정령의 수호",
+  "asset_role": "local_recipient_passive_reaction",
+  "job_reference": "shaman",
+  "game_animation_key_confirmed": false,
+  "game_registration_performed": false,
+  "canvas_px": [
+    256,
+    256
+  ],
+  "frame_count": 16,
+  "frame_duration_ms": 40,
+  "total_duration_ms": 640,
+  "loop": false,
+  "foot_pivot_px": [
+    128,
+    232
+  ],
+  "foot_pivot_normalized_top_left": [
+    0.5,
+    0.90625
+  ],
+  "body_hit_center_px": [
+    128,
+    170
+  ],
+  "draw_top_left_offset_from_recipient_feet_px": [
+    -128,
+    -232
+  ],
+  "body_center_offset_from_feet_px": [
+    0,
+    -62
+  ],
+  "trim": false,
+  "rotate": false,
+  "auto_recenter": false,
+  "alpha_mode": "straight",
+  "atlas": "spirit_guard_atlas.json",
+  "sheet": "spirit_guard_sheet.png",
+  "frames": [
+    {
+      "index": 0,
+      "atlas_frame": "spirit_guard_00.png",
+      "png": "frames/spirit_guard_00.png",
+      "start_ms": 0,
+      "duration_ms": 40
+    },
+    {
+      "index": 1,
+      "atlas_frame": "spirit_guard_01.png",
+      "png": "frames/spirit_guard_01.png",
+      "start_ms": 40,
+      "duration_ms": 40
+    },
+    {
+      "index": 2,
+      "atlas_frame": "spirit_guard_02.png",
+      "png": "frames/spirit_guard_02.png",
+      "start_ms": 80,
+      "duration_ms": 40
+    },
+    {
+      "index": 3,
+      "atlas_frame": "spirit_guard_03.png",
+      "png": "frames/spirit_guard_03.png",
+      "start_ms": 120,
+      "duration_ms": 40
+    },
+    {
+      "index": 4,
+      "atlas_frame": "spirit_guard_04.png",
+      "png": "frames/spirit_guard_04.png",
+      "start_ms": 160,
+      "duration_ms": 40
+    },
+    {
+      "index": 5,
+      "atlas_frame": "spirit_guard_05.png",
+      "png": "frames/spirit_guard_05.png",
+      "start_ms": 200,
+      "duration_ms": 40
+    },
+    {
+      "index": 6,
+      "atlas_frame": "spirit_guard_06.png",
+      "png": "frames/spirit_guard_06.png",
+      "start_ms": 240,
+      "duration_ms": 40
+    },
+    {
+      "index": 7,
+      "atlas_frame": "spirit_guard_07.png",
+      "png": "frames/spirit_guard_07.png",
+      "start_ms": 280,
+      "duration_ms": 40
+    },
+    {
+      "index": 8,
+      "atlas_frame": "spirit_guard_08.png",
+      "png": "frames/spirit_guard_08.png",
+      "start_ms": 320,
+      "duration_ms": 40
+    },
+    {
+      "index": 9,
+      "atlas_frame": "spirit_guard_09.png",
+      "png": "frames/spirit_guard_09.png",
+      "start_ms": 360,
+      "duration_ms": 40
+    },
+    {
+      "index": 10,
+      "atlas_frame": "spirit_guard_10.png",
+      "png": "frames/spirit_guard_10.png",
+      "start_ms": 400,
+      "duration_ms": 40
+    },
+    {
+      "index": 11,
+      "atlas_frame": "spirit_guard_11.png",
+      "png": "frames/spirit_guard_11.png",
+      "start_ms": 440,
+      "duration_ms": 40
+    },
+    {
+      "index": 12,
+      "atlas_frame": "spirit_guard_12.png",
+      "png": "frames/spirit_guard_12.png",
+      "start_ms": 480,
+      "duration_ms": 40
+    },
+    {
+      "index": 13,
+      "atlas_frame": "spirit_guard_13.png",
+      "png": "frames/spirit_guard_13.png",
+      "start_ms": 520,
+      "duration_ms": 40
+    },
+    {
+      "index": 14,
+      "atlas_frame": "spirit_guard_14.png",
+      "png": "frames/spirit_guard_14.png",
+      "start_ms": 560,
+      "duration_ms": 40
+    },
+    {
+      "index": 15,
+      "atlas_frame": "spirit_guard_15.png",
+      "png": "frames/spirit_guard_15.png",
+      "start_ms": 600,
+      "duration_ms": 40
+    }
+  ],
+  "trigger_proposal_only": {
+    "condition_ko": "영혼의 보호막이 실제 피해를 흡수했다는 기존 이벤트를 연결 후보로 제안",
+    "recipient_ko": "기존 영혼의 보호막으로 피해를 흡수한 보호 대상",
+    "linked_active_reference": "영혼의 보호막",
+    "unresolved": {
+      "proc_probability": null,
+      "internal_cooldown_ms": null,
+      "low_hp_threshold": null,
+      "low_hp_check_before_or_after_heal": null,
+      "stacking_policy": null,
+      "duplicate_event_policy": null,
+      "overheal_handling": null,
+      "curse_status_identifier": null,
+      "authoritative_event_schema": null,
+      "absolute_game_trigger_time": null
+    }
+  },
+  "trigger_time_basis": "relative to a future caller start; no absolute game trigger assigned",
+  "game_integration_verified": false
+}

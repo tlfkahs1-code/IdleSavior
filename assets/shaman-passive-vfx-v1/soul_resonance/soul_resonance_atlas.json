@@ -1,0 +1,546 @@
+{
+  "frames": {
+    "soul_resonance_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_01.png": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_02.png": {
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_03.png": {
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_04.png": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_05.png": {
+      "frame": {
+        "x": 256,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_06.png": {
+      "frame": {
+        "x": 512,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_07.png": {
+      "frame": {
+        "x": 768,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_08.png": {
+      "frame": {
+        "x": 0,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_09.png": {
+      "frame": {
+        "x": 256,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_10.png": {
+      "frame": {
+        "x": 512,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_11.png": {
+      "frame": {
+        "x": 768,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_12.png": {
+      "frame": {
+        "x": 0,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_13.png": {
+      "frame": {
+        "x": 256,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_14.png": {
+      "frame": {
+        "x": 512,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "soul_resonance_15.png": {
+      "frame": {
+        "x": 768,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    }
+  },
+  "meta": {
+    "image": "soul_resonance_sheet.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "alphaMode": "straight",
+    "grid": [
+      4,
+      4
+    ],
+    "coordinates": "top-left origin, x right, y down"
+  }
+}

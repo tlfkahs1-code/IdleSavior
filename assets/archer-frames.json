@@ -1,0 +1,73 @@
+{
+  "image": "archer-motion-v1.png",
+  "width": 1774,
+  "height": 887,
+  "columns": 4,
+  "rows": 2,
+  "frames": [
+    {
+      "id": "idle",
+      "name": "대기",
+      "x": 0,
+      "y": 0,
+      "width": 443.5,
+      "height": 443.5
+    },
+    {
+      "id": "ready",
+      "name": "사격 준비",
+      "x": 443.5,
+      "y": 0,
+      "width": 443.5,
+      "height": 443.5
+    },
+    {
+      "id": "arrow",
+      "name": "화살 꺼내기",
+      "x": 887,
+      "y": 0,
+      "width": 443.5,
+      "height": 443.5
+    },
+    {
+      "id": "nock",
+      "name": "화살 걸기",
+      "x": 1330.5,
+      "y": 0,
+      "width": 443.5,
+      "height": 443.5
+    },
+    {
+      "id": "draw",
+      "name": "활 당기기",
+      "x": 0,
+      "y": 443.5,
+      "width": 443.5,
+      "height": 443.5
+    },
+    {
+      "id": "release",
+      "name": "발사",
+      "x": 443.5,
+      "y": 443.5,
+      "width": 443.5,
+      "height": 443.5
+    },
+    {
+      "id": "recover",
+      "name": "자세 회복",
+      "x": 887,
+      "y": 443.5,
+      "width": 443.5,
+      "height": 443.5
+    },
+    {
+      "id": "hurt",
+      "name": "피격",
+      "x": 1330.5,
+      "y": 443.5,
+      "width": 443.5,
+      "height": 443.5
+    }
+  ]
+}

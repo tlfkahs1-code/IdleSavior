@@ -1,0 +1,18 @@
+/* First-choice controls reuse the existing dark game colors and plain text. */
+#starter-selection[hidden]{display:none!important}
+#starter-selection{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;padding:24px;background:#050b14f5;color:#f5eee0;overflow:auto;box-sizing:border-box}
+#starter-selection *{box-sizing:border-box}
+#starter-selection .starter-selection-panel{width:min(900px,100%);padding:26px;background:#07131d;border:1px solid #d5b16c66}
+#starter-selection h2{font-family:Batang,Georgia,serif;font-size:25px;color:#ecd394;margin:0 0 10px;outline:none}
+#starter-selection #starter-selection-help{font-size:13px;color:#d4d5d1;margin:0 0 20px}
+#starter-selection .starter-selection-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#starter-selection .starter-selection-choice{min-width:0;display:flex;flex-direction:column;padding:20px 16px;background:#0d1925;border:1px solid #d0ad6844}
+#starter-selection h3{font-size:20px;color:#ecd394;margin:0 0 12px}
+#starter-selection .starter-selection-role{font-size:13px;line-height:1.7;color:#eee9db;margin:0 0 12px}
+#starter-selection .starter-selection-description{font-size:12px;line-height:1.7;color:#bcc5ca;margin:0 0 18px}
+#starter-selection button{margin-top:auto;min-height:48px;width:100%;padding:10px 12px;border:1px solid #d5b16c;background:#152633;color:#ecd394;border-radius:0;font:inherit;font-size:13px;cursor:pointer}
+#starter-selection button:disabled{opacity:.65;cursor:default}
+#starter-selection button:hover:not(:disabled){background:#213644}
+#starter-selection button:focus-visible{outline:2px solid #ecd394;outline-offset:3px}
+#starter-selection #starter-selection-status{min-height:20px;font-size:12px;line-height:1.7;color:#ecd394;margin:16px 0 0}
+@media(max-width:760px){#starter-selection{align-items:flex-start;padding:16px}#starter-selection .starter-selection-panel{padding:20px 16px}#starter-selection .starter-selection-choices{grid-template-columns:1fr;gap:12px}#starter-selection .starter-selection-choice{padding:16px}#starter-selection h3{font-size:18px;margin-bottom:8px}#starter-selection .starter-selection-role{margin-bottom:10px}}

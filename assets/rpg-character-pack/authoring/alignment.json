@@ -1,0 +1,146 @@
+{
+  "paladin": {
+    "idle": {
+      "scale": 0.87,
+      "dx": 0
+    },
+    "run": {
+      "scale": 0.83,
+      "lifts": [
+        0,
+        0,
+        1,
+        8,
+        12,
+        5,
+        0,
+        0,
+        1,
+        8,
+        12,
+        5
+      ],
+      "dx": -5
+    },
+    "attack": {
+      "scale": 0.8061,
+      "dx": -6
+    },
+    "hit": {
+      "scale": 0.865,
+      "dx": 0
+    },
+    "death": {
+      "scale": 0.778,
+      "dx": 0
+    },
+    "victory": {
+      "scale": 0.86,
+      "dx": 0
+    },
+    "holy_strike": {
+      "scale": 0.828,
+      "dx": -1
+    },
+    "walk": {
+      "scale": 0.7713,
+      "dx": 0
+    },
+    "light_judgment": {
+      "scale": 0.8562,
+      "dx": -2
+    },
+    "holy_shield": {
+      "scale": 0.8358,
+      "dx": 0
+    },
+    "sacred_heal": {
+      "scale": 0.7865,
+      "dx": 0
+    },
+    "heaven_judgment": {
+      "scale": 0.8419,
+      "dx": 0
+    }
+  },
+  "shaman": {
+    "idle": {
+      "scale": 0.87,
+      "dx": 0
+    },
+    "run": {
+      "scale": 0.85,
+      "lifts": [
+        0,
+        0,
+        1,
+        8,
+        12,
+        5,
+        0,
+        0,
+        1,
+        8,
+        12,
+        5
+      ],
+      "dx": -2
+    },
+    "attack": {
+      "scale": 0.7842,
+      "dx": 0,
+      "overrides": {
+        "5": {
+          "source": "authoring/generated/shaman_attack_repair_master.png",
+          "columns": 4,
+          "count": 12,
+          "frame": 5
+        }
+      }
+    },
+    "hit": {
+      "scale": 0.892,
+      "dx": 0
+    },
+    "death": {
+      "scale": 0.872,
+      "dx": 0
+    },
+    "victory": {
+      "scale": 0.88,
+      "dx": 0
+    },
+    "soul_arrow": {
+      "scale": 0.854,
+      "dx": 8
+    },
+    "walk": {
+      "scale": 0.8459,
+      "dx": 0
+    },
+    "hex_burst": {
+      "scale": 0.875,
+      "dx": 0
+    },
+    "soul_barrier": {
+      "scale": 0.8641,
+      "dx": 0
+    },
+    "spirit_summon": {
+      "scale": 0.8333,
+      "dx": -13
+    },
+    "abyss_ritual": {
+      "scale": 0.9641,
+      "dx": -6,
+      "overrides": {
+        "10": {
+          "source": "authoring/generated/shaman_abyss_ritual_frame11_repair_master.png",
+          "columns": 4,
+          "count": 16,
+          "frame": 10
+        }
+      }
+    }
+  }
+}

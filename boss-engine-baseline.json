@@ -1,0 +1,324 @@
+{
+  "source": "Exact engine.js captured before Phase 1",
+  "ticks": 120,
+  "modes": {
+    "journey": {
+      "initial": {
+        "version": 2,
+        "inventory": {},
+        "gold": 720,
+        "essence": 12,
+        "stage": 10,
+        "best": 9,
+        "kills": 0,
+        "progress": {
+          "recruits": 0,
+          "evolutions": 0,
+          "bosses": 0,
+          "fusions": 0,
+          "highestTier": 1
+        },
+        "claimed": [],
+        "heroes": [
+          {
+            "id": 1,
+            "job": "warrior",
+            "tier": 4,
+            "level": 35,
+            "xp": 0,
+            "growth": 0,
+            "cooldown": 3
+          }
+        ],
+        "party": [
+          1
+        ],
+        "nextId": 2,
+        "paused": false,
+        "advance": false,
+        "speed": 1,
+        "lastSaved": 1792080820874,
+        "log": [
+          "작은 용병단의 모험이 시작됩니다."
+        ],
+        "battle": null,
+        "map": "journey",
+        "hold": true,
+        "adventure": {
+          "version": 1,
+          "difficulty": "normal",
+          "tracks": {
+            "easy": {
+              "stage": 1,
+              "cleared": 0
+            },
+            "normal": {
+              "stage": 10,
+              "cleared": 9
+            },
+            "nightmare": {
+              "stage": 1,
+              "cleared": 0
+            },
+            "hell": {
+              "stage": 1,
+              "cleared": 0
+            },
+            "corruption": {
+              "stage": 1,
+              "cleared": 0
+            }
+          },
+          "legacy": {
+            "stage": 10,
+            "best": 1
+          },
+          "travelSerial": 0,
+          "travel": null
+        },
+        "events": []
+      },
+      "sha256": "efb1bfa8dd31f1d397f1bc2c962cf36cb7e731371f98119cb2ab6405b7a17e73"
+    },
+    "relic": {
+      "initial": {
+        "version": 2,
+        "inventory": {},
+        "gold": 720,
+        "essence": 12,
+        "stage": 10,
+        "best": 9,
+        "kills": 0,
+        "progress": {
+          "recruits": 0,
+          "evolutions": 0,
+          "bosses": 0,
+          "fusions": 0,
+          "highestTier": 1
+        },
+        "claimed": [],
+        "heroes": [
+          {
+            "id": 1,
+            "job": "warrior",
+            "tier": 4,
+            "level": 35,
+            "xp": 0,
+            "growth": 0,
+            "cooldown": 3
+          }
+        ],
+        "party": [
+          1
+        ],
+        "nextId": 2,
+        "paused": false,
+        "advance": false,
+        "speed": 1,
+        "lastSaved": 1792080820900,
+        "log": [
+          "작은 용병단의 모험이 시작됩니다."
+        ],
+        "battle": null,
+        "map": "relic",
+        "hold": true,
+        "adventure": {
+          "version": 1,
+          "difficulty": "normal",
+          "tracks": {
+            "easy": {
+              "stage": 1,
+              "cleared": 0
+            },
+            "normal": {
+              "stage": 10,
+              "cleared": 9
+            },
+            "nightmare": {
+              "stage": 1,
+              "cleared": 0
+            },
+            "hell": {
+              "stage": 1,
+              "cleared": 0
+            },
+            "corruption": {
+              "stage": 1,
+              "cleared": 0
+            }
+          },
+          "legacy": {
+            "stage": 10,
+            "best": 1
+          },
+          "travelSerial": 0,
+          "travel": null
+        },
+        "events": []
+      },
+      "sha256": "f6eb9a3733bd006dfa54c9142ff1beb7785383cf6e7fb5aff3697f430fdd6b50"
+    },
+    "abyss": {
+      "initial": {
+        "version": 2,
+        "inventory": {},
+        "gold": 720,
+        "essence": 12,
+        "stage": 10,
+        "best": 9,
+        "kills": 0,
+        "progress": {
+          "recruits": 0,
+          "evolutions": 0,
+          "bosses": 0,
+          "fusions": 0,
+          "highestTier": 1
+        },
+        "claimed": [],
+        "heroes": [
+          {
+            "id": 1,
+            "job": "warrior",
+            "tier": 4,
+            "level": 35,
+            "xp": 0,
+            "growth": 0,
+            "cooldown": 3
+          }
+        ],
+        "party": [
+          1
+        ],
+        "nextId": 2,
+        "paused": false,
+        "advance": false,
+        "speed": 1,
+        "lastSaved": 1792080820916,
+        "log": [
+          "작은 용병단의 모험이 시작됩니다."
+        ],
+        "battle": null,
+        "map": "abyss",
+        "hold": true,
+        "adventure": {
+          "version": 1,
+          "difficulty": "normal",
+          "tracks": {
+            "easy": {
+              "stage": 1,
+              "cleared": 0
+            },
+            "normal": {
+              "stage": 10,
+              "cleared": 9
+            },
+            "nightmare": {
+              "stage": 1,
+              "cleared": 0
+            },
+            "hell": {
+              "stage": 1,
+              "cleared": 0
+            },
+            "corruption": {
+              "stage": 1,
+              "cleared": 0
+            }
+          },
+          "legacy": {
+            "stage": 10,
+            "best": 1
+          },
+          "travelSerial": 0,
+          "travel": null
+        },
+        "events": []
+      },
+      "sha256": "367d42345c3e4f545d97875e350fb3ca61445d66f6ec8f8d52f9f31c1b1a7f61"
+    },
+    "damageboss": {
+      "initial": {
+        "version": 2,
+        "inventory": {},
+        "gold": 720,
+        "essence": 12,
+        "stage": 10,
+        "best": 9,
+        "kills": 0,
+        "progress": {
+          "recruits": 0,
+          "evolutions": 0,
+          "bosses": 0,
+          "fusions": 0,
+          "highestTier": 1
+        },
+        "claimed": [],
+        "heroes": [
+          {
+            "id": 1,
+            "job": "warrior",
+            "tier": 4,
+            "level": 35,
+            "xp": 0,
+            "growth": 0,
+            "cooldown": 3
+          }
+        ],
+        "party": [
+          1
+        ],
+        "nextId": 2,
+        "paused": false,
+        "advance": false,
+        "speed": 1,
+        "lastSaved": 1792080820927,
+        "log": [
+          "작은 용병단의 모험이 시작됩니다."
+        ],
+        "battle": null,
+        "map": "damageboss",
+        "hold": true,
+        "adventure": {
+          "version": 1,
+          "difficulty": "normal",
+          "tracks": {
+            "easy": {
+              "stage": 1,
+              "cleared": 0
+            },
+            "normal": {
+              "stage": 10,
+              "cleared": 9
+            },
+            "nightmare": {
+              "stage": 1,
+              "cleared": 0
+            },
+            "hell": {
+              "stage": 1,
+              "cleared": 0
+            },
+            "corruption": {
+              "stage": 1,
+              "cleared": 0
+            }
+          },
+          "legacy": {
+            "stage": 10,
+            "best": 1
+          },
+          "travelSerial": 0,
+          "travel": null
+        },
+        "events": [],
+        "damageBoss": {
+          "id": "regression-comparison",
+          "elapsed": 0,
+          "damage": 0,
+          "complete": false
+        }
+      },
+      "sha256": "358d4f373e3a582d034a6bf6f2abe7cf2b33470ab8b8c6d0f9be402ad3ff7a3c"
+    }
+  }
+}

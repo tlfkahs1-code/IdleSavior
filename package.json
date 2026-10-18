@@ -1,0 +1,35 @@
+{
+  "name": "idlesavior-phaser",
+  "version": "6.1.0",
+  "private": true,
+  "description": "Server-authoritative IdleSavior with native Phaser battle scenes",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server-v2.cjs",
+    "test": "node verify-v3.cjs",
+    "build:boss:art": "node scripts/build-boss-monster-art.cjs",
+    "test:boss:art": "node boss-monster-art.test.cjs",
+    "test:boss": "node --test boss-attempts.test.cjs boss-attempt-http.test.cjs boss-engine-regression.test.cjs boss-connection.test.cjs boss-skills.test.cjs boss-phase2.test.cjs boss-phase2-http.test.cjs",
+    "test:boss:phase2": "node --test boss-skills.test.cjs boss-phase2.test.cjs boss-phase2-http.test.cjs",
+    "test:professor": "node --test professor-tutorial-engine.test.cjs professor-tutorial.test.cjs professor-tutorial-flow.test.cjs professor-tutorial-presentation.test.cjs professor-tutorial-ui.test.cjs",
+    "test:professor:browser": "node professor-tutorial-browser.test.cjs",
+    "demo:professor": "node scripts/dev-professor-demo.cjs",
+    "test:starter": "node --test starter-selection.test.cjs starter-selection-flow.test.cjs starter-selection-ui.test.cjs",
+    "test:starter:browser": "node starter-selection-browser.test.cjs",
+    "test:starting-progression": "node starting-progression.test.cjs",
+    "test:school": "node --test school-rules.test.cjs school-integration.test.cjs school-ui.test.cjs school-rewards.test.cjs school-play-flow.test.cjs school-missions.test.cjs school-mission-flow.test.cjs school-continuation.test.cjs school-continuation-flow.test.cjs mission-ui.test.cjs school-recruitment-flow.test.cjs",
+    "verify": "node verify-v3.cjs",
+    "vendor": "node scripts/vendor-phaser.cjs",
+    "test:school:browser": "node school-browser-flow.test.cjs",
+    "test:school:professor:browser": "node school-mission-browser.test.cjs",
+    "test:school:continuation:browser": "node school-continuation-browser.test.cjs",
+    "test:school:recruitment:browser": "node school-recruitment-browser.test.cjs",
+    "test:growth": "node --test stat-growth.test.cjs stat-growth-compat.test.cjs",
+    "demo:growth": "node scripts/dev-stat-growth-demo.cjs"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  }
+}

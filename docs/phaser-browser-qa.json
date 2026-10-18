@@ -1,0 +1,106 @@
+{
+  "actors": [
+    {
+      "alpha": 1,
+      "frame": "ultimate-3",
+      "height": 110.92,
+      "key": "h:1",
+      "origin": [
+        0.55066079,
+        1.0106383
+      ],
+      "scale": 0.59,
+      "texture": "hero-warrior-basic",
+      "visible": true,
+      "width": 133.93,
+      "x": 491.35138000000006,
+      "y": 309.73765630833554
+    },
+    {
+      "alpha": 1,
+      "frame": "cast-4",
+      "height": 163.5,
+      "key": "h:2",
+      "origin": [
+        0.47097031,
+        0.91543678
+      ],
+      "scale": 0.5,
+      "texture": "hero-saint-high",
+      "visible": true,
+      "width": 164,
+      "x": 120,
+      "y": 365.9298557226829
+    },
+    {
+      "alpha": 1,
+      "frame": "attack-0",
+      "height": 70.5,
+      "key": "h:3",
+      "origin": [
+        0.47714286,
+        0.97831814
+      ],
+      "scale": 0.5,
+      "texture": "hero-fallen-4",
+      "visible": true,
+      "width": 170,
+      "x": 172,
+      "y": 302.9990426853312
+    },
+    {
+      "alpha": 1,
+      "frame": "hurt-0",
+      "height": 106.5,
+      "key": "e:119:werewolf-1",
+      "origin": [
+        0.49568656,
+        0.82918021
+      ],
+      "scale": 0.5,
+      "texture": "monster-wolf",
+      "visible": true,
+      "width": 107,
+      "x": 568,
+      "y": 299.7796026026659
+    },
+    {
+      "alpha": 1,
+      "frame": "hurt-0",
+      "height": 112,
+      "key": "e:119:stone_golem-2",
+      "origin": [
+        0.49655221,
+        0.98076923
+      ],
+      "scale": 0.5,
+      "texture": "monster-golem",
+      "visible": true,
+      "width": 127,
+      "x": 620,
+      "y": 361.16092316033695
+    }
+  ],
+  "animations": "237",
+  "canvases": 1,
+  "engine": "phaser",
+  "missing": "0",
+  "ready": "true",
+  "renderer": "WebGL",
+  "errors": [],
+  "mobile": {
+    "width": 390,
+    "height": 844,
+    "noHorizontalOverflow": true,
+    "pauseStable": true
+  },
+  "fallback": {
+    "nativeSprites": true,
+    "errors": []
+  },
+  "inventory": {
+    "itemCards": 40,
+    "saleControlsVisible": true,
+    "errors": []
+  }
+}

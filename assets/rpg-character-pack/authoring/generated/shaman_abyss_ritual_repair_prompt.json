@@ -1,0 +1,5 @@
+{
+  "character": "shaman",
+  "id": "abyss_ritual",
+  "prompt": "Repair this sixteen-frame shaman ritual atlas. Keep EXACTLY16 poses in4 columns x4 rows, row-major. Preserve the original figure, face, robe details, antlers, camera and proportions. IMPORTANT REPAIR: frames9 and10 (third row first and second columns) are missing the original staff. Restore the same brown/gold staff with glowing blue crescent orb and dangling purple crystals, held continuously in her SCREEN-LEFT hand, while free screen-right hand casts forward. It must NEVER disappear in any cell. Also give EVERY cell a generous EMPTY transparent margin on all4 sides. Adjacent drawings and their staffs/hair must not touch or overlap; include the complete staff and all ornaments within their OWN square cell. Uniformly use smaller figures in more spacious equal cells, not different figure sizes. Keep pose sequence:1-8 gather,9-10 start command,11-12 strong release,13-16 recover. No labels, text, grid lines, background, shadows, circles or extra magic effects. Preserve all sixteen actual articulated poses."
+}

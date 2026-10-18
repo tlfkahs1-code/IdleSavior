@@ -1,0 +1,39 @@
+/* All game screens share this frame; long management lists scroll inside it. */
+body{margin:0;overflow:hidden}
+body .shell,body:has(#battle-view:not([hidden])) .shell{width:100%;max-width:1480px;height:100dvh;padding:16px!important;margin:auto;box-sizing:border-box}
+.game-window{height:100%;min-height:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid #cbbd9e;border-radius:22px;background:#f7f5ee;box-shadow:0 16px 50px #16283b24}
+.game-window>header{flex:0 0 auto;margin:0;padding:10px 20px;border:0;border-bottom:1px solid #ded7c8;border-radius:0;background:#fffdf8;min-height:46px;gap:16px;box-shadow:none}
+.game-window .brand{pointer-events:none;gap:8px}.game-window .brand small,.game-window .edition{display:none}.game-window .brand h1{font-size:15px;margin:0}.game-window .crest{width:28px;height:28px;font-size:23px}
+.game-window .wallet{margin-left:auto;gap:9px}.game-window .wallet>span:not(.connection){padding:0 8px;background:transparent;border:0;min-width:0;display:flex;align-items:center;gap:6px}.game-window .wallet>span::before{display:none}.game-window .wallet small{font-size:10px}.game-window .wallet b{font-size:13px}.game-window .connection{font-size:10px}
+.game-screen-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 18px;border-bottom:1px solid #e6e2d8;background:#fffdf8;flex:0 0 auto}
+.game-screen-bar>b{font-size:14px;color:#435268}.game-screen-bar button{min-height:32px;padding:5px 12px;font-size:12px;border:1px solid #dcd6c8;background:#fff;border-radius:10px;box-shadow:none}
+.game-window[data-screen=battle] .game-screen-bar,.game-window[data-screen=battle]>nav{display:none}
+#game-content{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scrollbar-width:thin}
+#game-content>[hidden]{display:none!important}
+#game-content>.page{margin:0;padding:22px 26px;min-height:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+#game-content .page-back{display:none}
+#battle-view{height:100%;min-height:0;display:flex;align-items:center;justify-content:center;background:#142330;padding:0}
+#battle-view .adventure-grid{margin:0;width:min(100%,calc((100dvh - 110px)*1.767));gap:0}
+#battle-view .field{border:0;border-radius:0;box-shadow:none;margin:0}
+#battle-view .scene,#battle-view #scene{border-radius:0}
+.game-window>nav{position:static;transform:none;left:auto;bottom:auto;top:auto;flex:0 0 auto;display:grid;grid-template-columns:repeat(5,1fr);width:100%;max-width:none;margin:0;padding:5px 12px;border:0;border-top:1px solid #e1dbcf;border-radius:0;background:#fffdf8;box-shadow:none;overflow:visible;box-sizing:border-box}
+.game-window>nav button{min-width:0;min-height:48px;padding:5px;gap:2px;border-radius:12px;font-size:11px;flex-direction:row}.game-window>nav button svg{width:26px;height:26px;padding:5px;box-sizing:border-box}.game-window>nav .has-reward::after{top:6px;right:22%}
+.game-menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
+.game-menu-grid .menu-card{min-height:105px;background:#fff;border-color:#ded8c9}.game-menu-grid .menu-card b{font-size:17px;color:#394f64}.game-menu-grid .menu-card small{font-size:12px}
+.game-extra-menu{padding:16px 0;border-top:1px solid #ded8c9}.game-extra-menu>summary{cursor:pointer;font-size:13px;color:#6a7381}.game-extra-menu .menu-group{margin-top:18px}
+#companions-view .battle-hero-info{margin:12px 0 20px;border:1px solid #ded8c9;border-radius:14px;background:#fff;overflow:hidden}
+#companions-view .battle-hero-info>summary{padding:14px;cursor:pointer;font-size:12px;display:flex;gap:10px;align-items:center}#companions-view .battle-hero-info>summary b{font-size:14px}#companions-view .battle-hero-info>summary>span{margin-left:auto;font-size:11px;color:#8b8b82}
+#companions-view .hero-panel{display:block!important;border:0;border-radius:0;margin:0;padding:18px!important;box-shadow:none}#companions-view .hero-panel #portrait{float:left;margin-right:24px;width:140px;height:140px}#companions-view .hero-stats{display:flex;gap:20px}#companions-view .hero-details{clear:both;margin-top:16px}
+#companions-view .roster-section{margin:0}#journey-view .destinations{margin:16px 0}#journey-view .field-bottom,#journey-view .battle-toolbar{display:flex;gap:18px;justify-content:space-between;padding:12px 14px!important;background:#fff;font-size:12px}#journey-view .battle-options,#journey-view .battle-log{margin:12px 0;background:#fff;border-radius:12px;padding:12px}#journey-view .recent-section{margin-top:18px}
+#toast{bottom:24px;z-index:100}dialog{max-width:min(900px,calc(100vw - 40px));max-height:calc(100dvh - 64px);overflow:auto}
+@media(max-width:650px){
+ body .shell,body:has(#battle-view:not([hidden])) .shell{padding:6px!important}
+ .game-window{border-radius:15px}.game-window>header{padding:9px 12px;gap:5px;min-height:42px}.game-window .brand h1{font-size:12px}.game-window .crest{display:none}.game-window .wallet{gap:2px}.game-window .wallet b{font-size:11px}.game-window .wallet small{font-size:9px}.game-window .connection{display:none}
+ .game-screen-bar{padding:7px 10px}.game-screen-bar>b{font-size:12px}
+ #game-content>.page{padding:16px 12px}.game-menu-grid{grid-template-columns:1fr;gap:8px;margin:14px 0}.game-menu-grid .menu-card{min-height:70px;padding:12px}.game-menu-grid .menu-card b{font-size:15px}
+ .game-window>nav{padding:4px;gap:2px}.game-window>nav button{flex-direction:column;min-height:48px;font-size:10px;padding:3px}.game-window>nav button svg{width:23px;height:23px}
+ #battle-view{align-items:flex-start}#battle-view .adventure-grid{width:100%;margin:auto 0}
+ #companions-view .battle-hero-info>summary{flex-wrap:wrap}#companions-view .battle-hero-info>summary>span{width:100%;margin:0}#companions-view .hero-panel #portrait{width:100px;height:100px;margin-right:12px}#companions-view .hero-stats{flex-wrap:wrap;gap:8px}#journey-view .battle-toolbar,#journey-view .field-bottom{flex-wrap:wrap;gap:8px}
+}
+
+#battle-view .combat-skill[data-job=grandmaster] .combat-icon{background-size:contain;background-position:center}

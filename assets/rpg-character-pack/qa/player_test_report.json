@@ -1,0 +1,109 @@
+{
+  "ok": true,
+  "tests": 20,
+  "characters": 2,
+  "clips": 24,
+  "character_frames": 268,
+  "results": [
+    {
+      "character": "paladin",
+      "name": "all events survive a render tick spanning every frame",
+      "ok": true
+    },
+    {
+      "character": "paladin",
+      "name": "impact hold uses exact per-frame durations",
+      "ok": true
+    },
+    {
+      "character": "paladin",
+      "name": "idle walk run complete three seamless timing cycles",
+      "ok": true
+    },
+    {
+      "character": "paladin",
+      "name": "death holds frame 12 and prevents accidental revival",
+      "ok": true
+    },
+    {
+      "character": "paladin",
+      "name": "victory holds frame 8 and skills return to idle",
+      "ok": true
+    },
+    {
+      "character": "paladin",
+      "name": "movement speed follows world-space stride",
+      "ok": true
+    },
+    {
+      "character": "paladin",
+      "name": "scrubbing never applies damage and paused time is ignored",
+      "ok": true
+    },
+    {
+      "character": "paladin",
+      "name": "callback-selected next states are preserved",
+      "ok": true
+    },
+    {
+      "character": "paladin",
+      "name": "invalid identifiers rates and time are rejected",
+      "ok": true
+    },
+    {
+      "character": "paladin",
+      "name": "all 134 atlas cells use the same foot origin",
+      "ok": true
+    },
+    {
+      "character": "shaman",
+      "name": "all events survive a render tick spanning every frame",
+      "ok": true
+    },
+    {
+      "character": "shaman",
+      "name": "impact hold uses exact per-frame durations",
+      "ok": true
+    },
+    {
+      "character": "shaman",
+      "name": "idle walk run complete three seamless timing cycles",
+      "ok": true
+    },
+    {
+      "character": "shaman",
+      "name": "death holds frame 12 and prevents accidental revival",
+      "ok": true
+    },
+    {
+      "character": "shaman",
+      "name": "victory holds frame 8 and skills return to idle",
+      "ok": true
+    },
+    {
+      "character": "shaman",
+      "name": "movement speed follows world-space stride",
+      "ok": true
+    },
+    {
+      "character": "shaman",
+      "name": "scrubbing never applies damage and paused time is ignored",
+      "ok": true
+    },
+    {
+      "character": "shaman",
+      "name": "callback-selected next states are preserved",
+      "ok": true
+    },
+    {
+      "character": "shaman",
+      "name": "invalid identifiers rates and time are rejected",
+      "ok": true
+    },
+    {
+      "character": "shaman",
+      "name": "all 134 atlas cells use the same foot origin",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "counts": {
+    "characters": 2,
+    "animations": 24,
+    "character_frames": 268,
+    "character_sheets": 24,
+    "effect_frames": 304,
+    "effect_sheets": 24,
+    "effect_source_textures": 16,
+    "gifs": 24,
+    "zip_crc": "not_requested"
+  },
+  "per_character": {
+    "paladin": {
+      "base_frames": 70,
+      "skill_frames": 64,
+      "total": 134
+    },
+    "shaman": {
+      "base_frames": 70,
+      "skill_frames": 64,
+      "total": 134
+    }
+  },
+  "scope": "file_structure_and_runtime_playback; visual_quality_reviewed_separately",
+  "unverified": [
+    "existing_game_project_no_source_provided",
+    "actual_browser_CSS_layout_and_mobile_viewport"
+  ]
+}

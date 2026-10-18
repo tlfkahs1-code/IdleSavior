@@ -1,0 +1,454 @@
+{
+  "comparison": {
+    "baseline": "V4 (boss attacks each second)",
+    "current": "V5 (boss attacks every three seconds; escorts each second)"
+  },
+  "baseline": {
+    "costs": {
+      "experienceToLevel": {
+        "10": 2445,
+        "30": 44805,
+        "60": 321845,
+        "100": 1425765,
+        "150": 4706165,
+        "200": 11031565,
+        "240": 18956285,
+        "300": 36817365
+      },
+      "upgradeExample": [
+        {
+          "step": 1,
+          "gold": 180,
+          "shard": 2,
+          "essence": 0
+        },
+        {
+          "step": 10,
+          "gold": 1800,
+          "shard": 20,
+          "essence": 3
+        }
+      ],
+      "firstUniquePerKill": 0.0008106,
+      "firstSetPerKill": 0.009800000000000001
+    },
+    "scenarios": [
+      {
+        "assumptions": {
+          "seconds": 3600,
+          "team": false,
+          "gear": false,
+          "seed": 51,
+          "automaticHiddenSummons": false,
+          "upgrades": false,
+          "promotions8And9": false,
+          "selection": "Warrior, mage, priest when mission requirements are met; every 60s replace eligible gear in all ten slots if attack + 12% HP improves; no real saves"
+        },
+        "samples": [
+          {
+            "seconds": 60,
+            "stage": 9,
+            "best": 9,
+            "kills": 22,
+            "gold": 1167,
+            "level": 3,
+            "tier": 1,
+            "attack": 26,
+            "hp": 177,
+            "party": 1,
+            "shard": 22,
+            "essence": 3,
+            "sunstone": 0
+          },
+          {
+            "seconds": 300,
+            "stage": 9,
+            "best": 9,
+            "kills": 62,
+            "gold": 2307,
+            "level": 5,
+            "tier": 1,
+            "attack": 28,
+            "hp": 188,
+            "party": 1,
+            "shard": 62,
+            "essence": 9,
+            "sunstone": 0
+          },
+          {
+            "seconds": 900,
+            "stage": 19,
+            "best": 19,
+            "kills": 163,
+            "gold": 6656,
+            "level": 9,
+            "tier": 1,
+            "attack": 33,
+            "hp": 210,
+            "party": 1,
+            "shard": 163,
+            "essence": 24,
+            "sunstone": 1
+          },
+          {
+            "seconds": 1800,
+            "stage": 20,
+            "best": 19,
+            "kills": 307,
+            "gold": 14360,
+            "level": 13,
+            "tier": 2,
+            "attack": 56,
+            "hp": 319,
+            "party": 1,
+            "shard": 307,
+            "essence": 40,
+            "sunstone": 1
+          },
+          {
+            "seconds": 3600,
+            "stage": 20,
+            "best": 19,
+            "kills": 607,
+            "gold": 30410,
+            "level": 18,
+            "tier": 2,
+            "attack": 65,
+            "hp": 359,
+            "party": 1,
+            "shard": 607,
+            "essence": 77,
+            "sunstone": 1
+          }
+        ],
+        "milestones": [
+          {
+            "level": 10,
+            "seconds": 910,
+            "tier": 2
+          }
+        ]
+      },
+      {
+        "assumptions": {
+          "seconds": 3600,
+          "team": true,
+          "gear": true,
+          "seed": 51,
+          "automaticHiddenSummons": false,
+          "upgrades": false,
+          "promotions8And9": false,
+          "selection": "Warrior, mage, priest when mission requirements are met; every 60s replace eligible gear in all ten slots if attack + 12% HP improves; no real saves"
+        },
+        "samples": [
+          {
+            "seconds": 60,
+            "stage": 18,
+            "best": 17,
+            "kills": 35,
+            "gold": 1813,
+            "level": 4,
+            "tier": 1,
+            "attack": 27,
+            "hp": 182,
+            "party": 3,
+            "shard": 35,
+            "essence": 4,
+            "sunstone": 1
+          },
+          {
+            "seconds": 300,
+            "stage": 20,
+            "best": 19,
+            "kills": 67,
+            "gold": 3520,
+            "level": 7,
+            "tier": 1,
+            "attack": 45,
+            "hp": 316,
+            "party": 3,
+            "shard": 67,
+            "essence": 10,
+            "sunstone": 1
+          },
+          {
+            "seconds": 900,
+            "stage": 39,
+            "best": 38,
+            "kills": 159,
+            "gold": 11133,
+            "level": 12,
+            "tier": 2,
+            "attack": 112,
+            "hp": 676,
+            "party": 3,
+            "shard": 159,
+            "essence": 26,
+            "sunstone": 3
+          },
+          {
+            "seconds": 1800,
+            "stage": 40,
+            "best": 39,
+            "kills": 255,
+            "gold": 21064,
+            "level": 15,
+            "tier": 2,
+            "attack": 128,
+            "hp": 946,
+            "party": 3,
+            "shard": 255,
+            "essence": 30,
+            "sunstone": 3
+          },
+          {
+            "seconds": 3600,
+            "stage": 40,
+            "best": 39,
+            "kills": 431,
+            "gold": 39280,
+            "level": 20,
+            "tier": 2,
+            "attack": 241,
+            "hp": 1203,
+            "party": 3,
+            "shard": 431,
+            "essence": 52,
+            "sunstone": 3
+          }
+        ],
+        "milestones": [
+          {
+            "level": 10,
+            "seconds": 580,
+            "tier": 2
+          }
+        ]
+      }
+    ]
+  },
+  "current": {
+    "costs": {
+      "experienceToLevel": {
+        "10": 2445,
+        "30": 44805,
+        "60": 321845,
+        "100": 1425765,
+        "150": 4706165,
+        "200": 11031565,
+        "240": 18956285,
+        "300": 36817365
+      },
+      "upgradeExample": [
+        {
+          "step": 1,
+          "gold": 180,
+          "shard": 2,
+          "essence": 0
+        },
+        {
+          "step": 10,
+          "gold": 1800,
+          "shard": 20,
+          "essence": 3
+        }
+      ],
+      "firstUniquePerKill": 0.0008106,
+      "firstSetPerKill": 0.009800000000000001
+    },
+    "scenarios": [
+      {
+        "assumptions": {
+          "seconds": 3600,
+          "team": false,
+          "gear": false,
+          "seed": 51,
+          "automaticHiddenSummons": false,
+          "upgrades": false,
+          "promotions8And9": false,
+          "selection": "Warrior, mage, priest when mission requirements are met; every 60s replace eligible gear in all ten slots if attack + 12% HP improves; no real saves"
+        },
+        "samples": [
+          {
+            "seconds": 60,
+            "stage": 12,
+            "best": 11,
+            "kills": 25,
+            "gold": 1363,
+            "level": 3,
+            "tier": 1,
+            "attack": 26,
+            "hp": 177,
+            "party": 1,
+            "shard": 25,
+            "essence": 4,
+            "sunstone": 1
+          },
+          {
+            "seconds": 300,
+            "stage": 18,
+            "best": 19,
+            "kills": 59,
+            "gold": 2997,
+            "level": 6,
+            "tier": 1,
+            "attack": 29,
+            "hp": 193,
+            "party": 1,
+            "shard": 59,
+            "essence": 11,
+            "sunstone": 1
+          },
+          {
+            "seconds": 900,
+            "stage": 19,
+            "best": 19,
+            "kills": 131,
+            "gold": 6784,
+            "level": 10,
+            "tier": 2,
+            "attack": 50,
+            "hp": 294,
+            "party": 1,
+            "shard": 131,
+            "essence": 20,
+            "sunstone": 1
+          },
+          {
+            "seconds": 1800,
+            "stage": 20,
+            "best": 19,
+            "kills": 249,
+            "gold": 13097,
+            "level": 13,
+            "tier": 2,
+            "attack": 56,
+            "hp": 319,
+            "party": 1,
+            "shard": 249,
+            "essence": 32,
+            "sunstone": 1
+          },
+          {
+            "seconds": 3600,
+            "stage": 20,
+            "best": 19,
+            "kills": 485,
+            "gold": 25723,
+            "level": 17,
+            "tier": 2,
+            "attack": 63,
+            "hp": 351,
+            "party": 1,
+            "shard": 485,
+            "essence": 66,
+            "sunstone": 1
+          }
+        ],
+        "milestones": [
+          {
+            "level": 10,
+            "seconds": 890,
+            "tier": 2
+          }
+        ]
+      },
+      {
+        "assumptions": {
+          "seconds": 3600,
+          "team": true,
+          "gear": true,
+          "seed": 51,
+          "automaticHiddenSummons": false,
+          "upgrades": false,
+          "promotions8And9": false,
+          "selection": "Warrior, mage, priest when mission requirements are met; every 60s replace eligible gear in all ten slots if attack + 12% HP improves; no real saves"
+        },
+        "samples": [
+          {
+            "seconds": 60,
+            "stage": 18,
+            "best": 17,
+            "kills": 35,
+            "gold": 1813,
+            "level": 4,
+            "tier": 1,
+            "attack": 27,
+            "hp": 182,
+            "party": 3,
+            "shard": 35,
+            "essence": 4,
+            "sunstone": 1
+          },
+          {
+            "seconds": 300,
+            "stage": 20,
+            "best": 19,
+            "kills": 59,
+            "gold": 3092,
+            "level": 6,
+            "tier": 1,
+            "attack": 40,
+            "hp": 206,
+            "party": 3,
+            "shard": 59,
+            "essence": 10,
+            "sunstone": 1
+          },
+          {
+            "seconds": 900,
+            "stage": 39,
+            "best": 38,
+            "kills": 139,
+            "gold": 9838,
+            "level": 11,
+            "tier": 2,
+            "attack": 98,
+            "hp": 540,
+            "party": 3,
+            "shard": 139,
+            "essence": 21,
+            "sunstone": 3
+          },
+          {
+            "seconds": 1800,
+            "stage": 39,
+            "best": 39,
+            "kills": 211,
+            "gold": 17180,
+            "level": 14,
+            "tier": 2,
+            "attack": 138,
+            "hp": 595,
+            "party": 3,
+            "shard": 211,
+            "essence": 26,
+            "sunstone": 3
+          },
+          {
+            "seconds": 3600,
+            "stage": 48,
+            "best": 47,
+            "kills": 382,
+            "gold": 35629,
+            "level": 19,
+            "tier": 2,
+            "attack": 244,
+            "hp": 958,
+            "party": 3,
+            "shard": 382,
+            "essence": 45,
+            "sunstone": 4
+          }
+        ],
+        "milestones": [
+          {
+            "level": 10,
+            "seconds": 700,
+            "tier": 2
+          }
+        ]
+      }
+    ]
+  }
+}

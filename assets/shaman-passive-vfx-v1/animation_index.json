@@ -1,0 +1,35 @@
+{
+  "pack_id": "IdleSavior_Shaman_Passive_VFX_3Pack_v1",
+  "role": "supplier passive reaction VFX assets",
+  "effects": {
+    "curse_echo": {
+      "atlas": "assets/curse_echo/curse_echo_atlas.json",
+      "animation": "assets/curse_echo/curse_echo_animation.json",
+      "sheet": "assets/curse_echo/curse_echo_sheet.png"
+    },
+    "spirit_guard": {
+      "atlas": "assets/spirit_guard/spirit_guard_atlas.json",
+      "animation": "assets/spirit_guard/spirit_guard_animation.json",
+      "sheet": "assets/spirit_guard/spirit_guard_sheet.png"
+    },
+    "soul_resonance": {
+      "atlas": "assets/soul_resonance/soul_resonance_atlas.json",
+      "animation": "assets/soul_resonance/soul_resonance_animation.json",
+      "sheet": "assets/soul_resonance/soul_resonance_sheet.png"
+    }
+  },
+  "logic_is_proposal_only": true,
+  "game_registration_performed": false,
+  "game_integration_verified": false,
+  "frame_ms": 40,
+  "total_ms": 640,
+  "loop": false,
+  "foot_pivot_px": [
+    128,
+    232
+  ],
+  "body_hit_center_px": [
+    128,
+    170
+  ]
+}

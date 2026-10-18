@@ -1,0 +1,71 @@
+/* Full character artwork + compact stat/equipment sheet, within the existing game window. */
+#companions-view.companion-page{padding:14px 24px}
+#companions-view.companion-page>h2{display:none}
+#companions-view .battle-hero-info{margin:0 0 12px;border:1px solid var(--ui-line);background:#102735}
+#companions-view .battle-hero-info>summary[hidden]{display:none}
+#companions-view .hero-panel.companion-layout{display:grid!important;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);align-items:stretch;gap:0;padding:0!important;position:relative;overflow:hidden;border-radius:16px;background:#102735;text-align:left}
+.companion-illustration{position:relative;min-width:0;min-height:440px;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 70%,#46788055,transparent 64%),linear-gradient(135deg,#163647,#0c2332);border-right:1px solid var(--ui-line);overflow:hidden}
+.companion-illustration:before{content:'';position:absolute;width:68%;aspect-ratio:1;border:1px solid #d9bc7f25;border-radius:50%;box-shadow:0 0 0 35px #d9bc7f04;pointer-events:none}
+#companions-view .hero-panel.companion-layout #portrait{display:block;float:none;width:100%;height:clamp(380px,calc(100dvh - 300px),530px);max-width:100%;margin:0;background:none;object-fit:contain;position:relative}
+.companion-art-caption{position:absolute;top:18px;left:20px;font-size:10px;letter-spacing:.2em;color:#94b8c4;z-index:1}
+.companion-art-footer{position:absolute;bottom:17px;left:22px;right:22px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:10px;border-top:1px solid #d9bc7f30;color:#f0dfb3;z-index:1}
+.companion-art-footer>span{font-size:15px;font-weight:600}.companion-art-footer>small{font-size:10px;color:#b7cdd1;letter-spacing:0}
+.companion-sheet{min-width:0;padding:18px 20px;display:flex;flex-direction:column;background:linear-gradient(135deg,#142e3c,#0d2532)}
+.companion-rank{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#companions-view .companion-rank #hero-tier{padding:3px 8px;border:1px solid var(--ui-line);font-size:10px;line-height:1.2;border-radius:6px;color:#e9d39e;background:#213e48!important}
+#companions-view .companion-rank #hero-level{font-size:12px;color:#c7dade}
+#companions-view .companion-identity #hero-name{font-size:25px;margin:8px 0 4px;color:#f0dfb3;line-height:1.2}
+#companions-view .companion-identity #hero-role{margin:0;color:#b2c6ce;font-size:11px;line-height:1.6}
+#companions-view .companion-sheet .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 12px;padding:0;border:0}
+.companion-sheet .hero-stats>span{display:flex;flex-direction:column;gap:4px;background:#09212f;border:1px solid var(--ui-line);border-radius:10px;padding:8px 10px;font-size:11px;line-height:1.4;color:#a9c1cb}
+#companions-view .companion-sheet .hero-stats b{margin:0;font-size:19px;line-height:1.2;color:#f0dfb3;overflow-wrap:anywhere}
+.companion-experience{display:flex;flex-direction:column;gap:5px}.companion-experience small{font-size:10px;line-height:1.3;color:#a7bfc8;letter-spacing:0}.companion-experience .bar{margin:0;min-height:0;height:4px;border-radius:4px;background:#071b28}.companion-experience .bar i{background:#d9bc7f}
+#companions-view .companion-sheet #hero-secondary{font-size:10px;line-height:1.6;margin:8px 0;color:#a9c4cc}
+.companion-tabs{display:flex;gap:4px;border-bottom:1px solid var(--ui-line);margin-bottom:10px;padding-bottom:6px}
+.companion-tabs button{flex:1;min-width:0;min-height:34px;padding:6px;line-height:1.2;background:none;border:1px solid transparent;box-shadow:none;border-radius:8px;color:#a5bec7;font-size:12px}
+.companion-tabs button[aria-selected=true]{border-color:var(--ui-line);background:#254550;color:#f0dfb3}
+.companion-tab-panels{flex:1;min-width:0}.companion-tab-panels>section{margin:0;min-width:0}
+#companions-view .companion-section-hint{font-size:10px;color:#9bb8c4;margin:0 0 10px}
+.companion-equipment{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+#companions-view .companion-equipment .companion-gear{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:3px;min-width:0;min-height:76px;padding:5px 3px;border:1px solid #738a875c;border-radius:10px;background:#0d2331;color:#c9d8dc;box-shadow:none;cursor:pointer}
+#companions-view .companion-equipment .companion-gear:hover{background:#284956;border-color:#e4cf99}
+.companion-gear-label{font-size:9px;line-height:1.2;white-space:nowrap}.companion-gear-grade{font-size:9px;line-height:1.2;color:#e7d29a}.companion-empty-gear{font-size:25px;color:#7899a8;line-height:1.4}
+.companion-gear .item-icon-wrap{width:100%;height:36px;min-height:0}.companion-gear .item-art{height:34px;max-height:34px;max-width:100%;object-fit:contain}.companion-gear .item-icon-placeholder{width:32px;height:32px;font-size:18px;background:#193443;color:#d8c297}
+#companions-view .companion-gear.set{border-color:#71ad91}.companion-gear.unique{border-color:#c19a6a}.companion-gear.mythic{border-color:#b894d0}
+#companions-view #set-summary{font-size:10px;line-height:1.7;color:#9adebe;margin:10px 0 0}
+#companions-view #hero-skill{margin:0;background:none;border:0;padding:0}#companion-panel-skills{max-height:245px;overflow:auto;overscroll-behavior:contain}.companion-tab-panels .hero-spell-list{display:grid;grid-template-columns:1fr;gap:8px;max-height:none;overflow:visible}.companion-tab-panels .hero-spell{padding:8px;border-radius:9px}.companion-tab-panels .hero-spell p{font-size:11px}
+#companions-view .companion-tab-panels .next-evolution{margin:0;padding:12px;background:#122f3e;border-color:var(--ui-line);border-radius:10px}.companion-tab-panels #promote{margin-top:12px}
+.companion-actions{display:flex;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--ui-line)}
+#companions-view .companion-actions button{flex:1;min-width:0;min-height:38px;margin:0!important;padding:8px 6px;font-size:12px;line-height:1.2;border-radius:9px}
+#companions-view .companion-actions .primary{background:linear-gradient(#e5cb91,#b8995e);border-color:#e9d8ae;color:#182b33}
+#companions-view .companion-actions #deploy{border-color:var(--ui-line);color:#d4e2e6;background:#163442}
+#companions-view .companion-roster{padding:0;border:0;background:transparent;box-shadow:none}
+#companions-view .companion-roster .section-top{padding:0 0 10px;align-items:center}#companions-view .companion-roster h2{font-size:14px;margin:0}#companions-view .companion-roster #party-count{font-size:11px;color:#97bac7;margin-left:8px}
+#companions-view .companion-roster #summon{font-size:10px;min-height:30px;padding:5px 10px;background:#173543;border-color:var(--ui-line);color:#e6d6af;border-radius:8px}
+#companions-view .companion-roster .section-help{display:none}
+#companions-view .companion-roster #roster{display:flex;gap:8px;overflow:auto;padding:2px 2px 8px;scrollbar-width:thin;overscroll-behavior-x:contain}
+#companions-view .companion-roster .hero-card{flex:0 0 105px;min-height:80px;padding:5px 5px 6px;position:relative}
+#companions-view .companion-roster .hero-card canvas{height:42px;width:100%;object-fit:contain}
+#companions-view .companion-roster .hero-card b{display:block;font-size:10px;margin:0}
+#companions-view .companion-roster .hero-card small{font-size:9px}
+#companions-view .companion-roster .rank-tag{font-size:8px;top:5px;right:5px}
+@media(max-width:760px){
+ #companions-view.companion-page{padding:12px}
+ #companions-view .hero-panel.companion-layout{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
+ .companion-illustration{min-height:0}.companion-sheet{padding:14px 12px}
+ #companions-view .hero-panel.companion-layout #portrait{height:400px;max-height:none}
+ #companions-view .companion-identity #hero-name{font-size:21px}
+ .companion-equipment{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+ #companions-view .companion-equipment .companion-gear{min-height:74px}
+ .companion-art-caption{left:12px;top:14px;font-size:8px}.companion-art-footer{left:12px;right:12px;flex-direction:column;align-items:flex-start;gap:3px}.companion-art-footer>span{font-size:13px}
+}
+@media(max-width:520px){
+ #companions-view .hero-panel.companion-layout{grid-template-columns:1fr}
+ .companion-illustration{border-right:0;border-bottom:1px solid var(--ui-line)}
+ #companions-view .hero-panel.companion-layout #portrait{height:340px}
+ .companion-sheet{padding:16px}
+ #companions-view .companion-equipment .companion-gear{min-height:82px}
+ .companion-gear-label{font-size:10px}.companion-tabs button,.companion-actions button{min-height:44px!important}
+ #companions-view .companion-sheet .hero-stats{margin-top:12px}
+ #companions-view .companion-roster .hero-card{flex-basis:100px}
+}

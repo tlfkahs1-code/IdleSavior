@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "tests": 11,
+  "results": [
+    {
+      "name": "All 24 clips use their own exact frame duration arrays",
+      "passed": true
+    },
+    {
+      "name": "Gameplay events fire exactly once when entering each release frame",
+      "passed": true
+    },
+    {
+      "name": "Loop boundary has correct state and no duplicate final frame",
+      "passed": true
+    },
+    {
+      "name": "Death, knockdown and both victories hold their final pose",
+      "passed": true
+    },
+    {
+      "name": "One-shot attacks and skills transition to declared next states",
+      "passed": true
+    },
+    {
+      "name": "Pause freezes time and event delivery; resume continues",
+      "passed": true
+    },
+    {
+      "name": "Variable ultimate holds survive large time steps without skipping events",
+      "passed": true
+    },
+    {
+      "name": "Movement speed changes cycle timing and root distance, including backward travel",
+      "passed": true
+    },
+    {
+      "name": "Move helper selects idle, walk, run, sprint and backward states",
+      "passed": true
+    },
+    {
+      "name": "Rendering orders back FX, character and front FX with the same frame/anchor",
+      "passed": true
+    },
+    {
+      "name": "Seek, replay and validation guard invalid input",
+      "passed": true
+    }
+  ],
+  "scope": "Real animation-player.js executed under Node; state, durations, release events, root movement and render ordering.",
+  "excluded": [
+    "browser RAF pacing",
+    "human perception of continuous motion",
+    "existing game integration"
+  ]
+}

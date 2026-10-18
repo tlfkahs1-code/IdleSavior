@@ -1,0 +1,675 @@
+{
+  "schema": "idlesavior.supplier.barrier_mage_art.v1",
+  "character_art_id": "barrier_mage",
+  "registered_job_key": null,
+  "variants": [
+    {
+      "id": "barrier_mage_tier1_3",
+      "ko": "결계술사 1~3단",
+      "tiers": [
+        1,
+        2,
+        3
+      ],
+      "design": "Pale silver-lavender long wavy hair with braided side sections, violet eyes, black lace ribbon headband and small gold geometric temple ornament. White open robe-jacket with black/gold structured bodice, short dark skirt, purple lining and sash, bare upper legs with original dark straps, black/gold calf boots. Preserve white puff sleeves, black cuffs and long trailing panels.",
+      "gear": "ONE slim short black/gold ritual scepter, only about one third of her standing height, in screen-LEFT hand; ONE small black/gold open grimoire held securely in screen-RIGHT hand near chest/hip. Keep BOTH items whole in EVERY pose. On fallen poses they rest by the hands, never disappear or duplicate. In first calibration pose, scepter tip stays ABOVE boot soles. Casting wrist refers to the scepter hand. Never a giant staff or sword."
+    },
+    {
+      "id": "barrier_mage_tier4_7",
+      "ko": "결계술사 4~7단",
+      "tiers": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "design": "Same pale silver-lavender long wavy braided hair, violet eyes and gold geometric wheel ornament in black ribbon headband. More ornate black/white/gold structured open robe with purple inner panels, gold collar and waist filigree, hanging chain details, original short front skirt and longer split coat, black/gold knee-high boots with visible upper-leg straps. Long sleeves and flowing side hair.",
+      "gear": "The foreground SD reference casts with TWO EMPTY HANDS. Keep empty hands with coherent fingers. No handheld book, scepter, sword or orb at this tier. Floating lavender shield panels are separated spell effects and MUST NOT be drawn on the body sheet."
+    },
+    {
+      "id": "barrier_mage_tier8_9",
+      "ko": "결계술사 8~9단",
+      "tiers": [
+        8,
+        9
+      ],
+      "design": "Same pale silver-lavender long wavy braided hair and violet eyes. Large physical black/gold pointed astral crown with pale violet jewel, black ribbon veil and gold temple ornament. Regal white long split robe with structured black/gold bodice, long black/purple inner cape, dense but readable gold angular hem filigree and black/gold boots. Preserve adult feminine SD face and elegant silhouette; boot steps appear below the long hem without inventing trousers.",
+      "gear": "TWO EMPTY CASTING HANDS in the foreground reference. Keep the physical crown attached to her head. No held weapon or book. The separate floating gold circular focus-scepter and large dome/rings behind her belong to separate VFX, not body art. No wings, floating architecture, giant halo or shield panels in body sheets."
+    }
+  ],
+  "states": [
+    {
+      "id": "idle",
+      "ko": "기본 대기",
+      "group": "A",
+      "n": 6,
+      "poses": [
+        "right-front combat ready with casting arm relaxed and eyes open",
+        "small inhale, shoulders lift and sleeves drift",
+        "inhale peak with soft blink",
+        "exhale, shoulders lower and casting wrist shifts",
+        "eyes reopen, long hair tips and hem settle",
+        "return near starting ready, subtle wrist and hair change"
+      ],
+      "frame_durations_ms": [
+        220,
+        75,
+        55,
+        70,
+        220,
+        220
+      ],
+      "loop": true,
+      "hold_last": false
+    },
+    {
+      "id": "special_idle",
+      "ko": "특수 대기",
+      "group": "A",
+      "n": 6,
+      "poses": [
+        "ready and glance toward own wrist ornament",
+        "raise casting wrist toward chest and tilt head slightly",
+        "fingers or scepter trace a small inward seal gesture without a big spell",
+        "brief knowing smile, delicate head inclination",
+        "casting wrist lowers, ribbons follow",
+        "recover ready, violet eyes focused right-front"
+      ],
+      "frame_durations_ms": [
+        160,
+        140,
+        150,
+        180,
+        140,
+        160
+      ],
+      "loop": false,
+      "hold_last": false
+    },
+    {
+      "id": "walk",
+      "ko": "이동",
+      "group": "B",
+      "n": 8,
+      "poses": [
+        "right heel reaches forward, left toe back",
+        "right knee bears weight, left heel rises",
+        "left knee passes right support leg",
+        "left foot reaches forward, robe panels counter-swing",
+        "left heel forward, right toe back",
+        "left knee bears weight, right heel rises",
+        "right knee passes left support leg",
+        "right foot reaches first contact, skirt and hair follow"
+      ],
+      "frame_durations_ms": [
+        95,
+        95,
+        95,
+        95,
+        95,
+        95,
+        95,
+        95
+      ],
+      "loop": true,
+      "hold_last": false
+    },
+    {
+      "id": "run",
+      "ko": "빠른 이동",
+      "group": "B",
+      "n": 8,
+      "poses": [
+        "lean right-front, right foot strike, left knee back",
+        "right leg pushes, left knee drives forward",
+        "short airborne step, left thigh forward, hem trails left",
+        "left foot extends, right leg trails",
+        "left foot strike, right knee back",
+        "left leg pushes, right knee drives",
+        "short airborne step, right thigh forward",
+        "right foot reaches first strike, hair and sleeves stream left"
+      ],
+      "frame_durations_ms": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70
+      ],
+      "loop": true,
+      "hold_last": false
+    },
+    {
+      "id": "basic_attack",
+      "ko": "기본 공격",
+      "group": "C",
+      "n": 6,
+      "poses": [
+        "combat ready",
+        "draw casting elbow beside waist, soften knees",
+        "rotate torso with casting wrist near shoulder",
+        "decisive compact right-front casting thrust, elbow extends",
+        "small forward follow-through, then draw wrist back",
+        "recover ready, hair and sleeves settling"
+      ],
+      "frame_durations_ms": [
+        100,
+        90,
+        70,
+        60,
+        80,
+        110
+      ],
+      "loop": false,
+      "hold_last": false
+    },
+    {
+      "id": "attack_variant",
+      "ko": "보조 공격",
+      "group": "C",
+      "n": 6,
+      "poses": [
+        "ready",
+        "lower casting wrist and bend knees",
+        "coil torso and draw casting elbow back",
+        "sweep casting wrist upward-right in a clear rising arc",
+        "high follow-through beside shoulder, bent elbow",
+        "retract casting wrist and restore ready"
+      ],
+      "frame_durations_ms": [
+        110,
+        80,
+        75,
+        60,
+        80,
+        115
+      ],
+      "loop": false,
+      "hold_last": false
+    },
+    {
+      "id": "skill_cast",
+      "ko": "일반 시전",
+      "group": "D",
+      "n": 8,
+      "poses": [
+        "ready",
+        "bring casting hand or scepter close to chest",
+        "bow head a little and pull casting elbow inward",
+        "rotate casting wrist beside shoulder",
+        "clear outward right-front invocation, open fingers on empty hand",
+        "lower wrist and unwind torso",
+        "restore foot stance, hair and skirt settle",
+        "ready recovery"
+      ],
+      "frame_durations_ms": [
+        100,
+        100,
+        90,
+        90,
+        80,
+        90,
+        100,
+        110
+      ],
+      "loop": false,
+      "hold_last": false
+    },
+    {
+      "id": "special_skill",
+      "ko": "필살기 동작",
+      "group": "E",
+      "n": 12,
+      "poses": [
+        "ready",
+        "deep knee bend and head incline",
+        "draw casting elbow close, torso coils",
+        "raise casting arm diagonally above shoulder",
+        "compress knees, shoulders wind up",
+        "turn torso and begin opening casting arm",
+        "grand full-body invocation, coat panels spread, elbow remains inside cell",
+        "strong right-front casting release with a large articulated arm motion",
+        "low planted follow-through, wrist turns downward",
+        "retract elbow and unwind torso",
+        "restore stance, long hair and cloak settling",
+        "combat ready recovery"
+      ],
+      "frame_durations_ms": [
+        100,
+        100,
+        90,
+        90,
+        80,
+        70,
+        80,
+        75,
+        80,
+        90,
+        95,
+        120
+      ],
+      "loop": false,
+      "hold_last": false
+    },
+    {
+      "id": "buff",
+      "ko": "강화 시전 동작",
+      "group": "D",
+      "n": 8,
+      "poses": [
+        "ready",
+        "bring casting wrist close to sternum",
+        "bow head, gently flex knees",
+        "focused inward breathing pose, sleeves gather",
+        "lift chin, casting arm opens outward",
+        "brief confident strengthening gesture toward right-front",
+        "lower elbow and restore stance",
+        "ready recovery"
+      ],
+      "frame_durations_ms": [
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110,
+        110
+      ],
+      "loop": false,
+      "hold_last": false
+    },
+    {
+      "id": "debuff",
+      "ko": "약화 시전 동작",
+      "group": "F",
+      "n": 8,
+      "poses": [
+        "ready",
+        "lower casting wrist toward hip",
+        "curl empty-hand fingers or angle scepter inward",
+        "lean right-front, casting forearm extends ahead",
+        "firm downward pressing casting gesture",
+        "brief low pressure stance with bent knees",
+        "withdraw casting hand and restore elbow",
+        "ready recovery"
+      ],
+      "frame_durations_ms": [
+        95,
+        95,
+        95,
+        95,
+        95,
+        95,
+        95,
+        95
+      ],
+      "loop": false,
+      "hold_last": false
+    },
+    {
+      "id": "hit",
+      "ko": "피격",
+      "group": "F",
+      "n": 4,
+      "poses": [
+        "short recoil back-left, casting arm draws in",
+        "strongest recoil, eyes squeeze shut and knees flex",
+        "torso straightens, arms lower slightly",
+        "ready recovery, eyes reopen"
+      ],
+      "frame_durations_ms": [
+        60,
+        55,
+        75,
+        100
+      ],
+      "loop": false,
+      "hold_last": false
+    },
+    {
+      "id": "heavy_hit",
+      "ko": "강피격",
+      "group": "F",
+      "n": 4,
+      "poses": [
+        "large recoil back-left, shoulder twists away",
+        "deepest recoil with bent knees and braced forearm",
+        "low off-balance crouch, one wrist near knee",
+        "begin recovery toward guarded ready with weight low"
+      ],
+      "frame_durations_ms": [
+        80,
+        100,
+        120,
+        100
+      ],
+      "loop": false,
+      "hold_last": false
+    },
+    {
+      "id": "guard",
+      "ko": "방어",
+      "group": "G",
+      "n": 4,
+      "poses": [
+        "ready",
+        "bring casting forearm diagonally across torso",
+        "brace knees, tuck chin, focus violet eyes right-front",
+        "stable compact defensive hold, sleeves settling"
+      ],
+      "frame_durations_ms": [
+        100,
+        90,
+        120,
+        180
+      ],
+      "loop": false,
+      "hold_last": true
+    },
+    {
+      "id": "down",
+      "ko": "쓰러짐 시작",
+      "group": "G",
+      "n": 6,
+      "poses": [
+        "knees buckle, casting wrist drops",
+        "bend deeper, shoulders slump",
+        "sink low, wrist close to knee",
+        "one knee reaches ground",
+        "both knees down, free wrist or book-bearing forearm braces near floor",
+        "low kneel, head and shoulders lowered"
+      ],
+      "frame_durations_ms": [
+        90,
+        100,
+        110,
+        100,
+        110,
+        150
+      ],
+      "loop": false,
+      "hold_last": false
+    },
+    {
+      "id": "death",
+      "ko": "전투불능",
+      "group": "G",
+      "n": 6,
+      "poses": [
+        "low weakened kneel",
+        "both knees down, torso slumps",
+        "slump onto left hip with HEAD toward SCREEN LEFT and FEET toward SCREEN RIGHT",
+        "settle onto side, HEAD SCREEN LEFT / FEET SCREEN RIGHT, eyes closed",
+        "lie still on side, same LEFT-HEAD / RIGHT-FEET orientation, arms relaxed",
+        "final unconscious same LEFT-HEAD / RIGHT-FEET side-lying, eyes closed; no flip or roll"
+      ],
+      "frame_durations_ms": [
+        130,
+        130,
+        150,
+        150,
+        200,
+        300
+      ],
+      "loop": false,
+      "hold_last": true
+    },
+    {
+      "id": "victory",
+      "ko": "승리",
+      "group": "H",
+      "n": 6,
+      "poses": [
+        "ready",
+        "relax shoulders and lower casting wrist",
+        "small elegant wrist-to-chest salute",
+        "short graceful bow, hair and ribbons fall forward",
+        "raise chin with a quiet confident smile",
+        "final dignified victorious stance, casting wrist beside chest"
+      ],
+      "frame_durations_ms": [
+        130,
+        130,
+        140,
+        160,
+        170,
+        240
+      ],
+      "loop": false,
+      "hold_last": true
+    },
+    {
+      "id": "entry",
+      "ko": "등장",
+      "group": "H",
+      "n": 6,
+      "poses": [
+        "visible entering step, casting wrist lowered",
+        "second short step, long hair and robe follow",
+        "plant feet and straighten torso",
+        "settle casting arm into ready stance",
+        "lift chin toward right-front opponent",
+        "combat ready stance"
+      ],
+      "frame_durations_ms": [
+        100,
+        100,
+        110,
+        100,
+        120,
+        150
+      ],
+      "loop": false,
+      "hold_last": false
+    },
+    {
+      "id": "select",
+      "ko": "선택 반응",
+      "group": "H",
+      "n": 4,
+      "poses": [
+        "ready",
+        "brief glance toward viewer, body remains right-front",
+        "small casting-wrist acknowledgement and subtle smile",
+        "restore gaze to right-front, hair and cuff settle"
+      ],
+      "frame_durations_ms": [
+        100,
+        100,
+        140,
+        160
+      ],
+      "loop": false,
+      "hold_last": false
+    }
+  ],
+  "groups": [
+    {
+      "id": "A",
+      "states": [
+        "idle",
+        "special_idle"
+      ],
+      "grid": [
+        4,
+        3
+      ],
+      "n": 12
+    },
+    {
+      "id": "B",
+      "states": [
+        "walk",
+        "run"
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "n": 16
+    },
+    {
+      "id": "C",
+      "states": [
+        "basic_attack",
+        "attack_variant"
+      ],
+      "grid": [
+        4,
+        3
+      ],
+      "n": 12
+    },
+    {
+      "id": "D",
+      "states": [
+        "skill_cast",
+        "buff"
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "n": 16
+    },
+    {
+      "id": "E",
+      "states": [
+        "special_skill"
+      ],
+      "grid": [
+        4,
+        3
+      ],
+      "n": 12
+    },
+    {
+      "id": "F",
+      "states": [
+        "debuff",
+        "hit",
+        "heavy_hit"
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "n": 16
+    },
+    {
+      "id": "G",
+      "states": [
+        "guard",
+        "down",
+        "death"
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "n": 16
+    },
+    {
+      "id": "H",
+      "states": [
+        "victory",
+        "entry",
+        "select"
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "n": 16
+    }
+  ],
+  "effects": [
+    {
+      "id": "rune_bolt_hit",
+      "ko": "룬 타격 섬광",
+      "role": "compact asymmetric lavender-white angular contact flash with three short golden rune splinters",
+      "motion": "basic_attack"
+    },
+    {
+      "id": "barrier_circle",
+      "ko": "결계진",
+      "role": "thin frontal circular violet magic seal with small gold radial spokes and geometric gaps, empty transparent center",
+      "motion": "skill_cast"
+    },
+    {
+      "id": "shield_panels",
+      "ko": "부유 방패 패널",
+      "role": "three separate translucent lavender hexagonal glass shield panels in an open fan, each with delicate gold geometric center",
+      "motion": "guard"
+    },
+    {
+      "id": "layered_rings",
+      "ko": "다층 결계 링",
+      "role": "three stacked elliptical violet-gold rings at different heights and depths, clearly spaced, sparse vertical spark threads",
+      "motion": "buff"
+    },
+    {
+      "id": "seal_crystals",
+      "ko": "봉인 크리스탈",
+      "role": "several slim floating violet crystal prisms around a small gold sigil, changing facets and breaking into diamond motes",
+      "motion": "debuff"
+    },
+    {
+      "id": "guardian_dome",
+      "ko": "수호 결계 돔",
+      "role": "local hemispherical lavender ward dome outlined by thin golden ribs and interrupted hexagonal glass segments, hollow transparent interior",
+      "motion": "special_skill"
+    },
+    {
+      "id": "shield_resonance",
+      "ko": "방패 접촉 공명",
+      "role": "narrow slanted refractive hexagonal contact ripple, silver-lavender crackle edges and short gold deflection chips, no full enclosing bubble",
+      "motion": "hit"
+    },
+    {
+      "id": "orbital_focus",
+      "ko": "부유 초점 장치 잔광",
+      "role": "one slender black-and-gold ritual focus shaft with ornate circular gold astrolabe head and violet core as in the high-tier reference, surrounded by changing small orbiting seal fragments; no hand or character",
+      "motion": "special_idle"
+    }
+  ],
+  "body_frames_per_variant": 116,
+  "total_body_frames": 348,
+  "body_canvas": [
+    384,
+    384
+  ],
+  "body_pivot": [
+    192,
+    360
+  ],
+  "atlas_cell": [
+    256,
+    256
+  ],
+  "atlas_pivot": [
+    128,
+    240
+  ],
+  "nominal_standing_body_height": 190,
+  "effect_canvas": [
+    256,
+    256
+  ],
+  "effect_pivot": [
+    128,
+    232
+  ],
+  "effect_hit_center": [
+    128,
+    170
+  ],
+  "effect_frames": 16,
+  "effect_frame_ms": 40,
+  "registered_skill_names_supplied": false,
+  "runtime_verified": false
+}

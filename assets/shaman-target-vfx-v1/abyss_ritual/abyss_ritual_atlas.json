@@ -1,0 +1,549 @@
+{
+  "frames": {
+    "abyss_ritual_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_01.png": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_02.png": {
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_03.png": {
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_04.png": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_05.png": {
+      "frame": {
+        "x": 256,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_06.png": {
+      "frame": {
+        "x": 512,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_07.png": {
+      "frame": {
+        "x": 768,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_08.png": {
+      "frame": {
+        "x": 0,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_09.png": {
+      "frame": {
+        "x": 256,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_10.png": {
+      "frame": {
+        "x": 512,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_11.png": {
+      "frame": {
+        "x": 768,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_12.png": {
+      "frame": {
+        "x": 0,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_13.png": {
+      "frame": {
+        "x": 256,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_14.png": {
+      "frame": {
+        "x": 512,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "abyss_ritual_15.png": {
+      "frame": {
+        "x": 768,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    }
+  },
+  "meta": {
+    "app": "IdleSavior standalone target VFX asset builder",
+    "version": "1.0.0",
+    "image": "abyss_ritual_sheet.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": "1",
+    "grid": {
+      "columns": 4,
+      "rows": 4
+    },
+    "alphaMode": "straight",
+    "coordinates": "top-left origin, x right, y down"
+  }
+}

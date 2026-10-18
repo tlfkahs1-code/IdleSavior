@@ -1,0 +1,1 @@
+(function(root){const R=typeof module!=='undefined'?require('./loot-rules.js'):root.LootRules;if(typeof module!=='undefined')module.exports={install:R.install};else R.install(root.GameData);})(globalThis);

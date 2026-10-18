@@ -1,0 +1,546 @@
+{
+  "frames": {
+    "curse_echo_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_01.png": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_02.png": {
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_03.png": {
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_04.png": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_05.png": {
+      "frame": {
+        "x": 256,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_06.png": {
+      "frame": {
+        "x": 512,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_07.png": {
+      "frame": {
+        "x": 768,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_08.png": {
+      "frame": {
+        "x": 0,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_09.png": {
+      "frame": {
+        "x": 256,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_10.png": {
+      "frame": {
+        "x": 512,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_11.png": {
+      "frame": {
+        "x": 768,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_12.png": {
+      "frame": {
+        "x": 0,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_13.png": {
+      "frame": {
+        "x": 256,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_14.png": {
+      "frame": {
+        "x": 512,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "curse_echo_15.png": {
+      "frame": {
+        "x": 768,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    }
+  },
+  "meta": {
+    "image": "curse_echo_sheet.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "alphaMode": "straight",
+    "grid": [
+      4,
+      4
+    ],
+    "coordinates": "top-left origin, x right, y down"
+  }
+}

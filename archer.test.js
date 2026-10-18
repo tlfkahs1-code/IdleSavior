@@ -1,0 +1,5 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const sandbox={Image:class {constructor(){this.naturalWidth=2048;this.naturalHeight=1024;}set src(value){this.onload();}}};vm.runInNewContext(fs.readFileSync(__dirname+'/archer-art.js','utf8'),sandbox);const art=sandbox.ArcherArt;
+assert.equal(art.frames.length,8);assert.equal(new Set(art.frames.map(f=>f.id)).size,8);assert.equal(art.pose(0,false),0);assert.equal(art.pose(.5,true,true),7);const sequence=[0,.09,.18,.28,.45,.72].map(p=>art.frames[art.pose(p,true)].id);assert.equal(sequence.join(','),'ready,arrow,nock,draw,release,recover');
+const crops=[],ctx={save(){},restore(){},drawImage(...args){crops.push(args);}};for(let i=0;i<8;i++)assert(art.draw(ctx,300,300,136,i));assert.equal(new Set(crops.map(a=>a[1]+','+a[2])).size,8);for(const a of crops){assert(a[1]>=0&&a[2]>=0);assert(a[1]+a[3]<=2048&&a[2]+a[4]<=1024);assert.equal(a[3],512);assert.equal(a[4],512);}
+console.log('PASS: eight independent archer crops, attack sequence, shot timing and hit reaction');

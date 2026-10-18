@@ -1,0 +1,4135 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": "Paladin/effects/attack/back/01.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/back/02.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/back/03.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/back/04.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/back/05.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/back/06.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/back/07.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/back/08.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/back/09.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/back/10.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/back/11.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/back/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/back_sheet.png",
+      "size": 3129,
+      "sha256": "97ebcfff0e2a217cc76c3933ef5b093be196d21bbae616ddf974f9471f8cf4f4"
+    },
+    {
+      "path": "Paladin/effects/attack/front/01.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/front/02.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/front/03.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/front/04.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/front/05.png",
+      "size": 11787,
+      "sha256": "98cb0f56c32f9374d0056f4f5dda6153e4693355c1ce8b4a1c7185655a1fdf58"
+    },
+    {
+      "path": "Paladin/effects/attack/front/06.png",
+      "size": 12214,
+      "sha256": "ede8a3903d32d94d081731be8adcfbdeccf93f24f5d49ebcf2ccd03f40bfc97f"
+    },
+    {
+      "path": "Paladin/effects/attack/front/07.png",
+      "size": 14413,
+      "sha256": "a5f808ab5c331ad5b869e01d81c4b8c24a1bf94212c475aeba05a40c27ac9675"
+    },
+    {
+      "path": "Paladin/effects/attack/front/08.png",
+      "size": 14614,
+      "sha256": "c6944746146dabc3e80ae2c7d73b6637db770a2d29f8fdc1385721d5e18c4978"
+    },
+    {
+      "path": "Paladin/effects/attack/front/09.png",
+      "size": 11838,
+      "sha256": "d9ec11fa1f13fc0af59d4f834770ecc15d5982b90018da4bc1134437440e7d7c"
+    },
+    {
+      "path": "Paladin/effects/attack/front/10.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/front/11.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/front/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/attack/front_sheet.png",
+      "size": 65925,
+      "sha256": "a9e1cf63ca5c9339fbb97860b139bf670c172bb7da80806a49cdab0ed83868ba"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/01.png",
+      "size": 29795,
+      "sha256": "da0af37ad281fd97859c97315a4bb3c4355353bdcd971ec301446dc6a3ed479e"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/02.png",
+      "size": 30891,
+      "sha256": "6998cd0ba1d8c9ebab93d73bbf0bbb3a8f6f234143aa4c70f245a71cd076b83f"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/03.png",
+      "size": 32311,
+      "sha256": "c208f1e45f02c74f61effca7d399ec1923f177649fc84fecadbab7cd67c4e6e1"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/04.png",
+      "size": 33543,
+      "sha256": "968070cf873ea8b29521952b18a09883d798ba8e3ef94d63ee1b08499f564853"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/05.png",
+      "size": 34905,
+      "sha256": "c970df4ae811c7d04ec4ee3142feca2d4cf44eda520a757a30a8287431202763"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/06.png",
+      "size": 35951,
+      "sha256": "a94499559fb76e0d0e390d5aaa87a86770a8f9c62f26827de11fa7bddb66d9c1"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/07.png",
+      "size": 36994,
+      "sha256": "0d0b01a71890cb20614cff73f2a7d0f9c431fd226999cc06b836dc1dcdcb7c09"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/08.png",
+      "size": 51604,
+      "sha256": "b917b130f67a3a09a130e42c8aa1f36144fed1dd5b8cc4730d46579f21cad5b1"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/09.png",
+      "size": 52954,
+      "sha256": "9979d58938e04c67c2f6a787e6aae7173950244d51b0f00a374c4a40f9638c27"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/10.png",
+      "size": 53838,
+      "sha256": "dfb8b9858f2d96d89b1e15edacd46658714775e01b5172e9ec3ca22324f6cee7"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/11.png",
+      "size": 54747,
+      "sha256": "ec6f092e046440813b59e780230246599721b6ff34c503a5b88bf565f565acba"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/12.png",
+      "size": 53239,
+      "sha256": "67cd884d922fb11e94b5a52578532411c0a5cfabeca922e51e725eb2d7354a96"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/13.png",
+      "size": 51073,
+      "sha256": "04b2c9460815fcc61ba873d16a91e009e65dd5948a9967325593a3055cf7c521"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/14.png",
+      "size": 48225,
+      "sha256": "b4cfb17f74754cfdad701d7a05cfc6541912651c6c3311a39feed14b92dc300e"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/15.png",
+      "size": 43655,
+      "sha256": "1655d36a2d6a6f0669b182dd24c4da2c8bdc0a32837ca474ff91b33d4cbca15c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back/16.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/back_sheet.png",
+      "size": 437780,
+      "sha256": "b568c6892bd4e4ac7135c43fd876d65b6e0ebb481d24d8cc522ac6f50602b66c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/01.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/02.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/03.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/04.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/05.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/06.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/07.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/08.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/09.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/10.png",
+      "size": 19185,
+      "sha256": "cc9bdac0e6e3960caee1709cfe6bf652837851f9070a1e961c39af35951e87df"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/11.png",
+      "size": 19223,
+      "sha256": "2b650f285a27874dd205994a8aeea2777169dc413bb556978f60117bdee8cf40"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/12.png",
+      "size": 20288,
+      "sha256": "57209d1f2f5d64ccd021d4b69ce99570f09cc81039df861dbff2e4ecc98d61c7"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/13.png",
+      "size": 19503,
+      "sha256": "12e736e5cab4358555215439828910897a3e5a0eb7b93b1edba70625dbc3a206"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/14.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/15.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front/16.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/heaven_judgment/front_sheet.png",
+      "size": 82164,
+      "sha256": "b57c86c2fcb523826a2e258def6ba03bcae10a8ae1eed1ab50f7ce573db5c417"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back/01.png",
+      "size": 46494,
+      "sha256": "ab3bd605cceb6d42529143019cfc43bf3a5df4108bbb80867696dae5706ffac6"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back/02.png",
+      "size": 51486,
+      "sha256": "337e45f3c9631e2ea4ea7fcaadc5799e8253aa9bec25781e1a0250c4d7a84b77"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back/03.png",
+      "size": 55544,
+      "sha256": "9bd997c0d2e98911cc58c85bd7d4aa0e71d28860cb804cb638d986de4bcfc47d"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back/04.png",
+      "size": 58301,
+      "sha256": "0a2f436bbad92783c8005b405d0bb72135bd95c90a9f97cb81ce1687a625f499"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back/05.png",
+      "size": 60603,
+      "sha256": "6fe9eb01df7b932e051e78f8b0d646b8a7181fe6a5cc5e6a0c558b8dd9d74f6c"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back/06.png",
+      "size": 62798,
+      "sha256": "c71b163647130013060a9f82237537ef465d2f0b257d9e2c33fdc88e7c540090"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back/07.png",
+      "size": 64669,
+      "sha256": "ddafee5a4ccb092319efe2a67517a2d4032f74c8d5daaef6d80515d9545434e8"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back/08.png",
+      "size": 62798,
+      "sha256": "f5fdb69ff48a4ce042a9404c643526dc1dbbf17aed25d828121c9e336e170aaf"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back/09.png",
+      "size": 60408,
+      "sha256": "c6d976c44a3f2926c43d566d79ec777f1f1ed5ef7a5ff89fdb190b3ac162e777"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back/10.png",
+      "size": 57498,
+      "sha256": "84f905794931dd4e5b7f22c220fca7d8d3a9fa0b227f275573a49f01856ffe30"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back/11.png",
+      "size": 51795,
+      "sha256": "e5bf30a4e30e3bd03e97ef6558714f1be099d06507d8a47f519f69c9312cea19"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/back_sheet.png",
+      "size": 513325,
+      "sha256": "c4f760074b4cf5cc71a98b78b4a55452a0214435043818dec410fad10c9fb641"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front/01.png",
+      "size": 6461,
+      "sha256": "1f1d7347f3f3c026615be86cbe59f63905282bd9d724c74fa3deaba17fc00229"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front/02.png",
+      "size": 7316,
+      "sha256": "5abed49a73e1fc2ff58168c3fe72ab5600197cfeb25c8b31fe08ebca84c9795b"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front/03.png",
+      "size": 7869,
+      "sha256": "f94b2734aa9d44a94e38d0e0938b434cf7971deded69a0600711f218305de9f8"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front/04.png",
+      "size": 8236,
+      "sha256": "6b8d04816fd0890ead35bedb3c3ef201d6ef5759a671b3db6718975d333371cb"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front/05.png",
+      "size": 8662,
+      "sha256": "171d3be1651f4adf974ad1ce843107b4ad9dac17eb43e4ddb86c2def1949bb8d"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front/06.png",
+      "size": 8929,
+      "sha256": "7b86d0155d941f88360d5e03d1004a43961700083467265f2d083960f3805350"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front/07.png",
+      "size": 9248,
+      "sha256": "4681ebb2813efd8c0b9a8cc6c928cac048cf4c6d2865397ab6700ebf78a98e81"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front/08.png",
+      "size": 8931,
+      "sha256": "50bd2f85edf37e80c1cb303f38aa7d243f68fd4b112a79820195bab26cfa4821"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front/09.png",
+      "size": 8606,
+      "sha256": "4fd8dfaddbce20b1cb57c670401de1a18f4c6b1b4cc08b2ccf04db9ca99a25b9"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front/10.png",
+      "size": 8118,
+      "sha256": "88f9d9de21078a17cff8dff371384e27ff5e5aab0cb116cbd42bb6853d9ab409"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front/11.png",
+      "size": 7367,
+      "sha256": "f4d216bd79aef528b592325e583a808e2e9811eeaa680d79434a65a722ad2817"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/holy_shield/front_sheet.png",
+      "size": 63916,
+      "sha256": "3c424753036b6edf7b5829457532692026d3a8d9f975e35874f537d71348b998"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back/01.png",
+      "size": 21757,
+      "sha256": "0137f21afc3a30a977a97a659544e5e1183629f7d934952c035ab129b55f95a1"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back/02.png",
+      "size": 23804,
+      "sha256": "b4aaee68342992a49e56a7c203ded90b92b43d53e81c52d72c48c8475b5b92db"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back/03.png",
+      "size": 25498,
+      "sha256": "2a07dfac9a8881900f7415b3d16dd0d9b7135b3d5924e08bf63ae7ead9b1954c"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back/04.png",
+      "size": 26925,
+      "sha256": "6d8cca4c77cdf18545ef5601c3c00e620bb3a2953fb3a5a208f16cacccd8e985"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back/05.png",
+      "size": 28141,
+      "sha256": "96016bbc8ae6569887e77cf788b9990415270771e27257d024cb4bdad83f7f22"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back/06.png",
+      "size": 29300,
+      "sha256": "75a9a6d010923d8c361394e60135d39b20d6538b56417023014ec84eb54987bc"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back/07.png",
+      "size": 30453,
+      "sha256": "1cd45db72107753397d4c050c4108de8238233b2dd8d3cf6d9db84b05c1a7424"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back/08.png",
+      "size": 29304,
+      "sha256": "10ca91f18ad478310b45a24ce5d93bf55551ca7a835fae7c692db37808dd0e6e"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back/09.png",
+      "size": 27946,
+      "sha256": "e6442a11ff432f8126e1521f2d46cfff21b57e58d25bc07f9745e355571d3c72"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back/10.png",
+      "size": 26431,
+      "sha256": "5995a6875356f4e6672e03f203df828564889540ad46d3f7ee3dee59c25b0948"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back/11.png",
+      "size": 23936,
+      "sha256": "08f24f6a8e5e63b66b97ade29a2e794767d847387ed33656de4270a31e783d80"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/back_sheet.png",
+      "size": 189730,
+      "sha256": "660ec8b3e66775e79fdf1e704ce71b7fe09e277f9f54b64d3003bda192418bf5"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front/01.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front/02.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front/03.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front/04.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front/05.png",
+      "size": 11787,
+      "sha256": "98cb0f56c32f9374d0056f4f5dda6153e4693355c1ce8b4a1c7185655a1fdf58"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front/06.png",
+      "size": 12214,
+      "sha256": "ede8a3903d32d94d081731be8adcfbdeccf93f24f5d49ebcf2ccd03f40bfc97f"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front/07.png",
+      "size": 14413,
+      "sha256": "a5f808ab5c331ad5b869e01d81c4b8c24a1bf94212c475aeba05a40c27ac9675"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front/08.png",
+      "size": 14614,
+      "sha256": "c6944746146dabc3e80ae2c7d73b6637db770a2d29f8fdc1385721d5e18c4978"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front/09.png",
+      "size": 11838,
+      "sha256": "d9ec11fa1f13fc0af59d4f834770ecc15d5982b90018da4bc1134437440e7d7c"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front/10.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front/11.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/holy_strike/front_sheet.png",
+      "size": 65925,
+      "sha256": "a9e1cf63ca5c9339fbb97860b139bf670c172bb7da80806a49cdab0ed83868ba"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back/01.png",
+      "size": 22896,
+      "sha256": "9c07309b3d5dfa1b3d319390aac3bcf699489a6f02c827364d707dc209ad53f1"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back/02.png",
+      "size": 24789,
+      "sha256": "e48063c75a564f56436baca22f24d781d83a59ebfc711dec5f36c02afaed9950"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back/03.png",
+      "size": 26415,
+      "sha256": "4116872f81e8d9760dd88be693b0ce08116e16a0380804ed301f1955811731e2"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back/04.png",
+      "size": 27926,
+      "sha256": "36d23bbdc0b9869081fe9494f785e71d83bc94a955c249b2fa0cd33145d5373e"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back/05.png",
+      "size": 29294,
+      "sha256": "b9b845b118460b0ed597bf91d78eeba248f6c3fc27af419d72aa86dfec54201d"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back/06.png",
+      "size": 30553,
+      "sha256": "df73b99bac59cfeb655cdf6d59f2dc63e1b3997ce65132aeb755954b95093fe4"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back/07.png",
+      "size": 44751,
+      "sha256": "3cf18ffe447bd24bef78f819195a11635abbd366c019dc33c0f673dbafa71a12"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back/08.png",
+      "size": 43525,
+      "sha256": "a3a1596492c2c326a99c941b7a42216759bf042e895d3e593830074ca5d6551d"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back/09.png",
+      "size": 41595,
+      "sha256": "80c93b9f41fe86e674b4db2956b8353f78697f16bef3355b92b3d2b5146c822e"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back/10.png",
+      "size": 27460,
+      "sha256": "abe150556380a459dd515767a2c0d4d5ac1e42f7890669492b6f86339fc19c6a"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back/11.png",
+      "size": 24925,
+      "sha256": "242ada4006a3916f84b59ab68ae325bb929e90c38ab81d03184eb828025ab1b6"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/back_sheet.png",
+      "size": 238985,
+      "sha256": "de3ffc255252920fe5f9dd083df8947a71a3c8223c6b91c323989f83e2394beb"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front/01.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front/02.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front/03.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front/04.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front/05.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front/06.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front/07.png",
+      "size": 5201,
+      "sha256": "7a2c5a5c2ef8eca35cad1901c35b20cca8653b8ab45701269fd3b2c1a1f08b9b"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front/08.png",
+      "size": 5061,
+      "sha256": "e88b842ce7db9f91620fda33645d53b89c7f948559d585edebc746aba7724cef"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front/09.png",
+      "size": 4873,
+      "sha256": "e11184066554b94533694af5e818c46e7a6f8a5c24aebeab7c4d9e46131e0baa"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front/10.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front/11.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/light_judgment/front_sheet.png",
+      "size": 17034,
+      "sha256": "5efba0bdce9a995aeda4136b5629f97469d0ce5879f98080c75dbce36a27ae92"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back/01.png",
+      "size": 42375,
+      "sha256": "2d1d0ba706908c654af6cd02368b5027a52aec3a4611ab9e5f15172393d0eaaa"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back/02.png",
+      "size": 46230,
+      "sha256": "78adfe1b037672201d4a02ebece16f92e1f81851447dc454a3b546552509b6ef"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back/03.png",
+      "size": 49859,
+      "sha256": "dda43cf0f7ce0f05db582dcb836bc6c48be6851caeef3dbb418a15aa4a2de801"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back/04.png",
+      "size": 53322,
+      "sha256": "9599343ac382311bf29341aedf5a6085ade980a1167e94db7212d4ca838a5de8"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back/05.png",
+      "size": 56128,
+      "sha256": "757b54f3d391ed7dc525f1f15e5e20b19c99cbe6bb25298bdf7c67823a811023"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back/06.png",
+      "size": 58314,
+      "sha256": "d31333d856ed816c902ee451637ab42589c3a11c3e237fbb8debc363d085f83f"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back/07.png",
+      "size": 59902,
+      "sha256": "4b3a19d3d28542c89ba7c3c4f7f39520b2a9423c7cc6ece29036d8df790747dd"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back/08.png",
+      "size": 58305,
+      "sha256": "ffcd951dc8c3e83a9587eddaba291e7e99513f3fb1688572874906104b22817f"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back/09.png",
+      "size": 55778,
+      "sha256": "611ec4fd7106218a7cc9b8e729beee1bab46fbfeab40d06781c8d523b9d3e3ba"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back/10.png",
+      "size": 52088,
+      "sha256": "e9518285b6456a88ec9ca56249c4e9a24240fe1ae9bdca0e2924234fc5a45195"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back/11.png",
+      "size": 46454,
+      "sha256": "dbc951f6831486699a286c867baa44e716f032653ad9699015aab9798f30b74f"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/back_sheet.png",
+      "size": 477698,
+      "sha256": "2931bbc080dc94feba16d1121710edafce650cb12018287b7adf42e7e9e7faec"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front/01.png",
+      "size": 6556,
+      "sha256": "9075c735d83d01e3432a8623aaecb5e9293656a802f628334aeea8630f5b01b1"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front/02.png",
+      "size": 8799,
+      "sha256": "e765eea3e2045721d312e57499ed28e1e269fb5f5dd69e7eb27789bd0a7502c2"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front/03.png",
+      "size": 10818,
+      "sha256": "953ededc971b4a58f0fd630b32fab158a9159aa5ab12ca1fac6909654e9baf28"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front/04.png",
+      "size": 12550,
+      "sha256": "199e9fbcbaed23d86ee7c0244daf5c8105ddca242b1d69a54cb7f318996c1a4e"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front/05.png",
+      "size": 13971,
+      "sha256": "766668b974c53754e7b617fdcc003e628502f1a1ea06c87d7d85362a9844557e"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front/06.png",
+      "size": 15261,
+      "sha256": "37ed73b46d2f7599643860499c248a27ca5b1acf8b45237a4ae4d08a77d604e7"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front/07.png",
+      "size": 16421,
+      "sha256": "a3475ca2973279037263c4c4f7c8ab8e5539b638b3b6b5bf4b459535095576c4"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front/08.png",
+      "size": 15256,
+      "sha256": "3a9ef9a77cbc2f2f1b554b92740293b258903440a920fecdb32d78cd1bbcad44"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front/09.png",
+      "size": 13843,
+      "sha256": "a1f1e85305624252abe248388ca76aeb95dc64ebd8a208c2f242cb0df7d845ba"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front/10.png",
+      "size": 11933,
+      "sha256": "eeb5b10fc573f6e602529623659459c453915f34622f0944e63110948c804e15"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front/11.png",
+      "size": 8985,
+      "sha256": "2f4f769ca1309123ea77115554918b755f26df449cb76b8ef2f2a3806a81a6ec"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Paladin/effects/sacred_heal/front_sheet.png",
+      "size": 105290,
+      "sha256": "6b507c829ade1a67aaba2a629dd884a758534b2c071fd78e88e5f65e2b2c4354"
+    },
+    {
+      "path": "Paladin/effects/source/01.png",
+      "size": 159888,
+      "sha256": "d47e37ffaad129d7727aaeaa1e14c4a0ba92bce394ee30eb45e0381855e1045a"
+    },
+    {
+      "path": "Paladin/effects/source/02.png",
+      "size": 181514,
+      "sha256": "25e5283cd71361045717f207bb7683b6620e17ab336df687eefc0ab975b8b8ff"
+    },
+    {
+      "path": "Paladin/effects/source/03.png",
+      "size": 234881,
+      "sha256": "4d3a4b8727660b73748b0291b86669024b8e91008dcb55e91d393b603e9658b8"
+    },
+    {
+      "path": "Paladin/effects/source/04.png",
+      "size": 157952,
+      "sha256": "9e6b63ead4742f27298828108afeeaf9f4561242fa9864eb89449313a6f7ad09"
+    },
+    {
+      "path": "Paladin/effects/source/05.png",
+      "size": 229031,
+      "sha256": "569f745e09f564264b82ad1ce062f8e144a1f1a9d7dfcd156d8ac352a02acabe"
+    },
+    {
+      "path": "Paladin/effects/source/06.png",
+      "size": 188988,
+      "sha256": "8071a3430e81c3ba45b13e37779534282487664dcb77527d8bcfb312e907b365"
+    },
+    {
+      "path": "Paladin/effects/source/07.png",
+      "size": 147500,
+      "sha256": "ec277833e13ea03ede34dab495db893118e302ed1241fd33c7543d653e34e7af"
+    },
+    {
+      "path": "Paladin/effects/source/08.png",
+      "size": 160852,
+      "sha256": "6a51c69a839406bb38b554e42655e4d47379b64989f62e05de54ad82aac1b94a"
+    },
+    {
+      "path": "Paladin/frames/attack/01.png",
+      "size": 55190,
+      "sha256": "fe955db13e293efeb61190b55c40e85a8b7e061069bef08f84797b10a925b590"
+    },
+    {
+      "path": "Paladin/frames/attack/02.png",
+      "size": 57274,
+      "sha256": "d56906e18cae4f234bc0950157acaa96c3abd5f2ca53b65427c488b189f5bca0"
+    },
+    {
+      "path": "Paladin/frames/attack/03.png",
+      "size": 61765,
+      "sha256": "bf22a2842dae5172c635ca7a25ae3fc4e93e09eb007119dc5e6a4d31b2debc51"
+    },
+    {
+      "path": "Paladin/frames/attack/04.png",
+      "size": 58129,
+      "sha256": "6d12cd42426e3445247e302ad4ce686718efe0ea944b5b388d3d38217a1746a2"
+    },
+    {
+      "path": "Paladin/frames/attack/05.png",
+      "size": 61228,
+      "sha256": "54f01cfdf90b7b21d04f43a876d1a7c6c4567bcb6f29570456ca5cceab557112"
+    },
+    {
+      "path": "Paladin/frames/attack/06.png",
+      "size": 55576,
+      "sha256": "b7f18fbed078da33e74ccdc4e3eeae1ee811630dbd3cac005c280c2c6d14aa93"
+    },
+    {
+      "path": "Paladin/frames/attack/07.png",
+      "size": 60660,
+      "sha256": "3f04eb65eb2ec40a740a8567aa4e34c73eff97cba8bae31529a62d0ab7fd9ab8"
+    },
+    {
+      "path": "Paladin/frames/attack/08.png",
+      "size": 50672,
+      "sha256": "ecd5c117ae752857bc1a819878e543bb1231cc7378994abe36a686b8c09c7174"
+    },
+    {
+      "path": "Paladin/frames/attack/09.png",
+      "size": 58834,
+      "sha256": "5c8e3219e07a075afdea275ce75b32efe66f86456b333da99b69584dbeaa78b4"
+    },
+    {
+      "path": "Paladin/frames/attack/10.png",
+      "size": 63693,
+      "sha256": "9a6e7ef895a447c6a11a5b75fead3b7d1249890ba4ece1f6abe269a15163b769"
+    },
+    {
+      "path": "Paladin/frames/attack/11.png",
+      "size": 59632,
+      "sha256": "2896d2cdeac52c33f4bddd80bb319c33fe307c6613996af129ba21a470b58efd"
+    },
+    {
+      "path": "Paladin/frames/attack/12.png",
+      "size": 56531,
+      "sha256": "705518c455f9c900da113ce0f93c92b083bee71df52d31321084b5a2f57d7677"
+    },
+    {
+      "path": "Paladin/frames/death/01.png",
+      "size": 62081,
+      "sha256": "bdf01f444d2124ae7f645716f05b257663d8803239d5c8004446b0929f5ce67e"
+    },
+    {
+      "path": "Paladin/frames/death/02.png",
+      "size": 62428,
+      "sha256": "94af739ec75b2cb3300cfb9c85714259d2fd30e453faf41fd977719a5ae5843b"
+    },
+    {
+      "path": "Paladin/frames/death/03.png",
+      "size": 58208,
+      "sha256": "3bda58cccf63e9904677053af7b23b6bb1272699a5cde0e4a970ce69b631db20"
+    },
+    {
+      "path": "Paladin/frames/death/04.png",
+      "size": 55895,
+      "sha256": "92ee2e0b97bcb3d8e02dfffe42352665794bb6184c55b6ac2f098e1e0839bd81"
+    },
+    {
+      "path": "Paladin/frames/death/05.png",
+      "size": 58118,
+      "sha256": "76340218c434b84e1ddc3ac962abc639d2ccc8f439e378b98d328be2c43a58db"
+    },
+    {
+      "path": "Paladin/frames/death/06.png",
+      "size": 52628,
+      "sha256": "9a0b9ccb4e886cacbc320a962e75712b96a8d81e0411b7fb1a145fb32ea13f4f"
+    },
+    {
+      "path": "Paladin/frames/death/07.png",
+      "size": 54944,
+      "sha256": "93d0de9d99bfd3b8e643a73c993bf56687235b442d7761ae9d37a08abf1e634e"
+    },
+    {
+      "path": "Paladin/frames/death/08.png",
+      "size": 50005,
+      "sha256": "f0ef63fc169a0c0d6633e8548933484cd8e63b7ff836a4a65e5a0437a5bc3ae7"
+    },
+    {
+      "path": "Paladin/frames/death/09.png",
+      "size": 40094,
+      "sha256": "6374a86d0eb2ffe824542dd7c275bd2460d4c751f3b7399544bc62977427721d"
+    },
+    {
+      "path": "Paladin/frames/death/10.png",
+      "size": 39693,
+      "sha256": "9aa9be4d795d4aae56fe047558192c61b5932eeb050f5fe2a9e8aee31f374505"
+    },
+    {
+      "path": "Paladin/frames/death/11.png",
+      "size": 41241,
+      "sha256": "a929af9fdddd1cc44ccb5691d5d98e9975d25d8732e7343f17554a2b10cda2d6"
+    },
+    {
+      "path": "Paladin/frames/death/12.png",
+      "size": 36127,
+      "sha256": "afc1b4290909e46481965ea6d9a0718c2263abdc65e31a2c1f50731f44b04cd4"
+    },
+    {
+      "path": "Paladin/frames/hit/01.png",
+      "size": 62310,
+      "sha256": "cc0a52a54be9ac21cee56b7f49d0d12b1a3a86f06a80868a0fbd311597d7af68"
+    },
+    {
+      "path": "Paladin/frames/hit/02.png",
+      "size": 60649,
+      "sha256": "cacce294f5f16f4b3826199fa313a1bcae666821a8abfef29907fa58c25cd433"
+    },
+    {
+      "path": "Paladin/frames/hit/03.png",
+      "size": 56364,
+      "sha256": "5c53e54e721093f5d737dcf368e7f60154bee007e41fa89bf1a77208af9f503e"
+    },
+    {
+      "path": "Paladin/frames/hit/04.png",
+      "size": 60912,
+      "sha256": "6603d49b5ed5005ce8474406b9401d7b667a48d324716d4818142ebebe7f956b"
+    },
+    {
+      "path": "Paladin/frames/hit/05.png",
+      "size": 60738,
+      "sha256": "47ffc912f344c11dae23cf1ca5250afbd42225ee0dabdbb6ecc69ce2f91b51fb"
+    },
+    {
+      "path": "Paladin/frames/hit/06.png",
+      "size": 60931,
+      "sha256": "4a4142b3f089c4ec1c91173bccd4c4ec966593e4278cc2c305e36628832f62ab"
+    },
+    {
+      "path": "Paladin/frames/idle/01.png",
+      "size": 63025,
+      "sha256": "363fc0da379f76169fa7a1a1c58fa65da4eda1817dc730cca79b7894aeb12f83"
+    },
+    {
+      "path": "Paladin/frames/idle/02.png",
+      "size": 66996,
+      "sha256": "fadcd080db3687c6d0f9be908f9a8e7c4b273d2d19e3c93dea499fef7c4d6209"
+    },
+    {
+      "path": "Paladin/frames/idle/03.png",
+      "size": 66279,
+      "sha256": "213a9eb8fbef7e91f8df2d668308a55527bd1fe916c85f53fd4d5eba5e9b4984"
+    },
+    {
+      "path": "Paladin/frames/idle/04.png",
+      "size": 63879,
+      "sha256": "7d8393aba8cee796036ea36ee50ae10749bd4bb13d4dcceab36453a9b2615e41"
+    },
+    {
+      "path": "Paladin/frames/idle/05.png",
+      "size": 63322,
+      "sha256": "2773d0af3579c6c51b11385b572cf9c9231a2cbe949347ddabaada22443ecc18"
+    },
+    {
+      "path": "Paladin/frames/idle/06.png",
+      "size": 63776,
+      "sha256": "a239b580a88ee3a91ee45387f0cfa35b62f2023e8a329785245f89418b1db9ab"
+    },
+    {
+      "path": "Paladin/frames/idle/07.png",
+      "size": 62789,
+      "sha256": "1be3fbc67f531db25d246bee6876fd5ab4ac9eaacdfcb5e3777bca1cca11c7af"
+    },
+    {
+      "path": "Paladin/frames/idle/08.png",
+      "size": 61872,
+      "sha256": "8816949838c9a936574f9bce597680cabbfcefcb42fa9fff94bc6822c600fcbc"
+    },
+    {
+      "path": "Paladin/frames/run/01.png",
+      "size": 59962,
+      "sha256": "491d7421cb101699c35d8ceeeb30b76684c80ec6bd848a634fdf08d26a24c044"
+    },
+    {
+      "path": "Paladin/frames/run/02.png",
+      "size": 57595,
+      "sha256": "b1d081dcae8ee0d4969f15e8adfda619c7e4a7646db117cb0a1a3c0c73189899"
+    },
+    {
+      "path": "Paladin/frames/run/03.png",
+      "size": 56364,
+      "sha256": "06474380b56751dfc2aa22af2e02428150bbb23734fad6ae672b90508ae63a27"
+    },
+    {
+      "path": "Paladin/frames/run/04.png",
+      "size": 51907,
+      "sha256": "ccb3e7409f3ca9e7d6c6a1bc30f161601d4363a60aef52d8d0d4338ebc176968"
+    },
+    {
+      "path": "Paladin/frames/run/05.png",
+      "size": 52612,
+      "sha256": "3a8a66137f4ee96e89265d4495c930fc528d2260dfffb7c3a50da9cdbc0e4121"
+    },
+    {
+      "path": "Paladin/frames/run/06.png",
+      "size": 59248,
+      "sha256": "7e5e143768c5289c2db840f45d35f542a145f9a3f61ab51115e2cc5c94daf265"
+    },
+    {
+      "path": "Paladin/frames/run/07.png",
+      "size": 58527,
+      "sha256": "20492eba89350c23a7bb4077a562593dd6a31761a6cd6b8ed18b689140160192"
+    },
+    {
+      "path": "Paladin/frames/run/08.png",
+      "size": 53660,
+      "sha256": "b051f80de897fd86709997d9d5e5d98fd70497fe68341149f5a714806bef2c5f"
+    },
+    {
+      "path": "Paladin/frames/run/09.png",
+      "size": 61145,
+      "sha256": "651fb3a01e98c4a624efcf7ff34d35e16c19fdbd6162a0497f7ac403a8c49415"
+    },
+    {
+      "path": "Paladin/frames/run/10.png",
+      "size": 55681,
+      "sha256": "41753073aad6f5cbbfabab05f58ab67464f6194e782c2adf3c8460cc5d3fdc6e"
+    },
+    {
+      "path": "Paladin/frames/run/11.png",
+      "size": 58651,
+      "sha256": "2053a2889df271f75a2ee59adf3d51a3a52e810e8b575789a911b605865eb79b"
+    },
+    {
+      "path": "Paladin/frames/run/12.png",
+      "size": 59951,
+      "sha256": "ec5bb8eb56e32494d554d749ebaca0b9b04739799971d3413c6e2f1ade351bb6"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/01.png",
+      "size": 62597,
+      "sha256": "ee5c8cfb549cb261cfaeec21a5bae309aa3077cc7d602f294a0018b0eae90435"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/02.png",
+      "size": 59875,
+      "sha256": "b0f12685dff2451b9dc894a2abc82abd8fdc03f17ab736f09d5199fe8ebcc886"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/03.png",
+      "size": 57692,
+      "sha256": "ef6035bc35f86a0dbe8a717fbcdb4d0c8ad356d72355707b70688149b7ec60fa"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/04.png",
+      "size": 64011,
+      "sha256": "e2e4f612d8bf909ddb0077581005504e9453d5b6cac34610f7f40b255c426489"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/05.png",
+      "size": 65831,
+      "sha256": "f1a431481605c5fdd60b0b6524aadd1676d7bf483c483860a294e5efaa75cf05"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/06.png",
+      "size": 64572,
+      "sha256": "99d140228a56bf7715033c411483f2e36ccc030df5aaf4f12d361208c21491bd"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/07.png",
+      "size": 65645,
+      "sha256": "1629a1d75dfb8533f0927cafdbc58c746cf3636a147e8470316ff5528c4f75e4"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/08.png",
+      "size": 63938,
+      "sha256": "842ce3abcfa04e8d95869dcae6d545bae2d5afe17b4b32c7b27101c50fda2a4a"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/09.png",
+      "size": 60741,
+      "sha256": "2b4dc85134cddc1230a005feca9c5f15b611f4c19ee67f364a17d93344aed951"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/10.png",
+      "size": 62581,
+      "sha256": "bfa2a7a426b809d0a6ab8806c7c562e6e4455cd9726b4d7493e686812532ad76"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/11.png",
+      "size": 60477,
+      "sha256": "30abafeaa7a9fa28b4869f29540db31bef42455e5e5ef6c458e79d2bc6d6de0f"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/12.png",
+      "size": 58940,
+      "sha256": "f7a2e3770c8e59c08930f80fb66d62fa45127f92393d8b492c9a6b43ffddff35"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/13.png",
+      "size": 57978,
+      "sha256": "acc25335c7af4a722fc8fcbb9570c4cd9d03984fa86057ba93d12ae29622b6ed"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/14.png",
+      "size": 63774,
+      "sha256": "1804200d8710a97368992705a1204ea06eea4e7c3ed97a18053c449ec8e5f152"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/15.png",
+      "size": 62566,
+      "sha256": "b2542d9148a4a510fa7ed455487eef908efc22c469d508c8a6231afb519ecc40"
+    },
+    {
+      "path": "Paladin/frames/skills/heaven_judgment/16.png",
+      "size": 62580,
+      "sha256": "64eed90a1f73776c8a2f4577989c3dfbe9d412bbf261a0d70975785757052649"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_shield/01.png",
+      "size": 63614,
+      "sha256": "f5b5e9fa5f68c569e1ea639b3e34733eba6133e7fd7250df87289184827f05a2"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_shield/02.png",
+      "size": 61076,
+      "sha256": "be671b7f83dd37adfdc158aa33b52bd87017a8026775dea5010fa9530ee79022"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_shield/03.png",
+      "size": 61985,
+      "sha256": "5dd23d62728e62fc087548fbbfa0ab537fe32678caeaeefe3c2e4c1c42e93bcb"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_shield/04.png",
+      "size": 56297,
+      "sha256": "36d403ad8e6b8ef32f42668124211f3de0e4c7c75a28ae7e613b97cfe8884f3f"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_shield/05.png",
+      "size": 61489,
+      "sha256": "3553b20103508875a82a203c1abd3ae33d4507f31b5091815cf9562e5cd6bbea"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_shield/06.png",
+      "size": 65395,
+      "sha256": "99694c5ecf6a1b70dcce139ddc2db7ae5000e750dabb0890a8c98016679adbb6"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_shield/07.png",
+      "size": 66176,
+      "sha256": "8698858cfe523731ccc8f6781304fd501f61925cdc711654510af6368b729f5e"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_shield/08.png",
+      "size": 65169,
+      "sha256": "e4bbaf7e36815de3b9e367515aa41ecb86e47ce6b2e9f97d2636cda50f2d9d8a"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_shield/09.png",
+      "size": 63931,
+      "sha256": "b5624961b1e19c2c71c3758255f3ef22dd6523b3fc847f594574dd5f5b1b7967"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_shield/10.png",
+      "size": 62533,
+      "sha256": "3543cee54df61a95ec4c1eb051c418c133907ac7e754d6b268063492dedab964"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_shield/11.png",
+      "size": 64009,
+      "sha256": "f4a0fef01115e12bf1660bbabbbb4a6e30535ca61d7b6d7e5b655709cf36b290"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_shield/12.png",
+      "size": 60954,
+      "sha256": "7d292524493530ac4cb78df2479338ca526e1ff61a3a8f9afb174a1d06affb12"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_strike/01.png",
+      "size": 59483,
+      "sha256": "01dbecb74d043d0781415b87782aea0974e7a10a83dcb5d78e119e78fa6d63bc"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_strike/02.png",
+      "size": 60432,
+      "sha256": "0a8a91ab62b9f92f09681317e0979d879a1fb67296dca60a362b4740d8a1d2e3"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_strike/03.png",
+      "size": 64799,
+      "sha256": "75041990888cf5910bbd014d67bd114d0838a919a0e947f9e8563a7ca6881fbd"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_strike/04.png",
+      "size": 65383,
+      "sha256": "99517405f83e3c8c271a7f59bba412196dfdc55e27a352bf1383b5563efbb0cd"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_strike/05.png",
+      "size": 63269,
+      "sha256": "8c26a88a6d53a09f00214e0e4c1e8cbd1df63542dff35e4a61fb6e8bee04e6c4"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_strike/06.png",
+      "size": 64774,
+      "sha256": "9e206528625bbca8fccecd219ab17e6827373553c2428d7c186aeae01bbc00bf"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_strike/07.png",
+      "size": 65286,
+      "sha256": "52dddaf6883f4d64d94f7b2541e6acfd3ef65dbb8859aaa5092dd68d95aa9443"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_strike/08.png",
+      "size": 54373,
+      "sha256": "fe78f5086ddefd973f2ed19a07e9ff20853eb84fdbd9e7c34110ad85b3434445"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_strike/09.png",
+      "size": 61891,
+      "sha256": "04c47b8735e27d58b1f2dd5884995560fe9c4a50b31aaa3f43624541cc04ecfd"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_strike/10.png",
+      "size": 61416,
+      "sha256": "08b4d90ed61e9396e82c10845a9aaf2b5e14a1b598e29732c193cc9d51fc6371"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_strike/11.png",
+      "size": 62931,
+      "sha256": "2407f896b48d5167a6fb0aa662e4e2b78c82d3d8d0c8ac9e912e18033fd33486"
+    },
+    {
+      "path": "Paladin/frames/skills/holy_strike/12.png",
+      "size": 59814,
+      "sha256": "092902bb48b031a9634981496a98d826b73315c9aec03403e28d5630f51eeb14"
+    },
+    {
+      "path": "Paladin/frames/skills/light_judgment/01.png",
+      "size": 65355,
+      "sha256": "f4a8d34fdd1a40806b318335b0f72dc1ed4ce9b8cea996ead46e49b9c7cb8c81"
+    },
+    {
+      "path": "Paladin/frames/skills/light_judgment/02.png",
+      "size": 64763,
+      "sha256": "c26328117e7b1072c40ec4ea0a60eadea44e1809a5ece3b4fd31c775c1a198a0"
+    },
+    {
+      "path": "Paladin/frames/skills/light_judgment/03.png",
+      "size": 64931,
+      "sha256": "8a4e8a7da946d48780668d240a7a642cc69e0a3c715d230da3283a6b1628ad3b"
+    },
+    {
+      "path": "Paladin/frames/skills/light_judgment/04.png",
+      "size": 66687,
+      "sha256": "0419f17a1b70b5211e807287f081172d161308543e6ad59c798a508f15f51f4d"
+    },
+    {
+      "path": "Paladin/frames/skills/light_judgment/05.png",
+      "size": 65702,
+      "sha256": "f4966535abaa27ffe835012b69552f185988eb83b307553ee6f25144b12100f7"
+    },
+    {
+      "path": "Paladin/frames/skills/light_judgment/06.png",
+      "size": 63723,
+      "sha256": "c4ac023398965b78eedc4c46dff39e8ccf8abe3144f056779069675e7ddccd62"
+    },
+    {
+      "path": "Paladin/frames/skills/light_judgment/07.png",
+      "size": 69699,
+      "sha256": "af5ea0dfcc7c0217c854d60f9385709c17b6415ff85336507aed71943f50a3fb"
+    },
+    {
+      "path": "Paladin/frames/skills/light_judgment/08.png",
+      "size": 71459,
+      "sha256": "deebc7c11449baa20569bc6f91ac985fc0dd99be26cf43cdd8c2655bc88c3fe0"
+    },
+    {
+      "path": "Paladin/frames/skills/light_judgment/09.png",
+      "size": 66438,
+      "sha256": "51003f05b1402512968eaba9d99e6d93d5eff46efd2cecfac8dcd2c9a4c45f2a"
+    },
+    {
+      "path": "Paladin/frames/skills/light_judgment/10.png",
+      "size": 63576,
+      "sha256": "f717316243e1a314f37649a7372033f029ee9799359ba0473d19a4bfb7e8bb04"
+    },
+    {
+      "path": "Paladin/frames/skills/light_judgment/11.png",
+      "size": 62523,
+      "sha256": "3f9f611f5ad46d3ecd2ad06b357995533c8c6fdc00f972be08f54d6b2cbe7ab8"
+    },
+    {
+      "path": "Paladin/frames/skills/light_judgment/12.png",
+      "size": 62351,
+      "sha256": "acc08571f1cae39a314a2deba2abea2956c21d83fddba8695b4c3ca5182c7ee7"
+    },
+    {
+      "path": "Paladin/frames/skills/sacred_heal/01.png",
+      "size": 63398,
+      "sha256": "497062b29660a9bf9199f2a44d841ae908d98ba2f6d3d8bc6b6901747db84252"
+    },
+    {
+      "path": "Paladin/frames/skills/sacred_heal/02.png",
+      "size": 64147,
+      "sha256": "dceac724f8ace1a9addb42eb94263bd358b6e293bf156de85755f9f3884dcec5"
+    },
+    {
+      "path": "Paladin/frames/skills/sacred_heal/03.png",
+      "size": 66483,
+      "sha256": "3b3fd67e5918e881c4e7341e2f7c57c2ef84c800e85324d49ff0da4c11098ec6"
+    },
+    {
+      "path": "Paladin/frames/skills/sacred_heal/04.png",
+      "size": 62483,
+      "sha256": "04fb79f557464fdbc216af919b33d5429f887ebda9a2c08bfa3c300db3e93451"
+    },
+    {
+      "path": "Paladin/frames/skills/sacred_heal/05.png",
+      "size": 63009,
+      "sha256": "b9e09c91736e6c3831deeeaa6fb95f4d71024c109d96d03daf6bab7b2cb3701f"
+    },
+    {
+      "path": "Paladin/frames/skills/sacred_heal/06.png",
+      "size": 63741,
+      "sha256": "d8d7c17c74aa7d9cf4c4859bf2b171d3d2c8b1760242c5d8ffc32a9e71824fa1"
+    },
+    {
+      "path": "Paladin/frames/skills/sacred_heal/07.png",
+      "size": 68262,
+      "sha256": "69c6069f3bef1210b159c0dfdfc77977b396745862c5c5251f7cc7acef40e0ed"
+    },
+    {
+      "path": "Paladin/frames/skills/sacred_heal/08.png",
+      "size": 67293,
+      "sha256": "5c06a75120fe5c0d125bbc343ec277383ca44b829f791e210e8adfc0b8c5c218"
+    },
+    {
+      "path": "Paladin/frames/skills/sacred_heal/09.png",
+      "size": 64013,
+      "sha256": "612b0fe966964699bcabfcf983b3d95b5b5b313e6e2e15fe027c8887974bda75"
+    },
+    {
+      "path": "Paladin/frames/skills/sacred_heal/10.png",
+      "size": 59403,
+      "sha256": "64654f8fe2d27105559e05b10b5ddebb6e17c2fead5e1dfd9201e8c046147b44"
+    },
+    {
+      "path": "Paladin/frames/skills/sacred_heal/11.png",
+      "size": 65306,
+      "sha256": "10f50c456203a74ddf2f49836894047c1334385f2f4e7c781502dbd89b9ccfa0"
+    },
+    {
+      "path": "Paladin/frames/skills/sacred_heal/12.png",
+      "size": 61039,
+      "sha256": "157c0da725cd8d62f309836f1f8f213b71404a18a135ad548fd7c704c5637346"
+    },
+    {
+      "path": "Paladin/frames/victory/01.png",
+      "size": 64942,
+      "sha256": "7a87ca643ab8d568522dca2072b861ec6a27938a047f20adfc2e207e0f4271db"
+    },
+    {
+      "path": "Paladin/frames/victory/02.png",
+      "size": 67310,
+      "sha256": "a0414680249fed5259066f3b7a6db77ca7a6d1dea3577c6ec4200f09ac1e4d13"
+    },
+    {
+      "path": "Paladin/frames/victory/03.png",
+      "size": 72230,
+      "sha256": "94dffb32aad100f0169201830067e047a488fa069c7eb39044d0322c5aab5f60"
+    },
+    {
+      "path": "Paladin/frames/victory/04.png",
+      "size": 70440,
+      "sha256": "baa36cf607be67ef8827580b87590b94412ed473bc2f6931b25f2f3846b1866b"
+    },
+    {
+      "path": "Paladin/frames/victory/05.png",
+      "size": 74900,
+      "sha256": "6ecf6694a3ede2cdd751ec98df91325526d4152c2375c58b498da0c6e54f7044"
+    },
+    {
+      "path": "Paladin/frames/victory/06.png",
+      "size": 72353,
+      "sha256": "e48c8e1da703bac4189f542f1a5c967ac840c7755b47b53cc994ac43cdbe1c46"
+    },
+    {
+      "path": "Paladin/frames/victory/07.png",
+      "size": 72701,
+      "sha256": "e96b2ed0f6af00599fed90ec9a2f23095315ab7d38e45c633fad444972e495e7"
+    },
+    {
+      "path": "Paladin/frames/victory/08.png",
+      "size": 69192,
+      "sha256": "3845bb2058961574cd9ccc38cb9b0fe7aaed6250d62473fe99b6fd7c170c6ff4"
+    },
+    {
+      "path": "Paladin/frames/walk/01.png",
+      "size": 58192,
+      "sha256": "2e42d53f460bb0c7453b3be0bdc0df37082e2a9338e4f5a5dd3240176639bfc4"
+    },
+    {
+      "path": "Paladin/frames/walk/02.png",
+      "size": 57814,
+      "sha256": "74b345f8425ea65623a48ac9f76a75578219dd0ed9b2deba06068139468a9f6d"
+    },
+    {
+      "path": "Paladin/frames/walk/03.png",
+      "size": 57250,
+      "sha256": "3d95332e92131c205d937802e0ca1ea07b2dddeee66f584e2d0c0f1b2566e339"
+    },
+    {
+      "path": "Paladin/frames/walk/04.png",
+      "size": 56018,
+      "sha256": "17ea1f96f22d598bd1d75d55216640bc75e6c991a46387234b167b80a64b0344"
+    },
+    {
+      "path": "Paladin/frames/walk/05.png",
+      "size": 57448,
+      "sha256": "39f726d53a8ecb1e56ed74d7bbb0585731eb0e04bca2d536b38c1f2e12fcabb1"
+    },
+    {
+      "path": "Paladin/frames/walk/06.png",
+      "size": 56608,
+      "sha256": "29992028eb143fe8c33df188d51a80842a96f3cfae162967f60d88915b28f46c"
+    },
+    {
+      "path": "Paladin/frames/walk/07.png",
+      "size": 57451,
+      "sha256": "5d301b1a266c81bed2963b062b6d2d7b0c24eb6be6f4c37ed12a0b7e1dd334d3"
+    },
+    {
+      "path": "Paladin/frames/walk/08.png",
+      "size": 55087,
+      "sha256": "f912891306095193d0e226318a3993b94eebbf7918d59646e6fd08b58d6ee38f"
+    },
+    {
+      "path": "Paladin/frames/walk/09.png",
+      "size": 56534,
+      "sha256": "d1400ae30fab8a634258b99199094a8c92e9b0ed046e342fbd00ea8d2ba88d06"
+    },
+    {
+      "path": "Paladin/frames/walk/10.png",
+      "size": 57179,
+      "sha256": "f4c6113c40bdfe690539fefc6aa2b50bab20fa312e207fbc98ba065440ebfd45"
+    },
+    {
+      "path": "Paladin/frames/walk/11.png",
+      "size": 57651,
+      "sha256": "25d96812d11c5a0c3f75e560ab3927ce6321602cb6e9a9469b03eed35a00947c"
+    },
+    {
+      "path": "Paladin/frames/walk/12.png",
+      "size": 55797,
+      "sha256": "490c769af6d31da6f05c9d8da3f3d33d87c2bdca7af92681b734ad8dbed3aa92"
+    },
+    {
+      "path": "Paladin/spritesheets/attack.png",
+      "size": 696437,
+      "sha256": "6c31d02e73d890a022ea7ceb7068f333a58a76c8a1bf7129efa6741280a07d6b"
+    },
+    {
+      "path": "Paladin/spritesheets/death.png",
+      "size": 609135,
+      "sha256": "a8bb102eb7081112e2e430bc93341211d7a5451cfccd317b5f939456acf7c9ff"
+    },
+    {
+      "path": "Paladin/spritesheets/heaven_judgment.png",
+      "size": 989380,
+      "sha256": "83ab4bdc14a90ee8a24e7c981bc95f5cae011e2dbac38df66955d492b7c868a1"
+    },
+    {
+      "path": "Paladin/spritesheets/hit.png",
+      "size": 361147,
+      "sha256": "cd6b5078c7d20648dec294ebbcd10122d4b60e55d68c46d677290ca47d15debe"
+    },
+    {
+      "path": "Paladin/spritesheets/holy_shield.png",
+      "size": 749592,
+      "sha256": "a6ca25db2813011d3ad02970f0c91a00940c8753fab6d4f638e1b17bd9005c3a"
+    },
+    {
+      "path": "Paladin/spritesheets/holy_strike.png",
+      "size": 740713,
+      "sha256": "c63513739c6dfe03d70ee2499186a9ffbc143c40f340df94c710e542a94565c0"
+    },
+    {
+      "path": "Paladin/spritesheets/idle.png",
+      "size": 507818,
+      "sha256": "5c2dc196573786b08ed5d853bf7a90cc8d1576fa84c7630a9ce6cd9e4de58817"
+    },
+    {
+      "path": "Paladin/spritesheets/light_judgment.png",
+      "size": 783690,
+      "sha256": "926cb11c8dd807b02bf2ad4a9b5ea8862fab40e2ea64ea7dd85a2f96b347aed8"
+    },
+    {
+      "path": "Paladin/spritesheets/run.png",
+      "size": 683022,
+      "sha256": "1a5081ffca0e26d273b915cea6ffa40c6b3319f7dc56752a356dccf29a7457e1"
+    },
+    {
+      "path": "Paladin/spritesheets/sacred_heal.png",
+      "size": 763683,
+      "sha256": "419340f5d2f4cf1a3e7d80e4006adb43ebbdd23bd1f83ae2e85346e9b682ca54"
+    },
+    {
+      "path": "Paladin/spritesheets/victory.png",
+      "size": 561034,
+      "sha256": "b05fcf41523d2eb1adcc6677cf85f37dbe534e2d94d9aff6ac095be2da609536"
+    },
+    {
+      "path": "Paladin/spritesheets/walk.png",
+      "size": 678598,
+      "sha256": "b8768651b52e4210d9620d0ca72cb11d82af45b811e667c7e07a078b4031e991"
+    },
+    {
+      "path": "README.md",
+      "size": 5655,
+      "sha256": "eb6600c77573d42676094eda11e6e57699a161a994296f6f58912b8ea1fce949"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/01.png",
+      "size": 67022,
+      "sha256": "b49346acfcb055656a081bc81ef316baaf31c4175faf9e1c45b3497c0475c8c1"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/02.png",
+      "size": 71222,
+      "sha256": "ee725b97aa612c34b65e496526df65b70babae65975ab7705b6f40bae7841434"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/03.png",
+      "size": 73879,
+      "sha256": "06e726576524f441c877ec0d64385ffca2529c5e382df301ff94dbd3b5ea8ef4"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/04.png",
+      "size": 74843,
+      "sha256": "8cdd85fed063b15672841d3629e36a946f26c0c9116df4723d2ebfcb0f0218df"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/05.png",
+      "size": 77309,
+      "sha256": "97b32500fd866ff4c87712d5eb828a146ef0c136500a5e4d4ea932b95cd92f33"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/06.png",
+      "size": 80986,
+      "sha256": "56d6367cf9f6cb3461d621b74df99c6f8249ed1ef45cbe14af59b0ce213f43b1"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/07.png",
+      "size": 79652,
+      "sha256": "1aca22ac59fcb592fcb0677c45a5324d372a19b0a7d4776a4998cb0a1d7ef1f3"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/08.png",
+      "size": 81321,
+      "sha256": "44cc60240a7689898974f0bcccafba8ac6d6fb356bddaef35136072bca8de3a3"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/09.png",
+      "size": 86159,
+      "sha256": "26028df81c984b4e8f8ed57fbdf5dbc4c73c648d800d80390b4fcd38bdf52e92"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/10.png",
+      "size": 88023,
+      "sha256": "3a507587b70a9346b75690bb387b128e41c0670c77b2b06fdd7807efc96a6ec3"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/11.png",
+      "size": 88071,
+      "sha256": "d7cd4023f357340b8bc09da1875f5e8897e1fe051d58cd6678ecb08ce6fa73a4"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/12.png",
+      "size": 88716,
+      "sha256": "c887226bc421e0e8426b86173755068db264e6ef26bd73fa7079be42f58927dd"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/13.png",
+      "size": 82040,
+      "sha256": "7aad573d1b4bb5ef8ed05157db552306cc459d13fda658b35ba918f345f9e45b"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/14.png",
+      "size": 75257,
+      "sha256": "4a2b2c7403d1c4450c57818832b39f1f2f7ab8f472f1451edc9d789f9c4e2265"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/15.png",
+      "size": 72670,
+      "sha256": "ac3e51db1f79f8ee20001d398e409a66d66d72eac5a590b7473bb8d6e0a89ac6"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back/16.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/back_sheet.png",
+      "size": 1104806,
+      "sha256": "ffb260459dc09376c9f951aa79d50bd9a12ec3fc498ec863767160e01582014d"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/01.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/02.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/03.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/04.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/05.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/06.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/07.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/08.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/09.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/10.png",
+      "size": 12266,
+      "sha256": "32d423644330bab8117cc868a95bff17d14e9e84399282395c5df33fc73b2361"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/11.png",
+      "size": 12236,
+      "sha256": "1a5baf2f70b3dc93f16d291adf3cdfcb39dd08026b5d7ea80fd246c5489d464e"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/12.png",
+      "size": 12269,
+      "sha256": "5748565183eedd1cb372a708ad733e884f5235f76816e1d85fd98057a64ba146"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/13.png",
+      "size": 11918,
+      "sha256": "0c34af144fa8efdc67e08455a8940a8ac280026cf0d926f47163134dafe2a481"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/14.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/15.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front/16.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/abyss_ritual/front_sheet.png",
+      "size": 54064,
+      "sha256": "8281d2eda365d9deed03a9e0cf049bfe75a3954e02a8923e0b7602918bf77d85"
+    },
+    {
+      "path": "Shaman/effects/attack/back/01.png",
+      "size": 5849,
+      "sha256": "f6c9d74befaab224ddacbe633a0999703e622ba21404b75eb25705170760fd50"
+    },
+    {
+      "path": "Shaman/effects/attack/back/02.png",
+      "size": 7382,
+      "sha256": "5ef7b15c4050103c399360a12eee36c8a28ba9acc9d2c27c0fbabdc4b010a513"
+    },
+    {
+      "path": "Shaman/effects/attack/back/03.png",
+      "size": 8259,
+      "sha256": "b068f8cd4297b61a098d2e217fd89e5ce8521c87b326e7804f8224e47fd55910"
+    },
+    {
+      "path": "Shaman/effects/attack/back/04.png",
+      "size": 8818,
+      "sha256": "fa829a749d14592cf6ab14662a2776ea14476f4523ec53722b868fabd98ce3e2"
+    },
+    {
+      "path": "Shaman/effects/attack/back/05.png",
+      "size": 8980,
+      "sha256": "401c3a7d6d32d06c2315fc27f2cf332278400d72858142772bc3fa373f449ddd"
+    },
+    {
+      "path": "Shaman/effects/attack/back/06.png",
+      "size": 9220,
+      "sha256": "de51019604a6a1d170179ddbd9ae29123d290bc7968a92bfe2f51b84fe6c1549"
+    },
+    {
+      "path": "Shaman/effects/attack/back/07.png",
+      "size": 9353,
+      "sha256": "9e47cf96503125a798922148a8ef47a700d8d2d8839744f9e15231fd1ea7cb2b"
+    },
+    {
+      "path": "Shaman/effects/attack/back/08.png",
+      "size": 9108,
+      "sha256": "f110cbea59a57f6bd695f8538313e41f65c2b4a260b9a76e1ec82eb6374316b2"
+    },
+    {
+      "path": "Shaman/effects/attack/back/09.png",
+      "size": 8966,
+      "sha256": "fb4c0324ba840c9b8db867242fb4c3525e5a78a3af369d4e30c9a7a49ae80938"
+    },
+    {
+      "path": "Shaman/effects/attack/back/10.png",
+      "size": 8640,
+      "sha256": "028ffc65d6ed1ee2c1bea6b494460bab525bc224a80aab9dbd233fb46b6a1acc"
+    },
+    {
+      "path": "Shaman/effects/attack/back/11.png",
+      "size": 7527,
+      "sha256": "b3040a6f814fc4358710c7541956e7a00b6fcb1b0263bda9da03c5cc250a4dfe"
+    },
+    {
+      "path": "Shaman/effects/attack/back/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/attack/back_sheet.png",
+      "size": 91160,
+      "sha256": "fd635ae21fa6f7656544a79f2d4217ea511036f70abf66d610d7566a1908b5a7"
+    },
+    {
+      "path": "Shaman/effects/attack/front/01.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/attack/front/02.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/attack/front/03.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/attack/front/04.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/attack/front/05.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/attack/front/06.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/attack/front/07.png",
+      "size": 2980,
+      "sha256": "5e8c012359c8fc68239ff2e05bc7c50bbd7cbf7a75aa42a91ce8b024537910e4"
+    },
+    {
+      "path": "Shaman/effects/attack/front/08.png",
+      "size": 2930,
+      "sha256": "711b87f8657e0e37e4f5e25513bb4efac35e314b34df575390460567c82b1fe3"
+    },
+    {
+      "path": "Shaman/effects/attack/front/09.png",
+      "size": 2856,
+      "sha256": "3646ba2c1b52530244313b866bef495b29edb7af256bc8d5ae02f7d13321b811"
+    },
+    {
+      "path": "Shaman/effects/attack/front/10.png",
+      "size": 2741,
+      "sha256": "a0e2bcc65d3fcbf210f3d47fcf7f89fc940caf2ae87463dab509155af3d814f4"
+    },
+    {
+      "path": "Shaman/effects/attack/front/11.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/attack/front/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/attack/front_sheet.png",
+      "size": 12439,
+      "sha256": "ac8bff942e18165c61c45f618c050f3ff1db6bc7817bad062f56f45c114d4259"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back/01.png",
+      "size": 29790,
+      "sha256": "a95533de929d4a15d2b13727328dcd52b6cec8358ad189f3899958c87c540cd5"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back/02.png",
+      "size": 31791,
+      "sha256": "74d10ba442ef07e1c4f6b10b79b1d55e297cb51c5452b991258f158021b45ede"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back/03.png",
+      "size": 33701,
+      "sha256": "e91a9f7b30b35b6b8b55f5133c7241c384cc787e772a56e952bb8c5374ff995e"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back/04.png",
+      "size": 35341,
+      "sha256": "8e516488c85362b3fd5eef0f2558229f443dc8d6f1b8aed543afdfe6113c24c8"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back/05.png",
+      "size": 36581,
+      "sha256": "0b52937cdccefdca3fdc351f6c64809e326b3c711797a042d604d7466b6669c0"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back/06.png",
+      "size": 37795,
+      "sha256": "ac3ba9f3a172ae3398ee6ae1fd0029eee58884e6350ae6d3f11700d8c38e3eb4"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back/07.png",
+      "size": 38609,
+      "sha256": "b05f16b47a65d0a93bba37e4cd96a0c76d3c92eeaed99116fa255cbee9682508"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back/08.png",
+      "size": 37738,
+      "sha256": "a5e54edc79e3b34fdaff110e82c876cdb59980319127f8cb57b3cdf523e049ec"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back/09.png",
+      "size": 36391,
+      "sha256": "ecf9c98fbad49cea91c9aa934d4ef347c63edf0538f33d95eb3f02f43b4344fb"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back/10.png",
+      "size": 34775,
+      "sha256": "e9976ed5bafb001300b2eeb8f3b0408bafe99ec5a77951859697dd1928ed5513"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back/11.png",
+      "size": 32122,
+      "sha256": "0f7e9c94959629843a317a24299dc91d290b6a19bfaa3edf4fa2b491e538ddc3"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/back_sheet.png",
+      "size": 216781,
+      "sha256": "535d6ad7f2c3c8f30631d7cc7c81335a3f9ffc6c1dcfb915c4ed88d581ed61e3"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front/01.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front/02.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front/03.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front/04.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front/05.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front/06.png",
+      "size": 11359,
+      "sha256": "ad447b4fb7d5fe1c1739141c46c8b2cf9fe36ba57847d31dcd1368bb4fbf7d6b"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front/07.png",
+      "size": 11349,
+      "sha256": "9171532fabad18c9f7bf6528fb1ba5be44f37cde11c0847aa52ad7b7d8539020"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front/08.png",
+      "size": 11340,
+      "sha256": "d96719ce75cbb0c554ee133a9c3aa488e9e0866ea8fd11dbeba41d73df1b6755"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front/09.png",
+      "size": 11011,
+      "sha256": "9bf4551c9f132f7600be1f7d36242ab7a03d8d80758120734d0a667613d9cb08"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front/10.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front/11.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/hex_burst/front_sheet.png",
+      "size": 48947,
+      "sha256": "d37affb2100775feecc577cbe00d13cd4139462647016e6d39263562c9cb6d14"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back/01.png",
+      "size": 5849,
+      "sha256": "f6c9d74befaab224ddacbe633a0999703e622ba21404b75eb25705170760fd50"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back/02.png",
+      "size": 7382,
+      "sha256": "5ef7b15c4050103c399360a12eee36c8a28ba9acc9d2c27c0fbabdc4b010a513"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back/03.png",
+      "size": 8259,
+      "sha256": "b068f8cd4297b61a098d2e217fd89e5ce8521c87b326e7804f8224e47fd55910"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back/04.png",
+      "size": 8818,
+      "sha256": "fa829a749d14592cf6ab14662a2776ea14476f4523ec53722b868fabd98ce3e2"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back/05.png",
+      "size": 8980,
+      "sha256": "401c3a7d6d32d06c2315fc27f2cf332278400d72858142772bc3fa373f449ddd"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back/06.png",
+      "size": 9220,
+      "sha256": "de51019604a6a1d170179ddbd9ae29123d290bc7968a92bfe2f51b84fe6c1549"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back/07.png",
+      "size": 9353,
+      "sha256": "9e47cf96503125a798922148a8ef47a700d8d2d8839744f9e15231fd1ea7cb2b"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back/08.png",
+      "size": 9108,
+      "sha256": "f110cbea59a57f6bd695f8538313e41f65c2b4a260b9a76e1ec82eb6374316b2"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back/09.png",
+      "size": 8966,
+      "sha256": "fb4c0324ba840c9b8db867242fb4c3525e5a78a3af369d4e30c9a7a49ae80938"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back/10.png",
+      "size": 8640,
+      "sha256": "028ffc65d6ed1ee2c1bea6b494460bab525bc224a80aab9dbd233fb46b6a1acc"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back/11.png",
+      "size": 7527,
+      "sha256": "b3040a6f814fc4358710c7541956e7a00b6fcb1b0263bda9da03c5cc250a4dfe"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/back_sheet.png",
+      "size": 91160,
+      "sha256": "fd635ae21fa6f7656544a79f2d4217ea511036f70abf66d610d7566a1908b5a7"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front/01.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front/02.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front/03.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front/04.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front/05.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front/06.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front/07.png",
+      "size": 2980,
+      "sha256": "5e8c012359c8fc68239ff2e05bc7c50bbd7cbf7a75aa42a91ce8b024537910e4"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front/08.png",
+      "size": 2930,
+      "sha256": "711b87f8657e0e37e4f5e25513bb4efac35e314b34df575390460567c82b1fe3"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front/09.png",
+      "size": 2856,
+      "sha256": "3646ba2c1b52530244313b866bef495b29edb7af256bc8d5ae02f7d13321b811"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front/10.png",
+      "size": 2741,
+      "sha256": "a0e2bcc65d3fcbf210f3d47fcf7f89fc940caf2ae87463dab509155af3d814f4"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front/11.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/soul_arrow/front_sheet.png",
+      "size": 12439,
+      "sha256": "ac8bff942e18165c61c45f618c050f3ff1db6bc7817bad062f56f45c114d4259"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back/01.png",
+      "size": 65234,
+      "sha256": "776023fc623ee62e66645736bf145a853bff6e0275536782cc40e67554d7327e"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back/02.png",
+      "size": 69422,
+      "sha256": "a81394937c42ee89a135166ad027bca47afc5832f209dffb516e22089bf61686"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back/03.png",
+      "size": 73487,
+      "sha256": "a594d259456c9253ad211bc640c3782d57f5ae30670d83578833c2fef219af32"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back/04.png",
+      "size": 76520,
+      "sha256": "ea4330fdfb5b44dab08f939762cc52dd19fcbfb3299c989950bbbccbe255dd9f"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back/05.png",
+      "size": 78752,
+      "sha256": "718fde3c31588725a8b67fba0291f7ed1a32189b663e289606d4119c7fb6ab18"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back/06.png",
+      "size": 80723,
+      "sha256": "4f9703ac61321f0219aaf4e2a2c7fb9ea498a3a72e6a1ccbed7e5d2c5218b1e6"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back/07.png",
+      "size": 82169,
+      "sha256": "1638da00e20acb633965c71bf89f309ab31058915df82baacb9d9fdfd0f4d83e"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back/08.png",
+      "size": 80752,
+      "sha256": "19dad2a3e80c197d8b6fcbdd47ba3948b3a34f6954fe1ee9f7da7c700109b382"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back/09.png",
+      "size": 78614,
+      "sha256": "8054bf0fc14cc00abd5a580ab742086e1b4fe00d06c8d2eae9e4ea4190bb4da1"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back/10.png",
+      "size": 75584,
+      "sha256": "fbedacc3096969743fec4fe4dd8fb635c4e893ac1b2fb799e775e657e6fc5807"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back/11.png",
+      "size": 69793,
+      "sha256": "30017092725964fe1761527f102520af5edd100302b995e439bc7c32b335003c"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/back_sheet.png",
+      "size": 624403,
+      "sha256": "e8add30bd937970713dd5a100a8f903ce383d0fca0f2a2fd46b9947e7d954838"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front/01.png",
+      "size": 5228,
+      "sha256": "bc53c71a29881401e95bc93f491d99894349d648105f83d98aea39988ac24d4a"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front/02.png",
+      "size": 6161,
+      "sha256": "3e301e4afd619340a6ac975e0711161507647e1fd90492f370a1eb2a173cfad0"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front/03.png",
+      "size": 6770,
+      "sha256": "714e77eb52b358836da0d5353bb80c557df076ef900b703fd1daefcba66ef371"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front/04.png",
+      "size": 7211,
+      "sha256": "311aee0dad5b95ef5adab1876d6aa3321bcab316cf5eb39b25476875ca8b2d34"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front/05.png",
+      "size": 7446,
+      "sha256": "d5e09e405aa6bb5cce237361f5de67444a835d6eb419a128a2a1b8b11e839584"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front/06.png",
+      "size": 7778,
+      "sha256": "ea2ee1966a4d60d46572279834985b29bc67d22f42aceec6f890d57718ea0d64"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front/07.png",
+      "size": 7999,
+      "sha256": "35fc45960bf28c99984c9ce1fa4769efa5f158ba275365e60475266c785aacf2"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front/08.png",
+      "size": 7779,
+      "sha256": "97557a4603eeaabd004da1cd103603e1a1e5d1d8b2f0df29295c89124eb7c4c6"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front/09.png",
+      "size": 7404,
+      "sha256": "08dde823a9654ffc95ab700815149f222af388ed6794437b25703b043b659b08"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front/10.png",
+      "size": 7104,
+      "sha256": "3e2ff4f066370b5ed5cc6da2092279962abcd2a290c6829ddb8c7fb478efd155"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front/11.png",
+      "size": 6215,
+      "sha256": "bb12768a01fc036a4173b67417567a2a9c83e4708a66070a9595a3b164bcdbac"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/soul_barrier/front_sheet.png",
+      "size": 58107,
+      "sha256": "8a4636b35aa8caa43f593ac053a2141ce64f5d7d1fb7429b858063943ef95995"
+    },
+    {
+      "path": "Shaman/effects/source/01.png",
+      "size": 129164,
+      "sha256": "9444b02a9049204256219d5dbf1761e2fafd03aa7416662365b3d9a970358314"
+    },
+    {
+      "path": "Shaman/effects/source/02.png",
+      "size": 264317,
+      "sha256": "61a9b38e44fc8c8ee17854586d367278b3993b7439625fc557f360092a379074"
+    },
+    {
+      "path": "Shaman/effects/source/03.png",
+      "size": 259492,
+      "sha256": "ac345e8148a50a8ff66cd6249f5cfcd72f6342ba342db60f36b1170a1134ebeb"
+    },
+    {
+      "path": "Shaman/effects/source/04.png",
+      "size": 180327,
+      "sha256": "fda0fcfbc3d2ec44efe9371ff37304653c6249eb35c1c652c9df6869bc85098f"
+    },
+    {
+      "path": "Shaman/effects/source/05.png",
+      "size": 266000,
+      "sha256": "16f8cf585c2563d59954603ff2602493e680912e0c1553f107da9c741a9838aa"
+    },
+    {
+      "path": "Shaman/effects/source/06.png",
+      "size": 215495,
+      "sha256": "ea2f872cb91c157a98bf42f880dafe42943d439f8344c90980501d998bffaa8b"
+    },
+    {
+      "path": "Shaman/effects/source/07.png",
+      "size": 177464,
+      "sha256": "4d8eda559b685f2f2bce7a83794ffe1048ee51b9c4646536dc8211d26384acc9"
+    },
+    {
+      "path": "Shaman/effects/source/08.png",
+      "size": 159292,
+      "sha256": "613973883828d0fa89892bcf3d95495bf862c62e21db50a57517edbe09d4d5b3"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back/01.png",
+      "size": 33610,
+      "sha256": "b1244219f2334ef6ef639bf93a95973de149e91a2d970c546f3ee320ddff7588"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back/02.png",
+      "size": 35714,
+      "sha256": "e936d5a18840e7d3898736d8d536946ac60e0f3e6fa9ad8192442ce6bafb0a58"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back/03.png",
+      "size": 37887,
+      "sha256": "2f3f3ba80b7660abf84c9a3f0ca78883d7d074c25a6641ec04ecfc21b1ba6142"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back/04.png",
+      "size": 44342,
+      "sha256": "59be464cf84480c780f2bc70fb0dcaf439fdc4e0f4db646f5ea035d0098af454"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back/05.png",
+      "size": 45709,
+      "sha256": "f98cb3e45eb35cb86259e72425b59fd491907388d38a91c4c100110679a7f6ef"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back/06.png",
+      "size": 46993,
+      "sha256": "a1d93a1e239fde3956ff17189b2ec2839d70fe570da16d524ca7dde4b4d3c3d2"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back/07.png",
+      "size": 47746,
+      "sha256": "811011c0a6a5b56ab30547c79938217a596f05fe2ec35b57d42599c7b4fa4231"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back/08.png",
+      "size": 46945,
+      "sha256": "78d727957a59643a6f18e7c3ac2f0550d9633f526b10c153d6a0198f941a0da8"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back/09.png",
+      "size": 45650,
+      "sha256": "9b2a7380ab1652d46de261de21f54bf23882a60c289bbf21e260b46aa259740b"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back/10.png",
+      "size": 43781,
+      "sha256": "3bee4d62ba2386f5a0dc7c5f869068773a381b6f57dddb0df93f48a7864c76f5"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back/11.png",
+      "size": 40814,
+      "sha256": "0e37680a951064dee459e3737a0c2f7ab284728f306703f49b368032ee9c1220"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/back_sheet.png",
+      "size": 287819,
+      "sha256": "6ffcdf8142adb92e8cf68cbafa45b77b5743a0c4b0dff02b09f0ebc34f29530f"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front/01.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front/02.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front/03.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front/04.png",
+      "size": 8630,
+      "sha256": "43f39a4362297d5b7c43236e9559fe00fb9f4b74f44df7f99d0db3fe4425baaa"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front/05.png",
+      "size": 9286,
+      "sha256": "e56f2373d2dfc4dcf807df0423edaa6928cec9ad9d88a8cacadf39f2c34a09fd"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front/06.png",
+      "size": 9940,
+      "sha256": "e5ea35c256645f2f980b9380453745c9606617171a4406bac8fc710bf5dad7c8"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front/07.png",
+      "size": 10395,
+      "sha256": "aff97ad748b3fb9e97108d246049d30e48244dd22fc3faea297ef05369e2f3f9"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front/08.png",
+      "size": 9938,
+      "sha256": "01dbf7d431864963aac819547ca54aee7f86e470e081626ae3ef892ccacf0bfd"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front/09.png",
+      "size": 9213,
+      "sha256": "bff6e86ea4a96509020cd8cf960b2147bed6e1b742e49ec6934abd67ac5fe8be"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front/10.png",
+      "size": 8404,
+      "sha256": "ac087761bc61eee8fcf186ca15bc18f2f2327c2512c9a183659c1bba3551eb7c"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front/11.png",
+      "size": 6840,
+      "sha256": "4ef8c0ee9ad845b54a6c6354806f4c3cad896ac46a5e4cd22d342d2c604b6c83"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front/12.png",
+      "size": 334,
+      "sha256": "70a213096a8a3aa52d8b05ee5ff5f8d14305a01d51f9305d2555880a4a2b458c"
+    },
+    {
+      "path": "Shaman/effects/spirit_summon/front_sheet.png",
+      "size": 57459,
+      "sha256": "9631bfc0b5274820f95af0a04d7666f2bb2250fd0ae52c1847eca2cce9e843b5"
+    },
+    {
+      "path": "Shaman/frames/attack/01.png",
+      "size": 69680,
+      "sha256": "b443d71269f4140d477f094e01ddb793dd2aef75804eb7b25a04b5efea43b3d8"
+    },
+    {
+      "path": "Shaman/frames/attack/02.png",
+      "size": 72954,
+      "sha256": "52c9be59251d9388244b61a69922f5e8d81aa6c79c763cd539c2edc13f167bfa"
+    },
+    {
+      "path": "Shaman/frames/attack/03.png",
+      "size": 70721,
+      "sha256": "eb63b1a6093b52a583b525b7a2a974e60467b81db3b017b2bb26d32d237c0102"
+    },
+    {
+      "path": "Shaman/frames/attack/04.png",
+      "size": 68372,
+      "sha256": "67c6e7c647122facf3f728f1ce5e6516c08a91f1fe9325084b0175541412f9b8"
+    },
+    {
+      "path": "Shaman/frames/attack/05.png",
+      "size": 70661,
+      "sha256": "bc5ad47ae8434bf71f3db11aba93d495d2a95ae0e331da31f0ef397d6fbb484d"
+    },
+    {
+      "path": "Shaman/frames/attack/06.png",
+      "size": 69267,
+      "sha256": "5dc855f3d8d586749bc13cd63f66d963fdeeb1a06de8e9c9da2e690983a268f6"
+    },
+    {
+      "path": "Shaman/frames/attack/07.png",
+      "size": 75278,
+      "sha256": "0e21a54efa8b1212ab5dff7ecc6ef0c01ae36cc4d821c49a4517c6d53b8962c7"
+    },
+    {
+      "path": "Shaman/frames/attack/08.png",
+      "size": 72075,
+      "sha256": "91483821fa89b562b0cd87d62b158a3209b06d8cef3834b95ec6a9bf927fcc26"
+    },
+    {
+      "path": "Shaman/frames/attack/09.png",
+      "size": 71950,
+      "sha256": "f98134721158c5c48220d0cfbe00853055e2e6618ee9b1a44a8b14a120a79e97"
+    },
+    {
+      "path": "Shaman/frames/attack/10.png",
+      "size": 68943,
+      "sha256": "91b9c347e6dd58afe3cf88f10945180bad5c84965939016fb75d2db2cb8cb09e"
+    },
+    {
+      "path": "Shaman/frames/attack/11.png",
+      "size": 73314,
+      "sha256": "f8e62ced5d0a1c2ea64951f12de763d1bd2dbd7ae2b3c79cacdbe0b8030561cd"
+    },
+    {
+      "path": "Shaman/frames/attack/12.png",
+      "size": 67646,
+      "sha256": "97caa1acd8d0f55d806115f34680f1beb088b23077e276c11ab7ff0e5b432594"
+    },
+    {
+      "path": "Shaman/frames/death/01.png",
+      "size": 85038,
+      "sha256": "d1bd08b0d02160373a85183b8e7f39424e30b558282df8813fed53a368f389a1"
+    },
+    {
+      "path": "Shaman/frames/death/02.png",
+      "size": 85301,
+      "sha256": "187d37e15e64e7ee825550f6ff35cad98a4e0a8c79c60d54ad6be8907aa44e2d"
+    },
+    {
+      "path": "Shaman/frames/death/03.png",
+      "size": 83570,
+      "sha256": "f73cbb628f478165381b129c4c7a115fe9d253aa272694088f33eceb742525d1"
+    },
+    {
+      "path": "Shaman/frames/death/04.png",
+      "size": 78473,
+      "sha256": "1824025513944c548e3fd0f07c6d2f48ed375b65427834dd8e82700f32ecbeda"
+    },
+    {
+      "path": "Shaman/frames/death/05.png",
+      "size": 83627,
+      "sha256": "7bdf31ef450427a0092df8e83bdeebf6fa31064ddc55164d27200a29917d11ab"
+    },
+    {
+      "path": "Shaman/frames/death/06.png",
+      "size": 78848,
+      "sha256": "5a11c60396a0d4d0fcbdd482c80419e08dfbecaf5dc36e4a606e9a65756d93e1"
+    },
+    {
+      "path": "Shaman/frames/death/07.png",
+      "size": 77301,
+      "sha256": "1c98f1023b5387d4394103985e6d674915a158582cd13e49be082cbacde52a7f"
+    },
+    {
+      "path": "Shaman/frames/death/08.png",
+      "size": 72403,
+      "sha256": "a2d089f9eb9d4ba8b2408e44c5610cc2c5611a542987d2f5bdb2bfe227b5c32f"
+    },
+    {
+      "path": "Shaman/frames/death/09.png",
+      "size": 61803,
+      "sha256": "8ce4ae9e2571b56081c02bbf45934052dcdd8846aee0f21ca803b2c3f756f803"
+    },
+    {
+      "path": "Shaman/frames/death/10.png",
+      "size": 57784,
+      "sha256": "abf5a165b0caa1167e986ae5b25d327146c5a42d6730ab4dab3b80fa84043926"
+    },
+    {
+      "path": "Shaman/frames/death/11.png",
+      "size": 53591,
+      "sha256": "b30e5fb6554457b3b44eb7095f0eaa6721bbf05c6829b01702d25c34aaba734f"
+    },
+    {
+      "path": "Shaman/frames/death/12.png",
+      "size": 47015,
+      "sha256": "4673a43935346361d8fa0dd4df8d251d8cf48b9c08c7b279e4e639598aa096c9"
+    },
+    {
+      "path": "Shaman/frames/hit/01.png",
+      "size": 85857,
+      "sha256": "109f98fc7c14670d2d1e5255f1838a780b5bcf4a245b5124a78ae69a1f9ab978"
+    },
+    {
+      "path": "Shaman/frames/hit/02.png",
+      "size": 76776,
+      "sha256": "7bd07112125bf152d3bba78e03b504689055dd8d62464951160bbc70c77935f3"
+    },
+    {
+      "path": "Shaman/frames/hit/03.png",
+      "size": 75248,
+      "sha256": "41daa72f32e8040201452972a062300f49b478a87a4da90b2006287d33bc1b6a"
+    },
+    {
+      "path": "Shaman/frames/hit/04.png",
+      "size": 79599,
+      "sha256": "b6173af28f6e4cd5e1eef179c5651beea9d51b15079971764a1a6e1e91bef9d1"
+    },
+    {
+      "path": "Shaman/frames/hit/05.png",
+      "size": 83839,
+      "sha256": "e61e4bf6e3a6d0a9572c97ae5ca79ca85514220d0129e036a586ddbcbb435102"
+    },
+    {
+      "path": "Shaman/frames/hit/06.png",
+      "size": 80638,
+      "sha256": "d07976698423a511dcd904e976792cb7bb4dafc2cf6cc6d2305a81b46d457830"
+    },
+    {
+      "path": "Shaman/frames/idle/01.png",
+      "size": 83858,
+      "sha256": "5fafb48ad6cd8cb6bfb28eea07c329bd55f6e5a8cf68decab2332479a0fd2c13"
+    },
+    {
+      "path": "Shaman/frames/idle/02.png",
+      "size": 84016,
+      "sha256": "0b052c4dad6ded8efd853dbc302076069ec0a9262b9d3fb7abe4282bcda38198"
+    },
+    {
+      "path": "Shaman/frames/idle/03.png",
+      "size": 84061,
+      "sha256": "20b236041aa08e4dae8137158e6e422bb7d087633eaaa14395f419bcc3b730ef"
+    },
+    {
+      "path": "Shaman/frames/idle/04.png",
+      "size": 83460,
+      "sha256": "1b741142599b3d1567f0f3957bd10c4d69794ea2f87844d7cd7763ec69b0c3e6"
+    },
+    {
+      "path": "Shaman/frames/idle/05.png",
+      "size": 82849,
+      "sha256": "4d789bba776ca288ee6cd24fc093f4e5b0c013b63e8128ff78868df1e7e9fa36"
+    },
+    {
+      "path": "Shaman/frames/idle/06.png",
+      "size": 83784,
+      "sha256": "2116b594d0b7ada84d71e67a100bd96833de2176c72519a214f365216c4864f3"
+    },
+    {
+      "path": "Shaman/frames/idle/07.png",
+      "size": 82995,
+      "sha256": "622b4b647fb0e18ab7978ab546f22449ed2f7960dbf17820b69725164cff89d5"
+    },
+    {
+      "path": "Shaman/frames/idle/08.png",
+      "size": 83029,
+      "sha256": "b9044d6559b4086aff09a366fe687d644a06b89ea19fddeba159c1aa681da564"
+    },
+    {
+      "path": "Shaman/frames/run/01.png",
+      "size": 76042,
+      "sha256": "6eb5819cfb9e8f5c88ee9f3fb5aec4d4df17603e325a758414247f3bc6802970"
+    },
+    {
+      "path": "Shaman/frames/run/02.png",
+      "size": 76346,
+      "sha256": "0a38a48efc3fbff6bb4bcac48051a219a4af0a6ea364fe8f1bf7e2d8b62a4b1e"
+    },
+    {
+      "path": "Shaman/frames/run/03.png",
+      "size": 73926,
+      "sha256": "9b3b63b695c5a404f97c99ac72f4871a422222c5c447eabc112b4a4ba3ccacd5"
+    },
+    {
+      "path": "Shaman/frames/run/04.png",
+      "size": 72343,
+      "sha256": "f74350e0c416da7072198a6dcfce61d3351947b5a9e6277324edea5072f06183"
+    },
+    {
+      "path": "Shaman/frames/run/05.png",
+      "size": 75898,
+      "sha256": "408134374b11504dfc07d8cebfe48bf8ed55677e1d97c292b4f9392ccaaba442"
+    },
+    {
+      "path": "Shaman/frames/run/06.png",
+      "size": 72129,
+      "sha256": "c05060c114acd4db6ac4f88c3a10e72be8587fb56ddced26729604797288ae88"
+    },
+    {
+      "path": "Shaman/frames/run/07.png",
+      "size": 73379,
+      "sha256": "355199c1a9fa9ddec3d0ca341d1d7801755f2df54eefbabaaf3e462b9a68d6a7"
+    },
+    {
+      "path": "Shaman/frames/run/08.png",
+      "size": 70189,
+      "sha256": "5e7697a4548a5ab80d52ea50209412cc4da20329a41778a03df7cd4e641691f0"
+    },
+    {
+      "path": "Shaman/frames/run/09.png",
+      "size": 77953,
+      "sha256": "ece2ef180f9950273b6400a008f748e2d259c9605317e3a93ccb2c1c9f7f48b4"
+    },
+    {
+      "path": "Shaman/frames/run/10.png",
+      "size": 73567,
+      "sha256": "355513136928589bee7bf0c7a5c51f2704847dd489abde3894338e2006367bdb"
+    },
+    {
+      "path": "Shaman/frames/run/11.png",
+      "size": 76596,
+      "sha256": "3ff59a3e2c65550a93d1b099ff6eb72c12dd1528e50d52f96c562198dbe775e1"
+    },
+    {
+      "path": "Shaman/frames/run/12.png",
+      "size": 73185,
+      "sha256": "957b0ff634cb1521fdc864f333ccd0299610736a1544896c1cb8dd2da13ba8b5"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/01.png",
+      "size": 82272,
+      "sha256": "3457b215cdc62fe45b18e9f889a1256dacf16ccc599336bb8b145ca9e6f55a3c"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/02.png",
+      "size": 78806,
+      "sha256": "5b4053fdc177903a3ca45098a66ee5c975a4392dbaebf673e3f5e33da6f6264e"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/03.png",
+      "size": 78319,
+      "sha256": "6a00c1196e45c8ecf559b8ba0b8b3a94270a78aedd69cfff59f948d277db7cc7"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/04.png",
+      "size": 77074,
+      "sha256": "3c2a1e1f1c85e69e04bd70c27e80cdc6d4872212c8c77a7be3de6f18022bd6c5"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/05.png",
+      "size": 83378,
+      "sha256": "cebbb32cb43aeafd0c1e39a9dc16e6ac8f0862eac89e54b81244651896fd566c"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/06.png",
+      "size": 85679,
+      "sha256": "95db4ca0c0b90ea3c08940c8230480ffcec14efe6420aa3b9834110305642023"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/07.png",
+      "size": 82416,
+      "sha256": "71c48ea4792ddeccd8bf7758967470fc897d99226a7c1c7edf98f5210c58da1c"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/08.png",
+      "size": 85824,
+      "sha256": "b81870d12b2825cb8153f7c26f13d6a6fd7c2317ea89aedf8daa3398ff7243e8"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/09.png",
+      "size": 90200,
+      "sha256": "c96ff1c2d9981a1c1079fbc97d9868e5ffd1185871f04e8a1bbbe2035b911471"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/10.png",
+      "size": 85675,
+      "sha256": "26016f2b6a22ec94998c665ffdbce022a66069ab003df3be114fdf3be140d455"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/11.png",
+      "size": 84112,
+      "sha256": "440466b50a5f7b8c817909a8a07c7a43678cc399c199b51a6be0bc843dd4fcbd"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/12.png",
+      "size": 83559,
+      "sha256": "481e89162911465c17b352e45c79c7a70190b4ba31a8e5445dde49c8414bbc39"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/13.png",
+      "size": 80930,
+      "sha256": "bed8e96fff127f891642ed9040d42e45678387aca3cbd602b70e3f15565b5e87"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/14.png",
+      "size": 79917,
+      "sha256": "2fd6034a080ac33f93294a08d5a292a87aeddb5fc933fcbd80c6df86de273144"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/15.png",
+      "size": 78401,
+      "sha256": "f870931b2ce3989e62f50f7367885e312c9e9cb328bd57005d0a9a5d71d9b2ea"
+    },
+    {
+      "path": "Shaman/frames/skills/abyss_ritual/16.png",
+      "size": 76783,
+      "sha256": "a69482b541f5af0edb7839dcbeecb6e8c3f6a390403b96cee36264f5acc396f2"
+    },
+    {
+      "path": "Shaman/frames/skills/hex_burst/01.png",
+      "size": 86947,
+      "sha256": "25b3440665a71010f768ecf74e8c73a34c642523c53c70769186140e4237a1c9"
+    },
+    {
+      "path": "Shaman/frames/skills/hex_burst/02.png",
+      "size": 83796,
+      "sha256": "198d740d5de707cc76f04a23018efc10d09c149b4223120de4fa54cdd0c8a424"
+    },
+    {
+      "path": "Shaman/frames/skills/hex_burst/03.png",
+      "size": 80659,
+      "sha256": "6185bc43b733a6b5b0a5d6b063f6dde416bb1c82c96e744921277a4aee67dc58"
+    },
+    {
+      "path": "Shaman/frames/skills/hex_burst/04.png",
+      "size": 81959,
+      "sha256": "07a988cd8e498e7158018cadfe776fad9bb99d38a2982dd8650e0454a6c6e277"
+    },
+    {
+      "path": "Shaman/frames/skills/hex_burst/05.png",
+      "size": 86054,
+      "sha256": "5b54ec35138b913bb3b4b1c3698e51675631ea9d13be0d3e3304d72ac55646f8"
+    },
+    {
+      "path": "Shaman/frames/skills/hex_burst/06.png",
+      "size": 90542,
+      "sha256": "9756878e393dd3dc33fa17c9c793b81bc915c34282164d9d4de934b1bb9038ec"
+    },
+    {
+      "path": "Shaman/frames/skills/hex_burst/07.png",
+      "size": 93527,
+      "sha256": "3a8bc10e0be78102d9b9f6cbbc1469076ddf65fb47907c0f587b570a4baad73e"
+    },
+    {
+      "path": "Shaman/frames/skills/hex_burst/08.png",
+      "size": 90569,
+      "sha256": "12a37653aa8cfbd7b8a5dc3eea9757e8ef54fc075a0ac93c0fa5e5497b9a56ef"
+    },
+    {
+      "path": "Shaman/frames/skills/hex_burst/09.png",
+      "size": 78693,
+      "sha256": "a5556c000e936a873bb82cd2be85c4619309aa6cb3ddf5b00c10bf1d2f492345"
+    },
+    {
+      "path": "Shaman/frames/skills/hex_burst/10.png",
+      "size": 86988,
+      "sha256": "fdbb9fbc8f2be7db5f43614d20ce35619ebdf91e76b03126da0732883e8d0acf"
+    },
+    {
+      "path": "Shaman/frames/skills/hex_burst/11.png",
+      "size": 88205,
+      "sha256": "45b7c4595fa3ebb1cc2ec662aef7f741ddb6b0b2d2c94c0e1dc178007375a3c8"
+    },
+    {
+      "path": "Shaman/frames/skills/hex_burst/12.png",
+      "size": 85958,
+      "sha256": "ccceb9512471eecc7574c9bfe97ab9c7b2d13e4e9f440e1d087246a0a3489d0b"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_arrow/01.png",
+      "size": 81066,
+      "sha256": "f66613e599afc7e26332abf46705b5bc040804eeddb1a4306349eb44b1e4573a"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_arrow/02.png",
+      "size": 80482,
+      "sha256": "a280614553b86ded282125675ee3879b2a8c7bbb5ed5ef5bae24e004025e1b0b"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_arrow/03.png",
+      "size": 78874,
+      "sha256": "9c0e58073a6ecdfc7d5e52a569acc71d1b123ca0375e837ec9e183c7939be297"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_arrow/04.png",
+      "size": 87537,
+      "sha256": "a6f12f6ea8837cf34b231d02c7cfe139a202e082184dcfe26248707b35e47823"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_arrow/05.png",
+      "size": 84239,
+      "sha256": "39b3d17a49f9a05b21767cc94a187482be5c49d6085141e468a31ff755e3a621"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_arrow/06.png",
+      "size": 79089,
+      "sha256": "da684bf6dc7762de1e121b9ab1bc5446303b6d5ec3d45307279a5224586067d0"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_arrow/07.png",
+      "size": 87147,
+      "sha256": "5c670c0a429cb055eeea89e8942beb7262365483fb3033211d86bef866459323"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_arrow/08.png",
+      "size": 83254,
+      "sha256": "9ff4901ec91909672169db0dcb059cafe5f2f84304ad98073aa4820603cb99fe"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_arrow/09.png",
+      "size": 84191,
+      "sha256": "e2d3becaee5b974ccc49960a1bbc1ff6cba49f7b9097b6aebcd04b52843f400e"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_arrow/10.png",
+      "size": 81362,
+      "sha256": "8e5edeed9240b39b112640b2f9b510948da4c1f7e644d3cc41792e16c1ac864c"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_arrow/11.png",
+      "size": 81819,
+      "sha256": "0c8a49c1d03b95db2cc319f9beba080886dd01a938d979ef6364fe739b36776a"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_arrow/12.png",
+      "size": 80367,
+      "sha256": "fc72dd0de82f60b5460806bbfe278930ba717a50a00c91dcb8f27d44fef691b5"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_barrier/01.png",
+      "size": 85031,
+      "sha256": "07be1bf674e3bf0188c2473012b1e6a486a58f200fd23d56c3543c06fe462a2f"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_barrier/02.png",
+      "size": 84788,
+      "sha256": "6a984ec8f798ee9bf661847855c0594308a6791b96258734c49909c6aec76da2"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_barrier/03.png",
+      "size": 82324,
+      "sha256": "9c3ed161e9e014e9c304259552b238c1861253f06897382533099f2620832cfd"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_barrier/04.png",
+      "size": 86768,
+      "sha256": "0b2416d55960734df912cc481ef3f7ef745aaed56714af1676af9c11e51a040c"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_barrier/05.png",
+      "size": 79738,
+      "sha256": "99289cac89835d3cc0b40eea752d46c8550f8d1fa37ca8a81219ac30dc6b3e15"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_barrier/06.png",
+      "size": 83571,
+      "sha256": "b767aec2594b00851a52a3d2e28234ef5e8c6c535f017a4cc53bb8a1fb8ce9a3"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_barrier/07.png",
+      "size": 87420,
+      "sha256": "1f55136f21c75e04cac6e35ab4b5a38f84d59bb6eee2b9333338ee7f186e9314"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_barrier/08.png",
+      "size": 86402,
+      "sha256": "f02c0938b5652e6ffe6f5063a1db514a78d1c9c1e826433c96d7fb1ef37e95f5"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_barrier/09.png",
+      "size": 85052,
+      "sha256": "f08bd6211e07252e39d7113063bf92adc30cb00d36af01d2b4aa20b9e627b858"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_barrier/10.png",
+      "size": 86885,
+      "sha256": "90f9572c15bec0e10113a427a27158b166bf1ce7d3133761db91399bfc9c4fe1"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_barrier/11.png",
+      "size": 84740,
+      "sha256": "293fd1a89f8e66e8ce38432f5cd869ce4d2a0fd89f3860b4286e7d0273ed591a"
+    },
+    {
+      "path": "Shaman/frames/skills/soul_barrier/12.png",
+      "size": 84608,
+      "sha256": "e43be7bfeb47a18b2afeaea8a020c884631e41d811f9e551ef27b759db7e6a1f"
+    },
+    {
+      "path": "Shaman/frames/skills/spirit_summon/01.png",
+      "size": 85385,
+      "sha256": "4e0f8250f276aeaa34e8a13717c09090edd8f76ac9efdd3075d31909bd82d190"
+    },
+    {
+      "path": "Shaman/frames/skills/spirit_summon/02.png",
+      "size": 81440,
+      "sha256": "6efb63751df1405b85d91e093fdff91618b9aedce47ada0cb216e03bbbe5b095"
+    },
+    {
+      "path": "Shaman/frames/skills/spirit_summon/03.png",
+      "size": 81969,
+      "sha256": "a1ee0909ddddffbfdec7790c6e234cca76a28809b93155d9b39577930fa2aea3"
+    },
+    {
+      "path": "Shaman/frames/skills/spirit_summon/04.png",
+      "size": 76490,
+      "sha256": "57265b306326aa12f76f971a5dc598e9475b7446ded49add1b7ac64fc8150698"
+    },
+    {
+      "path": "Shaman/frames/skills/spirit_summon/05.png",
+      "size": 80197,
+      "sha256": "ba4bc6377ec8fa8676dc03d23885a51d1d2ab295a1882e372fde2d3fc6151b3f"
+    },
+    {
+      "path": "Shaman/frames/skills/spirit_summon/06.png",
+      "size": 75907,
+      "sha256": "2b354f856f3298d27ceb6d12886f5dcd23f3f793e078a5fdcd5a96e2c199f9a3"
+    },
+    {
+      "path": "Shaman/frames/skills/spirit_summon/07.png",
+      "size": 82816,
+      "sha256": "1dd97ed5cfcae1d46a677dc4a6db12de4678fd7158900c4a9118d0e1c369f71b"
+    },
+    {
+      "path": "Shaman/frames/skills/spirit_summon/08.png",
+      "size": 80695,
+      "sha256": "089b95d2564443287d715f7b06ed470ca1acb30c1c23aace37ff9b4ff5c559e5"
+    },
+    {
+      "path": "Shaman/frames/skills/spirit_summon/09.png",
+      "size": 83721,
+      "sha256": "a7eea4aefcf8b7070f76b5220a236b4fae67630f783b68cdea4afb95b31b722f"
+    },
+    {
+      "path": "Shaman/frames/skills/spirit_summon/10.png",
+      "size": 80533,
+      "sha256": "aa1f64656c7127870a270a06e7f1a879d5104954c7864e07d1736426fd4a3f56"
+    },
+    {
+      "path": "Shaman/frames/skills/spirit_summon/11.png",
+      "size": 78765,
+      "sha256": "47a86769489ded46e37cd68223a0e5f64705306823339c76497ea9e0ce7bf835"
+    },
+    {
+      "path": "Shaman/frames/skills/spirit_summon/12.png",
+      "size": 79439,
+      "sha256": "5fab6fd3af51a254dd08b061fd17726518fa30b4c7e099e63470d5b00a82ad7f"
+    },
+    {
+      "path": "Shaman/frames/victory/01.png",
+      "size": 85841,
+      "sha256": "bdaaa6bcd4e906eb70bc68ba2d74e5c3d2cb9fb62ea3894750045aa649d35339"
+    },
+    {
+      "path": "Shaman/frames/victory/02.png",
+      "size": 88106,
+      "sha256": "3957049c6aa27e6025b63476113367cfbcb66403e2e88621637b99229503e6e1"
+    },
+    {
+      "path": "Shaman/frames/victory/03.png",
+      "size": 87907,
+      "sha256": "eab9a307ded2d1e99ed8b6f3e2a704981c92c1d48565f5f347a96c3c50555f68"
+    },
+    {
+      "path": "Shaman/frames/victory/04.png",
+      "size": 89231,
+      "sha256": "7df85015c99543ec49ccca38f72e49b8d252f9f0ed6153c545b3dc46cf2b4709"
+    },
+    {
+      "path": "Shaman/frames/victory/05.png",
+      "size": 86865,
+      "sha256": "cddea76a24ad112d0495d0217bd0cf75fe7c50d888b4e703882dd2bad27481fe"
+    },
+    {
+      "path": "Shaman/frames/victory/06.png",
+      "size": 87774,
+      "sha256": "0caaf5af596502ded30a81aec28fde814b7d779b47bac3d56fe35ff5cc1aa105"
+    },
+    {
+      "path": "Shaman/frames/victory/07.png",
+      "size": 90028,
+      "sha256": "b9a5a218e884a599b2d10810c95d785a09a9889d0c5b2b5b06bd747e154ee12e"
+    },
+    {
+      "path": "Shaman/frames/victory/08.png",
+      "size": 87767,
+      "sha256": "c603d55783088cc77e8177095c7d6ce5e94b77d26301b929a638624d611d3bf6"
+    },
+    {
+      "path": "Shaman/frames/walk/01.png",
+      "size": 82165,
+      "sha256": "742478cbee04498ba1237e932612bd7ae1f1940ae639830dac6919b3f8391bbe"
+    },
+    {
+      "path": "Shaman/frames/walk/02.png",
+      "size": 80987,
+      "sha256": "34ef5fce15dc02c5708a1673ac7809b8ca4c3f95ecd7dec1a0a9a3a545f53693"
+    },
+    {
+      "path": "Shaman/frames/walk/03.png",
+      "size": 82598,
+      "sha256": "c75fc695815e2acad3e7a32c936660cc6dd5526b445476d3e11dc212c1f404b6"
+    },
+    {
+      "path": "Shaman/frames/walk/04.png",
+      "size": 79562,
+      "sha256": "410ac65a3bbc0ec00fd2e96421ea87926de5e4d7025adfa102e4888e334ab13e"
+    },
+    {
+      "path": "Shaman/frames/walk/05.png",
+      "size": 79758,
+      "sha256": "e2d93d394c900f7941ec8a3a53ea37ca8c2550be2c9cf133ff526627f428777f"
+    },
+    {
+      "path": "Shaman/frames/walk/06.png",
+      "size": 80263,
+      "sha256": "98d5878db085f42c1fea8eac75c01ec8828d306364b964d48c223ef0bc83b622"
+    },
+    {
+      "path": "Shaman/frames/walk/07.png",
+      "size": 82904,
+      "sha256": "e6ce91094107bb1fbd11507f916356e46dfa423144a85583a72152701c37d3b5"
+    },
+    {
+      "path": "Shaman/frames/walk/08.png",
+      "size": 79290,
+      "sha256": "886fbd86e3be68f03e6df5c64899a3f2f225a2f0168c6ca063dfdeaeeab2ee71"
+    },
+    {
+      "path": "Shaman/frames/walk/09.png",
+      "size": 79501,
+      "sha256": "3f0223794bfbaa9971e999a0f056a7bcf11bbb5d409a48189ece04fee9fba459"
+    },
+    {
+      "path": "Shaman/frames/walk/10.png",
+      "size": 78672,
+      "sha256": "1e6b674b23ea451459fe532b85453414e22d9499e8d47c91a73de59920400814"
+    },
+    {
+      "path": "Shaman/frames/walk/11.png",
+      "size": 79488,
+      "sha256": "64500098a940887ade00f729d3e0539555f538a06d21e307439495925e4c1054"
+    },
+    {
+      "path": "Shaman/frames/walk/12.png",
+      "size": 78298,
+      "sha256": "39e148583819a3b674afab407e7bbb0c37c0dbdbce5dc7392bf3e33a32211d1e"
+    },
+    {
+      "path": "Shaman/spritesheets/abyss_ritual.png",
+      "size": 1307294,
+      "sha256": "d85eed4dc04fc3e432b0c99236d95cb7b1067f8e23b798cd2ab2eafc22603355"
+    },
+    {
+      "path": "Shaman/spritesheets/attack.png",
+      "size": 849835,
+      "sha256": "b859f7c7739681e11389af4f0d1038636f95edcd697e9542b402a1a0719c3d7b"
+    },
+    {
+      "path": "Shaman/spritesheets/death.png",
+      "size": 862341,
+      "sha256": "2a17db7d969f82b6802b25a74e17a6ed143c669f20a7d9a3a5a921116a1c4062"
+    },
+    {
+      "path": "Shaman/spritesheets/hex_burst.png",
+      "size": 1031546,
+      "sha256": "395ee3d3ea58a9f196c2a235ddac05614f87ba9b2e79a1db240bbc2120e052f2"
+    },
+    {
+      "path": "Shaman/spritesheets/hit.png",
+      "size": 481767,
+      "sha256": "f9e7d6e19b994760c7fe2adae83b04bffc9b007f7e9278c5d085f46a4e36ec6a"
+    },
+    {
+      "path": "Shaman/spritesheets/idle.png",
+      "size": 664614,
+      "sha256": "7bea31b72c5b72a940dc441032b2272acfdccafb3a36d92a8ab54bdec55cecee"
+    },
+    {
+      "path": "Shaman/spritesheets/run.png",
+      "size": 889518,
+      "sha256": "6c3940eb04faf9b8d2d95d647885f0d071b6b8a575d4fbb86f2faf134864d450"
+    },
+    {
+      "path": "Shaman/spritesheets/soul_arrow.png",
+      "size": 988130,
+      "sha256": "f1579847d9827ce53239fe5da9af624f9784d2732e760a0930c6adb3d2d43dd8"
+    },
+    {
+      "path": "Shaman/spritesheets/soul_barrier.png",
+      "size": 1014125,
+      "sha256": "3cee4e131302cfcd0fce74c83d7db267ebdce552397a109dca4edf5c600b527d"
+    },
+    {
+      "path": "Shaman/spritesheets/spirit_summon.png",
+      "size": 965110,
+      "sha256": "6193555573b0f236d8b77511fb561b8953f482d875bafccba49be036f953ef4c"
+    },
+    {
+      "path": "Shaman/spritesheets/victory.png",
+      "size": 700854,
+      "sha256": "b5653be5c5f6c0fc1a8e2624be49316359165e10e696639384774c2eeb1d91a5"
+    },
+    {
+      "path": "Shaman/spritesheets/walk.png",
+      "size": 958727,
+      "sha256": "9819e4f6e2fd65d56b743b60d7733f3e77b6b573e862b3c8cef6d22d71905096"
+    },
+    {
+      "path": "animation_data/paladin.json",
+      "size": 49875,
+      "sha256": "97ff088498e36d7deb2d4c2316732a8f7493866b1710a6d46a3dbf7fbd312d78"
+    },
+    {
+      "path": "animation_data/shaman.json",
+      "size": 49272,
+      "sha256": "4d612197ae094278e4d0ee0113e0a0c2bbcd5588f6a72cd873c0929fc29ea9cc"
+    },
+    {
+      "path": "authoring/alignment.json",
+      "size": 2236,
+      "sha256": "d103c2d0405d3e45b82cd42cb14a4520fa01112c903d7ddbbeb89e346e14aaf6"
+    },
+    {
+      "path": "authoring/catalog.json",
+      "size": 18332,
+      "sha256": "c9ca9d8e713b4a07491aa5f2a5f13d03d07ba64f5ae07dac0034eb56789d5db0"
+    },
+    {
+      "path": "authoring/design_reference.md",
+      "size": 778,
+      "sha256": "bb9884384f9b296fd9acf3be4da530a10e94b21cd2657e822a6f6cd7fd9cde2f"
+    },
+    {
+      "path": "authoring/generated/paladin_attack_master.png",
+      "size": 2544768,
+      "sha256": "22f5b9c833456911c27e1391f1adfb4d1c23cc123856dfde31f2889ba1cfe73f"
+    },
+    {
+      "path": "authoring/generated/paladin_attack_prompt.json",
+      "size": 1500,
+      "sha256": "644b7491f8d061d062d844d7537e2fbc30c90d759700b7682e989ed752bce376"
+    },
+    {
+      "path": "authoring/generated/paladin_death_master.png",
+      "size": 2218199,
+      "sha256": "a4a605bbe8eb0c91b2428588aea153e21131f20aafdc6b563f50ab2e3268a8a8"
+    },
+    {
+      "path": "authoring/generated/paladin_death_prompt.json",
+      "size": 1379,
+      "sha256": "bf0a069d18d05dff6c9049ddb5a0405c484e91f09535b3365844ca08c95c92f8"
+    },
+    {
+      "path": "authoring/generated/paladin_effect_atlas_master.png",
+      "size": 2169946,
+      "sha256": "8385df88bd08a648271e4f31456a5ae43f9ca898badd7b2ecf3d198c5afc74b0"
+    },
+    {
+      "path": "authoring/generated/paladin_effect_atlas_prompt.json",
+      "size": 1027,
+      "sha256": "75951b8aa73bff062d9318c8538e2dc53dbb9ef3002912daafba62ffae24443c"
+    },
+    {
+      "path": "authoring/generated/paladin_heaven_judgment_master.png",
+      "size": 2706671,
+      "sha256": "d7ac83a0ba0f6aef1a2ac46ef63c7a95c5d986b19197740dc19d4a0f6cd7341c"
+    },
+    {
+      "path": "authoring/generated/paladin_heaven_judgment_prompt.json",
+      "size": 1628,
+      "sha256": "4d38b437a919a730b3d17bf239c35a05b603c88fc9f3a8ae0cb9e30bef1a3e97"
+    },
+    {
+      "path": "authoring/generated/paladin_hit_master.png",
+      "size": 2616023,
+      "sha256": "07c79c57249440aef5ac41d12a656e9a5aa0162b3c1e1b2fee8c329e52e7b33b"
+    },
+    {
+      "path": "authoring/generated/paladin_hit_prompt.json",
+      "size": 1189,
+      "sha256": "8a13e47a293508d6c30f3cd994eed6339d19d9b493666c8783b85e662a151a91"
+    },
+    {
+      "path": "authoring/generated/paladin_holy_shield_master.png",
+      "size": 2462596,
+      "sha256": "cad10bc2bd5272fd6264d929e772db07bda6e1bad3a9e8879d47c9abb6f9cff8"
+    },
+    {
+      "path": "authoring/generated/paladin_holy_shield_prompt.json",
+      "size": 1565,
+      "sha256": "d88286796580ee68bcbcc0285228f312536f676e4826639017dda1046157ccce"
+    },
+    {
+      "path": "authoring/generated/paladin_holy_strike_master.png",
+      "size": 2456131,
+      "sha256": "2d7bc93127b1901525f07375138c579906a443b34a13f47d46ed7b5c04e47d9a"
+    },
+    {
+      "path": "authoring/generated/paladin_holy_strike_prompt.json",
+      "size": 1467,
+      "sha256": "a6d0c566f808711069c39004f00191e2aa998593879b953c9e67478f3a24d073"
+    },
+    {
+      "path": "authoring/generated/paladin_idle_master.png",
+      "size": 2259446,
+      "sha256": "50fdcd03610bdf63dbf5c6a83f2041f6efd6631829f6a7aaf9491d383e990c26"
+    },
+    {
+      "path": "authoring/generated/paladin_idle_prompt.json",
+      "size": 1747,
+      "sha256": "3f4f2a299d56fd4abebe470d7e481fe6bd37b70e7b18d5ef2088589fdee60e23"
+    },
+    {
+      "path": "authoring/generated/paladin_light_judgment_master.png",
+      "size": 2472375,
+      "sha256": "4caaf9ff2398edb8631c2d816df8ef28d708f0e4d0600c761b2b576646429175"
+    },
+    {
+      "path": "authoring/generated/paladin_light_judgment_prompt.json",
+      "size": 1547,
+      "sha256": "5bed2dfac0a574c4bad49b1fb63956ef74de01f91284f0a142b8648c145ba238"
+    },
+    {
+      "path": "authoring/generated/paladin_opposite_contact.png",
+      "size": 1069994,
+      "sha256": "e3136c8cabb0847bf5f9c8c7b5076e6d3079e40be3ea46baaf335a2b71e1f704"
+    },
+    {
+      "path": "authoring/generated/paladin_opposite_contact_prompt.json",
+      "size": 888,
+      "sha256": "2dfba6f5d91e77a1fb3c34388013789c47f6444d9998afcbd30f670642b84c71"
+    },
+    {
+      "path": "authoring/generated/paladin_opposite_contact_swap.png",
+      "size": 1080359,
+      "sha256": "03ff0737c520bd1d981ad1ae5f753c386a69c24e9320dfa5e3b18d0228257de0"
+    },
+    {
+      "path": "authoring/generated/paladin_opposite_contact_swap_prompt.json",
+      "size": 788,
+      "sha256": "368654e79bbcf65a7d014f6b089895949e82f26c6bb62ba4c1919ec826719378"
+    },
+    {
+      "path": "authoring/generated/paladin_run_master.png",
+      "size": 2441809,
+      "sha256": "0ffc97e6e5fb1db7c0f6c37ec2538652c43fbb0e590da7456808be3ad82b8cd4"
+    },
+    {
+      "path": "authoring/generated/paladin_run_prompt.json",
+      "size": 1620,
+      "sha256": "59380392341b40872371ecb43dc5cb8544d6fc41cc994c066c9ad1ff10f18b9a"
+    },
+    {
+      "path": "authoring/generated/paladin_sacred_heal_master.png",
+      "size": 2565817,
+      "sha256": "4c87b2c1f00017a072af41ee8e23b450bd4b3907201ab40fb8d3bb90306ed856"
+    },
+    {
+      "path": "authoring/generated/paladin_sacred_heal_master_v1.png",
+      "size": 2597775,
+      "sha256": "63319defb003f65748f42da2ee9405878da0ab5782b9ea43d9b03a69836e8f80"
+    },
+    {
+      "path": "authoring/generated/paladin_sacred_heal_prompt.json",
+      "size": 1363,
+      "sha256": "0499525e35e8dbf5842e56c5fb1676e4bd5d1d391d38ec35dda4b00dbc75230b"
+    },
+    {
+      "path": "authoring/generated/paladin_sacred_heal_repair_prompt.json",
+      "size": 817,
+      "sha256": "183049f83cfd56bfbf431565b68dc4cee6b875dcaace99481a06c84695d2ed46"
+    },
+    {
+      "path": "authoring/generated/paladin_victory_master.png",
+      "size": 2415922,
+      "sha256": "c6f7e8a443afda07e516763a6fc8e096ac99a0a4dd8c6b51403a61d194eac1fa"
+    },
+    {
+      "path": "authoring/generated/paladin_victory_prompt.json",
+      "size": 1422,
+      "sha256": "fc16938908e1064b6fcf6ba49dfc1a4caee76bbd0f17d8aa32818a7fd508e30d"
+    },
+    {
+      "path": "authoring/generated/paladin_walk_master.png",
+      "size": 2423568,
+      "sha256": "f0eaff3602caf651d82d9d5e16a18ba4e45ea8b9750a9ab0d84dfde2e9f5facb"
+    },
+    {
+      "path": "authoring/generated/paladin_walk_master_v1.png",
+      "size": 2393553,
+      "sha256": "34664f2fd5e325557ab043ed9aee9158a76d4d3cf901e92e7f1f23a3d8b4aaa1"
+    },
+    {
+      "path": "authoring/generated/paladin_walk_master_v2.png",
+      "size": 2506425,
+      "sha256": "e8ae82d7f1963a5bb31c79d7c8b88f670f3666eb669187f55e843af98d8e0694"
+    },
+    {
+      "path": "authoring/generated/paladin_walk_prompt.json",
+      "size": 1442,
+      "sha256": "048848823d87ea4099378b020af39df7028dc8e7e091ca48f300408a07268ce8"
+    },
+    {
+      "path": "authoring/generated/shaman_abyss_ritual_frame11_repair_master.png",
+      "size": 2772758,
+      "sha256": "bb763bc7aaf71a1fbf7eaddcf8caf7754bd1974e7aaee73b58adfd63e9929ef1"
+    },
+    {
+      "path": "authoring/generated/shaman_abyss_ritual_frame11_repair_prompt.json",
+      "size": 806,
+      "sha256": "b453d15ba5eb8656b44215b3aaeed044bfc95bf08ea7289c123da2911a71c4f4"
+    },
+    {
+      "path": "authoring/generated/shaman_abyss_ritual_master.png",
+      "size": 2867660,
+      "sha256": "d226e8a30547a82a9c26cb4e0479a24b172f244a4e125a60174d34da6efb7bd0"
+    },
+    {
+      "path": "authoring/generated/shaman_abyss_ritual_master_v1.png",
+      "size": 3262141,
+      "sha256": "afee732cefeedacecf4771f25e9f4c99efdbc261f1e3bf083dd6d6a3ef5c86b2"
+    },
+    {
+      "path": "authoring/generated/shaman_abyss_ritual_master_v2.png",
+      "size": 2890537,
+      "sha256": "6f9ee9f45ffb491e82ff9dd303d4a4eb891debaac814b7b3ca04364a2bb7913d"
+    },
+    {
+      "path": "authoring/generated/shaman_abyss_ritual_prompt.json",
+      "size": 1621,
+      "sha256": "4ddc7c9794b775b45b80d6928934f93cb7b227274a7a5c96ebb3f4489488cbc7"
+    },
+    {
+      "path": "authoring/generated/shaman_abyss_ritual_repair_prompt.json",
+      "size": 1085,
+      "sha256": "ce138aff6f397d3ade5e1471abb02605d92dda842b44edf18853bec87b0cb813"
+    },
+    {
+      "path": "authoring/generated/shaman_abyss_ritual_spirit_repair_prompt.json",
+      "size": 974,
+      "sha256": "86b6785945672cc38cf1d97228b04d05e976e0dedb83f225b42ee067e778b2cb"
+    },
+    {
+      "path": "authoring/generated/shaman_attack_master.png",
+      "size": 3059957,
+      "sha256": "da9a6fefce4b66adc79424cc59464c1a99b3f2d26ebde2d3a9a5dfec43984f92"
+    },
+    {
+      "path": "authoring/generated/shaman_attack_prompt.json",
+      "size": 1555,
+      "sha256": "32744633da61d2824370e515e1462e7116f93578db0c9e46e703cfc24fb52371"
+    },
+    {
+      "path": "authoring/generated/shaman_attack_repair_master.png",
+      "size": 2909419,
+      "sha256": "b8d1c74c23d3f96e470b2c1836169aa0de1869ccd6f62b6daa2052db8090fb50"
+    },
+    {
+      "path": "authoring/generated/shaman_attack_repair_prompt.json",
+      "size": 930,
+      "sha256": "c75dc501c55b0ab979df22927c0138c0ab12b0340d6079e8accdcc1cb3815663"
+    },
+    {
+      "path": "authoring/generated/shaman_death_master.png",
+      "size": 2577097,
+      "sha256": "606def8d80d990455339cf1acd048e325f71c99a39e4421e5979dde280df5f47"
+    },
+    {
+      "path": "authoring/generated/shaman_death_prompt.json",
+      "size": 1383,
+      "sha256": "6210d10ddde46abc9c5eb0bfca4a0c195813ff930fc130ae1c594cd350067ebf"
+    },
+    {
+      "path": "authoring/generated/shaman_effect_atlas_master.png",
+      "size": 2124467,
+      "sha256": "c4149868d42cf1f24c60b5b11b2952f5117c2c779ca04cf87aaac672f89d8b98"
+    },
+    {
+      "path": "authoring/generated/shaman_effect_atlas_prompt.json",
+      "size": 1007,
+      "sha256": "533ae107d8b10234ee0004a2b5bf253dc279a8bbda089eca349617f3d5ef6ceb"
+    },
+    {
+      "path": "authoring/generated/shaman_hex_burst_master.png",
+      "size": 2983336,
+      "sha256": "c9ea1ddd8a08f8e395bedba103abb5d46bcd0727721e76a2d29d63216fb9045b"
+    },
+    {
+      "path": "authoring/generated/shaman_hex_burst_prompt.json",
+      "size": 1598,
+      "sha256": "a9fbdb34a5a25d206c5636ab14988d7999c4f0b0c7bc854d184d4751c622871a"
+    },
+    {
+      "path": "authoring/generated/shaman_hit_master.png",
+      "size": 2864328,
+      "sha256": "6c8f1286c03c31d8ca65ce1a616265032f992a0ab825dd03279a2d340707546e"
+    },
+    {
+      "path": "authoring/generated/shaman_hit_prompt.json",
+      "size": 1119,
+      "sha256": "d98298c63316037866ea963294d7ec8c6c261ce3c9d20d61b5a46a839946aec7"
+    },
+    {
+      "path": "authoring/generated/shaman_idle_master.png",
+      "size": 2782555,
+      "sha256": "e44ce809a54936d05afe7ffdaa695fe3a2acf53d8835528afdcbb344e77fe6e9"
+    },
+    {
+      "path": "authoring/generated/shaman_idle_prompt.json",
+      "size": 1761,
+      "sha256": "29c07612ee3bd55cda7cb61458829510ee0f528df60c65c97ad41cb83740da98"
+    },
+    {
+      "path": "authoring/generated/shaman_opposite_contact.png",
+      "size": 1550967,
+      "sha256": "fec267c057ebdbf05b6a9f080aa0ffd11ab815429a1c560ac937730f74b6a605"
+    },
+    {
+      "path": "authoring/generated/shaman_opposite_contact_prompt.json",
+      "size": 888,
+      "sha256": "36472410c55191cbf6cc84668b3cf2f89d0167246bb7d2fdf90174ea6efb686d"
+    },
+    {
+      "path": "authoring/generated/shaman_run_master.png",
+      "size": 2779890,
+      "sha256": "0a8bf36d5d211c9bb4a8896be49fea03a99d41a92e58f2b6d899d9e3b597a232"
+    },
+    {
+      "path": "authoring/generated/shaman_run_prompt.json",
+      "size": 1532,
+      "sha256": "2a3bac7533fd87396aa6a482609f949027cc8072a23c3d13a8381bb283ce9ea1"
+    },
+    {
+      "path": "authoring/generated/shaman_soul_arrow_master.png",
+      "size": 3025468,
+      "sha256": "e9cd332971027ba286476fb3eb0ed8e6a098a4873f3b66ba10d601190757a694"
+    },
+    {
+      "path": "authoring/generated/shaman_soul_arrow_prompt.json",
+      "size": 1511,
+      "sha256": "6fdeaab821483e7fd48feb6280865872d9a4e3c656e0cb4c64810dbef832b3fd"
+    },
+    {
+      "path": "authoring/generated/shaman_soul_barrier_master.png",
+      "size": 3048393,
+      "sha256": "59e169abd1742c91b3544acd3ab1ac69b3f13d5ac3dc4fb3680a8d9fa88ca1ae"
+    },
+    {
+      "path": "authoring/generated/shaman_soul_barrier_prompt.json",
+      "size": 1566,
+      "sha256": "e6f10f3833b32a3e89296dd051de418bd06a482bc457d4a7ac3956298a03a3c0"
+    },
+    {
+      "path": "authoring/generated/shaman_spirit_summon_master.png",
+      "size": 3058565,
+      "sha256": "4cf8f095c7396a92418f64218a3fdc43f38dbd147bba923e69c1dcabe17c0934"
+    },
+    {
+      "path": "authoring/generated/shaman_spirit_summon_prompt.json",
+      "size": 1389,
+      "sha256": "cae1d91b71387c0b6f7ca409a3eebe6fb176414f5bba85336c0934c43aa0afa4"
+    },
+    {
+      "path": "authoring/generated/shaman_victory_master.png",
+      "size": 2866535,
+      "sha256": "3174dc8af03ff33c129422a2a16a484b3edc7f8c4b68de545d250d32259bd37b"
+    },
+    {
+      "path": "authoring/generated/shaman_victory_prompt.json",
+      "size": 1393,
+      "sha256": "c2e0e1b1105c84eae1a9b64532f119647a476428bb1c232bd27be05df48cba8f"
+    },
+    {
+      "path": "authoring/generated/shaman_walk_master.png",
+      "size": 2899436,
+      "sha256": "34545fceaabc3c40a18312fed0d44e94635dace208db8db6a30dd88a6ee729a6"
+    },
+    {
+      "path": "authoring/generated/shaman_walk_master_v1.png",
+      "size": 2714979,
+      "sha256": "b3d7967d8c1e34bd271bae2809de979ee300962902aab3d8c3a7043597dd4ec2"
+    },
+    {
+      "path": "authoring/generated/shaman_walk_master_v2.png",
+      "size": 3021689,
+      "sha256": "e6f76fae430cae748e9b45bf6e227a10fa3f1604ce4598b738730bcd63dbfe68"
+    },
+    {
+      "path": "authoring/generated/shaman_walk_prompt.json",
+      "size": 1441,
+      "sha256": "427079a07359e3284a2d9b5822f4cf4d6a542aeff15032cbfc175c0993539167"
+    },
+    {
+      "path": "authoring/paladin_opposite_contact_guide.png",
+      "size": 2216,
+      "sha256": "f029e2d0468dab6764f9979683809ce50d0060146caa8483a963dcd53f4c8349"
+    },
+    {
+      "path": "authoring/paladin_walk_kinematic_guide.png",
+      "size": 14035,
+      "sha256": "73413629cfc9cdafa992a9700707301761d2478ba1be5424b2d9bd0d5dcf7013"
+    },
+    {
+      "path": "authoring/prompts.json",
+      "size": 45358,
+      "sha256": "d72545dcc3b63a53200fde70d620b5b872f1eb173ff79d68077dde6c039a05d5"
+    },
+    {
+      "path": "authoring/reference/paladin_attack.png",
+      "size": 3379243,
+      "sha256": "c8177bfdd99f141de29f18a60e634955cfd64e6eb5d18dbeef6406fe3fb4220e"
+    },
+    {
+      "path": "authoring/reference/paladin_base.png",
+      "size": 2494215,
+      "sha256": "2fa20d8c569a33a62074c1e11f3ee42ad84c5d1bb357cd3dc9f86612ae7c26b3"
+    },
+    {
+      "path": "authoring/reference/paladin_effects.png",
+      "size": 2279223,
+      "sha256": "9e520772c5ea0be7000faa32dd3a60ceb7c83c979d420302b3bc58f5d6f9e704"
+    },
+    {
+      "path": "authoring/reference/paladin_skills.png",
+      "size": 3191971,
+      "sha256": "6f45745f4875d24d6a7ccf3f6811d08981e0ff4c65376ebf0171f1dda04c8ca9"
+    },
+    {
+      "path": "authoring/reference/paladin_ultimate.png",
+      "size": 2981677,
+      "sha256": "5673680c4b776bad0de5102137a00087b2345993fa8f4bcc322fd4fe7f038a86"
+    },
+    {
+      "path": "authoring/reference/shaman_attack.png",
+      "size": 3008168,
+      "sha256": "ed5286c3ccfc1bfc436a15656ca60b2701bb14370becaeeace91c2e904445a1a"
+    },
+    {
+      "path": "authoring/reference/shaman_base.png",
+      "size": 2759387,
+      "sha256": "46349e1bf4ffeddfac14107d45bfc5fee1593215e6dc1c7edfccd1d6d6d2debb"
+    },
+    {
+      "path": "authoring/reference/shaman_effects.png",
+      "size": 2274862,
+      "sha256": "428a3542934bdf5f8ffe07fbca26aaa260ee52408af8c6394e7919e11502d48d"
+    },
+    {
+      "path": "authoring/reference/shaman_skills.png",
+      "size": 3512186,
+      "sha256": "8cdb2ba7c4b0f1cb30fb11912263a591bdd2637e1095c39e8e4d54b56af22293"
+    },
+    {
+      "path": "authoring/reference/shaman_ultimate.png",
+      "size": 3187033,
+      "sha256": "c59f04d64aa879bc61c01ad5a061555dd14f39baeba40117d05b68c7ea0ba22b"
+    },
+    {
+      "path": "authoring/shaman_opposite_contact_guide.png",
+      "size": 2345,
+      "sha256": "8889fd43757719d2e5b3ccb7987f0e9ff99bb383ecfec4197efd0c222a3999e5"
+    },
+    {
+      "path": "authoring/shaman_walk_kinematic_guide.png",
+      "size": 13929,
+      "sha256": "76c71053b3e3bbe8c85316421a2bea097b7e753ac1ebd285738ab684c7724538"
+    },
+    {
+      "path": "integration/integration_guide.md",
+      "size": 6200,
+      "sha256": "4ec7b1bebeae82567f7547180fea266c5892a2733c903d2ebec6a67b529e9214"
+    },
+    {
+      "path": "integration/original_backup/README.md",
+      "size": 689,
+      "sha256": "ec5ca632b095d6ca82c77efd8d9419764b4b056c894982a5ad8077e4bf130c93"
+    },
+    {
+      "path": "integration/updated_project_files/game_binding_example.mjs",
+      "size": 1935,
+      "sha256": "265c8265bd443a8ae9cf3bb9bba26ec856219038b229757a5fab9937c65df8ee"
+    },
+    {
+      "path": "integration/updated_project_files/sprite_player.mjs",
+      "size": 6328,
+      "sha256": "699d4109508f5cac69683819de030bf62a803a4c58be564dab89203b9938d198"
+    },
+    {
+      "path": "preview/index.html",
+      "size": 31757310,
+      "sha256": "8535cd92c25aa57a845f3c24b72955561f4bbc016c22ae8d254157d08b1e9516"
+    },
+    {
+      "path": "preview/overview.png",
+      "size": 1790377,
+      "sha256": "441b9fad4de1a3f98b5c888a739c9e6abe1ae071ca7e3448113d592e49f1ddcb"
+    },
+    {
+      "path": "preview/paladin_previews/attack.gif",
+      "size": 421977,
+      "sha256": "2230c46a4a3429cf2fbbc20dd8dea4bf51f277aba6ee68f4afe7193af380d36e"
+    },
+    {
+      "path": "preview/paladin_previews/death.gif",
+      "size": 355677,
+      "sha256": "4b2b4975bed938dbe23d71ea6b0dae6c2c73e4089196f33bd0b37e5bf0755acc"
+    },
+    {
+      "path": "preview/paladin_previews/heaven_judgment.gif",
+      "size": 692431,
+      "sha256": "ad6b819d640e81cb608650647b9d960ebb937624e85a7aa59eb0327ebaeed5bf"
+    },
+    {
+      "path": "preview/paladin_previews/hit.gif",
+      "size": 209510,
+      "sha256": "0302645bcea17f9caa50c082ea248f461c7099fb9ac790f784adc08f4973c809"
+    },
+    {
+      "path": "preview/paladin_previews/holy_shield.gif",
+      "size": 512229,
+      "sha256": "9563838957293b2188c6b0635e92e7ed42d2a9828b2ea0693664d71b81fcc2c8"
+    },
+    {
+      "path": "preview/paladin_previews/holy_strike.gif",
+      "size": 478244,
+      "sha256": "f1b6bea7f8b0558f357f7a0337d448a8d8f784edbef9993c9f27a21469d21dcf"
+    },
+    {
+      "path": "preview/paladin_previews/idle.gif",
+      "size": 300584,
+      "sha256": "af1db14f5acb238dab473ba8652f587287bd8a58f8f32a3625c13ad858688108"
+    },
+    {
+      "path": "preview/paladin_previews/light_judgment.gif",
+      "size": 500542,
+      "sha256": "536cbc6fa9042be51bdd83af54ddb844d526514a70743d45426d72288ea15e71"
+    },
+    {
+      "path": "preview/paladin_previews/run.gif",
+      "size": 388884,
+      "sha256": "1598bacbb6a315fc92f16325332c36143ed175a9736260d7b7f5c3c0b71dad97"
+    },
+    {
+      "path": "preview/paladin_previews/sacred_heal.gif",
+      "size": 491178,
+      "sha256": "978f5ac395632b1825eca86fb1fe0ded2630fc9bc601b54ca2267f1abf0aedff"
+    },
+    {
+      "path": "preview/paladin_previews/victory.gif",
+      "size": 325504,
+      "sha256": "71badff5b29a3d3e89788cc0c0d7790fe48301447af4a15ad6ee8daccc3a0cf2"
+    },
+    {
+      "path": "preview/paladin_previews/walk.gif",
+      "size": 394574,
+      "sha256": "8d4ddc777aad4fbf8cd6af0b462b31195d7c2cba31867711302fd70bb0b55c0d"
+    },
+    {
+      "path": "preview/paladin_stage.png",
+      "size": 271219,
+      "sha256": "1bc41c26f924a2cc5eac343472de9d11525b767e203a9643df62292303abb573"
+    },
+    {
+      "path": "preview/shaman_previews/abyss_ritual.gif",
+      "size": 762590,
+      "sha256": "6fc45e753a43c1eaac462a97ce0b32f102daaca1c3bc7f065a018244f9a4f587"
+    },
+    {
+      "path": "preview/shaman_previews/attack.gif",
+      "size": 482427,
+      "sha256": "652a7c062495fbb01623799c7cfe1349eb6e230554bf5df4d7865b3752c3c5fc"
+    },
+    {
+      "path": "preview/shaman_previews/death.gif",
+      "size": 469803,
+      "sha256": "6ae46966454ffe8834bbef0c95dec60e2d8b5da5ee58c7362294ee70941ad955"
+    },
+    {
+      "path": "preview/shaman_previews/hex_burst.gif",
+      "size": 577595,
+      "sha256": "2da6289d156d6b9d9b1d9140fb8089a1645a06ac8fd81b97ecc52a4f45508aa1"
+    },
+    {
+      "path": "preview/shaman_previews/hit.gif",
+      "size": 267697,
+      "sha256": "edff558c9877baba528e0bb6c53c0bf1d826c71598ab92c0aee9fffd0f9ec85a"
+    },
+    {
+      "path": "preview/shaman_previews/idle.gif",
+      "size": 375425,
+      "sha256": "3b804a9059fa2665ab28b24fd9183352b7c1d04373e060119d6fac8688a71963"
+    },
+    {
+      "path": "preview/shaman_previews/run.gif",
+      "size": 485881,
+      "sha256": "e04715f0ae6546f831bec4fde5fcd750fb99f46c1f8faa5048d83aa8f9b46d58"
+    },
+    {
+      "path": "preview/shaman_previews/soul_arrow.gif",
+      "size": 549440,
+      "sha256": "034ba19c2d5a98a680c6fc95e2f08ee481a2bf95d0db55e11a73b27d37a0b70f"
+    },
+    {
+      "path": "preview/shaman_previews/soul_barrier.gif",
+      "size": 614838,
+      "sha256": "2cf0e1c028b8495d913f5a57b6b142f7ae64d1ae41e9e3e234d4a187070a59e8"
+    },
+    {
+      "path": "preview/shaman_previews/spirit_summon.gif",
+      "size": 568965,
+      "sha256": "b95b72aca86621c8ceb043b0e3e370bf543ece344ae79cc4984cd3fe4ea96264"
+    },
+    {
+      "path": "preview/shaman_previews/victory.gif",
+      "size": 391607,
+      "sha256": "798798d34c4d92f030ad1a994e99e76f6a9f01a879973668aebc3970573766cd"
+    },
+    {
+      "path": "preview/shaman_previews/walk.gif",
+      "size": 532284,
+      "sha256": "d389c5077f96bb6cc346f7712b550e2465a5e697740dbc4b83cee13fc723e9ff"
+    },
+    {
+      "path": "preview/shaman_stage.png",
+      "size": 300984,
+      "sha256": "97d31d586818a9e2775cbeacb0101274c8720846113a6ba7c1d5c0fb8eb05365"
+    },
+    {
+      "path": "qa/character_only_runtime.png",
+      "size": 274137,
+      "sha256": "8f84875e741a5858853b1ead9b6939ed8be27d71bd0a66ac75df5fdb2ab172f0"
+    },
+    {
+      "path": "qa/offline_preview_test_report.json",
+      "size": 3687,
+      "sha256": "2eafd5f35ba785d291abd232e9c6f041ca96bb913e87655cab25f808914a6773"
+    },
+    {
+      "path": "qa/paladin_alpha_comparison.png",
+      "size": 90324,
+      "sha256": "7c27aaf569983f858a09a96fc4504fafc4aab8cd722600b8dd0c7de7983f4a36"
+    },
+    {
+      "path": "qa/paladin_attack_contact.png",
+      "size": 663976,
+      "sha256": "573e2e6f7e11044bbac39f78e86e97ad0a9c6064d7ea7eebc28b6cf0fc565845"
+    },
+    {
+      "path": "qa/paladin_attack_runtime.png",
+      "size": 228986,
+      "sha256": "0d717623bdbddeac34edce1ad50c458d53b571f51f909ca24e13d4ae398ba213"
+    },
+    {
+      "path": "qa/paladin_base_reference_review.png",
+      "size": 1802649,
+      "sha256": "f585b88807ed23687388cef330728e1fc9b4f3c3e1b9d0660eb2b6aab05644fb"
+    },
+    {
+      "path": "qa/paladin_death_contact.png",
+      "size": 596319,
+      "sha256": "d96b982ad2709918d0510a25b70960f9da9845411f557fe17ada4411aa660eb4"
+    },
+    {
+      "path": "qa/paladin_death_runtime.png",
+      "size": 194542,
+      "sha256": "b996c1d6b4f09fb89bdda8cea208c608e9a7cb17e60e47cf739d506466573d61"
+    },
+    {
+      "path": "qa/paladin_heaven_judgment_contact.png",
+      "size": 949638,
+      "sha256": "006bd5a48d341a5b2eb3032fd50b11665360a6e181c628a438e66dcc28212a2e"
+    },
+    {
+      "path": "qa/paladin_heaven_judgment_runtime.png",
+      "size": 271219,
+      "sha256": "1bc41c26f924a2cc5eac343472de9d11525b767e203a9643df62292303abb573"
+    },
+    {
+      "path": "qa/paladin_hit_contact.png",
+      "size": 354326,
+      "sha256": "b93c3f73b89786b3860338bff443401fd2e429dae4cc7d917cb0e7bf6b979b1e"
+    },
+    {
+      "path": "qa/paladin_hit_runtime.png",
+      "size": 209676,
+      "sha256": "8c0768103d2663094379c9bf1e24e21d65f9a8d489e73d63de5a948b1a62c373"
+    },
+    {
+      "path": "qa/paladin_holy_shield_contact.png",
+      "size": 726046,
+      "sha256": "107b2931fc058144a60040b701d1e070f3faaed0e61945572ed50061a7d49054"
+    },
+    {
+      "path": "qa/paladin_holy_shield_runtime.png",
+      "size": 257603,
+      "sha256": "04bf8fca64252ee055f5d1b0063f27fe5e8f19a3c095a1fbbcc08e27ada6ca3f"
+    },
+    {
+      "path": "qa/paladin_holy_strike_contact.png",
+      "size": 712924,
+      "sha256": "4bfd14787b64750d448adeb752c1f56d14767235d5e80228c9ef6ab7aefd24a5"
+    },
+    {
+      "path": "qa/paladin_holy_strike_runtime.png",
+      "size": 256288,
+      "sha256": "e82eeff869985c8fec2a13b5b3be1f42844809f8e5ecfc11b89b5aa69c7091b7"
+    },
+    {
+      "path": "qa/paladin_idle_contact.png",
+      "size": 491126,
+      "sha256": "6528d42885ea5bc9824a57f53fefeb8aa685b7b036d0a888477d64fbdfc0eac5"
+    },
+    {
+      "path": "qa/paladin_idle_runtime.png",
+      "size": 215791,
+      "sha256": "43fe9f1bc6f2d766c9a40c3d1b343bd3c393ec030abe6096afe713611c5d10fd"
+    },
+    {
+      "path": "qa/paladin_light_judgment_contact.png",
+      "size": 758520,
+      "sha256": "b76d3d269ea8596dbbf185aae6c0411cc8ff034a88654ddbb6e42eab984e21e6"
+    },
+    {
+      "path": "qa/paladin_light_judgment_runtime.png",
+      "size": 279287,
+      "sha256": "430e4d997902d5db23fc001b4643452cc89b197110945c5282871a27fe44782c"
+    },
+    {
+      "path": "qa/paladin_run_contact.png",
+      "size": 648170,
+      "sha256": "7001d1ad46479697551faff5983e3b3ecc35e04a59912ad05071fb8e972f61a5"
+    },
+    {
+      "path": "qa/paladin_run_runtime.png",
+      "size": 178230,
+      "sha256": "26302f9f11f1c81dfc388c43996bb5cc962f76464dc816ce81c4f97e5e244180"
+    },
+    {
+      "path": "qa/paladin_sacred_heal_contact.png",
+      "size": 753583,
+      "sha256": "9132db942c3cfca8e73e7ae12a5dd366bacbb8bd2cb99231b2189204b4a69e06"
+    },
+    {
+      "path": "qa/paladin_sacred_heal_runtime.png",
+      "size": 258311,
+      "sha256": "80f5161822e40745be695ad8ef52046150667a7f0d5162f2dbf3b8c4a470e782"
+    },
+    {
+      "path": "qa/paladin_victory_contact.png",
+      "size": 541515,
+      "sha256": "343ead41bd9e2a978a871123e21cdae14d19567b9ac2ab38e7adc6c49ef0354e"
+    },
+    {
+      "path": "qa/paladin_victory_runtime.png",
+      "size": 233173,
+      "sha256": "325d1d04682ac752dc4a3c658be00463f3e71538726916d0cd69aa03b5939c0b"
+    },
+    {
+      "path": "qa/paladin_walk_contact.png",
+      "size": 664703,
+      "sha256": "104f3e93f3e618261f86682955a0285d176f054caa34672f547560ea5a351cd7"
+    },
+    {
+      "path": "qa/paladin_walk_runtime.png",
+      "size": 193545,
+      "sha256": "3e39d7ac080f67e0020d851bb4395565c12d6584afd753f59811094d36d2b627"
+    },
+    {
+      "path": "qa/player_test_report.json",
+      "size": 2615,
+      "sha256": "58cb8fafecb24da2803287ee5202ed0e32193c4838484c427c801e0c562f4fc6"
+    },
+    {
+      "path": "qa/preview_alpha_debug.png",
+      "size": 232141,
+      "sha256": "6f71fd91a9cd37edfb2f0ef7a260285dddf20afa28163814f6c85319e0a1c4f8"
+    },
+    {
+      "path": "qa/shaman_abyss_ritual_contact.png",
+      "size": 1259601,
+      "sha256": "d0bc294bec0fe7d6f0c2f011696108a22d0f23a219c8dc683f791aad1986857f"
+    },
+    {
+      "path": "qa/shaman_abyss_ritual_runtime.png",
+      "size": 300984,
+      "sha256": "97d31d586818a9e2775cbeacb0101274c8720846113a6ba7c1d5c0fb8eb05365"
+    },
+    {
+      "path": "qa/shaman_alpha_comparison.png",
+      "size": 116830,
+      "sha256": "450eca1bf785f7148e34f11ccb380814486f8607ef0587eec4a15aa613626c37"
+    },
+    {
+      "path": "qa/shaman_attack_contact.png",
+      "size": 810091,
+      "sha256": "0e53c73e14b017df508a66e3da5d3a67fe581a85c29fb8d930882298e834a9f8"
+    },
+    {
+      "path": "qa/shaman_attack_runtime.png",
+      "size": 255258,
+      "sha256": "7c62d3a4778f904bb5844cb95bb016dc28d085ea2821dca11f6695f99956c68d"
+    },
+    {
+      "path": "qa/shaman_base_reference_review.png",
+      "size": 1995366,
+      "sha256": "0a1de684596b0788efda6caf5c09f1915a48ee86cf5977fd4e934347f0ca57e9"
+    },
+    {
+      "path": "qa/shaman_death_contact.png",
+      "size": 827800,
+      "sha256": "f09398e5ddd6a9815adc8d5cc2feba863ca56affb980140a63b6210b39319a1b"
+    },
+    {
+      "path": "qa/shaman_death_runtime.png",
+      "size": 249061,
+      "sha256": "2141f621485cfcbce0c0534600f6511a0b08c752b2a852d40c375b125270f3ec"
+    },
+    {
+      "path": "qa/shaman_hex_burst_contact.png",
+      "size": 987302,
+      "sha256": "848e0886e1ae587b355b90e0bb3e06279316218b615ed8ef534592c9cdd04701"
+    },
+    {
+      "path": "qa/shaman_hex_burst_runtime.png",
+      "size": 312020,
+      "sha256": "ef64a686c5f49ecdb5a4451a050e2a0c233d9380f62a7981c4875163107c4a2f"
+    },
+    {
+      "path": "qa/shaman_hit_contact.png",
+      "size": 465574,
+      "sha256": "74f95bd23399452ef0ddb65351d2cfb976e20a09570a8c01a911662d05d4c8b8"
+    },
+    {
+      "path": "qa/shaman_hit_runtime.png",
+      "size": 256305,
+      "sha256": "f92fa7c39e2556d42fc664fed4e951bd7848be2162145b21b1048f7f4a9bded9"
+    },
+    {
+      "path": "qa/shaman_idle_contact.png",
+      "size": 639229,
+      "sha256": "ecff453fff46c52c3178833c71c3e6e960925e26267dd2f012113f315b597335"
+    },
+    {
+      "path": "qa/shaman_idle_runtime.png",
+      "size": 263761,
+      "sha256": "a20ff345da893dde224c063afc006f925f0fb972d1cabba45fc143a5d45efe19"
+    },
+    {
+      "path": "qa/shaman_run_contact.png",
+      "size": 844195,
+      "sha256": "9d07fe17a99cc4d4acd95f4c1940b87de1604b083f8c03c9be7588eccc36725b"
+    },
+    {
+      "path": "qa/shaman_run_runtime.png",
+      "size": 230420,
+      "sha256": "67abf7551f2f147339dc4e5f4cab93fa28342c88c8a1108491995053a111639c"
+    },
+    {
+      "path": "qa/shaman_soul_arrow_contact.png",
+      "size": 948458,
+      "sha256": "28f50eceb6f807866a5d6d9fd8b376b2570fcbcf3f62910ebebb328cf28cfe90"
+    },
+    {
+      "path": "qa/shaman_soul_arrow_runtime.png",
+      "size": 278091,
+      "sha256": "a1a9b9a3da84931c5e1da46427c8d500d982af021752858cba15ce0e64cf4ef2"
+    },
+    {
+      "path": "qa/shaman_soul_barrier_contact.png",
+      "size": 969731,
+      "sha256": "e75493d22d5d0851f7b66d09fcf4d50d7a2bc74a18a3105d6bc586382cd01be3"
+    },
+    {
+      "path": "qa/shaman_soul_barrier_runtime.png",
+      "size": 311684,
+      "sha256": "122334c0b15f6565c1a1b41866006626318d7e4d3af5b3918468a2b0cdc2a9ce"
+    },
+    {
+      "path": "qa/shaman_spirit_summon_contact.png",
+      "size": 923035,
+      "sha256": "bc0997971ba4c2d85991f980865858ee8213f2d021e4aa72a85bb8b3836a3c04"
+    },
+    {
+      "path": "qa/shaman_spirit_summon_runtime.png",
+      "size": 289122,
+      "sha256": "6ed790f84975aa5fdd12cd25bdf2f00da6e339daf54b99aba8ae3642826c8764"
+    },
+    {
+      "path": "qa/shaman_victory_contact.png",
+      "size": 675442,
+      "sha256": "d0f23a0c6e7637b70e708a28162d6af2f1916a5f7783b780b5a1e3e2a17389bc"
+    },
+    {
+      "path": "qa/shaman_victory_runtime.png",
+      "size": 280246,
+      "sha256": "18fb67cc81a11344fd75c72a779231fecf8ebe9babf244dfb5f314d17df73f75"
+    },
+    {
+      "path": "qa/shaman_walk_contact.png",
+      "size": 923460,
+      "sha256": "6bb7ec5ffadc9eaf40e3ca23f3de2c45388eadf726b3c45bf16aa8f0ab7b37e7"
+    },
+    {
+      "path": "qa/shaman_walk_runtime.png",
+      "size": 251372,
+      "sha256": "75c3de852e3d3877e30533250b2abdd6b8d706f74ab30e31d9143c4115c422f7"
+    },
+    {
+      "path": "qa/validation_report.json",
+      "size": 722,
+      "sha256": "1b6025b78c2db9c7ea08c1b0b306ff2ac4b75e3e70f6124a25e2ef03780bb7e6"
+    },
+    {
+      "path": "qa/visual_review.md",
+      "size": 4883,
+      "sha256": "968422d7bf482051e0152d2fe594667c4f100a79133a938159a60da50903230f"
+    },
+    {
+      "path": "tools/build_assets.py",
+      "size": 16677,
+      "sha256": "8384597de229eab052343309a050dcc2df07b86085ed205da7afc2984a4b7c93"
+    },
+    {
+      "path": "tools/build_preview.py",
+      "size": 16638,
+      "sha256": "e6366d65a212d46b6ae6c4cfd8e1eb7113c5f132a33753638acfa27a5e8a8c9f"
+    },
+    {
+      "path": "tools/build_zip.py",
+      "size": 2161,
+      "sha256": "f92b51bf31a640d44fbc718cd38cd83b3f2e18fa43b7ad2613183b8972f2a991"
+    },
+    {
+      "path": "tools/requirements.txt",
+      "size": 35,
+      "sha256": "31c782cefc54f0868216bd92651358c9b7d0419ff5c2620a57681877177e63b7"
+    },
+    {
+      "path": "tools/test_offline_preview.cjs",
+      "size": 5982,
+      "sha256": "2ceab5c92ffac0bc2ba1a20981520b28d0713e18bbba0f5221143d3ac8060381"
+    },
+    {
+      "path": "tools/test_player.mjs",
+      "size": 5066,
+      "sha256": "2189ede2354884d7d3f5df82ac94c40dbf26bbaa8cd6252975b6b78c3f69311c"
+    },
+    {
+      "path": "tools/validate_assets.py",
+      "size": 11646,
+      "sha256": "142531b6855ce905f95a4ab8df102a804ecb3c798d6c58fe944206e8fa2d2783"
+    }
+  ]
+}

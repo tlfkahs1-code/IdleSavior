@@ -1,0 +1,263 @@
+/* School presentation only. The shared frame owns navigation; each subpage
+   fills its content area and only its lists scroll. */
+body.illustration-game:has(.game-window[data-screen=school]) .shell{max-width:none;padding:0!important}
+body.illustration-game .game-window.illustration-shell.premium-ui[data-screen=school]{max-width:none;border:0;border-radius:0}
+body.illustration-game .game-window.illustration-shell.premium-ui[data-screen=school]::before{background:url('assets/school/academy-backdrop-v2.png') center/cover no-repeat}
+body.illustration-game .game-window.illustration-shell.premium-ui[data-screen=school]::after{background:linear-gradient(90deg,#040a140d 12%,#040a1405 36%,#040a144d 100%)}
+body.illustration-game .game-window.illustration-shell.premium-ui[data-screen=school]:has(#school-view[data-school-panel=research])::before{background-image:url('assets/school/miku-research-v1.webp')}
+body.illustration-game .game-window.illustration-shell.premium-ui[data-screen=school]:has(#school-view[data-school-panel=research])::after{background:linear-gradient(90deg,#040a140d 16%,#040a1424 38%,#040a1466 100%)}
+/* Keep the existing center-cover still underneath the independent research video. */
+body.illustration-game .game-window.illustration-shell.premium-ui[data-screen=school]:has(#school-view[data-school-panel=research])::before{z-index:-3}
+.game-window.illustration-shell>.school-research-video-layer{position:absolute;inset:0;z-index:-2;pointer-events:none;overflow:hidden;border-radius:inherit;display:none}
+body.illustration-game .game-window.illustration-shell[data-screen=school].school-research-video-ready:has(#school-view[data-school-panel=research])>.school-research-video-layer{display:block}
+.school-research-video-layer>.school-research-video{position:absolute;max-width:none;object-fit:fill}
+@media(prefers-reduced-motion:reduce){body.illustration-game .game-window.illustration-shell[data-screen=school].school-research-video-ready>.school-research-video-layer{display:none}}
+body.illustration-game .game-window.illustration-shell[data-screen=school]>.game-top{min-height:80px;padding:12px 76px 12px 26px;background:transparent}
+body.illustration-game .game-window.illustration-shell[data-screen=school]>.game-top .brand h1{font-size:22px}
+body.illustration-game .game-window.illustration-shell[data-screen=school]>.game-top .wallet>span{padding:8px 12px;border-radius:5px;background:#08132240}
+body.illustration-game .game-window.illustration-shell[data-screen=school]>.bottom-navigation{background:linear-gradient(180deg,#07101b24,#07101b61);border-top:1px solid #d1b7792b;backdrop-filter:none}
+body.illustration-game .game-window.illustration-shell[data-screen=school]>.adventure-navigation{display:none}
+body.illustration-game .game-window.illustration-shell[data-screen=school] .game-screen-bar{display:flex;position:absolute;top:18px;right:16px;min-height:44px;padding:0;border:0;background:transparent;z-index:5;pointer-events:none}
+body.illustration-game .game-window.illustration-shell[data-screen=school] .game-screen-bar>:not(#game-screen-close){display:none}
+body.illustration-game .game-window.illustration-shell[data-screen=school] .game-screen-bar #game-screen-close{pointer-events:auto}
+body.illustration-game .game-window.illustration-shell[data-screen=school] #game-content{overflow:hidden;scrollbar-gutter:auto;background:transparent}
+body.illustration-game .game-window.illustration-shell #game-content>#school-view{
+ --gold:#ecd394;--ink:#f5eee0;--muted:#d4d5d1;
+ --school-pane:linear-gradient(115deg,#07132180,#0713214d);
+ --school-pane-line:#d5b46b40;
+ position:relative;display:block;isolation:isolate;height:100%;min-height:0;max-height:100%;
+ margin:0;padding:16px 24px 16px 38%!important;overflow:hidden;background:transparent;color:var(--ink);box-shadow:none;border:0;box-sizing:border-box;
+}
+#school-view *{box-sizing:border-box}
+#school-view .school-main{height:100%;min-height:0;min-width:0;display:flex;flex-direction:column;gap:10px;overflow:hidden}
+#school-view .school-subpage{flex:1;min-height:0;min-width:0;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+#school-view .school-subpage[hidden]{display:none}
+#school-view .school-subpage>section{min-width:0}
+#school-view #school-status{flex:none;max-height:56px;margin:0;overflow:auto}
+#school-view #school-status:empty{display:none}
+#school-view :is(.school-subpage,.school-cards,.school-recruit-cards,.school-completed-records,.school-professor-guide,.school-completed){scrollbar-width:thin;scrollbar-color:#d5b46b66 transparent;overscroll-behavior:contain}
+
+/* The left artwork, identity and school menu retain their own space. */
+#school-view .school-sidebar{position:absolute;left:0;top:18px;bottom:16px;width:142px;display:flex;flex-direction:column;gap:0;overflow-y:auto;border:0;background:transparent}
+body.illustration-game .game-window.illustration-shell #school-view .school-sidebar button{display:flex;align-items:center;gap:12px;width:100%;flex:none;min-height:52px;padding:10px 20px;border:0;border-bottom:1px solid #d1b77922;border-left:3px solid transparent;border-radius:0;background:linear-gradient(90deg,#04080c73,#070a1233);color:#eee9db;font-size:16px;font-weight:550;box-shadow:none;text-align:left}
+#school-view .school-sidebar img{width:25px;height:25px}
+body.illustration-game .game-window.illustration-shell #school-view .school-sidebar button.selected{border-left-color:#f4d98c;background:linear-gradient(90deg,#d6b8794d,#dac38614);color:#ffe8b0}
+body.illustration-game .game-window.illustration-shell #school-view .school-sidebar button:disabled{opacity:.62;cursor:default}
+#school-view .school-identity{position:absolute;top:18px;left:calc(19% + 68px);width:min(310px,calc(38% - 164px));z-index:1;display:flex;align-items:flex-start;gap:10px;transform:translateX(-50%);pointer-events:none;text-shadow:0 2px 8px #0008}
+#school-view .school-identity .school-crest{width:56px;height:78px;flex:none}
+body.illustration-game .game-window.illustration-shell #game-content>#school-view.page:not(#lobby-view):not(#battle-view) :is(h2,h3,h4){color:#ead29b;letter-spacing:-.025em;font-weight:600}
+body.illustration-game .game-window.illustration-shell #game-content #school-title{font-family:Batang,Georgia,serif;font-size:clamp(20px,1.7vw,27px);line-height:1.35;margin:8px 0 4px;outline:none}
+#school-view .school-identity small{font-size:10px;letter-spacing:.06em;color:#dfcfad;white-space:nowrap}
+#school-view .school-motto{font-size:12px;line-height:1.8;margin-top:20px;color:#eee9e1}
+#school-view .school-story{position:absolute;left:162px;bottom:28px;width:calc(38% - 190px);max-width:330px;padding:8px 12px 0 18px;border-left:1px solid #ddbf7673;text-shadow:0 2px 8px #000;pointer-events:none}
+#school-view .school-story strong{font-family:Batang,Georgia,serif;color:#f0d399;font-size:clamp(18px,1.7vw,26px);line-height:1.55;font-weight:600;word-break:keep-all}
+#school-view .school-story p{font-size:12px;line-height:1.65;margin:12px 0 0;color:#efeadb}
+#school-view h3{margin:0;font-family:Batang,Georgia,serif;font-size:18px;line-height:1.4}
+#school-view .school-note{font-size:11px;line-height:1.6;color:#d0d4d2;margin:7px 0}
+#school-view .school-section-heading{flex:none;margin:0 0 9px}
+#school-view .school-status{font-size:12px;color:#efd49b;line-height:1.6;margin:8px 0 0;min-height:0;overflow-wrap:anywhere}
+
+/* One light surface for status, facilities, research and mission records. */
+#school-view :is(.school-overview-panel,.school-building,.school-research-group,.school-professor-guide,.school-recruit-card,.school-subpage[data-school-page=shop]){background:var(--school-pane);border:1px solid var(--school-pane-line);box-shadow:none;backdrop-filter:none}
+#school-view .school-ornate,#school-view .school-building{position:relative}
+#school-view .school-ornate:after,#school-view .school-building:after{content:'';position:absolute;inset:0;pointer-events:none;background:url('assets/school/ornate-frame.svg') center/100% 100% no-repeat;z-index:2;opacity:.45}
+body.illustration-game .game-window.illustration-shell #game-content>#school-view.page:not(#lobby-view):not(#battle-view) :is(.school-upgrade-button,.school-mission-selectors button,.school-mission-links button,.school-recruit-routes button){min-height:44px;border:1px solid #d5b16c70;border-radius:2px;background:linear-gradient(110deg,#10212c66,#0715224d);color:#f3dca4;box-shadow:none;font-size:12px}
+body.illustration-game .game-window.illustration-shell #school-view .school-upgrade-button{position:relative;display:flex;justify-content:center;align-items:center;gap:12px;width:100%;align-self:center;margin:6px 0 0;padding:6px 18px;font-weight:550}
+#school-view .school-upgrade-button:after{content:'';position:absolute;inset:0;pointer-events:none;background:url('assets/school/button-frame.svg') center/100% 100% no-repeat;opacity:.5}
+#school-view .school-upgrade-button>span:last-child{position:absolute;right:13px;font-size:22px;font-family:Georgia,serif;font-weight:400}
+#school-view .school-upgrade-button:disabled{opacity:.62;cursor:default}
+#school-view .school-upgrade-button:hover:not(:disabled){filter:brightness(1.12)}
+#school-view button:focus-visible,#school-view summary:focus-visible,.school-upgrade-dialog button:focus-visible{outline:2px solid #f0d79c;outline-offset:2px}
+
+/* School: a compact overview remains above the facility list. */
+#school-view .school-subpage[data-school-page=school]>.school-overview{flex:none;min-height:0;margin:0}
+#school-view .school-overview>h3{margin:0 0 8px}
+#school-view .school-overview-panel{height:96px;display:flex;align-items:center;gap:16px;position:relative;padding:12px 16px}
+#school-view .school-overview-panel>.school-crest{width:45px;height:68px;flex:none}
+#school-view .school-overview-values{flex:1;min-width:0}
+#school-view .school-materials{display:flex;align-items:center;gap:12px;margin-bottom:5px;white-space:nowrap}
+#school-view .school-materials small{font-size:12px;color:#e4e3df}
+#school-view .school-materials b{font-family:Georgia,serif;font-size:25px;color:#efd49b;font-weight:500}
+#school-view .school-materials>span{display:none}
+#school-view #school-overview-stats p{display:flex;gap:12px;justify-content:space-between;font-size:12px;margin:4px 0;color:#e4e3df}
+#school-view #school-overview-stats b{font-weight:400;color:#e2d4b4}
+#school-view .school-details{position:static;flex:none;font-size:12px}
+#school-view .school-details>summary{list-style:none;cursor:pointer;padding:10px 12px;border:1px solid #d0ad6866;border-radius:3px;color:#f2ebd9;background:#0915204d;white-space:nowrap}
+#school-view .school-details>summary::-webkit-details-marker{display:none}
+#school-view .school-details[open]{position:absolute;top:56px;right:12px;z-index:8;width:min(330px,calc(100% - 24px));max-height:260px;overflow:auto;padding:14px;background:#07131fe8;border:1px solid #d0ad6873;box-shadow:0 10px 24px #0005}
+#school-view .school-details[open]>summary{margin-bottom:8px}
+#school-view .school-bonuses{display:flex;flex-wrap:wrap;gap:8px 12px;padding:10px 0;border-block:1px solid #d0ad6833}
+#school-view .school-bonuses>span{display:flex;gap:8px;font-size:12px}
+#school-view .school-bonuses b{color:#ebd193;font-weight:500}
+#school-view .school-overview>.school-practice{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:12px;margin-top:8px}
+#school-view .school-overview>.school-practice h3{grid-column:1;grid-row:1;font-size:13px;margin:0}
+#school-view .school-overview>.school-practice .school-note{grid-column:1;grid-row:2;font-size:11px;margin:3px 0 0}
+body.illustration-game .game-window.illustration-shell #school-view .school-overview>.school-practice .school-upgrade-button{grid-column:2;grid-row:1/3;width:auto;min-width:132px;margin:0;padding-inline:14px;font-size:11px}
+#school-view .school-subpage[data-school-page=school]>section:not(.school-overview),#school-view .school-subpage[data-school-page=research]>section{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+#school-view .school-cards{min-width:0;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+#school-view #school-buildings{flex:1;overflow:auto;padding:2px 5px 8px 2px;grid-auto-rows:minmax(min-content,1fr)}
+#school-view .school-card{min-width:0}
+#school-view .school-building{display:flex;flex-direction:column;gap:5px;padding:0 16px 12px;min-height:0;overflow:hidden;border-radius:2px;color:#f1ebdb}
+#school-view .school-facility-art{height:clamp(60px,10vh,112px);margin:0 -16px 2px;flex:none;background:url('assets/school/academy-scenes-v2.png') left top/200% 200%;position:relative;opacity:.84}
+#school-view .school-facility-art:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#07111e66,transparent 35%)}
+#school-view .school-magic .school-facility-art{background-position:right top}
+#school-view .school-card-heading{display:flex;align-items:center;gap:9px;min-width:0}
+#school-view .school-facility-icon{width:34px;height:34px;flex:none;padding:5px;border:1px solid #c2a2664d;border-radius:50%;background:#040b1333}
+#school-view .school-building h4{font-family:Batang,Georgia,serif;font-size:20px;line-height:1.3;margin:0}
+#school-view .school-building .school-level{position:absolute;right:10px;top:9px;padding:4px 8px;border:1px solid #d5c38c55;border-radius:3px;background:#0c1d2973;color:#f0e5c5;font-size:11px;z-index:3}
+#school-view .school-card-description{font-size:11px;line-height:1.5;color:#d8d8d1;margin:0 0 2px;min-height:16px}
+#school-view .school-effect-row{display:flex;align-items:baseline;gap:12px;font-size:12px;line-height:1.5;margin:0}
+#school-view .school-effect-row>span{flex:none;width:66px;color:#d9c388}
+#school-view .school-effect-row>b{color:#dec788;font-weight:450;text-align:left}
+#school-view .school-effect-row+.school-effect-row>b{color:#c6d99d}
+#school-view .school-cost{display:flex;justify-content:space-between;gap:8px;margin:0;color:#d1d4cd;font-size:10px;line-height:1.5}
+#school-view .school-cost b{color:#d9c388;font-weight:400}
+#school-view .school-condition{font-size:10px;margin:0;min-height:14px;color:#d0d4cb;line-height:1.5}
+#school-view .school-building .school-upgrade-button{margin-top:auto}
+
+/* Research keeps the Miku frame visible; no facility art is painted on cards. */
+#school-view #school-research{flex:1;overflow:auto;grid-template-columns:minmax(0,1fr);grid-auto-rows:minmax(min-content,1fr);padding:2px 5px 8px 2px}
+#school-view .school-research-group{min-height:0;height:auto;padding:14px 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto 1fr;gap:10px 18px}
+#school-view .school-research-group.school-magic{grid-template-columns:minmax(0,1fr)}
+#school-view .school-research-group-heading{display:flex;gap:10px;align-items:center;grid-column:1/-1}
+#school-view .school-research-group-heading img{width:30px;height:30px;flex:none}
+#school-view .school-research-group-heading h4{font-size:16px;line-height:1.4;margin:0}
+#school-view .school-research{display:flex;flex-direction:column;gap:4px;min-width:0;background:transparent;border:0;padding:0;color:var(--ink)}
+#school-view .school-research .school-card-heading{display:flex;justify-content:space-between;gap:8px}
+#school-view .school-research .school-card-heading h4{font-size:12px;margin:0}
+#school-view .school-research .school-level{font-size:11px;color:#d9ddce;white-space:nowrap}
+#school-view .school-prerequisite{font-size:10px;line-height:1.45;margin:0;color:#d0d4cb}
+#school-view .school-research .school-effect-row{font-size:11px;gap:8px}
+#school-view .school-research .school-effect-row>span{width:60px;color:#d9ded7}
+#school-view .school-research .school-effect-row>b{color:#d5dec6}
+#school-view .school-research .school-cost{font-size:10px}
+#school-view .school-research .school-cost>span{display:none}
+body.illustration-game .game-window.illustration-shell #school-view .school-research .school-upgrade-button{margin-top:auto;width:100%;font-size:11px}
+
+/* Recruitment and professor lists scroll without moving the whole school. */
+#school-view .school-subpage[data-school-page=missions]>#school-recruitment{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+#school-view #school-recruitment>.school-section-heading,#school-view #school-recruitment>.school-note{flex:none;margin:0}
+#school-view .school-recruit-cards{min-width:0;min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start;overflow:auto;padding:2px 5px 8px 2px}
+#school-view #school-recruitment-cards{flex:1}
+#school-view .school-recruit-cards:empty{display:none}
+#school-view .school-recruit-card{padding:12px 16px;min-width:0}
+#school-view .school-recruit-card h4{font-size:16px;margin:0;font-weight:550}
+#school-view .school-recruit-condition{display:flex;justify-content:space-between;gap:10px;font-size:11px;margin:5px 0;color:#d4d5d1}
+#school-view .school-recruit-condition b{font-weight:400;color:#ecd394;white-space:nowrap}
+#school-view .school-recruit-routes{display:grid;gap:6px;margin-top:8px}
+body.illustration-game .game-window.illustration-shell #school-view .school-recruit-routes button{padding:6px 8px;font-size:10px;line-height:1.5;text-align:left}
+#school-view .school-recruit-card[data-school-recruit-focus=true]{outline:2px solid #ecd394;outline-offset:2px}
+#school-view .school-subpage[data-school-page=professors]>h3{flex:none}
+#school-view .school-professor-guide{flex:1;min-height:0;overflow:auto;margin:0;padding:14px 18px}
+#school-view .school-professor-heading{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
+#school-view .school-professor-heading h3{font-size:15px}
+#school-view .school-professor-heading small{font-size:10px;color:#d0d4cb}
+#school-view .school-professor-heading strong{margin-left:auto;font-size:12px;color:#ecd394;font-weight:500}
+#school-view #school-mission-objectives{display:grid;gap:5px;padding-left:18px;margin:8px 0;font-size:11px;color:#d4d5d1}
+#school-view #school-mission-objectives li>span{margin-right:12px}
+#school-view #school-mission-objectives b{font-weight:400;color:#d9c388;white-space:nowrap}
+#school-view #school-mission-objectives .complete b{color:#c6d99d}
+#school-view #school-mission-objectives .current>span{color:#ecd394;font-weight:550}
+#school-view .school-mission-links,#school-view .school-mission-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#school-view .school-mission-selectors{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+body.illustration-game .game-window.illustration-shell #school-view .school-mission-selectors button{padding:6px 10px;font-size:11px}
+body.illustration-game .game-window.illustration-shell #school-view .school-mission-selectors button.selected{border-color:#d5b16c;color:#ecd394;background:#15263380}
+#school-view .school-mission-selectors button.ready{color:#c6d99d}
+body.illustration-game .game-window.illustration-shell #school-view .school-mission-links button{padding:4px 10px;font-size:11px}
+body.illustration-game .game-window.illustration-shell #school-view .school-mission-actions .school-upgrade-button{width:auto;min-width:140px;margin:0;font-size:12px}
+#school-view #school-mission-status{font-size:11px;margin-top:8px}
+#school-view .school-completed{flex:0 1 auto;min-height:44px;max-height:42%;margin:0;color:#d0d4cb}
+#school-view .school-completed[open]{overflow:auto}
+#school-view .school-completed>summary{min-height:44px;display:list-item;align-content:center;cursor:pointer;color:#d9c388;font-size:12px;padding:10px 0}
+#school-view #school-mission-completed{padding:0 16px;background:var(--school-pane);border:1px solid var(--school-pane-line)}
+#school-view .school-completed-records{min-height:0;margin:0}
+#school-view .school-completed>.school-completed-records{overflow:visible}
+#school-view .school-completed-record{padding:10px 0;border-top:1px solid #d0ad682b}
+#school-view .school-completed-record h4{margin:0;font-size:13px}
+#school-view .school-completed-record:focus-visible{outline:2px solid #ecd394;outline-offset:2px}
+#school-view #school-recruitment:has(#school-recruitment-cards:empty)>.school-completed[open],#school-view .school-subpage[data-school-page=professors]:has(#school-professor-mission[hidden])>.school-completed[open]{flex:1;max-height:none}
+#school-view .school-subpage[data-school-page=shop]{padding:20px 24px;justify-content:center}
+#school-view .school-subpage[data-school-page=shop] h3{margin:0 0 8px}
+#missions-view #recruit-missions .recruit-card[data-school-recruit-target]{outline:2px solid #ecd394;outline-offset:3px}
+
+/* Confirmation dialogs keep independent scrolling and their original controls. */
+.school-upgrade-dialog{color:#f1e8d4;background:#0d1925;border:1px solid #d3b274;border-radius:6px;width:min(420px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:24px}
+.school-upgrade-dialog::backdrop{background:#03080bcc}
+.school-upgrade-dialog h2{font-size:18px;margin:7px 0 18px}
+.school-upgrade-dialog .school-effect-row{display:flex;justify-content:space-between;gap:12px;font-size:12px;margin:10px 0}
+.school-confirm-level{color:#ecd394;font-size:14px;margin:0 0 16px}
+.school-upgrade-dialog .school-cost{font-size:12px}
+.school-upgrade-dialog .school-note{font-size:12px;line-height:1.6}
+.school-upgrade-dialog .dialog-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
+.school-upgrade-dialog button{font-family:inherit;font-size:12px;min-height:44px}
+
+@media(min-width:761px) and (max-height:800px){
+ body.illustration-game .game-window.illustration-shell[data-screen=school]>.game-top{min-height:70px;padding-top:8px;padding-bottom:8px}
+ body.illustration-game .game-window.illustration-shell #game-content>#school-view{padding-top:10px!important;padding-bottom:10px!important}
+ #school-view .school-subpage{gap:9px}
+ #school-view .school-sidebar{top:10px;bottom:10px}
+ body.illustration-game .game-window.illustration-shell #school-view .school-sidebar button{min-height:48px;padding-block:8px}
+ #school-view .school-overview-panel{height:88px;padding-block:8px}
+ #school-view .school-overview>.school-practice .school-note{font-size:10px}
+ #school-view .school-story{bottom:22px}
+ #school-view .school-story strong{font-size:20px}
+ #school-view .school-story p{font-size:11px;margin-top:8px}
+ #school-view .school-building{gap:4px}
+ #school-view .school-facility-art{height:60px}
+ #school-view .school-building h4{font-size:18px}
+ #school-view .school-research-group{padding:10px 14px;gap:7px 14px}
+ #school-view .school-research-group-heading img{width:25px;height:25px}
+}
+@media(max-width:1150px) and (min-width:761px){
+ body.illustration-game .game-window.illustration-shell #game-content>#school-view{padding-left:34%!important;padding-right:18px!important}
+ #school-view .school-sidebar{width:112px}
+ body.illustration-game .game-window.illustration-shell #school-view .school-sidebar button{padding-inline:12px;font-size:14px}
+ #school-view .school-identity{left:calc(17% + 52px);width:calc(34% - 136px);gap:7px}
+ #school-view .school-identity .school-crest{width:42px;height:62px}
+ #school-view .school-identity small{font-size:8px}
+ #school-view .school-motto{font-size:10px}
+ #school-view .school-story{left:128px;width:calc(34% - 150px);padding-left:12px}
+ #school-view .school-story strong{font-size:18px}
+ #school-view .school-cards{gap:10px}
+ #school-view .school-building{padding-inline:12px}
+ #school-view .school-facility-art{margin-inline:-12px}
+}
+/* Research leaves Miku's face and upper body free of controls. */
+@media(min-width:761px){
+ body.illustration-game .game-window.illustration-shell #game-content>#school-view[data-school-panel=research]{padding-left:55%!important}
+ #school-view[data-school-panel=research] .school-main{padding-top:36px}
+ #school-view[data-school-panel=research] .school-identity{left:55%;top:12px;width:calc(45% - 24px);transform:none;display:block}
+ #school-view[data-school-panel=research] .school-identity :is(.school-crest,small,.school-motto),#school-view[data-school-panel=research] .school-story{display:none}
+ body.illustration-game .game-window.illustration-shell #game-content #school-view[data-school-panel=research] #school-title{font-size:18px;margin:0;line-height:1.4}
+ body.illustration-game .game-window.illustration-shell.premium-ui[data-screen=school]:has(#school-view[data-school-panel=research])::after{background:linear-gradient(90deg,transparent 0%,#040a140d 52%,#040a1440 65%,#040a1466 100%)}
+}
+@media(min-width:761px) and (max-width:1100px){
+ #school-view[data-school-panel=research] .school-research-group{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;gap:14px}
+ #school-view[data-school-panel=research] .school-research{min-height:190px}
+}
+
+@media(max-width:760px){
+ body.illustration-game .game-window.illustration-shell[data-screen=school]>.game-top{min-height:54px;padding:6px 62px 6px 12px}
+ body.illustration-game .game-window.illustration-shell[data-screen=school]>.game-top .brand h1{font-size:15px}
+ body.illustration-game .game-window.illustration-shell[data-screen=school]>.game-top .wallet>span{padding:3px;background:transparent}
+ body.illustration-game .game-window.illustration-shell[data-screen=school] .game-screen-bar{top:5px;right:8px}
+ body.illustration-game .game-window.illustration-shell #game-content>#school-view{display:flex;flex-direction:column;padding:10px 12px!important}
+ #school-view .school-sidebar{position:static;flex:none;width:100%;max-height:96px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:auto;margin:0 0 10px}
+ body.illustration-game .game-window.illustration-shell #school-view .school-sidebar button{min-height:44px;padding:6px 5px;justify-content:center;gap:5px;font-size:11px}
+ #school-view .school-sidebar img{width:18px;height:18px}
+ #school-view .school-identity,#school-view .school-story{display:none}
+ #school-view .school-main{flex:1;height:auto;min-height:0}
+ #school-view .school-overview-panel{height:84px;gap:9px;padding:9px 12px}
+ #school-view .school-overview-panel>.school-crest{width:34px;height:54px}
+ #school-view .school-materials{gap:7px}
+ #school-view .school-materials small{font-size:10px}
+ #school-view .school-materials b{font-size:21px}
+ #school-view .school-details>summary{padding:8px;font-size:10px}
+ #school-view .school-cards,#school-view .school-recruit-cards{grid-template-columns:minmax(0,1fr)}
+ #school-view .school-overview>.school-practice{grid-template-columns:minmax(0,1fr)}
+ body.illustration-game .game-window.illustration-shell #school-view .school-overview>.school-practice .school-upgrade-button{grid-column:1;grid-row:3;width:100%;margin-top:5px}
+ #school-view .school-research-group{padding:12px;gap:9px}
+ #school-view .school-research .school-card-heading{display:block}
+ #school-view .school-professor-heading strong{width:100%;margin-left:0}
+ #school-view .school-mission-links{gap:6px}
+}

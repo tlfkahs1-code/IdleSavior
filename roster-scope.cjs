@@ -1,0 +1,7 @@
+'use strict';
+const {maxParty}=require('./game-data.js');
+function migrate(game,s,owner){if(!game.releaseConfig.activeOnly)return false;const allowed=new Set(game.releaseConfig.released),keepers=new Map();for(const h of s.heroes.filter(h=>allowed.has(h.job))){const old=keepers.get(h.job);if(!old||h.tier>old.tier||(h.tier===old.tier&&(h.level>old.level||(h.level===old.level&&(h.xp||0)>(old.xp||0)))))keepers.set(h.job,h);}const kept=new Set([...keepers.values()].map(h=>h.id)),removed=s.heroes.filter(h=>!kept.has(h.id));if(!removed.length)return false;s.archivedHeroes??=[];
+for(const h of removed){s.archivedHeroes.push({...h,archiveReason:allowed.has(h.job)?'duplicate-class':'six-class-scope',archivedAt:game.now()});for(const id of Object.values(h.gear||{})){const i=game.item(owner,id);if(i?.state==='equipped'){game.db.prepare("UPDATE items SET state='inventory',item_revision=item_revision+1 WHERE owner=? AND id=?").run(owner,id);game.record(owner,id,'six-class-scope','unequip',{heroId:h.id,reason:'class-removed'});}}}
+s.heroes=s.heroes.filter(h=>kept.has(h.id));s.party=s.party.filter(id=>s.heroes.some(h=>h.id===id)).slice(0,maxParty);if(!s.party.length&&s.heroes.length)s.party=[s.heroes[0].id];s.battle=null;s.events=[];s.unlockedClasses=(s.unlockedClasses||[]).filter(id=>allowed.has(id));return true;}
+const unavailable={id:null,name:'합성 재정비 중',inputs:[],checks:[],ready:false,finished:false,notice:'현재 6개 직업에 맞는 합성식을 준비 중입니다.'};
+module.exports={migrate,unavailable};

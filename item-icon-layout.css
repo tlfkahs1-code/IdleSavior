@@ -1,0 +1,58 @@
+/* Center equipment artwork within each surface's existing icon dimensions. */
+.item-icon-wrap {
+  display: inline-grid;
+  place-items: center;
+  vertical-align: middle;
+}
+
+.item-icon-wrap > img.item-art {
+  display: block;
+  grid-area: 1 / 1;
+  place-self: center;
+  margin: 0;
+  padding: 0;
+  object-fit: contain;
+  object-position: center;
+  background: transparent;
+}
+
+.item-icon-wrap > .item-icon-placeholder {
+  grid-area: 1 / 1;
+  place-self: center;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* Override the flex layouts without moving labels outside the icon wrapper. */
+#inventory-view .slot .item-icon-wrap,
+#inventory-view .item-card > .item-icon-wrap,
+.companion-gear .item-icon-wrap {
+  display: grid;
+  place-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  min-height: 0;
+}
+
+/* Detail and enhancement previews keep their established 90px icon frames. */
+#item-detail-art .item-icon-wrap,
+.enhance-showcase .item-icon-wrap {
+  display: inline-grid;
+  place-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+}
+
+/* The artwork galleries use direct images rather than item-icon-wrap. */
+.grade-art-button > img,
+.grade-art-dialog img,
+#item-art-large {
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  margin-inline: auto;
+}
+
+.grade-art-button > img {
+  align-self: center;
+}

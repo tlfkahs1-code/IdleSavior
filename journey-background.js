@@ -1,0 +1,6 @@
+(function(root){const images=[];for(let i=0;i<6;i++){const im=new Image();im.src='assets/journey/region-'+i+'.webp';images.push(im);}const buffers=[];
+function scene(i){if(buffers[i])return buffers[i];const im=images[i];if(!im.complete||!im.naturalWidth)return null;const c=document.createElement('canvas');c.width=980;c.height=430;const x=c.getContext('2d'),s=Math.max(c.width/im.naturalWidth,c.height/im.naturalHeight);x.drawImage(im,(c.width-im.naturalWidth*s)/2,(c.height-im.naturalHeight*s)/2,im.naturalWidth*s,im.naturalHeight*s);const g=x.createLinearGradient(0,0,0,430);g.addColorStop(0,'#07121d18');g.addColorStop(.6,'#07121d00');g.addColorStop(1,'#07121d44');x.fillStyle=g;x.fillRect(0,0,980,430);return buffers[i]=c;}
+function draw(ctx,j){const next=scene(j.region);if(!next)return false;const previous=scene(j.previousRegion)||next;const offset=j.camera%980,tile=Math.floor(j.camera/980);
+function layer(c,a){ctx.save();ctx.globalAlpha=a;for(let i=0;i<2;i++){const x=i*980-offset;ctx.save();if((tile+i)%2){ctx.translate(x+980,0);ctx.scale(-1,1);ctx.drawImage(c,0,0);}else ctx.drawImage(c,x,0);ctx.restore();}ctx.restore();}
+layer(previous,1);layer(next,j.region===j.previousRegion?1:j.progress);return true;}
+root.JourneyBackground={draw};})(globalThis);

@@ -1,0 +1,549 @@
+{
+  "frames": {
+    "hex_burst_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_01.png": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_02.png": {
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_03.png": {
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_04.png": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_05.png": {
+      "frame": {
+        "x": 256,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_06.png": {
+      "frame": {
+        "x": 512,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_07.png": {
+      "frame": {
+        "x": 768,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_08.png": {
+      "frame": {
+        "x": 0,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_09.png": {
+      "frame": {
+        "x": 256,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_10.png": {
+      "frame": {
+        "x": 512,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_11.png": {
+      "frame": {
+        "x": 768,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_12.png": {
+      "frame": {
+        "x": 0,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_13.png": {
+      "frame": {
+        "x": 256,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_14.png": {
+      "frame": {
+        "x": 512,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    },
+    "hex_burst_15.png": {
+      "frame": {
+        "x": 768,
+        "y": 768,
+        "w": 256,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "footPivotPx": [
+        128,
+        232
+      ],
+      "bodyHitCenterPx": [
+        128,
+        170
+      ],
+      "duration": 40
+    }
+  },
+  "meta": {
+    "app": "IdleSavior standalone target VFX asset builder",
+    "version": "1.0.0",
+    "image": "hex_burst_sheet.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": "1",
+    "grid": {
+      "columns": 4,
+      "rows": 4
+    },
+    "alphaMode": "straight",
+    "coordinates": "top-left origin, x right, y down"
+  }
+}

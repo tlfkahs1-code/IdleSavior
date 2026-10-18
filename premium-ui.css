@@ -1,0 +1,313 @@
+/* Premium Kit v2 theme adapted to the actual game DOM; load after legacy styles. */
+body.premium-game{background:#17272e;background-image:radial-gradient(ellipse at 15% 0,#3a514f,transparent 55%);color:#202c35;--ui-ink:#202c35;--ui-muted:#5e6a70;--ui-gold:#806536;--ui-line:#d7d9d0;--ui-panel:#f3f1e9;--ui-cyan:#246b98}
+body.premium-game .shell{max-width:1288px;padding:24px!important}
+.premium-ui,.premium-ui *{box-sizing:border-box}
+.premium-ui .premium-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;color:inherit}
+.premium-ui .ui-icon{width:22px;height:22px;flex:none;vertical-align:middle}
+.premium-ui :is(button,input,select){font-family:var(--font-ui)}
+.premium-ui :is(button,input,select,a){touch-action:manipulation}
+.premium-ui :is(button,input,select,summary,a):focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.premium-ui button{border-radius:7px;box-shadow:none;text-shadow:none;min-height:44px;padding:10px 16px;font-size:13px;line-height:1.4;color:var(--ink);background:var(--surface);border-color:var(--line)}
+.premium-ui button:hover:not(:disabled){background:#e8e5db;border-color:#babaa9;transform:none}
+.premium-ui button:disabled{opacity:.55}
+.premium-ui :is(button.primary,.primary){background:var(--navy);color:#fff9e9;border-color:var(--navy);box-shadow:none;text-shadow:none}
+.premium-ui button.primary:hover:not(:disabled){background:#25444e;border-color:#25444e}
+.premium-ui :is(select,input[type=search]){background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:7px;min-height:44px;padding:9px 12px;font-size:13px}
+.premium-ui input[type=checkbox]{accent-color:var(--positive)}
+.premium-ui .game-top{padding:15px 24px;min-height:76px;background:var(--navy);color:#fff9e9;border:0;flex-wrap:nowrap}
+.premium-ui.game-window{border:1px solid #ffffff35;border-radius:22px;background:var(--paper);box-shadow:0 32px 100px #0005;isolation:isolate}
+.premium-ui .brand{gap:12px}.premium-ui .brand .crest{display:flex;width:36px;height:36px;color:var(--gold-light);background:none;border-radius:0;box-shadow:none;text-shadow:none}
+.premium-ui .brand .crest .ui-icon{width:36px;height:36px}
+.premium-ui .brand h1{font-size:21px;font-weight:650;letter-spacing:-.06em;color:#fff9e9}
+.premium-ui .brand small{display:block;font-size:9px;letter-spacing:.25em;color:#d4c7a8}
+.premium-ui .wallet{gap:18px;flex-wrap:nowrap}.premium-ui .wallet>span:not(.connection){gap:9px;padding:0;color:#fff9e9}
+.premium-ui .wallet .premium-icon{color:var(--gold-light)}.premium-ui .wallet>span:nth-child(2) .premium-icon{color:#80b9b0}
+.premium-ui .wallet b{color:#fff9e9;font-size:15px}.premium-ui .wallet small{font-size:11px;color:#becfc9}
+.premium-ui .wallet .connection{color:#b3d1c5;border-left:1px solid #ffffff22;padding-left:16px;font-size:11px}
+.premium-ui .screen-navigation{min-height:65px;padding:10px 24px;background:var(--surface);border-color:var(--line);justify-content:flex-start;gap:14px}
+.premium-ui .screen-navigation .game-return{background:none;border-color:transparent;display:flex;align-items:center;gap:6px;padding:8px;color:var(--ink)}
+.premium-ui .premium-screen-heading{display:flex;flex-direction:column;gap:2px;flex:1}.premium-ui .premium-screen-heading small{font-size:11px;color:var(--muted)}
+.premium-ui #game-screen-title{font-size:19px;font-weight:700;color:var(--ink);letter-spacing:-.04em}
+.premium-ui .screen-navigation .game-menu{background:var(--navy);border-color:var(--navy);color:#fff9e9;display:flex;align-items:center;gap:7px;min-height:44px}
+.premium-ui .screen-navigation .game-menu small{font-size:13px;color:#fff9e9}
+.premium-ui #game-content{background:var(--paper);scrollbar-color:#a8ada3 #eae9e1}
+.premium-ui #game-content>.page{padding:24px 28px;background:var(--paper);color:var(--ink);min-height:0}
+.premium-ui #game-content :is(h2,h3){color:var(--ink)}
+.premium-ui #game-content h2{font-size:24px;font-weight:650;letter-spacing:-.04em}
+.premium-ui #game-content :is(.section-help,.section-heading p){color:var(--muted);font-size:13px;line-height:1.6}
+.premium-ui #game-content .section-heading{padding:0 0 20px;margin-bottom:20px;border-color:var(--line)}
+.premium-ui #game-content .section-heading small,.premium-ui #game-content>.page>small{font-size:11px;color:var(--gold);letter-spacing:.16em}
+.premium-ui.game-window>nav.bottom-navigation{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));min-height:66px;padding:7px 24px;background:var(--navy-deep);border-top:1px solid #ffffff12;color:#c7d1d0;z-index:5}
+.premium-ui.game-window>nav.bottom-navigation button{display:flex;flex-direction:row;gap:9px;justify-content:center;background:transparent;color:#c7d1d0;min-height:48px;border:0;border-radius:8px;font-size:13px;position:relative}
+.premium-ui.game-window>nav.bottom-navigation button .ui-icon{width:22px;height:22px;padding:0;background:none;color:inherit;box-shadow:none;border-radius:0}
+/* The previous dawn sheet marked navigation/roster states important; override only those states. */
+body.premium-game .premium-ui.game-window>nav.bottom-navigation button.active{background:#ffffff10!important;color:var(--gold-light)!important;box-shadow:none!important}
+.premium-ui.game-window>nav.bottom-navigation button.active::before{content:'';position:absolute;top:-7px;width:28px;height:2px;background:var(--gold-light)}
+.premium-ui.game-window>nav.bottom-navigation .has-reward::after{top:5px;right:22%;background:#9a6f36}
+.premium-ui #battle-view{background:var(--navy-deep)}
+.premium-ui #battle-view .adventure-grid{width:min(100%,calc((100dvh - 192px)*1.767));margin:auto}
+.premium-ui #battle-view .field .section-top,.premium-ui #battle-view .scene .enemy-label{background:#132733ee;border-color:#ffffff30;border-radius:9px;box-shadow:none}
+.premium-ui #battle-view .scene .section-top h2{color:#fff9e9;font-size:clamp(12px,1.6vw,21px)}
+.premium-ui #battle-view .battle-dock{background:linear-gradient(0deg,#101d25ef,#132733cc);border-color:#ffffff25;box-shadow:none}
+.premium-ui #battle-view .battle-companion{border-radius:7px;border-color:#ffffff30;box-shadow:none}
+.premium-ui #battle-view .battle-companion.selected{border-color:var(--gold-light);box-shadow:none}
+.premium-ui #battle-view .battle-controls button[data-tab=more]{color:var(--gold-light)}
+.premium-ui #battle-view .scene-pause{background:#132733ef;color:#fff9e9;border-color:#ffffff40}
+
+/* Menu reuses native dialog, all twelve live navigation paths, and the current snapshot. */
+.premium-ui#fantasy-menu{position:fixed;inset:0;margin:auto;width:min(860px,calc(100vw - 48px));max-width:none;max-height:calc(100dvh - 64px);padding:0;background:var(--paper);border:1px solid #ffffff60;border-radius:18px;color:var(--ink);box-shadow:0 24px 80px #0007;overflow:hidden}
+.premium-ui#fantasy-menu[open]{display:flex;flex-direction:column}
+.premium-ui#fantasy-menu::backdrop{background:#0a1926dc;backdrop-filter:none}
+.premium-ui#fantasy-menu .fantasy-menu-header{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;background:var(--navy);border-bottom:0;margin:0;flex-shrink:0}
+.premium-ui#fantasy-menu .fantasy-menu-header>div{display:flex;align-items:center;gap:14px;color:var(--gold-light)}
+.premium-ui#fantasy-menu .fantasy-menu-header>div>.premium-icon .ui-icon{width:32px;height:32px}
+.premium-ui#fantasy-menu .fantasy-menu-header small{font-size:9px;letter-spacing:.2em;color:#d4c7a8}
+.premium-ui#fantasy-menu .fantasy-menu-header h2{margin:0;font-family:var(--font-ui);font-size:25px;letter-spacing:-.04em;color:#fff9e9}
+.premium-ui#fantasy-menu .fantasy-close{display:grid;place-items:center;width:44px;height:44px;min-height:44px;border:1px solid #ffffff30;padding:0;background:transparent;color:#fff9e9;border-radius:7px;box-shadow:none}
+.premium-ui#fantasy-menu .fantasy-menu-body{padding:24px;overflow:auto;min-height:0;scrollbar-width:thin}
+.premium-ui#fantasy-menu .fantasy-menu-summary{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 22px}
+.premium-ui#fantasy-menu .fantasy-profile{display:flex;align-items:center;gap:14px;border:1px solid var(--line);background:var(--surface);padding:12px;border-radius:10px;min-width:0}
+.premium-ui#fantasy-menu .fantasy-portrait{width:90px;height:98px;flex:none;overflow:hidden;border:0;border-radius:6px;background:#eae9df}
+.premium-ui#fantasy-menu .fantasy-portrait canvas{width:100%;height:100%;object-fit:contain}
+.premium-ui#fantasy-menu .fantasy-profile-copy{display:flex;flex-direction:column;gap:4px;min-width:0;padding:0}
+.premium-ui#fantasy-menu .fantasy-profile-copy b{font-size:20px;color:var(--ink);font-family:var(--font-ui);overflow-wrap:anywhere}
+.premium-ui#fantasy-menu .fantasy-profile-copy small{font-size:11px;color:var(--muted)}
+.premium-ui#fantasy-menu .fantasy-profile-copy button{display:flex;align-items:center;gap:3px;padding:4px 0;min-height:44px;background:none;border:0;color:var(--positive);font-size:12px;justify-content:flex-start}
+.premium-ui#fantasy-menu .fantasy-profile-copy button .ui-icon{width:14px;height:14px}
+.premium-ui#fantasy-menu .fantasy-xp{height:4px;background:#e1e1d6;margin:3px 0;border:0;border-radius:3px;overflow:hidden;width:100%}
+.premium-ui#fantasy-menu .fantasy-xp i{display:block;height:100%;background:#9e885d}
+.premium-ui#fantasy-menu .fantasy-resources{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0;border:0;background:none}
+.premium-ui#fantasy-menu .fantasy-resource{display:flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--line);padding:10px 12px;border-radius:9px;min-width:0}
+.premium-ui#fantasy-menu .fantasy-resource>.premium-icon{color:var(--gold)}
+.premium-ui#fantasy-menu .fantasy-resource>span:not(.premium-icon){display:flex;flex-direction:column;gap:2px;min-width:0}
+.premium-ui#fantasy-menu .fantasy-resource small{font-size:10px;color:var(--muted)}
+.premium-ui#fantasy-menu .fantasy-resource b{font-size:16px;color:var(--ink);overflow-wrap:anywhere}
+.premium-ui#fantasy-menu .fantasy-menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0}
+.premium-ui#fantasy-menu .premium-menu-tile{display:flex;align-items:center;gap:12px;position:relative;padding:17px 14px;min-height:94px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:10px;color:var(--ink)}
+.premium-ui#fantasy-menu .premium-menu-symbol{display:flex;align-items:center;justify-content:center;width:35px;flex:none;color:var(--gold)}
+.premium-ui#fantasy-menu .premium-menu-symbol .ui-icon{width:29px;height:29px}
+.premium-ui#fantasy-menu .premium-menu-copy{min-width:0;display:flex;flex:1;flex-direction:column;gap:4px}
+.premium-ui#fantasy-menu .premium-menu-copy b{font-size:15px;color:var(--ink)}
+.premium-ui#fantasy-menu .premium-menu-copy small{font-size:11px;color:var(--muted);line-height:1.4}
+.premium-ui#fantasy-menu .premium-menu-tile>.premium-icon{color:#89948e}.premium-ui#fantasy-menu .premium-menu-tile>.premium-icon .ui-icon{width:14px;height:14px}
+.premium-ui#fantasy-menu .fantasy-badge{position:absolute;top:7px;right:9px;padding:2px 5px;border:0;border-radius:4px;min-width:0;background:#dfece4;color:#28654e;font-size:10px;line-height:1.4}
+.premium-ui#fantasy-menu .fantasy-menu-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 24px;border-top:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:12px;margin:0;flex-shrink:0}
+.premium-ui#fantasy-menu .fantasy-menu-footer button{display:flex;align-items:center;gap:8px;background:var(--navy);border-color:var(--navy);color:#fff9e9}
+
+/* Companion: full live artwork, ten actual UUID slots, then current roster. */
+.premium-ui #companions-view.companion-page{padding:24px 28px}
+.premium-ui #companions-view .battle-hero-info{border:0;border-radius:0;background:transparent;margin:0 0 18px}
+.premium-ui #companions-view .hero-panel.companion-layout{grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:32px;background:transparent;border-radius:0;overflow:visible}
+.premium-ui .companion-illustration{border:0;border-radius:12px;min-height:480px;background:radial-gradient(ellipse at 55% 40%,#ebe4cd,#edece4 44%,transparent 70%)}
+.premium-ui .companion-illustration::before{content:'IX';position:absolute;inset:30px auto auto 18px;width:auto;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;font:200 clamp(170px,20vw,290px)/1 Georgia,serif;color:#b3ac951f}
+.premium-ui #companions-view .hero-panel.companion-layout #portrait{height:clamp(420px,calc(100dvh - 320px),525px);max-height:525px;width:100%;background:none}
+.premium-ui .companion-art-caption{top:16px;left:18px;font-size:10px;color:var(--gold);letter-spacing:.15em}
+.premium-ui .companion-art-footer{bottom:16px;left:18px;right:18px;padding-top:0;border:0;align-items:flex-start;flex-direction:column;gap:5px}
+.premium-ui .companion-art-footer>span{font-size:28px;font-weight:400;font-family:Batang,Georgia,serif;color:#9b947d}.premium-ui .companion-art-footer>small{font-size:11px;color:var(--positive)}
+.premium-ui .companion-sheet{background:transparent;padding:10px 0;min-width:0}
+.premium-ui #companions-view .companion-rank #hero-tier{color:#74552c;background:#efe6d4!important;border:0;border-radius:4px;padding:4px 7px;font-size:11px}
+.premium-ui #companions-view .companion-rank #hero-level{font-size:13px;color:var(--muted)}
+.premium-ui #companions-view .companion-identity #hero-name{font-size:clamp(30px,3.8vw,44px);letter-spacing:-.055em;color:var(--ink);margin:10px 0 6px;font-weight:650}
+.premium-ui #companions-view .companion-identity #hero-role{font-size:13px;color:var(--muted);line-height:1.7}
+.premium-ui #companions-view .companion-sheet .hero-stats{grid-template-columns:1fr 1fr;gap:18px;margin:20px 0 12px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.premium-ui .companion-sheet .hero-stats>span{padding:0;background:none;border:0;border-radius:0;font-size:12px;color:var(--muted);gap:5px}
+.premium-ui #companions-view .companion-sheet .hero-stats b{font-size:23px;color:var(--ink)}
+.premium-ui .companion-experience small{font-size:11px;color:var(--muted)}.premium-ui .companion-experience .bar{background:#dde1d8}.premium-ui .companion-experience .bar i{background:#9e885d}
+.premium-ui #companions-view .companion-sheet #hero-secondary{font-size:11px;color:var(--muted);margin:9px 0 12px}
+.premium-ui .companion-tabs{border-color:var(--line);margin-bottom:16px;padding:0;gap:3px}
+.premium-ui .companion-tabs button{flex:0 1 80px;border:0;border-bottom:2px solid transparent;border-radius:0;padding:10px 12px;background:none;color:var(--muted);min-height:44px;font-size:13px}
+.premium-ui .companion-tabs button[aria-selected=true]{background:none;border-color:var(--gold);color:var(--ink)}
+.premium-ui #companions-view .companion-section-hint{font-size:11px;color:var(--muted);margin:0 0 12px}
+.premium-ui .companion-equipment{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.premium-ui #companions-view .companion-equipment .companion-gear{min-height:84px;padding:8px 5px 6px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);gap:5px}
+.premium-ui #companions-view .companion-equipment .companion-gear:not(.empty){border-bottom:2px solid #b69a66}
+.premium-ui #companions-view .companion-equipment .companion-gear:hover{background:#efeee5;border-color:#b69a66}
+.premium-ui .companion-gear-label{font-size:11px;color:var(--muted)}.premium-ui .companion-gear-grade{font-size:10px;color:var(--gold)}
+.premium-ui .companion-empty-gear{color:#a2aaa2;font-size:27px}.premium-ui .companion-gear .item-icon-placeholder{background:none;color:var(--gold)}
+.premium-ui #companions-view #set-summary{font-size:11px;color:var(--positive);margin-top:12px}
+.premium-ui .companion-actions{margin-top:18px;padding-top:14px;border-color:var(--line);gap:10px}
+.premium-ui #companions-view .companion-actions button{min-height:44px;font-size:13px;border-radius:7px;padding:10px}
+.premium-ui #companions-view .companion-actions .primary{background:var(--navy);color:#fff9e9;border-color:var(--navy)}
+.premium-ui #companions-view .companion-actions #deploy{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.premium-ui #companions-view .companion-tab-panels .next-evolution,.premium-ui #companions-view .hero-spell{background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+.premium-ui #companions-view .hero-spell :is(b,small){color:var(--ink)}.premium-ui #companions-view .hero-spell p{color:var(--muted)!important;font-size:12px!important}
+.premium-ui #companions-view .next-evolution p{color:var(--muted)!important;font-size:12px}
+.premium-ui #companions-view .companion-roster{border-top:1px solid var(--line);padding-top:16px}
+.premium-ui #companions-view .companion-roster h2{font-size:16px}.premium-ui #companions-view .companion-roster #party-count{color:var(--muted);font-size:12px}
+.premium-ui #companions-view .companion-roster #summon{min-height:36px;font-size:12px;background:var(--surface);color:var(--ink);border-color:var(--line)}
+.premium-ui #companions-view .companion-roster #roster{padding:0 0 8px;gap:10px}
+.premium-ui #companions-view .companion-roster .hero-card{background:var(--surface)!important;border:1px solid var(--line)!important;flex-basis:112px;border-radius:8px;color:var(--ink)}
+.premium-ui #companions-view .companion-roster .hero-card.selected{border-color:var(--gold)!important;box-shadow:inset 0 -2px var(--gold)}
+.premium-ui #companions-view .hero-card :is(b,small){color:var(--ink)}.premium-ui #companions-view .hero-card .rank-tag{background:#efe6d4;color:#74552c}
+
+/* Storage retains the actual selected companion and current server inventory. */
+.premium-ui #inventory-view .equipment-room{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.premium-ui #inventory-view .equipment-profile{grid-column:2;grid-row:1;position:static;max-width:none;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:18px;color:var(--ink);box-shadow:none}
+.premium-ui #inventory-view .equipment-storage{grid-column:1;grid-row:1;min-width:0}
+.premium-ui #inventory-view .equipment-profile-title h3,.premium-ui #inventory-view .storage-heading h3{font-size:18px;color:var(--ink)}
+.premium-ui #inventory-view :is(.equipment-profile-title small,.storage-heading small){font-size:10px;letter-spacing:.16em;color:var(--gold)}
+.premium-ui #inventory-view .companion-select{font-size:12px;color:var(--muted)}.premium-ui #inventory-view .companion-select select{color:var(--ink);border-color:var(--line);font-size:12px}
+.premium-ui #inventory-view .equipment-stage{background:radial-gradient(ellipse at 50% 65%,#ebe4cd,#f3f1e9 70%);border:0;border-radius:9px;padding-bottom:15px}
+.premium-ui #inventory-view .equipment-stage h3{color:var(--ink);font-size:20px}.premium-ui #inventory-view .equipment-stage>span:last-child{color:var(--muted);font-size:12px}
+.premium-ui #inventory-view .stage-orbit{background:#d4ccb4;box-shadow:0 0 25px 10px #e7e2d3}
+.premium-ui #inventory-view .equipment-stats span{border-radius:6px;background:var(--surface-soft);color:var(--muted);font-size:11px}.premium-ui #inventory-view .equipment-stats b{color:var(--ink);font-size:19px}
+.premium-ui #inventory-view :is(.equipment-slot-hint,.worn-set-summary p,.worn-set-summary small){color:var(--muted);font-size:11px}
+.premium-ui #inventory-view .worn-set-summary h4{color:var(--ink);font-size:13px}.premium-ui #inventory-view .worn-set-summary b{color:var(--positive)}
+.premium-ui #inventory-view #slots{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.premium-ui #inventory-view #slots .slot{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 3px}
+.premium-ui #inventory-view #slots .slot small{font-size:9px;color:var(--muted)}.premium-ui #inventory-view .slot-caption{color:var(--muted)}
+.premium-ui #inventory-view .slot-enhance{color:var(--gold);background:#efe6d4}.premium-ui #inventory-view .slot-empty-icon{color:#a2aaa2}
+.premium-ui #inventory-view .slot button{min-height:38px;padding:0;background:none;border:0}
+.premium-ui #inventory-view #inventory-count{font-size:12px;color:var(--muted)}
+.premium-ui .premium-inventory-toolbar{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px;margin:16px 0}
+.premium-ui #inventory-view .premium-inventory-toolbar .inventory-controls{margin:0;padding:0;display:block}
+.premium-ui #inventory-view .inventory-controls label{font-size:0;display:block}.premium-ui #inventory-view .inventory-controls select{width:100%;font-size:13px}
+.premium-ui #inventory-view .premium-inventory-toolbar .inventory-search{margin:0;gap:6px;display:flex}
+.premium-ui #inventory-view .inventory-search input{font-size:13px;color:var(--ink);background:var(--surface);border-color:var(--line);min-width:0}
+.premium-ui #inventory-view .inventory-search button{padding:8px 10px;min-height:44px;min-width:44px;color:var(--ink);background:var(--surface);border-color:var(--line);font-size:12px}
+.premium-ui #inventory-view #inventory{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.premium-ui #inventory-view .item-card{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--rarity,#a3afa6);border-radius:10px;padding:9px;box-shadow:none;overflow:hidden}
+.premium-ui #inventory-view .item-card:hover{box-shadow:0 4px 16px #14273110;transform:none}
+.premium-ui #inventory-view .item-card .item-top{font-size:10px;color:var(--gold)}.premium-ui #inventory-view .item-top small{color:var(--muted);font-size:10px}
+.premium-ui #inventory-view .item-card>.item-icon-wrap{height:96px;background:linear-gradient(145deg,#f1ebdc,#faf9f2);border-radius:6px;margin:7px 0}
+.premium-ui #inventory-view .item-open{padding:5px 0;color:var(--ink);background:none;border:0;min-height:44px}
+.premium-ui #inventory-view .item-open h3{font-size:12px;color:var(--ink);line-height:1.5;min-height:36px}.premium-ui #inventory-view .item-open>span{font-size:10px;color:var(--muted)}
+.premium-ui #inventory-view .item-primary-stats{font-size:11px;color:var(--muted)}.premium-ui #inventory-view .item-primary-stats b{color:var(--ink)}
+.premium-ui #inventory-view .item-quick-actions button{font-size:12px;min-height:44px;padding:6px;border-radius:6px}
+.premium-ui #inventory-view .item-card-details{border-color:var(--line);font-size:11px}.premium-ui #inventory-view .item-card-details summary{color:var(--muted)!important;padding:8px 0;font-size:11px}
+.premium-ui #inventory-view .item-card-details .affix-list{color:var(--muted)}.premium-ui #inventory-view .item-card-details .item-actions button{font-size:11px;min-height:44px}
+.premium-ui #inventory-view :is(.auto-dismantle,.inventory-cleanup){background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:12px 14px;margin:12px 0}
+.premium-ui #inventory-view :is(.auto-dismantle,.inventory-cleanup)>summary{color:var(--ink);font-size:13px;min-height:22px}
+.premium-ui #inventory-view :is(.auto-room,.inventory-management,.cleanup-room){background:transparent;color:var(--ink)}
+.premium-ui #inventory-view :is(.auto-core,.auto-preview,.cleanup-preview){background:#e9eee7;border-color:#cddacb;color:#45604f;border-radius:7px}
+.premium-ui #inventory-view :is(.auto-room,.cleanup-room) :is(small,p,label){color:var(--muted)}
+.premium-ui #inventory-view :is(.god-set-card,.set-piece){background:var(--surface);border-color:var(--line);border-radius:9px;box-shadow:none;color:var(--ink)}
+.premium-ui #inventory-view .god-set-card p,.premium-ui #inventory-view .set-piece small{color:var(--muted)}
+
+/* Server missions and summon banners keep every existing control and result. */
+.premium-ui #missions-view .class-controls{margin-top:18px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:8px;color:var(--muted);justify-content:space-between}
+.premium-ui #missions-view #recruit-missions{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.premium-ui #missions-view .recruit-card{background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:20px}
+.premium-ui #missions-view .recruit-card.ready{border-color:#90ac94;box-shadow:inset 3px 0 #6b8c77}.premium-ui #missions-view .recruit-card.owned{background:#edf0e7}
+.premium-ui #missions-view .recruit-card :is(p,small){color:var(--muted);font-size:12px}.premium-ui #missions-view .recruit-card h3{font-size:20px;color:var(--ink)}
+.premium-ui #missions-view .recruit-card h4{font-size:14px;color:var(--ink);line-height:1.6}
+.premium-ui #missions-view .mission-condition{border:0;font-size:12px;color:var(--muted);padding:8px 0}.premium-ui #missions-view .mission-condition b{color:var(--ink)}
+.premium-ui #missions-view .mission-progress{height:5px;background:#dde1d8}.premium-ui #missions-view .mission-progress i{background:#6b8c77}
+.premium-ui #missions-view .recruit-card button{font-size:12px;min-height:44px}
+.premium-ui #missions-view .missions-done{background:var(--surface);border-color:var(--line);color:var(--positive);border-radius:10px}
+.premium-ui #gacha-view .gacha-banners{margin:20px 0 16px;gap:14px}
+.premium-ui #gacha-view .gacha-banner{background:var(--surface)!important;border:1px solid var(--line)!important;color:var(--ink);border-radius:10px;padding:20px;text-align:left}
+.premium-ui #gacha-view .gacha-banner.active{border-color:#a98d56!important;box-shadow:inset 0 -2px #a98d56;background:#f7f2e6!important}
+.premium-ui #gacha-view .gacha-banner small{color:var(--gold);font-size:11px}.premium-ui #gacha-view .gacha-banner p{color:var(--muted);font-size:13px}
+.premium-ui #gacha-view .gacha-stage{background:linear-gradient(135deg,#e6e5db,#dde6df);border:1px solid var(--line);border-radius:14px;min-height:380px;padding:26px;overflow:hidden}
+.premium-ui #gacha-view .summon-companion{margin:0;min-width:0}.premium-ui #gacha-view .summon-companion img{object-fit:contain;max-height:330px;filter:drop-shadow(0 12px 10px #14273118)}
+.premium-ui #gacha-view .summon-companion figcaption{color:var(--gold);font-size:12px}
+.premium-ui #gacha-view .summon-call h2{font-size:28px;letter-spacing:-.045em;color:var(--ink)}
+.premium-ui #gacha-view .summon-call #gacha-description{display:block;color:var(--muted);font-size:13px;line-height:1.8;margin:12px 0}
+.premium-ui #gacha-view .gacha-actions{gap:10px;margin:22px 0}.premium-ui #gacha-view .gacha-actions button{background:var(--navy);border-color:var(--navy);color:#fff9e9;border-radius:7px;min-width:145px;min-height:58px;font-size:14px}
+.premium-ui #gacha-view .gacha-actions button small{font-size:12px;color:#d4dfd9}
+.premium-ui #gacha-view #gacha-space{color:var(--muted);font-size:12px;line-height:1.7}
+.premium-ui #gacha-view .gacha-info{background:none;border:0;padding:0;gap:18px;margin-top:18px}
+.premium-ui #gacha-view .rate-row,.premium-ui #gacha-view .draw-history-row{border-color:var(--line);font-size:13px;color:var(--ink)}
+.premium-ui #gacha-view .rate-row b{color:var(--gold)}.premium-ui #gacha-view .draw-history-row small{color:var(--muted)}
+.premium-ui #game-content .ui-disclosure{background:var(--surface);border-color:var(--line);border-radius:9px;color:var(--ink)}
+.premium-ui #game-content .ui-disclosure>summary{color:var(--ink);font-size:13px}.premium-ui #game-content .ui-disclosure>summary small{color:var(--muted)}
+.premium-ui #game-content :is(.class-card,.fusion-card,.recipe-card,.future,.menu-card,.recent-section){background:var(--surface);border-color:var(--line);border-radius:10px;color:var(--ink);box-shadow:none}
+.premium-ui #game-content :is(.class-card,.fusion-card,.recipe-card,.future,.menu-card) :is(p,small){color:var(--muted)}
+.premium-ui #journey-view :is(.field-bottom,.battle-toolbar,.battle-options,.battle-log){background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:9px;font-size:13px}
+.premium-ui #journey-view :is(.battle-options,.battle-log)>summary{color:var(--ink);font-size:13px}
+.premium-ui #game-content .map-card{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:10px;box-shadow:none;color:var(--ink)}
+.premium-ui #game-content .map-card.selected{background:#f7f2e6!important;border-color:#a98d56!important}
+.premium-ui #game-content .map-card :is(h3,p,small){color:var(--ink)}
+.premium-ui #game-content .loot-row{background:none;border-color:var(--line);color:var(--ink)}.premium-ui #game-content .loot-row small{color:var(--muted)!important;font-size:11px}
+
+/* Existing dialogs are outside the frame and receive the same scoped tokens. */
+dialog.premium-ui.premium-dialog{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 24px 80px #0006;max-height:calc(100dvh - 48px);overflow:auto}
+dialog.premium-ui.premium-dialog::backdrop{background:#0a1926a6;backdrop-filter:blur(5px)}
+dialog.premium-ui.premium-dialog h2{color:var(--ink);font-size:24px;line-height:1.4}
+dialog.premium-ui.premium-dialog :is(#item-detail-art,.enhance-showcase){background:linear-gradient(145deg,#f1ebdc,#faf9f2);border-color:var(--line);border-radius:10px}
+dialog.premium-ui.premium-dialog :is(#item-detail-condition,#item-confirm-protection,#item-confirm-description,.comparison-note,.comparison-owner){color:var(--muted);font-size:12px}
+dialog.premium-ui.premium-dialog :is(#item-confirm-reward,.enhance-stat-preview){background:#e9eee7;color:#45604f;border-radius:8px}
+dialog.premium-ui.premium-dialog #item-detail-compare{color:var(--ink)}
+dialog.premium-ui.premium-dialog .primary{background:var(--navy);border-color:var(--navy);color:#fff9e9}
+dialog.premium-ui.premium-dialog .draw-card{background:var(--surface)!important;border-color:var(--line)!important;border-radius:9px!important;color:var(--ink)}
+dialog.premium-ui.premium-dialog .draw-card.new{background:#f7f2e6!important;border-color:var(--gold)!important;box-shadow:inset 0 -2px var(--gold)}
+dialog.premium-ui.premium-dialog .draw-card small{color:var(--muted)}
+body.premium-game .equipment-hover{background:#132733ed;border-color:#ffffff40;color:#fff9e9}
+
+@media(max-width:1000px){
+ .premium-ui #inventory-view .equipment-room{grid-template-columns:minmax(0,1fr) 250px;gap:18px}
+ .premium-ui #inventory-view #inventory{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .premium-ui #companions-view .hero-panel.companion-layout{gap:22px}
+ .premium-ui .companion-equipment{gap:6px}
+ .premium-ui #gacha-view .gacha-actions button{min-width:120px}
+}
+@media(max-width:760px){
+ body.premium-game .shell{padding:12px!important}
+ .premium-ui .game-top{padding:12px 16px;min-height:64px}.premium-ui .brand h1{font-size:18px}
+ .premium-ui .wallet{gap:12px}.premium-ui .wallet .connection{display:none}.premium-ui .wallet small{font-size:10px}.premium-ui .wallet b{font-size:13px}
+ .premium-ui .screen-navigation{padding:8px 16px;min-height:62px}
+ .premium-ui #game-content>.page,.premium-ui #companions-view.companion-page{padding:20px}
+ .premium-ui #companions-view .hero-panel.companion-layout{grid-template-columns:1fr;gap:18px}
+ .premium-ui .companion-illustration{min-height:310px;border:0}.premium-ui #companions-view .hero-panel.companion-layout #portrait{height:310px;max-height:none}
+ .premium-ui .companion-sheet{padding:0}.premium-ui .companion-art-footer>span{font-size:24px}
+ .premium-ui #inventory-view .equipment-room{grid-template-columns:1fr}
+ .premium-ui #inventory-view .equipment-profile{grid-column:1;grid-row:2;padding:18px}
+ .premium-ui #inventory-view .equipment-storage{grid-column:1;grid-row:1}
+ .premium-ui #inventory-view .equipment-stage{max-width:250px;margin:12px auto}
+ .premium-ui #missions-view #recruit-missions{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .premium-ui #gacha-view .gacha-stage{padding:20px;min-height:300px}.premium-ui #gacha-view .summon-companion img{max-height:220px}
+ .premium-ui #gacha-view .summon-call h2{font-size:23px}.premium-ui #gacha-view .gacha-actions{flex-direction:column}
+ .premium-ui #gacha-view .gacha-actions button{min-width:0;width:100%}
+ .premium-ui#fantasy-menu .fantasy-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .premium-ui#fantasy-menu .fantasy-menu-summary{grid-template-columns:1fr}
+ .premium-ui#fantasy-menu .fantasy-profile{min-height:100px}.premium-ui#fantasy-menu .fantasy-portrait{width:72px;height:80px}
+ .premium-ui#fantasy-menu .fantasy-resources{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+ .premium-ui#fantasy-menu .fantasy-resource{padding:9px;gap:6px}.premium-ui#fantasy-menu .fantasy-resource>.premium-icon{display:none}
+}
+@media(max-width:520px){
+ body.premium-game .shell{padding:6px!important}
+ .premium-ui.game-window{border-radius:15px}.premium-ui .game-top{padding:11px 14px;min-height:60px;gap:8px}
+ .premium-ui .brand{gap:7px}.premium-ui .brand h1{font-size:15px}.premium-ui .brand .crest{display:flex;width:28px;height:28px}.premium-ui .brand .crest .ui-icon{width:28px;height:28px}
+ .premium-ui .brand{flex-shrink:0}.premium-ui .brand h1{font-size:13px;white-space:nowrap}.premium-ui .brand small{display:none}.premium-ui .wallet{gap:10px}.premium-ui .wallet .premium-icon{display:none}.premium-ui .wallet small{font-size:9px}.premium-ui .wallet b{font-size:12px;white-space:nowrap}
+ .premium-ui .screen-navigation{padding:8px 12px;gap:6px}.premium-ui .screen-navigation .game-return span:not(.premium-icon){display:none}
+ .premium-ui #game-screen-title{font-size:17px}.premium-ui .premium-screen-heading small{font-size:10px}
+ .premium-ui #game-content>.page,.premium-ui #companions-view.companion-page{padding:16px 14px}
+ .premium-ui #game-content h2{font-size:23px}.premium-ui #game-content .section-heading{padding-bottom:15px;margin-bottom:15px}
+ .premium-ui.game-window>nav.bottom-navigation{padding:6px 8px;min-height:61px;gap:3px}
+ .premium-ui.game-window>nav.bottom-navigation button{flex-direction:column;gap:3px;font-size:10px;padding:4px;min-height:48px}
+ .premium-ui.game-window>nav.bottom-navigation button .ui-icon{width:20px;height:20px}
+ .premium-ui #battle-view .adventure-grid{width:100%;margin:auto 0}
+ .premium-ui .premium-inventory-toolbar{grid-template-columns:105px minmax(0,1fr);gap:7px}
+ .premium-ui #inventory-view .inventory-search input{padding:8px;font-size:12px}.premium-ui #inventory-view .inventory-search button{padding:8px;font-size:11px;min-width:40px}
+ .premium-ui #inventory-view #inventory{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+ .premium-ui #missions-view #recruit-missions{grid-template-columns:1fr}.premium-ui #missions-view .class-controls{flex-wrap:wrap;gap:10px;padding:12px}
+ .premium-ui #gacha-view .gacha-stage{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px}
+ .premium-ui #gacha-view .summon-call{grid-column:1/-1;grid-row:2}.premium-ui #gacha-view .summon-companion img{max-height:185px;width:100%}
+ .premium-ui #gacha-view .summon-companion figcaption{font-size:11px}.premium-ui #gacha-view .gacha-actions{flex-direction:row;margin:18px 0;gap:8px}
+ .premium-ui #gacha-view .gacha-actions button{padding:8px;font-size:13px;flex:1}.premium-ui #gacha-view .gacha-actions button small{font-size:10px}
+ .premium-ui#fantasy-menu{width:calc(100vw - 20px);max-height:calc(100dvh - 28px);border-radius:13px}
+ .premium-ui#fantasy-menu .fantasy-menu-header{padding:14px 16px}.premium-ui#fantasy-menu .fantasy-menu-body{padding:16px}
+ .premium-ui#fantasy-menu .fantasy-menu-summary{margin-bottom:16px;gap:10px}
+ .premium-ui#fantasy-menu .fantasy-resources{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .premium-ui#fantasy-menu .fantasy-menu-grid{gap:8px}.premium-ui#fantasy-menu .premium-menu-tile{padding:13px 10px;gap:8px;min-height:78px}
+ .premium-ui#fantasy-menu .premium-menu-symbol{width:25px}.premium-ui#fantasy-menu .premium-menu-symbol .ui-icon{width:25px;height:25px}
+ .premium-ui#fantasy-menu .premium-menu-copy b{font-size:14px}.premium-ui#fantasy-menu .premium-menu-copy small{font-size:10px}
+ .premium-ui#fantasy-menu .premium-menu-tile>.premium-icon{display:none}
+ .premium-ui#fantasy-menu .fantasy-menu-footer{padding:12px 16px;font-size:11px}.premium-ui#fantasy-menu .fantasy-menu-footer button{padding:9px 12px;font-size:12px}
+ dialog.premium-ui.premium-dialog{padding:18px;max-height:calc(100dvh - 24px)}
+}
+@media(max-height:540px) and (min-width:521px){
+ body.premium-game .shell{padding:6px!important}.premium-ui .game-top{min-height:50px;padding:8px 16px}
+ .premium-ui .screen-navigation{min-height:54px;padding:5px 16px}.premium-ui.game-window>nav.bottom-navigation{min-height:54px;padding:3px 16px}
+ .premium-ui.game-window>nav.bottom-navigation button{min-height:44px}
+ .premium-ui#fantasy-menu{max-height:calc(100dvh - 16px)}.premium-ui#fantasy-menu .fantasy-menu-header{padding:10px 18px}
+ .premium-ui#fantasy-menu .fantasy-menu-body{padding:16px 18px}.premium-ui#fantasy-menu .fantasy-menu-summary{display:none}
+ .premium-ui#fantasy-menu .fantasy-menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.premium-ui#fantasy-menu .premium-menu-tile{min-height:68px;padding:10px 12px}
+ .premium-ui#fantasy-menu .fantasy-menu-footer{padding:8px 18px}
+ .premium-ui #battle-view .adventure-grid{width:min(100%,calc((100dvh - 120px)*1.767))}
+}
+.premium-ui [hidden],.premium-ui#fantasy-menu [hidden]{display:none!important}
+
+.premium-ui #inventory-view .inventory-load-error{grid-column:1/-1;padding:18px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
+.premium-ui #inventory-view .inventory-load-error p{margin:0 0 12px;overflow-wrap:anywhere}

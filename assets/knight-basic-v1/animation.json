@@ -1,0 +1,438 @@
+{
+  "schema": "idlesavior.knight.animation.review.v1",
+  "version": 1,
+  "status": "review_candidate_visual_requirements_partially_met",
+  "appearance": "basic",
+  "tiersInclusive": [
+    1,
+    4
+  ],
+  "frameCount": 20,
+  "size": {
+    "width": 384,
+    "height": 384
+  },
+  "format": "RGBA PNG",
+  "pivot": {
+    "x": 192,
+    "y": 348
+  },
+  "origin": {
+    "x": 0.5,
+    "y": 0.90625
+  },
+  "facing": "screen-right three-quarter",
+  "inPlace": true,
+  "rootMotion": false,
+  "timingPurpose": "art playback only",
+  "runtimeModified": false,
+  "animations": [
+    {
+      "id": "idle",
+      "appearance": "basic",
+      "frameCount": 6,
+      "size": {
+        "width": 384,
+        "height": 384
+      },
+      "pivot": {
+        "x": 192,
+        "y": 348
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "frameDurationMs": 150,
+      "durationMs": 900,
+      "loop": true,
+      "holdLast": false,
+      "returnTo": null,
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/basic/idle/idle_00.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 150,
+          "sha256": "fefc565275a999d8633110f5348c7956298a3ffbeb19de21b6f88f406ba0c7b3"
+        },
+        {
+          "index": 1,
+          "file": "frames/basic/idle/idle_01.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 150,
+          "sha256": "0cf1c73ae5b4a02d46740cde6865a340c20f1db392a1540b43b937430d5a6083"
+        },
+        {
+          "index": 2,
+          "file": "frames/basic/idle/idle_02.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 150,
+          "sha256": "0568645805d3c78d891aebfd796b5dab591b85d748fe8b1268d295eb10b4ebf1"
+        },
+        {
+          "index": 3,
+          "file": "frames/basic/idle/idle_03.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 150,
+          "sha256": "c27c1a1a79e93bd5be56196b95ac08d686af924b9dabfbff44f0c44a99028fdf"
+        },
+        {
+          "index": 4,
+          "file": "frames/basic/idle/idle_04.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 150,
+          "sha256": "6e4efc53269e70433b745974e6644124d43e814241fbaad4e7d123b52c15f253"
+        },
+        {
+          "index": 5,
+          "file": "frames/basic/idle/idle_05.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 150,
+          "sha256": "d3d210c4f562fcd3891e9d437f8d9f68828e9b4ea2b603f99f3aa865f3dbafa8"
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "appearance": "basic",
+      "frameCount": 8,
+      "size": {
+        "width": 384,
+        "height": 384
+      },
+      "pivot": {
+        "x": 192,
+        "y": 348
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "frameDurationMs": 100,
+      "durationMs": 800,
+      "loop": true,
+      "holdLast": false,
+      "returnTo": null,
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/basic/walk/walk_00.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 100,
+          "sha256": "238e608153782b146c38910abde58665cbf3dcd48fb3ac23c21aca5519f0e6b8"
+        },
+        {
+          "index": 1,
+          "file": "frames/basic/walk/walk_01.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 100,
+          "sha256": "d685f289ba1076f7274af7c5fa546caa9dfa121789f3079fdc86b28f4755f9a3"
+        },
+        {
+          "index": 2,
+          "file": "frames/basic/walk/walk_02.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 100,
+          "sha256": "50f0de37f107b0d6f1bb4f70b55e608d454abc5eaa461662619acb8b38bac8c2"
+        },
+        {
+          "index": 3,
+          "file": "frames/basic/walk/walk_03.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 100,
+          "sha256": "7da2f25700990ef0fb2b0684824bc6b2dc57c89bdf5c297a6a9e4792f8969e57"
+        },
+        {
+          "index": 4,
+          "file": "frames/basic/walk/walk_04.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 100,
+          "sha256": "97cde97a74d3cb6fc4c6b09a56b55b12ee25af2585a0169ca30fb078df7ba08e"
+        },
+        {
+          "index": 5,
+          "file": "frames/basic/walk/walk_05.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 100,
+          "sha256": "93e0379b1d4521153fc665033185e5fcade3ad7f5f94f914d6d1e0a11d813bd7"
+        },
+        {
+          "index": 6,
+          "file": "frames/basic/walk/walk_06.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 100,
+          "sha256": "ad503dcd0948e5c4581fb050cd9499008c75c87ef7a777abe96bb2c5b160446c"
+        },
+        {
+          "index": 7,
+          "file": "frames/basic/walk/walk_07.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 100,
+          "sha256": "e868810afce3c7b0089fa726ef8c61c4ceba1c31575d789b5aa51d56449116a7"
+        }
+      ]
+    },
+    {
+      "id": "basic_attack",
+      "appearance": "basic",
+      "frameCount": 6,
+      "size": {
+        "width": 384,
+        "height": 384
+      },
+      "pivot": {
+        "x": 192,
+        "y": 348
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.90625
+      },
+      "frameDurationMs": 90,
+      "durationMs": 540,
+      "loop": false,
+      "holdLast": false,
+      "returnTo": {
+        "animation": "idle",
+        "frame": 0
+      },
+      "frames": [
+        {
+          "index": 0,
+          "file": "frames/basic/basic_attack/basic_attack_00.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 90,
+          "sha256": "02d0cb42f0f2cfe244a3ea4b4078e7e2841009e7d37d175416b5e7f9c75edaaa"
+        },
+        {
+          "index": 1,
+          "file": "frames/basic/basic_attack/basic_attack_01.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 90,
+          "sha256": "cee3c4dc0549d1f7bd0666868df6c8dff9f515a608a373d992b4a2a9f8a68797"
+        },
+        {
+          "index": 2,
+          "file": "frames/basic/basic_attack/basic_attack_02.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 90,
+          "sha256": "5ff25a86c2194e5722ce0da9eb65b84364498683bc3425ebb866a4f4acb873a1"
+        },
+        {
+          "index": 3,
+          "file": "frames/basic/basic_attack/basic_attack_03.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 90,
+          "sha256": "d590494ceb3bf6c8c435e6e4b762a3b38e3d1df22923c5eb1400e5a52b3db48a"
+        },
+        {
+          "index": 4,
+          "file": "frames/basic/basic_attack/basic_attack_04.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 90,
+          "sha256": "6d0f4005c3b2bf0a80b24664fdea797d637e5f9da7d61f7f84a443dc6d252056"
+        },
+        {
+          "index": 5,
+          "file": "frames/basic/basic_attack/basic_attack_05.png",
+          "width": 384,
+          "height": 384,
+          "pivot": {
+            "x": 192,
+            "y": 348
+          },
+          "origin": {
+            "x": 0.5,
+            "y": 0.90625
+          },
+          "frameDurationMs": 90,
+          "sha256": "7a233edcdcd8d75325d37938274bca44128a7ca82e9ea2b8c5c1979a1d773631"
+        }
+      ]
+    }
+  ],
+  "longTermTarget": {
+    "appearances": 3,
+    "motionsPerAppearance": 18,
+    "bodyFrames": 348,
+    "remainingNotProduced": 328
+  },
+  "visualStatus": {
+    "identityAndDimensionsPerfectlyLocked": false,
+    "hoofContactsPerfectlyLocked": false,
+    "fourBeatWalkCertified": false,
+    "noteKo": "일부 얼굴·장비 선·체형·접지에 생성 간 차이가 남음. 정확한 4박자 운동학과 07→00/공격→idle 연결은 미보장. 최종 완성 판정 아님."
+  }
+}
